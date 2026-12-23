@@ -3542,13 +3542,13 @@ Chinese_China
 {EXCITED}Хочу съесть этот тако ещё раз! Где моя машина времени?
 
 [NARRATIVE_1000455]
-{NPC_ENTER:winnie}{PLAYFUL:crazydave}Это Пенни, а я - Безумный Дейв. Так и зови меня: Безумный Дейв.
+{NPC_ENTER:winnie}{PLAYFUL:crazydave}Это Пенни, а я - Безумный Дэйв. Так и зови меня: Безумный Дэйв.
 
 [NARRATIVE_1000456]
 {SAY:winnie}Наконец-то я кому-то понадобилась.
 
 [NARRATIVE_1000457]
-{TIRED:winnie}Полагаю, Дейв хочет отправиться в прошлое, чтобы ещё раз съесть тот тако...
+{TIRED:winnie}Полагаю, Дэйв хочет отправиться в прошлое, чтобы ещё раз съесть тот тако...
 
 [NARRATIVE_1000458]
 {SAY:crazydave}Какая же она умная! Вперёд, за моим тако!
@@ -3733,7 +3733,7 @@ Chinese_China
 вкусной середины
 
 [NARRATIVE_COWBOY_CHALLENGE_PROTECTPLANTS_A_3]
-{TIRED:winnie}Пользователь Дейв, нам нужно расколоть уровень, а не орехи!
+{TIRED:winnie}Пользователь Дэйв, нам нужно расколоть уровень, а не орехи!
 
 [NARRATIVE_COWBOY_CHALLENGE_PROTECTPLANTS_B_1]
 {NPC_ENTER:crazydave}{EXCITED}Что это за звук вдалеке?
@@ -3821,7 +3821,7 @@ Chinese_China
 {NPC_ENTER:crazydaveicon}Быстрей, сосед. Притворись дурачком
 
 [NARRATIVE_COWBOY_ZOMBIENOTE_3]
-{PLAYFUL:winnieicon}Мы последуем вашему примеру, пользователь Дейв
+{PLAYFUL:winnieicon}Мы последуем вашему примеру, пользователь Дэйв
 
 [NARRATIVE_DANGER_ROOM_FAILURE_1]
 {NPC_ENTER:crazydave}{SAY}О нет! Зомби съели твои мозги.
@@ -4053,7 +4053,7 @@ Chinese_China
 {SAY:winnie}Приборы показывают...
 
 [NARRATIVE_EGYPT_OUTRO_LASTTLEVEL_4]
-{TIRED:winnie}что Дейв давно ждал случая отпустить эту шутку.
+{TIRED:winnie}что Дэйв давно ждал случая отпустить эту шутку.
 
 [NARRATIVE_EGYPT_OUTRO_LASTTLEVEL_5]
 {PLAYFUL:crazydave}А знаешь, что лучше туалетной бумаги? Тако. Вперёд!
@@ -4142,7 +4142,7 @@ Chinese_China
 {NPC_ENTER:winnie}{SAY}Наберите нужные очки - посмотрим, побьёте ли вы мой рекорд.
 
 [NARRATIVE_PIRATE_CHALLENGE_MINIGAME_A_2]
-{NPC_ENTER:crazydave}{PLAYFUL:crazydave}Сосед, когда выиграешь, подпишись "Безумный Дейв".
+{NPC_ENTER:crazydave}{PLAYFUL:crazydave}Сосед, когда выиграешь, подпишись "Безумный Дэйв".
 
 [NARRATIVE_PIRATE_CHALLENGE_MINIGAME_B_1]
 {NPC_ENTER:winnie}{TIRED}Откуда вдруг столько чаек?
@@ -4280,7 +4280,7 @@ Chinese_China
 {SAY:winnie}Любая достаточно развитая технология неотличима от магии.
 
 [NARRATIVE_YETI_INTRO_1]
-{NPC_ENTER:winnieicon}{PLAYFUL}Пользователь Дейв, я обнаружила ланчбокс с любопытным содержимым
+{NPC_ENTER:winnieicon}{PLAYFUL}Пользователь Дэйв, я обнаружила ланчбокс с любопытным содержимым
 
 [NARRATIVE_YETI_INTRO_2]
 {NPC_ENTER:crazydaveicon}{PLAYFUL}Чую, где-то поблизости Йети! Вперёд, за ним!
@@ -6915,7 +6915,7 @@ X型
 ???
 
 [UNIVERSE_MAP_TITLE]
-ПРОСТРАНСТВЕННО-ТАКО-ВРЕМЕННАЯ КАРТА БЕЗУМНОГО ДейвА
+ПРОСТРАНСТВЕННО-ТАКО-ВРЕМЕННАЯ КАРТА БЕЗУМНОГО ДэйвА
 
 [UNLOCK_GATE]
 Открыть
@@ -15177,10 +15177,10 @@ LV.
 花费^00e46e {GEM_COUNT}颗钻石 ^oldclr 购买20支散射箭，你确认购买吗？
 
 [ADVICE_GOTO_ZEN_GARDEN]
-В Дзен-сад!
+В Сад дзен!
 
 [ADVICE_RETURNTO_ZEN_GARDEN]
-Вернитесь в Дзен-сад!
+Вернитесь в Сад дзен!
 
 [ADVICE_SUN_BOMBS_TRIGGERED]
 Солнечные бомбы требуют терпения и точности.
@@ -15414,7 +15414,7 @@ LV.
 {PLAYFUL:winnie}Попробуйте ускорить его за самоцветы!
 
 [NARRATIVE_ZEN_GARDEN_INTRO_TUTORIAL_WELCOME_1]
-{NPC_ENTER:crazydave}{EXCITED}Дзен-сад - это не только златоцветы!
+{NPC_ENTER:crazydave}{EXCITED}Сад дзен - это не только златоцветы!
 
 [NARRATIVE_ZEN_GARDEN_INTRO_TUTORIAL_WELCOME_2]
 {EXCITED:crazydave}Здесь можно выращивать суперкрутые усиленные растения!
@@ -15690,7 +15690,7 @@ LV.
 Посадите ещё одно семечко.
 
 [ZEN_GARDEN_INTRO_TUTORIAL_RETURN_REMINDER]
-Почаще заглядывайте в Дзен-сад, чтобы усиливать растения!
+Почаще заглядывайте в Сад дзен, чтобы усиливать растения!
 
 [ZEN_GARDEN_INTRO_TUTORIAL_USE_BOOST]
 Подсолнух усилен! Усиление действует один уровень.
@@ -15714,7 +15714,7 @@ LV.
 Теперь можно посадить ещё одно семечко!
 
 [ZEN_GARDEN_MARIGOLD_TUTORIAL_RETURN_REMINDER]
-Почаще заглядывайте в Дзен-сад за монетами!
+Почаще заглядывайте в Сад дзен за монетами!
 
 [ZEN_GARDEN_MARIGOLD_TUTORIAL_WATER_PLANT_FOR_COINS]
 Это Златоцвет! Его нужно полить.
@@ -22135,7 +22135,7 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 {NPC_EXIT:zombossicon}{NPC_ENTER:crazydave}{NPC_ENTER:winnie}{EXCITED:crazydave}Пенни, что он сказал насчёт моего тако?!
 
 [NARRATIVE_ICEAGE_INTRO_ZOMBOSS_6]
-{TIRED:winnie}Пользователь Дейв, не обращай внимания на тако. Не обращай внимания на насмешки
+{TIRED:winnie}Пользователь Дэйв, не обращай внимания на тако. Не обращай внимания на насмешки
 
 [NARRATIVE_ICEAGE_INTRO_ZOMBOSS_7]
 {EXCITED:winnie}Время СРАЗИТЬСЯ С ДОКТОРОМ ЗОМБОССОМ!
@@ -22147,7 +22147,7 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 {EXCITED:crazydave}И его попытки заставить меня усомниться в моём тако!
 
 [NARRATIVE_ICEAGE_OUTRO_ZOMBOSS_3]
-{TIRED:winnie}Пользователь Дейв, наши путешествия во времени...
+{TIRED:winnie}Пользователь Дэйв, наши путешествия во времени...
 
 [NARRATIVE_ICEAGE_OUTRO_ZOMBOSS_4]
 {SAY:winnie}Вы же понимаете, что их смысл не только в заполучении тако
@@ -24344,7 +24344,7 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 {SAY:crazydave}И где же ещё, в конце концов, я отыщу своё затерянное тако, как не в Затерянном городе?
 
 [NARRATIVE_LOSTCITY_1_INTRO_8]
-{SAY:winnie}Пользователь Дейв, ваша неизменная одержимость не подчиняется ни логике, ни здравому смыслу...
+{SAY:winnie}Пользователь Дэйв, ваша неизменная одержимость не подчиняется ни логике, ни здравому смыслу...
 
 [NARRATIVE_LOSTCITY_16_INTRO_1]
 {NPC_ENTER:zombossicon}{SAY:zombossicon}Пришли сюда в поисках приключений, не так ли?
@@ -24362,7 +24362,7 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 {SAY:winnie}Я тоже мечтаю... о чём угодно, но только не об этом
 
 [NARRATIVE_LOSTCITY_17_INTRO_1]
-{NPC_ENTER:crazydave}{NPC_ENTER:winnie}{SAY:winnie}Тревога, пользователь Дейв! К нам приближаются Чертята-портье
+{NPC_ENTER:crazydave}{NPC_ENTER:winnie}{SAY:winnie}Тревога, пользователь Дэйв! К нам приближаются Чертята-портье
 
 [NARRATIVE_LOSTCITY_17_INTRO_2]
 {EXCITED:crazydave}Носильщики? И что они носят? Какое-нибудь барахло? Или, может, бремя бытия?
@@ -24387,7 +24387,7 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 {SAY:winnie}Думаю, это новая форма угрозы со стороны зомби. Нам стоит остерегаться нежданных гостей
 
 [NARRATIVE_LOSTCITY_22_INTRO_1]
-{NPC_ENTER:crazydave}{NPC_ENTER:winnie}{SAY:winnie}Берегитесь, пользователь Дейв! Я наблюдаю плитки-ловушки
+{NPC_ENTER:crazydave}{NPC_ENTER:winnie}{SAY:winnie}Берегитесь, пользователь Дэйв! Я наблюдаю плитки-ловушки
 
 [NARRATIVE_LOSTCITY_22_INTRO_2]
 {SAY:winnie}Они срабатывают, когда на них сажается растение или наступает зомби
@@ -24400,7 +24400,7 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 тогда да
 
 [NARRATIVE_LOSTCITY_3_INTRO_1]
-{NPC_ENTER:crazydave}{NPC_ENTER:winnie}{SAY:winnie}Нам угрожают значительные неприятности, пользователь Дейв. Предлагаю нанести сильный ответный удар
+{NPC_ENTER:crazydave}{NPC_ENTER:winnie}{SAY:winnie}Нам угрожают значительные неприятности, пользователь Дэйв. Предлагаю нанести сильный ответный удар
 
 [NARRATIVE_LOSTCITY_3_INTRO_2]
 {SAY:crazydave}Сильный удар? Давай как следует их отчитаем!
@@ -24448,7 +24448,7 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 {NPC_ENTER:crazydave}{NPC_ENTER:winnie}{EXCITED:crazydave}Открывали-открывали, а тако так и не нашли!
 
 [NARRATIVE_LOSTCITY_OUTRO_ZOMBOSS_2]
-{SAY:winnie}Мы несомненно продолжим поиски, пользователь Дейв
+{SAY:winnie}Мы несомненно продолжим поиски, пользователь Дэйв
 
 [NARRATIVE_LOSTCITY_OUTRO_ZOMBOSS_3]
 {NPC_EXIT:crazydave}{NPC_EXIT:winnie}{NPC_ENTER:zombossicon}{SAY:zombossicon}Моё открытие всё ещё актуально. Тако по-прежнему не найдено. А твои мозги однажды попадут ко мне!
@@ -27185,7 +27185,7 @@ BIG KAHUNKA
 Вы нашли семечко!
 
 [ADVICE_COLLECT_SPROUT]
-Оно ждёт вас в Дзен-саду.
+Оно ждёт вас в Саду дзен.
 [ADVICE_DANGER_ROOM_BEACH_UNLOCKED]
 Открыто: «Факел тики»!
 
@@ -27706,7 +27706,7 @@ BIG KAHUNKA
 Сёрфер
 
 [CREDITS_VA_CRAZY_DAVE]
-Безумный Дейв
+Безумный Дэйв
 
 [CREDITS_VA_DANDELION]
 Одуванчик
@@ -30810,7 +30810,7 @@ Z钥匙
 [NARRATIVE_EGYPT_INTRO_GARGANTUAR_6]
 {TIRED:WINNIE}Не к добру это.
 [NARRATIVE_EGYPT_INTRO_ZOMBOSS_1]
-{NPC_ENTER:ZOMBOSSICON}{SAY}Вы не задумывались, почему ваш сосед Дейв вечно голоден?
+{NPC_ENTER:ZOMBOSSICON}{SAY}Вы не задумывались, почему ваш сосед Дэйв вечно голоден?
 
 [NARRATIVE_EGYPT_INTRO_ZOMBOSS_2]
 {SAY:ZOMBOSSICON}Что за секретный ингредиент в тако, от которого он не может оторваться?
@@ -30831,7 +30831,7 @@ Z钥匙
 {EXCITED:CRAZYDAVE}Я так голоден, что съел бы платоново тело.
 
 [NARRATIVE_EGYPT_OUTRO_DANGER_ROOM_KEY_3]
-{TIRED:WINNIE}Дейв, это не салат тако.
+{TIRED:WINNIE}Дэйв, это не салат тако.
 
 [NARRATIVE_EGYPT_OUTRO_GARGANTUAR_1]
 {NPC_ENTER:CRAZYDAVE}{NPC_ENTER:WINNIE}{PLAYFUL:CRAZYDAVE}Похоже, курьерам придётся отправить посылку самим себе!
@@ -31805,7 +31805,7 @@ Z钥匙
 {EXCITED:CRAZYDAVEICON}Разбиватель лиц - отличная штука из прошлого, назови правильный ответ!
 
 [NARRATIVE_MINIGAME_INTRO_3]
-{NPC_ENTER:WINNIEICON}{TIRED}Разбиватель ваз, Дейв. Разбиватель ваз.
+{NPC_ENTER:WINNIEICON}{TIRED}Разбиватель ваз, Дэйв. Разбиватель ваз.
 
 [NARRATIVE_MINIGAME_INTRO_4]
 {PLAYFUL:CRAZYDAVEICON}Тогда назови правильную вазу!
@@ -32182,7 +32182,7 @@ Z钥匙
 {NPC_EXIT:ZOMBOSSICON}{NPC_ENTER:WINNIE}{EXCITED:WINNIE}Неужели я робот-зомби?
 
 [NARRATIVE_PIRATE_INTRO_ZOMBOSS_5]
-{TIRED:WINNIE}Дейв, я дочь Доктора Зомбосса?
+{TIRED:WINNIE}Дэйв, я дочь Доктора Зомбосса?
 
 [NARRATIVE_PIRATE_INTRO_ZOMBOSS_6]
 {NPC_ENTER:CRAZYDAVE}{PLAYFUL:CRAZYDAVE}Вот это был бутерброд! Так что я пропустил?
@@ -32217,7 +32217,7 @@ Z钥匙
 {NPC_EXIT:WINNIE}{NPC_EXIT:CRAZYDAVE}{NPC_ENTER:ZOMBOSSICON}{SAY:ZOMBOSSICON}Полная бессмыслица. Мог бы и догадаться.
 
 [NARRATIVE_PIRATE_OUTRO_ZOMBOSS_6]
-{SAY:ZOMBOSSICON}Однажды я узнаю ответ, и мозги Дейва будут у меня на тарелке!
+{SAY:ZOMBOSSICON}Однажды я узнаю ответ, и мозги Дэйва будут у меня на тарелке!
 [NARRATIVE_QUEST_INTRO_1]
 {NPC_ENTER:CRAZYDAVE}{NPC_ENTER:WINNIE}{EXCITED:CRAZYDAVE}潘妮，快看！在我的头上！
 
@@ -36188,7 +36188,7 @@ x500更改名字
 {NPC_ENTER:crazydave}{PLAYFUL:crazydave} Дыра? Чтобы растение пустило корни, сначала всегда копают ямку.
 
 [NARRATIVE_NO42_UNIVERSE_UNCHARTED_EVENT_TUTORIAL_4]
-{NPC_ENTER:winnie}{PLAYFUL:winnie}Верно, Дейв, но по данным, она ведёт не к огромному растению, а в новую вселенную.
+{NPC_ENTER:winnie}{PLAYFUL:winnie}Верно, Дэйв, но по данным, она ведёт не к огромному растению, а в новую вселенную.
 
 [NARRATIVE_NO42_UNIVERSE_UNCHARTED_EVENT_TUTORIAL_5]
 {NPC_ENTER:winnie}{PLAYFUL:winnie} Плохо дело, дыра затягивает, нас сейчас засосёт!
@@ -36275,7 +36275,7 @@ x500更改名字
 {NPC_ENTER:crazydave}{PLAYFUL:crazydave}Хм, вижу, у тебя появилась волшебная штука - фрагменты.
 
 [NARRATIVE_TRANS_GENOSIS_OPEN_TUTORIAL_2]
-{EXCITED:CRAZYDAVE}Мудрый (безумный) Дейв обнаружил: из имеющихся фрагментов можно получить новые, другие фрагменты.
+{EXCITED:CRAZYDAVE}Мудрый (безумный) Дэйв обнаружил: из имеющихся фрагментов можно получить новые, другие фрагменты.
 
 [NARRATIVE_TRANS_GENOSIS_OPEN_TUTORIAL_3]
 {NPC_EXIT:crazydave}
@@ -44535,7 +44535,7 @@ SDK初始化失败
 
 {KEYWORD}Особенность: {STAT}Водяная горошина, пролетая через Горящий пень, вызывает паровой взрыв, который наносит урон всем зомби на той же клетке.
 
-{FLAVOR}Помогая племяннице со школой, Дейв случайно оставил Горохострел на Кувшинке у школьного бассейна. Через четыре года Дейв пришёл к племяннице на выпускной и обнаружил, что тот мутировал в совсем другое растение. «Нет пляжного пропуска? Вход воспрещён!» — заявляет Морестрел, собственноручно выкидывая зомби из воды. «Аш-два-О-НЕТ, не пройдёте!» — кричит Морестрел зомби, которые суются на газон или в бассейн в его смену.
+{FLAVOR}Помогая племяннице со школой, Дэйв случайно оставил Горохострел на Кувшинке у школьного бассейна. Через четыре года Дэйв пришёл к племяннице на выпускной и обнаружил, что тот мутировал в совсем другое растение. «Нет пляжного пропуска? Вход воспрещён!» — заявляет Морестрел, собственноручно выкидывая зомби из воды. «Аш-два-О-НЕТ, не пройдёте!» — кричит Морестрел зомби, которые суются на газон или в бассейн в его смену.
 
 [SEASHOOTER_TOOLTIP]
 Усиливается при размещении рядом с водяной плиткой вокруг него
@@ -64961,13 +64961,13 @@ x{NUM} 开始
 {NPC_ENTER:crazydave}{PLAYFUL:crazydave}Надоели мне знакомые уровни, нельзя ли чего-нибудь новенького?
 
 [NARRATIVE_TUTORIAL_CUSTOM_LEVEL_INTRO_2]
-{NPC_ENTER:winnie}{PLAYFUL:winnie}Я прибрала двор, Дейв. Обустраивай его как хочешь.
+{NPC_ENTER:winnie}{PLAYFUL:winnie}Я прибрала двор, Дэйв. Обустраивай его как хочешь.
 
 [NARRATIVE_TUTORIAL_CUSTOM_LEVEL_INTRO_3]
 {PLAYFUL:crazydave}Здорово, Пенни! Теперь я сделаю из двора уровень своей мечты.
 
 [NARRATIVE_TUTORIAL_CUSTOM_LEVEL_INTRO_4]
-{PLAYFUL:winnie}Да, Дейв. Я принесла лопату и горшки, а ещё твои любимые растения и семена.
+{PLAYFUL:winnie}Да, Дэйв. Я принесла лопату и горшки, а ещё твои любимые растения и семена.
 
 [NARRATIVE_TUTORIAL_CUSTOM_LEVEL_INTRO_5]
 {NPC_EXIT:crazydave}{NPC_EXIT:winnie}
@@ -64976,13 +64976,13 @@ x{NUM} 开始
 {NPC_ENTER:crazydave}{PLAYFUL:crazydave}Эй, Пенни, говорят, появилась новая карточная игра?
 
 [NARRATIVE_TUTORIAL_CARD_GAME_INTRO_2]
-{NPC_ENTER:winnie}{PLAYFUL:winnie}Да, Дейв, я всё приготовила. Думаю, тебе понравится.
+{NPC_ENTER:winnie}{PLAYFUL:winnie}Да, Дэйв, я всё приготовила. Думаю, тебе понравится.
 
 [NARRATIVE_TUTORIAL_CARD_GAME_INTRO_3]
 {PLAYFUL:crazydave}Но почему там кроме моих любимых растений ещё и зомби?
 
 [NARRATIVE_TUTORIAL_CARD_GAME_INTRO_4]
-{PLAYFUL:winnie}Не обращай внимания на мелочи, Дейв, это всего лишь карты.
+{PLAYFUL:winnie}Не обращай внимания на мелочи, Дэйв, это всего лишь карты.
 
 [NARRATIVE_TUTORIAL_CARD_GAME_INTRO_5]
 {NPC_EXIT:crazydave}{NPC_EXIT:winnie}
@@ -96958,7 +96958,7 @@ x{NUM}
 [PVZ2_CHINESE_END]
 
 [NARRATIVE_TUTORIAL_ZENGARDEN_SHOP_1]
-{NPC_ENTER:crazydave}{PLAYFUL:crazydave}Добро пожаловать в Дзен-сад! Растения здесь ждут твоей заботы.
+{NPC_ENTER:crazydave}{PLAYFUL:crazydave}Добро пожаловать в Сад дзен! Растения здесь ждут твоей заботы.
 
 [NARRATIVE_TUTORIAL_ZENGARDEN_SHOP_2]
 {SAY:CRAZYDAVE}Сначала загляни в садовый магазин справа - там продаётся всё для ухода за растениями!
