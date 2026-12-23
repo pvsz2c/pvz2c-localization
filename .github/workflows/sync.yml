@@ -1,0 +1,45 @@
+name: Sync official lawnstrings
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: sync-official-lawnstrings
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    timeout-minutes: 10
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch official lawnstrings into raw/
+        run: python -u sync_official.py
+        # If new keys appear, the script writes a key/value table to the job summary.
+
+      - name: Commit and rebuild translation
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "no changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add raw
+          git commit -F .sync_message
+          git push
+          # Pushes made with GITHUB_TOKEN do not start other workflows.
+          gh workflow run setup_translation.yml

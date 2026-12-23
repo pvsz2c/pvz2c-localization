@@ -7,6 +7,9 @@
 
 
 ---
+## Official lawnstrings sync
+The **Sync official lawnstrings** workflow runs every 15 minutes. It downloads the current official Android lawnstrings and appends any new keys to `raw/<latest>/<language>/android_file.txt`. Existing translations are left unchanged. If the official key list did not grow, the workflow makes no commit and the job summary says `Новых ключей локализации нет`. If new keys are added, the job summary shows a table of those keys and values.
+
 ## How to use:
 It needs to be done in two steps:
 
