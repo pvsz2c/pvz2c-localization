@@ -65191,1783 +65191,1783 @@ x{NUM} Начать
 Ледниковый период 1
 
 [S5_MEMORY_LEVEL_NAME_002]
-冰时代 2
+Ледниковый период 2
 
 [S5_MEMORY_LEVEL_NAME_003]
-冰时代 3
+Ледниковый период 3
 
 [S5_MEMORY_LEVEL_NAME_004]
 Элитные зомби наступают
 
 [S5_MEMORY_LEVEL_NAME_005]
-拥挤的帐篷 1
+Тесная палатка 1
 
 [S5_MEMORY_LEVEL_NAME_006]
-拥挤的帐篷 2
+Тесная палатка 2
 
 [S5_MEMORY_LEVEL_NAME_007]
-拥挤的帐篷 3
+Тесная палатка 3
 
 [S5_MEMORY_LEVEL_NAME_008]
 Элитные зомби наступают
 
 [S5_MEMORY_LEVEL_NAME_009]
-代表星星消灭你 1
+Именем звёзд — покараю 1
 
 [S5_MEMORY_LEVEL_NAME_010]
-代表星星消灭你 2
+Именем звёзд — покараю 2
 
 [S5_MEMORY_LEVEL_NAME_011]
-代表星星消灭你 3
+Именем звёзд — покараю 3
 
 [S5_MEMORY_LEVEL_NAME_012]
 Элитные зомби наступают
 
 [S5_MEMORY_LEVEL_NAME_013]
-星星点灯 1
+Звёздные огоньки 1
 
 [S5_MEMORY_LEVEL_NAME_014]
-星星点灯 2
+Звёздные огоньки 2
 
 [S5_MEMORY_LEVEL_NAME_015]
-星星点灯 3
+Звёздные огоньки 3
 
 [S5_MEMORY_LEVEL_NAME_016]
 Элитные зомби наступают
 
 [S5_MEMORY_LEVEL_NAME_017]
-老番茄 1
+Старый помидор 1
 
 [S5_MEMORY_LEVEL_NAME_018]
-老番茄 2
+Старый помидор 2
 
 [S5_MEMORY_LEVEL_NAME_019]
-老番茄 3
+Старый помидор 3
 
 [S5_MEMORY_LEVEL_NAME_020]
 Элитные зомби наступают
 
 [S5_MEMORY_LEVEL_NAME_021]
-钢刺扎脚 1
+Шипы в ногу 1
 
 [S5_MEMORY_LEVEL_NAME_022]
-钢刺扎脚 2
+Шипы в ногу 2
 
 [S5_MEMORY_LEVEL_NAME_023]
-钢刺扎脚 3
+Шипы в ногу 3
 
 [S5_MEMORY_LEVEL_NAME_024]
 Элитные зомби наступают
 
 [S5_MEMORY_LEVEL_NAME_025]
-剧毒鸡汤 1
+Ядовитый бульон 1
 
 [S5_MEMORY_LEVEL_NAME_026]
-剧毒鸡汤 2
+Ядовитый бульон 2
 
 [S5_MEMORY_LEVEL_NAME_027]
-剧毒鸡汤 3
+Ядовитый бульон 3
 
 [S5_MEMORY_LEVEL_NAME_028]
 Элитные зомби наступают
 
 [S5_MEMORY_LEVEL_NAME_029]
-雷龙咆哮 1
+Рёв бронтозавра 1
 
 [S5_MEMORY_LEVEL_NAME_030]
-雷龙咆哮 2
+Рёв бронтозавра 2
 
 [S5_MEMORY_LEVEL_NAME_031]
-雷龙咆哮 3
+Рёв бронтозавра 3
 
 [S5_MEMORY_LEVEL_NAME_032]
 Элитные зомби наступают
 
 [S5_MEMORY_LEVEL_NAME_033]
-番茄炒蛋拳 1
+Кулак «помидор с яйцом» 1
 
 [S5_MEMORY_LEVEL_NAME_034]
-番茄炒蛋拳 2
+Кулак «помидор с яйцом» 2
 
 [S5_MEMORY_LEVEL_NAME_035]
-番茄炒蛋拳 3
+Кулак «помидор с яйцом» 3
 
 [S5_MEMORY_LEVEL_NAME_036]
 Элитные зомби наступают
 
 [S5_MEMORY_LEVEL_NAME_037]
-熊间大炮 1 
+Медвежья пушка 1
 
 [S5_MEMORY_LEVEL_NAME_038]
-熊间大炮 2
+Медвежья пушка 2
 
 [S5_MEMORY_LEVEL_NAME_039]
-熊间大炮 3
+Медвежья пушка 3
 
 [S5_MEMORY_LEVEL_NAME_040]
 Элитные зомби наступают
 
 [S5_MEMORY_LEVEL_NAME_041]
-我赌你的枪里有很多子弹 1
+Спорим, у тебя в стволе много патронов 1
 
 [S5_MEMORY_LEVEL_NAME_042]
-我赌你的枪里有很多子弹 2
+Спорим, у тебя в стволе много патронов 2
 
 [S5_MEMORY_LEVEL_NAME_043]
-我赌你的枪里有很多子弹 3
+Спорим, у тебя в стволе много патронов 3
 
 [S5_MEMORY_LEVEL_NAME_044]
 Элитные зомби наступают
 
 [S5_MEMORY_LEVEL_NAME_045]
-棒球脑袋 1
+Бейсбольная голова 1
 
 [S5_MEMORY_LEVEL_NAME_046]
-棒球脑袋 2
+Бейсбольная голова 2
 
 [S5_MEMORY_LEVEL_NAME_047]
-棒球脑袋 3
+Бейсбольная голова 3
 
 [S5_MEMORY_LEVEL_NAME_048]
 Элитные зомби наступают
 
 [S5_MEMORY_LEVEL_NAME_049]
-变身 1
+Превращение 1
 
 [S5_MEMORY_LEVEL_NAME_050]
-变身 2
+Превращение 2
 
 [S5_MEMORY_LEVEL_NAME_051]
-变身 3
+Превращение 3
 
 [S5_MEMORY_LEVEL_NAME_052]
 Элитные зомби наступают
 
 [S5_MEMORY_LEVEL_NAME_053]
-开锯 1
+Пила, вперёд 1
 
 [S5_MEMORY_LEVEL_NAME_054]
-开锯 2
+Пила, вперёд 2
 
 [S5_MEMORY_LEVEL_NAME_055]
-开锯 3
+Пила, вперёд 3
 
 [S5_MEMORY_LEVEL_NAME_056]
 Элитные зомби наступают
 
 [S5_MEMORY_LEVEL_NAME_057]
-电能激荡 1
+Буря энергии 1
 
 [S5_MEMORY_LEVEL_NAME_058]
-电能激荡 2
+Буря энергии 2
 
 [S5_MEMORY_LEVEL_NAME_059]
-电能激荡 3
+Буря энергии 3
 
 [S5_MEMORY_LEVEL_NAME_060]
 Элитные зомби наступают
 
 [S5_MEMORY_LEVEL_NAME_061]
-今天不洗头 1
+Сегодня не мою голову 1
 
 [S5_MEMORY_LEVEL_NAME_062]
-今天不洗头 2
+Сегодня не мою голову 2
 
 [S5_MEMORY_LEVEL_NAME_063]
-今天不洗头 3
+Сегодня не мою голову 3
 
 [S5_MEMORY_LEVEL_NAME_064]
 Элитные зомби наступают
 
 [S6_MEMORY_LEVEL_NAME_001]
-帐篷里的秘密 1
+Тайна палатки 1
 
 [S6_MEMORY_LEVEL_NAME_002]
-帐篷里的秘密 2
+Тайна палатки 2
 
 [S6_MEMORY_LEVEL_NAME_003]
-帐篷里的秘密 3
+Тайна палатки 3
 
 [S6_MEMORY_LEVEL_NAME_004]
 Элитные зомби наступают
 
 [S6_MEMORY_LEVEL_NAME_005]
-别吃我的饺子 1
+Не ешь мои пельмени 1
 
 [S6_MEMORY_LEVEL_NAME_006]
-别吃我的饺子 2
+Не ешь мои пельмени 2
 
 [S6_MEMORY_LEVEL_NAME_007]
-别吃我的饺子 3
+Не ешь мои пельмени 3
 
 [S6_MEMORY_LEVEL_NAME_008]
 Элитные зомби наступают
 
 [S6_MEMORY_LEVEL_NAME_009]
-升空的烟火 1
+Взлетающий салют 1
 
 [S6_MEMORY_LEVEL_NAME_010]
-升空的烟火 2
+Взлетающий салют 2
 
 [S6_MEMORY_LEVEL_NAME_011]
-升空的烟火 3
+Взлетающий салют 3
 
 [S6_MEMORY_LEVEL_NAME_012]
 Элитные зомби наступают
 
 [S6_MEMORY_LEVEL_NAME_013]
-迷雾 1
+Туман 1
 
 [S6_MEMORY_LEVEL_NAME_014]
-迷雾 2
+Туман 2
 
 [S6_MEMORY_LEVEL_NAME_015]
-迷雾 3
+Туман 3
 
 [S6_MEMORY_LEVEL_NAME_016]
 Элитные зомби наступают
 
 [S6_MEMORY_LEVEL_NAME_017]
-大风起兮云飞扬 1
+Поднялся ветер, полетели облака 1
 
 [S6_MEMORY_LEVEL_NAME_018]
-大风起兮云飞扬 2
+Поднялся ветер, полетели облака 2
 
 [S6_MEMORY_LEVEL_NAME_019]
-大风起兮云飞扬 3
+Поднялся ветер, полетели облака 3
 
 [S6_MEMORY_LEVEL_NAME_020]
 Элитные зомби наступают
 
 [S6_MEMORY_LEVEL_NAME_021]
-滚！ 1
+Катись! 1
 
 [S6_MEMORY_LEVEL_NAME_022]
-滚！ 2
+Катись! 2
 
 [S6_MEMORY_LEVEL_NAME_023]
-滚！ 3
+Катись! 3
 
 [S6_MEMORY_LEVEL_NAME_024]
 Элитные зомби наступают
 
 [S6_MEMORY_LEVEL_NAME_025]
-一砖一瓦 1
+Кирпичик за кирпичиком 1
 
 [S6_MEMORY_LEVEL_NAME_026]
-一砖一瓦 2
+Кирпичик за кирпичиком 2
 
 [S6_MEMORY_LEVEL_NAME_027]
-一砖一瓦 3
+Кирпичик за кирпичиком 3
 
 [S6_MEMORY_LEVEL_NAME_028]
 Элитные зомби наступают
 
 [S6_MEMORY_LEVEL_NAME_029]
-禁忌魔药 1
+Запретное зелье 1
 
 [S6_MEMORY_LEVEL_NAME_030]
-禁忌魔药 2
+Запретное зелье 2
 
 [S6_MEMORY_LEVEL_NAME_031]
-禁忌魔药 3
+Запретное зелье 3
 
 [S6_MEMORY_LEVEL_NAME_032]
 Элитные зомби наступают
 
 [S6_MEMORY_LEVEL_NAME_033]
-高科技战争 1
+Высокотехнологичная война 1
 
 [S6_MEMORY_LEVEL_NAME_034]
-高科技战争 2
+Высокотехнологичная война 2
 
 [S6_MEMORY_LEVEL_NAME_035]
-高科技战争 3
+Высокотехнологичная война 3
 
 [S6_MEMORY_LEVEL_NAME_036]
 Элитные зомби наступают
 
 [S6_MEMORY_LEVEL_NAME_037]
-外焦里嫩 1 
+Хрустящий снаружи, нежный внутри 1
 
 [S6_MEMORY_LEVEL_NAME_038]
-外焦里嫩 2
+Хрустящий снаружи, нежный внутри 2
 
 [S6_MEMORY_LEVEL_NAME_039]
-外焦里嫩 3
+Хрустящий снаружи, нежный внутри 3
 
 [S6_MEMORY_LEVEL_NAME_040]
 Элитные зомби наступают
 
 [S6_MEMORY_LEVEL_NAME_041]
-从下面看？ 1
+Снизу посмотреть? 1
 
 [S6_MEMORY_LEVEL_NAME_042]
-还是从侧面看？ 2
+Или сбоку? 2
 
 [S6_MEMORY_LEVEL_NAME_043]
-啊，盛夏 3
+Ах, разгар лета 3
 
 [S6_MEMORY_LEVEL_NAME_044]
 Элитные зомби наступают
 
 [S6_MEMORY_LEVEL_NAME_045]
-滚！ 1
+Катись! 1
 
 [S6_MEMORY_LEVEL_NAME_046]
-滚！ 2
+Катись! 2
 
 [S6_MEMORY_LEVEL_NAME_047]
-滚！ 3
+Катись! 3
 
 [S6_MEMORY_LEVEL_NAME_048]
 Элитные зомби наступают
 
 [S6_MEMORY_LEVEL_NAME_049]
-如梦如幻 1
+Как во сне 1
 
 [S6_MEMORY_LEVEL_NAME_050]
-如梦如幻 2
+Как во сне 2
 
 [S6_MEMORY_LEVEL_NAME_051]
-如梦如幻 3
+Как во сне 3
 
 [S6_MEMORY_LEVEL_NAME_052]
 Элитные зомби наступают
 
 [S6_MEMORY_LEVEL_NAME_053]
-记得看天气预报 1
+Не забудь прогноз погоды 1
 
 [S6_MEMORY_LEVEL_NAME_054]
-记得看天气预报 2
+Не забудь прогноз погоды 2
 
 [S6_MEMORY_LEVEL_NAME_055]
-记得看天气预报 3
+Не забудь прогноз погоды 3
 
 [S6_MEMORY_LEVEL_NAME_056]
 Элитные зомби наступают
 
 [S6_MEMORY_LEVEL_NAME_057]
-帐篷里的秘密 1
+Тайна палатки 1
 
 [S6_MEMORY_LEVEL_NAME_058]
-帐篷里的秘密 2
+Тайна палатки 2
 
 [S6_MEMORY_LEVEL_NAME_059]
-帐篷里的秘密 3
+Тайна палатки 3
 
 [S6_MEMORY_LEVEL_NAME_060]
 Элитные зомби наступают
 
 [S6_MEMORY_LEVEL_NAME_061]
-高科技战争 1
+Высокотехнологичная война 1
 
 [S6_MEMORY_LEVEL_NAME_062]
-高科技战争 2
+Высокотехнологичная война 2
 
 [S6_MEMORY_LEVEL_NAME_063]
-高科技战争 3
+Высокотехнологичная война 3
 
 [S6_MEMORY_LEVEL_NAME_064]
 Элитные зомби наступают
 
 [S7_MEMORY_LEVEL_NAME_001]
-飞来横祸 1
+Беда с неба 1
 
 [S7_MEMORY_LEVEL_NAME_002]
-飞来横祸 2
+Беда с неба 2
 
 [S7_MEMORY_LEVEL_NAME_003]
-飞来横祸 3
+Беда с неба 3
 
 [S7_MEMORY_LEVEL_NAME_004]
 Элитные зомби наступают
 
 [S7_MEMORY_LEVEL_NAME_005]
-泳池安全条例 1
+Правила безопасности в бассейне 1
 
 [S7_MEMORY_LEVEL_NAME_006]
-泳池安全条例 2
+Правила безопасности в бассейне 2
 
 [S7_MEMORY_LEVEL_NAME_007]
-泳池安全条例 3
+Правила безопасности в бассейне 3
 
 [S7_MEMORY_LEVEL_NAME_008]
 Элитные зомби наступают
 
 [S7_MEMORY_LEVEL_NAME_009]
-乱扔垃圾 1
+Мусорят 1
 
 [S7_MEMORY_LEVEL_NAME_010]
-乱扔垃圾 2
+Мусорят 2
 
 [S7_MEMORY_LEVEL_NAME_011]
-乱扔垃圾 3
+Мусорят 3
 
 [S7_MEMORY_LEVEL_NAME_012]
 Элитные зомби наступают
 
 [S7_MEMORY_LEVEL_NAME_013]
-漂浮的护盾 1
+Плавучие щиты 1
 
 [S7_MEMORY_LEVEL_NAME_014]
-漂浮的护盾 2
+Плавучие щиты 2
 
 [S7_MEMORY_LEVEL_NAME_015]
-漂浮的护盾 3
+Плавучие щиты 3
 
 [S7_MEMORY_LEVEL_NAME_016]
 Элитные зомби наступают
 
 [S7_MEMORY_LEVEL_NAME_017]
-冰雹来咯 1
+Град идёт 1
 
 [S7_MEMORY_LEVEL_NAME_018]
-冰雹来咯 2
+Град идёт 2
 
 [S7_MEMORY_LEVEL_NAME_019]
-冰雹来咯 3
+Град идёт 3
 
 [S7_MEMORY_LEVEL_NAME_020]
 Элитные зомби наступают
 
 [S7_MEMORY_LEVEL_NAME_021]
-夏天的尾巴 1
+Хвостик лета 1
 
 [S7_MEMORY_LEVEL_NAME_022]
-夏天的尾巴 2
+Хвостик лета 2
 
 [S7_MEMORY_LEVEL_NAME_023]
-夏天的尾巴 3
+Хвостик лета 3
 
 [S7_MEMORY_LEVEL_NAME_024]
 Элитные зомби наступают
 
 [S7_MEMORY_LEVEL_NAME_025]
-上上下下 1
+Вверх-вниз 1
 
 [S7_MEMORY_LEVEL_NAME_026]
-上上下下 2
+Вверх-вниз 2
 
 [S7_MEMORY_LEVEL_NAME_027]
-上上下下 3
+Вверх-вниз 3
 
 [S7_MEMORY_LEVEL_NAME_029]
 Элитные зомби наступают
 
 [S7_MEMORY_LEVEL_NAME_030]
-好多的泡泡 1
+Сколько пузырей 1
 
 [S7_MEMORY_LEVEL_NAME_031]
-好多的泡泡 2
+Сколько пузырей 2
 
 [S7_MEMORY_LEVEL_NAME_032]
-好多的泡泡 3
+Сколько пузырей 3
 
 [S7_MEMORY_LEVEL_NAME_028]
 Элитные зомби наступают
 
 [S7_MEMORY_LEVEL_NAME_033]
-在泳池赶海 1
+Собираем дары моря в бассейне 1
 
 [S7_MEMORY_LEVEL_NAME_034]
-在泳池赶海 2
+Собираем дары моря в бассейне 2
 
 [S7_MEMORY_LEVEL_NAME_035]
-在泳池赶海 3
+Собираем дары моря в бассейне 3
 
 [S7_MEMORY_LEVEL_NAME_036]
 Элитные зомби наступают
 
 [S7_MEMORY_LEVEL_NAME_037]
-毒池潜水 1
+Ныряние в ядовитый бассейн 1
 
 [S7_MEMORY_LEVEL_NAME_038]
-毒池潜水 2
+Ныряние в ядовитый бассейн 2
 
 [S7_MEMORY_LEVEL_NAME_039]
-毒池潜水 3
+Ныряние в ядовитый бассейн 3
 
 [S7_MEMORY_LEVEL_NAME_040]
 Элитные зомби наступают
 
 [S7_MEMORY_LEVEL_NAME_041]
-册封与药水 1
+Посвящение и зелья 1
 
 [S7_MEMORY_LEVEL_NAME_042]
-册封与药水 2
+Посвящение и зелья 2
 
 [S7_MEMORY_LEVEL_NAME_043]
-册封与药水 3
+Посвящение и зелья 3
 
 [S7_MEMORY_LEVEL_NAME_044]
 Элитные зомби наступают
 
 [S7_MEMORY_LEVEL_NAME_045]
-骑士与魔法 1
+Рыцари и магия 1
 
 [S7_MEMORY_LEVEL_NAME_046]
-骑士与魔法 2
+Рыцари и магия 2
 
 [S7_MEMORY_LEVEL_NAME_047]
-骑士与魔法 3
+Рыцари и магия 3
 
 [S7_MEMORY_LEVEL_NAME_048]
 Элитные зомби наступают
 
 [S7_MEMORY_LEVEL_NAME_049]
-寒冰泳池 1
+Ледяной бассейн 1
 
 [S7_MEMORY_LEVEL_NAME_050]
-寒冰泳池 2
+Ледяной бассейн 2
 
 [S7_MEMORY_LEVEL_NAME_051]
-寒冰泳池 3
+Ледяной бассейн 3
 
 [S7_MEMORY_LEVEL_NAME_052]
 Элитные зомби наступают
 
 [S7_MEMORY_LEVEL_NAME_053]
-海盗主题泳池 1
+Пиратский бассейн 1
 
 [S7_MEMORY_LEVEL_NAME_054]
-海盗主题泳池 2
+Пиратский бассейн 2
 
 [S7_MEMORY_LEVEL_NAME_055]
-海盗主题泳池 3
+Пиратский бассейн 3
 
 [S7_MEMORY_LEVEL_NAME_056]
 Элитные зомби наступают
 
 [S7_MEMORY_LEVEL_NAME_057]
-飞渡泳池 1
+Перелёт через бассейн 1
 
 [S7_MEMORY_LEVEL_NAME_058]
-飞渡泳池 2
+Перелёт через бассейн 2
 
 [S7_MEMORY_LEVEL_NAME_059]
-飞渡泳池 3
+Перелёт через бассейн 3
 
 [S7_MEMORY_LEVEL_NAME_060]
 Элитные зомби наступают
 
 [S7_MEMORY_LEVEL_NAME_061]
-音乐泳池派对 1
+Музыкальная вечеринка у бассейна 1
 
 [S7_MEMORY_LEVEL_NAME_062]
-音乐泳池派对 2
+Музыкальная вечеринка у бассейна 2
 
 [S7_MEMORY_LEVEL_NAME_063]
-音乐泳池派对 3
+Музыкальная вечеринка у бассейна 3
 
 [S7_MEMORY_LEVEL_NAME_064]
 Элитные зомби наступают
 
 [S8_MEMORY_LEVEL_NAME_001]
-人海战术1
+Тактика людской волны 1
 
 [S8_MEMORY_LEVEL_NAME_002]
-人海战术2
+Тактика людской волны 2
 
 [S8_MEMORY_LEVEL_NAME_003]
-人海战术3
+Тактика людской волны 3
 
 [S8_MEMORY_LEVEL_NAME_004]
 Элитные зомби наступают
 
 [S8_MEMORY_LEVEL_NAME_005]
-火力全开1
+Огонь из всех орудий 1
 
 [S8_MEMORY_LEVEL_NAME_006]
-火力全开2
+Огонь из всех орудий 2
 
 [S8_MEMORY_LEVEL_NAME_007]
-火力全开3
+Огонь из всех орудий 3
 
 [S8_MEMORY_LEVEL_NAME_008]
 Элитные зомби наступают
 
 [S8_MEMORY_LEVEL_NAME_009]
-时空穿梭1
+Сквозь время 1
 
 [S8_MEMORY_LEVEL_NAME_010]
-时空穿梭2
+Сквозь время 2
 
 [S8_MEMORY_LEVEL_NAME_011]
-时空穿梭3
+Сквозь время 3
 
 [S8_MEMORY_LEVEL_NAME_012]
 Элитные зомби наступают
 
 [S8_MEMORY_LEVEL_NAME_013]
-全副武装1
+В полном вооружении 1
 
 [S8_MEMORY_LEVEL_NAME_014]
-全副武装2
+В полном вооружении 2
 
 [S8_MEMORY_LEVEL_NAME_015]
-全副武装3
+В полном вооружении 3
 
 [S8_MEMORY_LEVEL_NAME_016]
 Элитные зомби наступают
 
 [S8_MEMORY_LEVEL_NAME_017]
-快速移动1
+Быстрое перемещение 1
 
 [S8_MEMORY_LEVEL_NAME_018]
-快速移动2
+Быстрое перемещение 2
 
 [S8_MEMORY_LEVEL_NAME_019]
-快速移动3
+Быстрое перемещение 3
 
 [S8_MEMORY_LEVEL_NAME_020]
 Элитные зомби наступают
 
 [S8_MEMORY_LEVEL_NAME_021]
-动物家族1
+Семейство зверей 1
 
 [S8_MEMORY_LEVEL_NAME_022]
-动物家族2
+Семейство зверей 2
 
 [S8_MEMORY_LEVEL_NAME_023]
-动物家族3
+Семейство зверей 3
 
 [S8_MEMORY_LEVEL_NAME_024]
 Элитные зомби наступают
 
 [S8_MEMORY_LEVEL_NAME_025]
-火火生威1
+Сила огня 1
 
 [S8_MEMORY_LEVEL_NAME_026]
-火火生威2
+Сила огня 2
 
 [S8_MEMORY_LEVEL_NAME_027]
-火火生威3
+Сила огня 3
 
 [S8_MEMORY_LEVEL_NAME_028]
 Элитные зомби наступают
 
 [S8_MEMORY_LEVEL_NAME_029]
-功夫世家1
+Династия кунг-фу 1
 
 [S8_MEMORY_LEVEL_NAME_030]
-功夫世家2
+Династия кунг-фу 2
 
 [S8_MEMORY_LEVEL_NAME_031]
-功夫世家3
+Династия кунг-фу 3
 
 [S8_MEMORY_LEVEL_NAME_032]
 Элитные зомби наступают
 
 [S8_MEMORY_LEVEL_NAME_033]
-万圣惊魂1
+Ужасы Хэллоуина 1
 
 [S8_MEMORY_LEVEL_NAME_034]
-万圣惊魂2
+Ужасы Хэллоуина 2
 
 [S8_MEMORY_LEVEL_NAME_035]
-万圣惊魂3
+Ужасы Хэллоуина 3
 
 [S8_MEMORY_LEVEL_NAME_036]
 Элитные зомби наступают
 
 [S8_MEMORY_LEVEL_NAME_037]
-群魔乱舞1
+Пляска демонов 1
 
 [S8_MEMORY_LEVEL_NAME_038]
-群魔乱舞2
+Пляска демонов 2
 
 [S8_MEMORY_LEVEL_NAME_039]
-群魔乱舞3
+Пляска демонов 3
 
 [S8_MEMORY_LEVEL_NAME_040]
 Элитные зомби наступают
 
 [S8_MEMORY_LEVEL_NAME_041]
-未来战争1
+Война будущего 1
 
 [S8_MEMORY_LEVEL_NAME_042]
-未来战争2
+Война будущего 2
 
 [S8_MEMORY_LEVEL_NAME_043]
-未来战争3
+Война будущего 3
 
 [S8_MEMORY_LEVEL_NAME_044]
 Элитные зомби наступают
 
 [S8_MEMORY_LEVEL_NAME_045]
-近战无敌1
+Непобедимы в ближнем бою 1
 
 [S8_MEMORY_LEVEL_NAME_046]
-近战无敌2
+Непобедимы в ближнем бою 2
 
 [S8_MEMORY_LEVEL_NAME_047]
-近战无敌3
+Непобедимы в ближнем бою 3
 
 [S8_MEMORY_LEVEL_NAME_048]
 Элитные зомби наступают
 
 [S8_MEMORY_LEVEL_NAME_049]
-高效防弹1
+Надёжная броня 1
 
 [S8_MEMORY_LEVEL_NAME_050]
-高效防弹2
+Надёжная броня 2
 
 [S8_MEMORY_LEVEL_NAME_051]
-高效防弹3
+Надёжная броня 3
 
 [S8_MEMORY_LEVEL_NAME_052]
 Элитные зомби наступают
 
 [S8_MEMORY_LEVEL_NAME_053]
-超级防护1
+Суперзащита 1
 
 [S8_MEMORY_LEVEL_NAME_054]
-超级防护2
+Суперзащита 2
 
 [S8_MEMORY_LEVEL_NAME_055]
-超级防护3
+Суперзащита 3
 
 [S8_MEMORY_LEVEL_NAME_056]
 Элитные зомби наступают
 
 [S8_MEMORY_LEVEL_NAME_057]
-先发制人1
+Первый удар 1
 
 [S8_MEMORY_LEVEL_NAME_058]
-先发制人2
+Первый удар 2
 
 [S8_MEMORY_LEVEL_NAME_059]
-先发制人3
+Первый удар 3
 
 [S8_MEMORY_LEVEL_NAME_060]
 Элитные зомби наступают
 
 [S8_MEMORY_LEVEL_NAME_061]
-铜墙铁壁1
+Неприступная стена 1
 
 [S8_MEMORY_LEVEL_NAME_062]
-铜墙铁壁2
+Неприступная стена 2
 
 [S8_MEMORY_LEVEL_NAME_063]
-铜墙铁壁3
+Неприступная стена 3
 
 [S8_MEMORY_LEVEL_NAME_064]
 Элитные зомби наступают
 
 [S9_MEMORY_LEVEL_NAME_001]
-科学的力量1
+Сила науки 1
 
 [S9_MEMORY_LEVEL_NAME_002]
-科学的力量2
+Сила науки 2
 
 [S9_MEMORY_LEVEL_NAME_003]
-科学的力量3
+Сила науки 3
 
 [S9_MEMORY_LEVEL_NAME_004]
 Элитные зомби наступают
 
 [S9_MEMORY_LEVEL_NAME_005]
-跳跃前进1
+Вперёд прыжками 1
 
 [S9_MEMORY_LEVEL_NAME_006]
-跳跃前进2
+Вперёд прыжками 2
 
 [S9_MEMORY_LEVEL_NAME_007]
-跳跃前进3
+Вперёд прыжками 3
 
 [S9_MEMORY_LEVEL_NAME_008]
 Элитные зомби наступают
 
 [S9_MEMORY_LEVEL_NAME_009]
-迷雾中的动物1
+Звери в тумане 1
 
 [S9_MEMORY_LEVEL_NAME_010]
-迷雾中的动物2
+Звери в тумане 2
 
 [S9_MEMORY_LEVEL_NAME_011]
-迷雾中的动物3
+Звери в тумане 3
 
 [S9_MEMORY_LEVEL_NAME_012]
 Элитные зомби наступают
 
 [S9_MEMORY_LEVEL_NAME_013]
-添油战术1
+Тактика подкреплений 1
 
 [S9_MEMORY_LEVEL_NAME_014]
-添油战术2
+Тактика подкреплений 2
 
 [S9_MEMORY_LEVEL_NAME_015]
-添油战术3
+Тактика подкреплений 3
 
 [S9_MEMORY_LEVEL_NAME_016]
 Элитные зомби наступают
 
 [S9_MEMORY_LEVEL_NAME_017]
-高速弹射1
+Скоростной запуск 1
 
 [S9_MEMORY_LEVEL_NAME_018]
-高速弹射2
+Скоростной запуск 2
 
 [S9_MEMORY_LEVEL_NAME_019]
-高速弹射3
+Скоростной запуск 3
 
 [S9_MEMORY_LEVEL_NAME_020]
 Элитные зомби наступают
 
 [S9_MEMORY_LEVEL_NAME_021]
-滚滚来袭1
+Накатывают волнами 1
 
 [S9_MEMORY_LEVEL_NAME_022]
-滚滚来袭2
+Накатывают волнами 2
 
 [S9_MEMORY_LEVEL_NAME_023]
-滚滚来袭3
+Накатывают волнами 3
 
 [S9_MEMORY_LEVEL_NAME_024]
 Элитные зомби наступают
 
 [S9_MEMORY_LEVEL_NAME_025]
-起风了1
+Поднялся ветер 1
 
 [S9_MEMORY_LEVEL_NAME_026]
-起风了2
+Поднялся ветер 2
 
 [S9_MEMORY_LEVEL_NAME_027]
-起风了3
+Поднялся ветер 3
 
 [S9_MEMORY_LEVEL_NAME_028]
 Элитные зомби наступают
 
 [S9_MEMORY_LEVEL_NAME_029]
-入梦1
+Погружение в сон 1
 
 [S9_MEMORY_LEVEL_NAME_030]
-入梦2
+Погружение в сон 2
 
 [S9_MEMORY_LEVEL_NAME_031]
-入梦3
+Погружение в сон 3
 
 [S9_MEMORY_LEVEL_NAME_032]
 Элитные зомби наступают
 
 [S9_MEMORY_LEVEL_NAME_033]
-圣诞快乐1
+С Рождеством 1
 
 [S9_MEMORY_LEVEL_NAME_034]
-圣诞快乐2
+С Рождеством 2
 
 [S9_MEMORY_LEVEL_NAME_035]
-圣诞快乐3
+С Рождеством 3
 
 [S9_MEMORY_LEVEL_NAME_036]
 Элитные зомби наступают
 
 [S9_MEMORY_LEVEL_NAME_037]
-圣诞快乐4
+С Рождеством 4
 
 [S9_MEMORY_LEVEL_NAME_038]
-圣诞快乐5
+С Рождеством 5
 
 [S9_MEMORY_LEVEL_NAME_039]
-圣诞快乐6
+С Рождеством 6
 
 [S9_MEMORY_LEVEL_NAME_040]
 Элитные зомби наступают
 
 [S9_MEMORY_LEVEL_NAME_041]
-欢乐跨年1
+Весёлая встреча Нового года 1
 
 [S9_MEMORY_LEVEL_NAME_042]
-欢乐跨年2
+Весёлая встреча Нового года 2
 
 [S9_MEMORY_LEVEL_NAME_043]
-欢乐跨年3
+Весёлая встреча Нового года 3
 
 [S9_MEMORY_LEVEL_NAME_044]
 Элитные зомби наступают
 
 [S9_MEMORY_LEVEL_NAME_045]
-欢乐跨年4
+Весёлая встреча Нового года 4
 
 [S9_MEMORY_LEVEL_NAME_046]
-欢乐跨年5
+Весёлая встреча Нового года 5
 
 [S9_MEMORY_LEVEL_NAME_047]
-欢乐跨年6
+Весёлая встреча Нового года 6
 
 [S9_MEMORY_LEVEL_NAME_048]
 Элитные зомби наступают
 
 [S9_MEMORY_LEVEL_NAME_049]
-我先冲为敬1
+Я первый — в знак уважения 1
 
 [S9_MEMORY_LEVEL_NAME_050]
-我先冲为敬2
+Я первый — в знак уважения 2
 
 [S9_MEMORY_LEVEL_NAME_051]
-我先冲为敬3
+Я первый — в знак уважения 3
 
 [S9_MEMORY_LEVEL_NAME_052]
 Элитные зомби наступают
 
 [S9_MEMORY_LEVEL_NAME_053]
-人多势众1
+Сила в числе 1
 
 [S9_MEMORY_LEVEL_NAME_054]
-人多势众2
+Сила в числе 2
 
 [S9_MEMORY_LEVEL_NAME_055]
-人多势众3
+Сила в числе 3
 
 [S9_MEMORY_LEVEL_NAME_056]
 Элитные зомби наступают
 
 [S9_MEMORY_LEVEL_NAME_057]
-僵尸科技1
+Технологии зомби 1
 
 [S9_MEMORY_LEVEL_NAME_058]
-僵尸科技2
+Технологии зомби 2
 
 [S9_MEMORY_LEVEL_NAME_059]
-僵尸科技3
+Технологии зомби 3
 
 [S9_MEMORY_LEVEL_NAME_060]
 Элитные зомби наступают
 
 [S9_MEMORY_LEVEL_NAME_061]
-下雨打雷收衣服1
+Гроза — снимай бельё 1
 
 [S9_MEMORY_LEVEL_NAME_062]
-下雨打雷收衣服2
+Гроза — снимай бельё 2
 
 [S9_MEMORY_LEVEL_NAME_063]
-下雨打雷收衣服3
+Гроза — снимай бельё 3
 
 [S9_MEMORY_LEVEL_NAME_064]
 Элитные зомби наступают
 
 [S10_MEMORY_LEVEL_NAME_001]
-新年快乐1
+С Новым годом 1
 
 [S10_MEMORY_LEVEL_NAME_002]
-新年快乐2
+С Новым годом 2
 
 [S10_MEMORY_LEVEL_NAME_003]
-新年快乐3
+С Новым годом 3
 
 [S10_MEMORY_LEVEL_NAME_004]
 Элитные зомби наступают
 
 [S10_MEMORY_LEVEL_NAME_005]
-新年快乐4
+С Новым годом 4
 
 [S10_MEMORY_LEVEL_NAME_006]
-新年快乐5
+С Новым годом 5
 
 [S10_MEMORY_LEVEL_NAME_007]
-新年快乐6
+С Новым годом 6
 
 [S10_MEMORY_LEVEL_NAME_008]
 Элитные зомби наступают
 
 [S10_MEMORY_LEVEL_NAME_009]
-岁岁平安1
+Мира из года в год 1
 
 [S10_MEMORY_LEVEL_NAME_010]
-岁岁平安2
+Мира из года в год 2
 
 [S10_MEMORY_LEVEL_NAME_011]
-岁岁平安3
+Мира из года в год 3
 
 [S10_MEMORY_LEVEL_NAME_012]
 Элитные зомби наступают
 
 [S10_MEMORY_LEVEL_NAME_013]
-岁岁平安4
+Мира из года в год 4
 
 [S10_MEMORY_LEVEL_NAME_014]
-岁岁平安5
+Мира из года в год 5
 
 [S10_MEMORY_LEVEL_NAME_015]
-岁岁平安6
+Мира из года в год 6
 
 [S10_MEMORY_LEVEL_NAME_016]
 Элитные зомби наступают
 
 [S10_MEMORY_LEVEL_NAME_017]
-新年新气象1
+Новый год — новые перемены 1
 
 [S10_MEMORY_LEVEL_NAME_018]
-新年新气象2
+Новый год — новые перемены 2
 
 [S10_MEMORY_LEVEL_NAME_019]
-新年新气象3
+Новый год — новые перемены 3
 
 [S10_MEMORY_LEVEL_NAME_020]
 Элитные зомби наступают
 
 [S10_MEMORY_LEVEL_NAME_021]
-新年新气象4
+Новый год — новые перемены 4
 
 [S10_MEMORY_LEVEL_NAME_022]
-新年新气象5
+Новый год — новые перемены 5
 
 [S10_MEMORY_LEVEL_NAME_023]
-新年新气象6
+Новый год — новые перемены 6
 
 [S10_MEMORY_LEVEL_NAME_024]
 Элитные зомби наступают
 
 [S10_MEMORY_LEVEL_NAME_025]
-护盾来袭1
+Атака щитов 1
 
 [S10_MEMORY_LEVEL_NAME_026]
-护盾来袭2
+Атака щитов 2
 
 [S10_MEMORY_LEVEL_NAME_027]
-护盾来袭3
+Атака щитов 3
 
 [S10_MEMORY_LEVEL_NAME_028]
 Элитные зомби наступают
 
 [S10_MEMORY_LEVEL_NAME_029]
-药罐子1
+Аптечка ходячая 1
 
 [S10_MEMORY_LEVEL_NAME_030]
-药罐子2
+Аптечка ходячая 2
 
 [S10_MEMORY_LEVEL_NAME_031]
-药罐子3
+Аптечка ходячая 3
 
 [S10_MEMORY_LEVEL_NAME_032]
 Элитные зомби наступают
 
 [S10_MEMORY_LEVEL_NAME_033]
-僵尸蹦迪1
+Зомби на дискотеке 1
 
 [S10_MEMORY_LEVEL_NAME_034]
-僵尸蹦迪2
+Зомби на дискотеке 2
 
 [S10_MEMORY_LEVEL_NAME_035]
-僵尸蹦迪3
+Зомби на дискотеке 3
 
 [S10_MEMORY_LEVEL_NAME_036]
 Элитные зомби наступают
 
 [S10_MEMORY_LEVEL_NAME_037]
-雷神之滋1
+Брызги громовержца 1
 
 [S10_MEMORY_LEVEL_NAME_038]
-雷神之滋2
+Брызги громовержца 2
 
 [S10_MEMORY_LEVEL_NAME_039]
-雷神之滋3
+Брызги громовержца 3
 
 [S10_MEMORY_LEVEL_NAME_040]
 Элитные зомби наступают
 
 [S10_MEMORY_LEVEL_NAME_041]
-特洛伊木桶1
+Троянская бочка 1
 
 [S10_MEMORY_LEVEL_NAME_042]
-特洛伊木桶2
+Троянская бочка 2
 
 [S10_MEMORY_LEVEL_NAME_043]
-特洛伊木桶3
+Троянская бочка 3
 
 [S10_MEMORY_LEVEL_NAME_044]
 Элитные зомби наступают
 
 [S10_MEMORY_LEVEL_NAME_045]
-帝都风云1
+Смута в столице 1
 
 [S10_MEMORY_LEVEL_NAME_046]
-帝都风云2
+Смута в столице 2
 
 [S10_MEMORY_LEVEL_NAME_047]
-帝都风云3
+Смута в столице 3
 
 [S10_MEMORY_LEVEL_NAME_048]
 Элитные зомби наступают
 
 [S10_MEMORY_LEVEL_NAME_049]
-气候异常1
+Аномальная погода 1
 
 [S10_MEMORY_LEVEL_NAME_050]
-气候异常2
+Аномальная погода 2
 
 [S10_MEMORY_LEVEL_NAME_051]
-气候异常3
+Аномальная погода 3
 
 [S10_MEMORY_LEVEL_NAME_052]
 Элитные зомби наступают
 
 [S10_MEMORY_LEVEL_NAME_053]
-帝都风云再放送1
+Смута в столице: повтор 1
 
 [S10_MEMORY_LEVEL_NAME_054]
-帝都风云再放送2
+Смута в столице: повтор 2
 
 [S10_MEMORY_LEVEL_NAME_055]
-帝都风云再放送3
+Смута в столице: повтор 3
 
 [S10_MEMORY_LEVEL_NAME_056]
 Элитные зомби наступают
 
 [S10_MEMORY_LEVEL_NAME_057]
-老头弹弹乐1
+Прыгучие старики 1
 
 [S10_MEMORY_LEVEL_NAME_058]
-老头弹弹乐2
+Прыгучие старики 2
 
 [S10_MEMORY_LEVEL_NAME_059]
-老头弹弹乐3
+Прыгучие старики 3
 
 [S10_MEMORY_LEVEL_NAME_060]
 Элитные зомби наступают
 
 [S10_MEMORY_LEVEL_NAME_061]
-僵尸要冲刺1
+Зомби на рывок 1
 
 [S10_MEMORY_LEVEL_NAME_062]
-僵尸要冲刺2
+Зомби на рывок 2
 
 [S10_MEMORY_LEVEL_NAME_063]
-僵尸要冲刺3
+Зомби на рывок 3
 
 [S10_MEMORY_LEVEL_NAME_064]
 Элитные зомби наступают
 
 [S11_MEMORY_LEVEL_NAME_001]
-僵尸改造工程1
+Проект «Переделка зомби» 1
 
 [S11_MEMORY_LEVEL_NAME_002]
-僵尸改造工程2
+Проект «Переделка зомби» 2
 
 [S11_MEMORY_LEVEL_NAME_003]
-僵尸改造工程3
+Проект «Переделка зомби» 3
 
 [S11_MEMORY_LEVEL_NAME_004]
 Элитные зомби наступают
 
 [S11_MEMORY_LEVEL_NAME_005]
-沙暴天1
+Песчаная буря 1
 
 [S11_MEMORY_LEVEL_NAME_006]
-沙暴天2
+Песчаная буря 2
 
 [S11_MEMORY_LEVEL_NAME_007]
-沙暴天3
+Песчаная буря 3
 
 [S11_MEMORY_LEVEL_NAME_008]
 Элитные зомби наступают
 
 [S11_MEMORY_LEVEL_NAME_009]
-加速突进1
+Ускоренный прорыв 1
 
 [S11_MEMORY_LEVEL_NAME_010]
-加速突进2
+Ускоренный прорыв 2
 
 [S11_MEMORY_LEVEL_NAME_011]
-加速突进3
+Ускоренный прорыв 3
 
 [S11_MEMORY_LEVEL_NAME_012]
 Элитные зомби наступают
 
 [S11_MEMORY_LEVEL_NAME_013]
-源源不绝1
+Нескончаемым потоком 1
 
 [S11_MEMORY_LEVEL_NAME_014]
-源源不绝2
+Нескончаемым потоком 2
 
 [S11_MEMORY_LEVEL_NAME_015]
-源源不绝3
+Нескончаемым потоком 3
 
 [S11_MEMORY_LEVEL_NAME_016]
 Элитные зомби наступают
 
 [S11_MEMORY_LEVEL_NAME_017]
-无懈可击1
+Без единой бреши 1
 
 [S11_MEMORY_LEVEL_NAME_018]
-无懈可击2
+Без единой бреши 2
 
 [S11_MEMORY_LEVEL_NAME_019]
-无懈可击3
+Без единой бреши 3
 
 [S11_MEMORY_LEVEL_NAME_020]
 Элитные зомби наступают
 
 [S11_MEMORY_LEVEL_NAME_021]
-重返僵尸总部1
+Возвращение в штаб зомби 1
 
 [S11_MEMORY_LEVEL_NAME_022]
-重返僵尸总部2
+Возвращение в штаб зомби 2
 
 [S11_MEMORY_LEVEL_NAME_023]
-重返僵尸总部3
+Возвращение в штаб зомби 3
 
 [S11_MEMORY_LEVEL_NAME_024]
 Элитные зомби наступают
 
 [S11_MEMORY_LEVEL_NAME_025]
-雾里看花1
+Цветы в тумане 1
 
 [S11_MEMORY_LEVEL_NAME_026]
-雾里看花2
+Цветы в тумане 2
 
 [S11_MEMORY_LEVEL_NAME_027]
-雾里看花3
+Цветы в тумане 3
 
 [S11_MEMORY_LEVEL_NAME_028]
 Элитные зомби наступают
 
 [S11_MEMORY_LEVEL_NAME_029]
-天公作美1
+Погода благоволит 1
 
 [S11_MEMORY_LEVEL_NAME_030]
-天公作美2
+Погода благоволит 2
 
 [S11_MEMORY_LEVEL_NAME_031]
-天公作美3
+Погода благоволит 3
 
 [S11_MEMORY_LEVEL_NAME_032]
 Элитные зомби наступают
 
 [S11_MEMORY_LEVEL_NAME_033]
-僵尸整蛊专家1
+Мастер зомби-розыгрышей 1
 
 [S11_MEMORY_LEVEL_NAME_034]
-僵尸整蛊专家2
+Мастер зомби-розыгрышей 2
 
 [S11_MEMORY_LEVEL_NAME_035]
-僵尸整蛊专家3
+Мастер зомби-розыгрышей 3
 
 [S11_MEMORY_LEVEL_NAME_036]
 Элитные зомби наступают
 
 [S11_MEMORY_LEVEL_NAME_037]
-违禁药品1
+Запрещённые препараты 1
 
 [S11_MEMORY_LEVEL_NAME_038]
-违禁药品2
+Запрещённые препараты 2
 
 [S11_MEMORY_LEVEL_NAME_039]
-违禁药品3
+Запрещённые препараты 3
 
 [S11_MEMORY_LEVEL_NAME_040]
 Элитные зомби наступают
 
 [S11_MEMORY_LEVEL_NAME_041]
-僵尸快乐跳1
+Весёлые прыжки зомби 1
 
 [S11_MEMORY_LEVEL_NAME_042]
-僵尸快乐跳2
+Весёлые прыжки зомби 2
 
 [S11_MEMORY_LEVEL_NAME_043]
-僵尸快乐跳3
+Весёлые прыжки зомби 3
 
 [S11_MEMORY_LEVEL_NAME_044]
 Элитные зомби наступают
 
 [S11_MEMORY_LEVEL_NAME_045]
-全球变冷1
+Глобальное похолодание 1
 
 [S11_MEMORY_LEVEL_NAME_046]
-全球变冷2
+Глобальное похолодание 2
 
 [S11_MEMORY_LEVEL_NAME_047]
-全球变冷3
+Глобальное похолодание 3
 
 [S11_MEMORY_LEVEL_NAME_048]
 Элитные зомби наступают
 
 [S11_MEMORY_LEVEL_NAME_049]
-计划超生1
+Сверх плана 1
 
 [S11_MEMORY_LEVEL_NAME_050]
-计划超生2
+Сверх плана 2
 
 [S11_MEMORY_LEVEL_NAME_051]
-计划超生3
+Сверх плана 3
 
 [S11_MEMORY_LEVEL_NAME_052]
 Элитные зомби наступают
 
 [S11_MEMORY_LEVEL_NAME_053]
-加速快进1
+Перемотка вперёд 1
 
 [S11_MEMORY_LEVEL_NAME_054]
-加速快进2
+Перемотка вперёд 2
 
 [S11_MEMORY_LEVEL_NAME_055]
-加速快进3
+Перемотка вперёд 3
 
 [S11_MEMORY_LEVEL_NAME_056]
 Элитные зомби наступают
 
 [S11_MEMORY_LEVEL_NAME_057]
-桶中藏僵1
+Зомби в бочке 1
 
 [S11_MEMORY_LEVEL_NAME_058]
-桶中藏僵2
+Зомби в бочке 2
 
 [S11_MEMORY_LEVEL_NAME_059]
-桶中藏僵3
+Зомби в бочке 3
 
 [S11_MEMORY_LEVEL_NAME_060]
 Элитные зомби наступают
 
 [S11_MEMORY_LEVEL_NAME_061]
-随地大小变1
+Меняем размер где угодно 1
 
 [S11_MEMORY_LEVEL_NAME_062]
-随地大小变2
+Меняем размер где угодно 2
 
 [S11_MEMORY_LEVEL_NAME_063]
-随地大小变3
+Меняем размер где угодно 3
 
 [S11_MEMORY_LEVEL_NAME_064]
 Элитные зомби наступают
 
 [S12_MEMORY_LEVEL_NAME_001]
-魔镜啊魔镜1
+Свет мой, зеркальце 1
 
 [S12_MEMORY_LEVEL_NAME_002]
-魔镜啊魔镜2
+Свет мой, зеркальце 2
 
 [S12_MEMORY_LEVEL_NAME_003]
-魔镜啊魔镜3
+Свет мой, зеркальце 3
 
 [S12_MEMORY_LEVEL_NAME_004]
 Элитные зомби наступают
 
 [S12_MEMORY_LEVEL_NAME_005]
-车轮滚滚1
+Колёса катятся 1
 
 [S12_MEMORY_LEVEL_NAME_006]
-车轮滚滚2
+Колёса катятся 2
 
 [S12_MEMORY_LEVEL_NAME_007]
-车轮滚滚3
+Колёса катятся 3
 
 [S12_MEMORY_LEVEL_NAME_008]
 Элитные зомби наступают
 
 [S12_MEMORY_LEVEL_NAME_009]
-冰雪突袭1
+Снежный набег 1
 
 [S12_MEMORY_LEVEL_NAME_010]
-冰雪突袭2
+Снежный набег 2
 
 [S12_MEMORY_LEVEL_NAME_011]
-冰雪突袭3
+Снежный набег 3
 
 [S12_MEMORY_LEVEL_NAME_012]
 Элитные зомби наступают
 
 [S12_MEMORY_LEVEL_NAME_013]
-人多势众1
+Сила в числе 1
 
 [S12_MEMORY_LEVEL_NAME_014]
-人多势众2
+Сила в числе 2
 
 [S12_MEMORY_LEVEL_NAME_015]
-人多势众3
+Сила в числе 3
 
 [S12_MEMORY_LEVEL_NAME_016]
 Элитные зомби наступают
 
 [S12_MEMORY_LEVEL_NAME_017]
-僵尸必须死1
+Зомби должны умереть 1
 
 [S12_MEMORY_LEVEL_NAME_018]
-僵尸必须死2
+Зомби должны умереть 2
 
 [S12_MEMORY_LEVEL_NAME_019]
-僵尸必须死3
+Зомби должны умереть 3
 
 [S12_MEMORY_LEVEL_NAME_020]
 Элитные зомби наступают
 
 [S12_MEMORY_LEVEL_NAME_021]
-谁是最美僵尸1
+Кто красивее всех зомби 1
 
 [S12_MEMORY_LEVEL_NAME_022]
-谁是最美僵尸2
+Кто красивее всех зомби 2
 
 [S12_MEMORY_LEVEL_NAME_023]
-谁是最美僵尸3
+Кто красивее всех зомби 3
 
 [S12_MEMORY_LEVEL_NAME_024]
 Элитные зомби наступают
 
 [S12_MEMORY_LEVEL_NAME_025]
-如梦似幻1
+Как во сне 1
 
 [S12_MEMORY_LEVEL_NAME_026]
-如梦似幻2
+Как во сне 2
 
 [S12_MEMORY_LEVEL_NAME_027]
-如梦似幻3
+Как во сне 3
 
 [S12_MEMORY_LEVEL_NAME_028]
 Элитные зомби наступают
 
 [S12_MEMORY_LEVEL_NAME_029]
-瞒天过海到蓬莱1
+Тайком на Пэнлай 1
 
 [S12_MEMORY_LEVEL_NAME_030]
-瞒天过海到蓬莱2
+Тайком на Пэнлай 2
 
 [S12_MEMORY_LEVEL_NAME_031]
-瞒天过海到蓬莱3
+Тайком на Пэнлай 3
 
 [S12_MEMORY_LEVEL_NAME_032]
 Элитные зомби наступают
 
 [S12_MEMORY_LEVEL_NAME_033]
-反正不是你1
+В любом случае не ты 1
 
 [S12_MEMORY_LEVEL_NAME_034]
-反正不是你2
+В любом случае не ты 2
 
 [S12_MEMORY_LEVEL_NAME_035]
-反正不是你3
+В любом случае не ты 3
 
 [S12_MEMORY_LEVEL_NAME_036]
 Элитные зомби наступают
 
 [S12_MEMORY_LEVEL_NAME_037]
-僵尸坐飞机1
+Зомби летят 1
 
 [S12_MEMORY_LEVEL_NAME_038]
-僵尸坐飞机2
+Зомби летят 2
 
 [S12_MEMORY_LEVEL_NAME_039]
-僵尸坐飞机3
+Зомби летят 3
 
 [S12_MEMORY_LEVEL_NAME_040]
 Элитные зомби наступают
 
 [S12_MEMORY_LEVEL_NAME_041]
-一声惊雷1
+Раскат грома 1
 
 [S12_MEMORY_LEVEL_NAME_042]
-一声惊雷2
+Раскат грома 2
 
 [S12_MEMORY_LEVEL_NAME_043]
-一声惊雷3
+Раскат грома 3
 
 [S12_MEMORY_LEVEL_NAME_044]
 Элитные зомби наступают
 
 [S12_MEMORY_LEVEL_NAME_045]
-法老之力1
+Сила фараона 1
 
 [S12_MEMORY_LEVEL_NAME_046]
-法老之力2
+Сила фараона 2
 
 [S12_MEMORY_LEVEL_NAME_047]
-法老之力3
+Сила фараона 3
 
 [S12_MEMORY_LEVEL_NAME_048]
 Элитные зомби наступают
 
 [S12_MEMORY_LEVEL_NAME_049]
-让僵尸滚起来吧1
+Пусть зомби покатятся 1
 
 [S12_MEMORY_LEVEL_NAME_050]
-让僵尸滚起来吧2
+Пусть зомби покатятся 2
 
 [S12_MEMORY_LEVEL_NAME_051]
-让僵尸滚起来吧3
+Пусть зомби покатятся 3
 
 [S12_MEMORY_LEVEL_NAME_052]
 Элитные зомби наступают
 
 [S12_MEMORY_LEVEL_NAME_053]
-僵体改造1
+Переделка зомби 1
 
 [S12_MEMORY_LEVEL_NAME_054]
-僵体改造2
+Переделка зомби 2
 
 [S12_MEMORY_LEVEL_NAME_055]
-僵体改造3
+Переделка зомби 3
 
 [S12_MEMORY_LEVEL_NAME_056]
 Элитные зомби наступают
 
 [S12_MEMORY_LEVEL_NAME_057]
-僵尸药神1
+Зомби-лекарь 1
 
 [S12_MEMORY_LEVEL_NAME_058]
-僵尸药神2
+Зомби-лекарь 2
 
 [S12_MEMORY_LEVEL_NAME_059]
-僵尸药神3
+Зомби-лекарь 3
 
 [S12_MEMORY_LEVEL_NAME_060]
 Элитные зомби наступают
 
 [S12_MEMORY_LEVEL_NAME_061]
-恼羞成怒1
+Злость от стыда 1
 
 [S12_MEMORY_LEVEL_NAME_062]
-恼羞成怒2
+Злость от стыда 2
 
 [S12_MEMORY_LEVEL_NAME_063]
-恼羞成怒3
+Злость от стыда 3
 
 [S12_MEMORY_LEVEL_NAME_064]
 Элитные зомби наступают
 
 [S13_MEMORY_LEVEL_NAME_001]
-仲夏之花火1
+Фейерверк в разгар лета 1
 
 [S13_MEMORY_LEVEL_NAME_002]
-仲夏之花火2
+Фейерверк в разгар лета 2
 
 [S13_MEMORY_LEVEL_NAME_003]
-仲夏之花火3
+Фейерверк в разгар лета 3
 
 [S13_MEMORY_LEVEL_NAME_004]
-看星星
+Смотрим на звёзды
 
 [S13_MEMORY_LEVEL_NAME_005]
-夏日迷梦1
+Летний сон 1
 
 [S13_MEMORY_LEVEL_NAME_006]
-夏日迷梦2
+Летний сон 2
 
 [S13_MEMORY_LEVEL_NAME_007]
-夏日迷梦3
+Летний сон 3
 
 [S13_MEMORY_LEVEL_NAME_008]
 Элитные зомби наступают
 
 [S13_MEMORY_LEVEL_NAME_009]
-七月飞沙1
+Июльский песок 1
 
 [S13_MEMORY_LEVEL_NAME_010]
-七月飞沙2
+Июльский песок 2
 
 [S13_MEMORY_LEVEL_NAME_011]
-七月飞沙3
+Июльский песок 3
 
 [S13_MEMORY_LEVEL_NAME_012]
-看星星
+Смотрим на звёзды
 
 [S13_MEMORY_LEVEL_NAME_013]
-热辣滚桶1
+Жгучие бочки 1
 
 [S13_MEMORY_LEVEL_NAME_014]
-热辣滚桶2
+Жгучие бочки 2
 
 [S13_MEMORY_LEVEL_NAME_015]
-热辣滚桶3
+Жгучие бочки 3
 
 [S13_MEMORY_LEVEL_NAME_016]
 Элитные зомби наступают
 
 [S13_MEMORY_LEVEL_NAME_017]
-天干物燥1
+Сухо и пожароопасно 1
 
 [S13_MEMORY_LEVEL_NAME_018]
-天干物燥2
+Сухо и пожароопасно 2
 
 [S13_MEMORY_LEVEL_NAME_019]
-天干物燥3
+Сухо и пожароопасно 3
 
 [S13_MEMORY_LEVEL_NAME_020]
-看星星
+Смотрим на звёзды
 
 [S13_MEMORY_LEVEL_NAME_021]
-小心用电1
+Осторожно с электричеством 1
 
 [S13_MEMORY_LEVEL_NAME_022]
-小心用电2
+Осторожно с электричеством 2
 
 [S13_MEMORY_LEVEL_NAME_023]
-小心用电3
+Осторожно с электричеством 3
 
 [S13_MEMORY_LEVEL_NAME_024]
 Элитные зомби наступают
 
 [S13_MEMORY_LEVEL_NAME_025]
-起风了1
+Поднялся ветер 1
 
 [S13_MEMORY_LEVEL_NAME_026]
-起风了2
+Поднялся ветер 2
 
 [S13_MEMORY_LEVEL_NAME_027]
-起风了3
+Поднялся ветер 3
 
 [S13_MEMORY_LEVEL_NAME_028]
-看星星
+Смотрим на звёзды
 
 [S13_MEMORY_LEVEL_NAME_029]
-冷雨夜1
+Холодная дождливая ночь 1
 
 [S13_MEMORY_LEVEL_NAME_030]
-冷雨夜2
+Холодная дождливая ночь 2
 
 [S13_MEMORY_LEVEL_NAME_031]
-冷雨夜3
+Холодная дождливая ночь 3
 
 [S13_MEMORY_LEVEL_NAME_032]
 Элитные зомби наступают
 
 [S13_MEMORY_LEVEL_NAME_033]
-夏日庆典1
+Летний праздник 1
 
 [S13_MEMORY_LEVEL_NAME_034]
-夏日庆典2
+Летний праздник 2
 
 [S13_MEMORY_LEVEL_NAME_035]
-夏日庆典3
+Летний праздник 3
 
 [S13_MEMORY_LEVEL_NAME_036]
-看星星
+Смотрим на звёзды
 
 [S13_MEMORY_LEVEL_NAME_037]
-化学试剂1
+Химические реактивы 1
 
 [S13_MEMORY_LEVEL_NAME_038]
-化学试剂2
+Химические реактивы 2
 
 [S13_MEMORY_LEVEL_NAME_039]
-化学试剂3
+Химические реактивы 3
 
 [S13_MEMORY_LEVEL_NAME_040]
 Элитные зомби наступают
 
 [S13_MEMORY_LEVEL_NAME_041]
-精装修泳池1
+Бассейн с отделкой 1
 
 [S13_MEMORY_LEVEL_NAME_042]
-精装修泳池2
+Бассейн с отделкой 2
 
 [S13_MEMORY_LEVEL_NAME_043]
-精装修泳池3
+Бассейн с отделкой 3
 
 [S13_MEMORY_LEVEL_NAME_044]
-看星星
+Смотрим на звёзды
 
 [S13_MEMORY_LEVEL_NAME_045]
-小丑起源1
+Происхождение клоуна 1
 
 [S13_MEMORY_LEVEL_NAME_046]
-小丑起源2
+Происхождение клоуна 2
 
 [S13_MEMORY_LEVEL_NAME_047]
-小丑起源3
+Происхождение клоуна 3
 
 [S13_MEMORY_LEVEL_NAME_048]
 Элитные зомби наступают
 
 [S13_MEMORY_LEVEL_NAME_049]
-混合沙冰1
+Ледяной коктейль 1
 
 [S13_MEMORY_LEVEL_NAME_050]
-混合沙冰2
+Ледяной коктейль 2
 
 [S13_MEMORY_LEVEL_NAME_051]
-混合沙冰3
+Ледяной коктейль 3
 
 [S13_MEMORY_LEVEL_NAME_052]
-看星星
+Смотрим на звёзды
 
 [S13_MEMORY_LEVEL_NAME_053]
-肥皂泡泡1
+Мыльные пузыри 1
 
 [S13_MEMORY_LEVEL_NAME_054]
-肥皂泡泡2
+Мыльные пузыри 2
 
 [S13_MEMORY_LEVEL_NAME_055]
-肥皂泡泡3
+Мыльные пузыри 3
 
 [S13_MEMORY_LEVEL_NAME_056]
 Элитные зомби наступают
 
 [S13_MEMORY_LEVEL_NAME_057]
-如何治理水污染1
+Как очистить воду 1
 
 [S13_MEMORY_LEVEL_NAME_058]
-如何治理水污染2
+Как очистить воду 2
 
 [S13_MEMORY_LEVEL_NAME_059]
-如何治理水污染3
+Как очистить воду 3
 
 [S13_MEMORY_LEVEL_NAME_060]
-看星星
+Смотрим на звёзды
 
 [S13_MEMORY_LEVEL_NAME_061]
-电力小子Ⅱ型1
+Электромальчик тип II 1
 
 [S13_MEMORY_LEVEL_NAME_062]
-电力小子Ⅱ型2
+Электромальчик тип II 2
 
 [S13_MEMORY_LEVEL_NAME_063]
-电力小子Ⅱ型3
+Электромальчик тип II 3
 
 [S13_MEMORY_LEVEL_NAME_064]
 Элитные зомби наступают
 
 [S14_MEMORY_LEVEL_NAME_001]
-镜面传送1
+Зеркальная телепортация 1
 
 [S14_MEMORY_LEVEL_NAME_002]
-镜面传送2
+Зеркальная телепортация 2
 
 [S14_MEMORY_LEVEL_NAME_003]
-镜面传送3
+Зеркальная телепортация 3
 
 [S14_MEMORY_LEVEL_NAME_004]
-坚果保龄球
+Боулинг орехами
 
 [S14_MEMORY_LEVEL_NAME_005]
-电磁护盾1
+Электромагнитный щит 1
 
 [S14_MEMORY_LEVEL_NAME_006]
-电磁护盾2
+Электромагнитный щит 2
 
 [S14_MEMORY_LEVEL_NAME_007]
-电磁护盾3
+Электромагнитный щит 3
 
 [S14_MEMORY_LEVEL_NAME_008]
 Элитные зомби наступают
 
 [S14_MEMORY_LEVEL_NAME_009]
-科学改造1
+Научная переделка 1
 
 [S14_MEMORY_LEVEL_NAME_010]
-科学改造2
+Научная переделка 2
 
 [S14_MEMORY_LEVEL_NAME_011]
-科学改造3
+Научная переделка 3
 
 [S14_MEMORY_LEVEL_NAME_012]
-坚果保龄球
+Боулинг орехами
 
 [S14_MEMORY_LEVEL_NAME_013]
-飞空泡泡1
+Летучие пузыри 1
 
 [S14_MEMORY_LEVEL_NAME_014]
-飞空泡泡2
+Летучие пузыри 2
 
 [S14_MEMORY_LEVEL_NAME_015]
-飞空泡泡3
+Летучие пузыри 3
 
 [S14_MEMORY_LEVEL_NAME_016]
 Элитные зомби наступают
 
 [S14_MEMORY_LEVEL_NAME_017]
-冰雪风暴1
+Снежная буря 1
 
 [S14_MEMORY_LEVEL_NAME_018]
-冰雪风暴2
+Снежная буря 2
 
 [S14_MEMORY_LEVEL_NAME_019]
 冰雪风暴3
@@ -70835,436 +70835,436 @@ pH值大危机-第8天
 Гимн исцеления
 
 [S6_MEMORY_LEVEL_NAME_001_H]
-小鬼当家
+Один дома
 
 [S6_MEMORY_LEVEL_NAME_002_H]
-首尾难顾
+Голова и хвост
 
 [S6_MEMORY_LEVEL_NAME_003_H]
-神奇鸡鼬在哪里
+Где обитают куриные ласки
 
 [S6_MEMORY_LEVEL_NAME_004_H]
-一团糟
+Полный бардак
 
 [S6_MEMORY_LEVEL_NAME_005_H]
-加速同调连光都能超越
+Ускоренная синхронизация быстрее света
 
 [S6_MEMORY_LEVEL_NAME_006_H]
-加速同调连光都能超越2.0
+Ускоренная синхронизация быстрее света 2.0
 
 [S6_MEMORY_LEVEL_NAME_007_H]
-哒哒哒哒哒哒
+Та-та-та-та-та-та
 
 [S6_MEMORY_LEVEL_NAME_008_H]
-抓小偷啊！
+Держи вора!
 
 [S6_MEMORY_LEVEL_NAME_009_H]
-僵城早报
+Утренние новости Зомбограда
 
 [S6_MEMORY_LEVEL_NAME_010_H]
-智械危机
+Восстание машин
 
 [S6_MEMORY_LEVEL_NAME_011_H]
-智械危机2.0
+Восстание машин 2.0
 
 [S6_MEMORY_LEVEL_NAME_012_H]
-终结者
+Терминатор
 
 [S6_MEMORY_LEVEL_NAME_013_H]
-开冲！
+Погнали!
 
 [S6_MEMORY_LEVEL_NAME_014_H]
-能跟上我的速度吗
+Успеешь за мной?
 
 [S6_MEMORY_LEVEL_NAME_015_H]
-变形术
+Превращение
 
 [S6_MEMORY_LEVEL_NAME_016_H]
-是吃饺子中的豪杰
+Герой поедания пельменей
 
 [S7_MEMORY_LEVEL_NAME_001_H]
-钢铁军团
+Стальной легион
 
 [S7_MEMORY_LEVEL_NAME_002_H]
-向前冲刺
+Рывок вперёд
 
 [S7_MEMORY_LEVEL_NAME_003_H]
-泳池派对
+Вечеринка у бассейна
 
 [S7_MEMORY_LEVEL_NAME_004_H]
-从古至今
+Сквозь века
 
 [S7_MEMORY_LEVEL_NAME_009_H]
-以守为攻
+Защита как нападение
 
 [S7_MEMORY_LEVEL_NAME_010_H]
-头铁
+Твердолобые
 
 [S7_MEMORY_LEVEL_NAME_011_H]
-海盗狂欢
+Пиратский разгул
 
 [S7_MEMORY_LEVEL_NAME_012_H]
-拒绝购买动物
+Не покупайте животных
 
 [S7_MEMORY_LEVEL_NAME_005_H]
-冲浪达人
+Мастер сёрфинга
 
 [S7_MEMORY_LEVEL_NAME_006_H]
-空中飞僵
+Летающие зомби
 
 [S7_MEMORY_LEVEL_NAME_007_H]
-潜伏中的危险
+Затаившаяся опасность
 
 [S7_MEMORY_LEVEL_NAME_008_H]
-动物戏水
+Звери плещутся
 
 [S7_MEMORY_LEVEL_NAME_013_H]
-自爆小队
+Отряд самоподрыва
 
 [S7_MEMORY_LEVEL_NAME_014_H]
-迷雾中的射手
+Стрелки в тумане
 
 [S7_MEMORY_LEVEL_NAME_015_H]
-魔力与科技
+Магия и техника
 
 [S7_MEMORY_LEVEL_NAME_016_H]
-魔力与科技2.0
+Магия и техника 2.0
 
 [S8_MEMORY_LEVEL_NAME_001_H]
-战力碾压
+Подавляющая мощь
 
 [S8_MEMORY_LEVEL_NAME_002_H]
-未来战士
+Воин будущего
 
 [S8_MEMORY_LEVEL_NAME_003_H]
-文武双全
+И учёный, и воин
 
 [S8_MEMORY_LEVEL_NAME_004_H]
-重拳出击
+Мощный удар
 
 [S8_MEMORY_LEVEL_NAME_005_H]
-冰封万里
+Скованные льдом
 
 [S8_MEMORY_LEVEL_NAME_006_H]
-武器大师
+Мастер оружия
 
 [S8_MEMORY_LEVEL_NAME_007_H]
-全副武装
+В полном вооружении
 
 [S8_MEMORY_LEVEL_NAME_008_H]
-重力碾压
+Давление гравитации
 
 [S8_MEMORY_LEVEL_NAME_009_H]
-百变突袭
+Атака перевёртышей
 
 [S8_MEMORY_LEVEL_NAME_010_H]
-天衣无缝
+Без единого шва
 
 [S8_MEMORY_LEVEL_NAME_011_H]
-急冻冲击
+Ледяной удар
 
 [S8_MEMORY_LEVEL_NAME_012_H]
-小鬼当家
+Один дома
 
 [S8_MEMORY_LEVEL_NAME_013_H]
-凛冬将至
+Зима близко
 
 [S8_MEMORY_LEVEL_NAME_014_H]
-人多势众
+Сила в числе
 
 [S8_MEMORY_LEVEL_NAME_015_H]
-现代战争
+Современная война
 
 [S8_MEMORY_LEVEL_NAME_016_H]
-黑暗降临
+Приход тьмы
 
 [S9_MEMORY_LEVEL_NAME_001_H]
-弹射出击
+Катапультный удар
 
 [S9_MEMORY_LEVEL_NAME_002_H]
-连续弹跳
+Серия прыжков
 
 [S9_MEMORY_LEVEL_NAME_003_H]
-不规则弹跳
+Беспорядочные прыжки
 
 [S9_MEMORY_LEVEL_NAME_004_H]
-跳跳僵与守家植
+Прыгучие зомби и домоседы-растения
 
 [S9_MEMORY_LEVEL_NAME_005_H]
-雾里看花
+Цветы в тумане
 
 [S9_MEMORY_LEVEL_NAME_006_H]
-有烟无伤定律
+Закон «дым без вреда»
 
 [S9_MEMORY_LEVEL_NAME_007_H]
-大意了没有闪
+Зазевался — не увернулся
 
 [S9_MEMORY_LEVEL_NAME_008_H]
-暗中嘲讽
+Насмешка из тени
 
 [S9_MEMORY_LEVEL_NAME_009_H]
-老无所依
+Старикам тут не место
 
 [S9_MEMORY_LEVEL_NAME_010_H]
-甜美的死亡
+Сладкая смерть
 
 [S9_MEMORY_LEVEL_NAME_011_H]
-老而不死是为僵
+Старый и не умирает — значит, зомби
 
 [S9_MEMORY_LEVEL_NAME_012_H]
-僵尸毁灭计划
+План уничтожения зомби
 
 [S9_MEMORY_LEVEL_NAME_013_H]
-保护我方只鸡
+Защитите нашу курицу
 
 [S9_MEMORY_LEVEL_NAME_014_H]
-再看一眼就会爆炸
+Ещё взгляд — и взрыв
 
 [S9_MEMORY_LEVEL_NAME_015_H]
-靠近一点会被融化
+Подойдёшь ближе — растаешь
 
 [S9_MEMORY_LEVEL_NAME_016_H]
-鸡与球
+Курица и мяч
 
 [S10_MEMORY_LEVEL_NAME_001_H]
-僵尸跑得飞快
+Зомби бегут как ветер
 
 [S10_MEMORY_LEVEL_NAME_002_H]
-年轻又简单
+Юные и простые
 
 [S10_MEMORY_LEVEL_NAME_003_H]
-有时很天真
+Порой наивные
 
 [S10_MEMORY_LEVEL_NAME_004_H]
-僵僵僵了
+Зомби-зомби-зомби
 
 [S10_MEMORY_LEVEL_NAME_005_H]
-隔绝一切的大盾
+Щит, отражающий всё
 
 [S10_MEMORY_LEVEL_NAME_006_H]
-阻挡一切来犯之敌
+Остановит любого врага
 
 [S10_MEMORY_LEVEL_NAME_007_H]
-但是范围有限
+Но радиус ограничен
 
 [S10_MEMORY_LEVEL_NAME_008_H]
-见缝插针
+В любую щель
 
 [S10_MEMORY_LEVEL_NAME_009_H]
-一帆风顺吉星到
+Попутного ветра и счастливой звезды
 
 [S10_MEMORY_LEVEL_NAME_010_H]
-万事如意福临门
+Удачи во всём и счастья в дом
 
 [S10_MEMORY_LEVEL_NAME_011_H]
-百世岁月当代好
+Из всех веков нынешний лучший
 
 [S10_MEMORY_LEVEL_NAME_012_H]
-千古江山今朝新
+Древние края обновились сегодня
 
 [S10_MEMORY_LEVEL_NAME_013_H]
-爆竹声中一岁除
+Под треск хлопушек уходит год
 
 [S10_MEMORY_LEVEL_NAME_014_H]
-春风送暖入屠苏
+Весенний ветер несёт тепло в вино
 
 [S10_MEMORY_LEVEL_NAME_015_H]
-千门万户童童日
+Солнце над тысячами дверей
 
 [S10_MEMORY_LEVEL_NAME_016_H]
-总把新桃换旧符
+Новые обереги взамен старых
 
 [S11_MEMORY_LEVEL_NAME_001_H]
-见招拆招
+Удар на удар
 
 [S11_MEMORY_LEVEL_NAME_002_H]
-上帝不掷骰子
+Бог не играет в кости
 
 [S11_MEMORY_LEVEL_NAME_003_H]
-命运硬币
+Монетка судьбы
 
 [S11_MEMORY_LEVEL_NAME_004_H]
-僵尸补完计划
+План совершенствования зомби
 
 [S11_MEMORY_LEVEL_NAME_005_H]
-又推又拉
+Толкай и тяни
 
 [S11_MEMORY_LEVEL_NAME_006_H]
-西方速度
+Скорость Дикого Запада
 
 [S11_MEMORY_LEVEL_NAME_007_H]
-骑士精神
+Рыцарский дух
 
 [S11_MEMORY_LEVEL_NAME_008_H]
-同鸡不同命
+Курицы одни, судьбы разные
 
 [S11_MEMORY_LEVEL_NAME_009_H]
-暗藏爆炸
+Скрытый взрыв
 
 [S11_MEMORY_LEVEL_NAME_010_H]
-鸡鼬同笼
+Куры и ласки в одной клетке
 
 [S11_MEMORY_LEVEL_NAME_011_H]
-硬塞
+Затолкать силой
 
 [S11_MEMORY_LEVEL_NAME_012_H]
-鱼罐而入
+Втиснуться в банку
 
 [S11_MEMORY_LEVEL_NAME_013_H]
-魅惑喷菇
+Очарованный Пуф-гриб
 
 [S11_MEMORY_LEVEL_NAME_014_H]
-爆炸式冲锋
+Взрывная атака
 
 [S11_MEMORY_LEVEL_NAME_015_H]
-凉爽一下
+Освежимся
 
 [S11_MEMORY_LEVEL_NAME_016_H]
-大风起兮云飞扬
+Поднялся ветер, полетели облака
 
 [S12_MEMORY_LEVEL_NAME_001_H]
-大锤砸小鸡
+Молот против цыплят
 
 [S12_MEMORY_LEVEL_NAME_002_H]
-橄榄球冲锋
+Атака регбистов
 
 [S12_MEMORY_LEVEL_NAME_003_H]
-沙子魔法
+Песчаная магия
 
 [S12_MEMORY_LEVEL_NAME_004_H]
-古代与未来
+Древность и будущее
 
 [S12_MEMORY_LEVEL_NAME_005_H]
-园游会永不打烊
+Ярмарка не закрывается
 
 [S12_MEMORY_LEVEL_NAME_006_H]
-小孩坐飞机
+Детишки летят
 
 [S12_MEMORY_LEVEL_NAME_007_H]
-近战射手
+Стрелок в ближнем бою
 
 [S12_MEMORY_LEVEL_NAME_008_H]
-弹射起步
+Старт с катапульты
 
 [S12_MEMORY_LEVEL_NAME_009_H]
-虫族巢穴
+Гнездо насекомых
 
 [S12_MEMORY_LEVEL_NAME_010_H]
-猫杀鸡
+Кошка против курицы
 
 [S12_MEMORY_LEVEL_NAME_011_H]
-瓷器不吃饭
+Фарфор не ест
 
 [S12_MEMORY_LEVEL_NAME_012_H]
-风吹小鸡凉
+Ветер студит цыплят
 
 [S12_MEMORY_LEVEL_NAME_013_H]
-成人童话
+Сказка для взрослых
 
 [S12_MEMORY_LEVEL_NAME_014_H]
-赛博魔镜
+Кибер-зеркальце
 
 [S12_MEMORY_LEVEL_NAME_015_H]
-高射炮打蚊子
+Из пушки по комарам
 
 [S12_MEMORY_LEVEL_NAME_016_H]
-罐之边缘
+На краю вазы
 
 [S13_MEMORY_LEVEL_NAME_001_H]
-春天不是读书天
+Весной не до учёбы
 
 [S13_MEMORY_LEVEL_NAME_002_H]
-夏日炎炎正好眠
+Жаркий день — самое время поспать
 
 [S13_MEMORY_LEVEL_NAME_003_H]
-夏夜迷梦
+Сон летней ночи
 
 [S13_MEMORY_LEVEL_NAME_004_H]
-看星星
+Смотрим на звёзды
 
 [S13_MEMORY_LEVEL_NAME_005_H]
-永无止境的八月
+Бесконечный август
 
 [S13_MEMORY_LEVEL_NAME_006_H]
-僵太郎的夏天
+Лето Зомбитаро
 
 [S13_MEMORY_LEVEL_NAME_007_H]
-夏天的僵
+Летние зомби
 
 [S13_MEMORY_LEVEL_NAME_008_H]
-活死人之夜
+Ночь живых мертвецов
 
 [S13_MEMORY_LEVEL_NAME_009_H]
-泳池派对
+Вечеринка у бассейна
 
 [S13_MEMORY_LEVEL_NAME_010_H]
-僵尸戏水
+Зомби плещутся
 
 [S13_MEMORY_LEVEL_NAME_011_H]
-夜泳
+Ночное купание
 
 [S13_MEMORY_LEVEL_NAME_012_H]
-看星星
+Смотрим на звёзды
 
 [S13_MEMORY_LEVEL_NAME_013_H]
-僵尸不溶于水
+Зомби не растворяются в воде
 
 [S13_MEMORY_LEVEL_NAME_014_H]
-珊瑚僵海
+Коралловое море зомби
 
 [S13_MEMORY_LEVEL_NAME_015_H]
-激流勇进
+Вперёд по бурной воде
 
 [S13_MEMORY_LEVEL_NAME_016_H]
-我是超级僵尸王
+Я суперкороль зомби
 
 [S14_MEMORY_LEVEL_NAME_001_H]
-沙中恶鬼
+Демон в песке
 
 [S14_MEMORY_LEVEL_NAME_002_H]
-疯子随风飘散
+Безумец, унесённый ветром
 
 [S14_MEMORY_LEVEL_NAME_003_H]
-道爷我成了
+У меня получилось!
 
 [S14_MEMORY_LEVEL_NAME_004_H]
-坚果保龄球
+Боулинг орехами
 
 [S14_MEMORY_LEVEL_NAME_005_H]
-哈哈镜
+Кривое зеркало
 
 [S14_MEMORY_LEVEL_NAME_006_H]
-镜中僵水中尸
+Зомби в зеркале, мертвец в воде
 
 [S14_MEMORY_LEVEL_NAME_007_H]
-镜破不改光
+Разбитое зеркало всё равно блестит
 
 [S14_MEMORY_LEVEL_NAME_008_H]
-镜子和罐子
+Зеркала и вазы
 
 [S14_MEMORY_LEVEL_NAME_009_H]
-亡僵补牢
+Чинить забор после зомби
 
 [S14_MEMORY_LEVEL_NAME_010_H]
-鸡鼬疯同笼
+Куры и ласки — с ума в одной клетке
 
 [S14_MEMORY_LEVEL_NAME_011_H]
-欢笑大只佬
+Весёлый здоровяк
 
 [S14_MEMORY_LEVEL_NAME_012_H]
-坚果保龄球
+Боулинг орехами
 
 [S14_MEMORY_LEVEL_NAME_013_H]
-来吧走起
+Ну, пошли
 
 [S14_MEMORY_LEVEL_NAME_014_H]
-喜剧式的开幕
+Комедийное начало
 
 [S14_MEMORY_LEVEL_NAME_015_H]
-悲剧式的落幕
+Трагический финал
 
 [S14_MEMORY_LEVEL_NAME_016_H]
-噔噔咚
+Дэн-дэн-дон
 
 [S15_MEMORY_LEVEL_NAME_001_H]
 疯狂炸鸡
@@ -71315,7 +71315,7 @@ pH值大危机-第8天
 黎明前的闪电
 
 [S8_MEMORY_LEVEL_NAME_NORMALBOSS]
-僵博来袭
+Нападение Зомбосса
 
 [PVZ1_MODE_NO_CHALLENGE_CHOOSE]
 Цели испытания не выбраны
