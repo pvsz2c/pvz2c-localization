@@ -3173,10 +3173,10 @@ Chinese_China
 Производит много монет
 
 [STORE_PRODUCT_AVATAR_MARIGOLD_TITLE]
-金盏花装扮
+Костюм Златоцвета
 
 [STORE_PRODUCT_AVATAR_MARIGOLD]
-额外生产一枚金币
+Даёт ещё одну монету
 
 [MARIGOLD_NEW_SKILL_LEVEL1_DES]
 Время от времени производит серебряную монету
@@ -5471,13 +5471,13 @@ http://pvztmall.popcap.com.cn
 Каждая третья мандрагора — мутант: отбрасывает мелких и средних зомби в пределах трёх клеток и парализует крупных на 3 секунды
 
 [STORE_PRODUCT_AVATAR_MANDRAKE_TITLE]
-酷跑曼德拉装扮
+Костюм Мандрагоры-паркурщика
 
 [MANDRAKE_AVATAR_NAME]
 Костюм Мандрагоры-паркурщика
 
 [STORE_PRODUCT_AVATAR_MANDRAKE]
-大招对其他单位造成的伤害提高
+Урон суперприёма по остальным целям выше
 
 [MANDRAKE_NEW_SKILL_LEVEL1_DES]
 Мандрагора-паркурщик бежит вперёд и, встретив зомби, атакует сальто или подкатом; если за зомби больше никого нет, снова бежит. Сальто: отскакивает от головы зомби, задетые зомби получают ^848484^оглушение I^oldclr^ на 0,5 секунды. Подкат: подбрасывает зомби в воздух на 0,5 секунды, Гаргантюа получает ^848484^оглушение I^oldclr^ на 0,5 секунды
@@ -5641,13 +5641,13 @@ http://pvztmall.popcap.com.cn
 С некоторой вероятностью призывает планетный метеорит: упав, он катится вперёд, толкая зомби, и в конце пути взрывается
 
 [STORE_PRODUCT_AVATAR_METEORFLOWER_TITLE]
-流星花装扮
+Костюм Метеоритного цветка
 
 [METEORFLOWER_AVATAR_NAME]
 Костюм Метеоритного цветка
 
 [STORE_PRODUCT_AVATAR_METEORFLOWER]
-大招召唤的行星陨石数量变为5颗并列
+Суперприём вызывает 5 метеоритов в ряд
 
 [METEORFLOWER_NEW_SKILL_LEVEL1_DES]
 Атакуя, Метеоритный цветок обрушивает с неба два метеорита; с вероятностью 35% оба бьют одну цель. Метеорит ранит зомби на клетке и оставляет кратер на 5 секунд: зомби, идущие по нему, получают 10 урона в секунду. На кратере нельзя сажать растения.
@@ -5706,13 +5706,13 @@ http://pvztmall.popcap.com.cn
 С вероятностью 60% окаменение становится усиленным лучом, который обращает 2 зомби в статуи с 40% здоровья.
 
 [STORE_PRODUCT_AVATAR_SARRACENIA_TITLE]
-蛇妖瓶子草装扮
+Костюм Саррацении-горгоны
 
 [SARRACENIA_AVATAR_NAME]
 Костюм Саррацении-горгоны
 
 [STORE_PRODUCT_AVATAR_SARRACENIA]
-大招释放的石化凝视变为更大的扇形范围
+Окаменяющий взгляд суперприёма бьёт более широким веером
 
 [SARRACENIA_NEW_SKILL_LEVEL1_DES]
 Каждые 3 секунды выпускает змеиного духа, который ранит зомби. Пройдя через ядовитое растение, дух становится ядовитым: накладывает ^701edf^отравление I^oldclr^ на 5 секунд по 15 урона в секунду и, извиваясь, атакует других зомби — чем больше ядовитых растений он прошёл, тем больше атак. Накопив силу, растение светится зелёным: окаменение срабатывает само, когда подходит зомби, или по касанию и превращает одного мелкого или среднего зомби ниже 3-го ранга в статую с 80% его здоровья; зомби, которых нельзя окаменить, получают ^848484^оглушение I^oldclr^ на 5 секунд.
@@ -5771,13 +5771,13 @@ http://pvztmall.popcap.com.cn
 После каждых двух циклов атак следующий цикл дополнительно выпускает парализующий снаряд, который накладывает на врага ^ff9600^паралич I^oldclr^ на 0,5 секунды.
 
 [STORE_PRODUCT_AVATAR_POWERVINE_TITLE]
-电能藤蔓装扮
+Костюм Электрической лозы
 
 [POWERVINE_AVATAR_NAME]
 Костюм Электрической лозы
 
 [STORE_PRODUCT_AVATAR_POWERVINE]
-大招发射的电力子弹变为穿透型
+Электроснаряды суперприёма пробивают насквозь
 
 [POWERVINE_NEW_SKILL_LEVEL1_DES]
 Электрическая лоза быстро стреляет по зомби. Если рядом растёт другая Электрическая лоза, она переходит в усиленное состояние и выпускает за раз 3 снаряда.
@@ -11581,7 +11581,7 @@ UC至尊大礼包
 В наборе: Зернопульта и её костюм.
 
 [STORE_SALE_ALL_GIFT]
-您已购买了本期所有的礼包！
+Вы купили все наборы этого периода!
 
 [KONGFU_STRING_START]
 功夫世界文字配置开始
@@ -12847,13 +12847,13 @@ XX век, полные опасностей руины в джунглях.
 Суперприём создаёт на одного двойника больше.
 
 [STORE_PRODUCT_AVATAR_JACKFRUIT]
-增加堵住地道口后的生命值。
+Больше здоровья, когда закрывает вход в туннель.
 
 [STORE_PRODUCT_AVATAR_OLIVE]
 Ускоряет перезарядку посадки.
 
 [STORE_PRODUCT_AVATAR_IMITATER]
-变换后的植物种植冷却减少。
+Перезарядка посадки превращённого растения короче.
 
 [STORE_PRODUCT_AVATAR_BRAMBLE_TITLE]
 Костюм Робкой колючки
@@ -12865,37 +12865,37 @@ XX век, полные опасностей руины в джунглях.
 Костюм Гриба-крышки
 
 [STORE_PRODUCT_AVATAR_JACKFRUIT_TITLE]
-菠萝蜜装扮
+Костюм Джекфрута
 
 [STORE_PRODUCT_AVATAR_OLIVE_TITLE]
-油橄榄装扮
+Костюм Оливы
 
 [STORE_PRODUCT_AVATAR_IMITATER_TITLE]
-变身茄子装扮
+Костюм Имитатора
 
 [STORE_PRODUCT_AVATAR_SUNFLOWER]
-大招有概率产生少量金币
+Суперприём может дать немного монет
 
 [STORE_PRODUCT_AVATAR_POWERPLANT]
-瓷砖地板的外观会改变
+Меняется вид плиток на полу
 
 [STORE_PRODUCT_AVATAR_GRAVEBUSTER]
-噬碑藤在啃掉墓碑后会产生阳光
+Могильный разрушитель даёт солнце, когда сгрызает надгробие
 
 [STORE_PRODUCT_AVATAR_SUNFLOWER]
-大招有概率产生少量金币
+Суперприём может дать немного монет
 
 [STORE_PRODUCT_AVATAR_TWINSUNFLOWER]
-大招有概率产生一些金币
+Суперприём может дать немного монет
 
 [STORE_PRODUCT_AVATAR_POTATO]
-大招额外分裂一棵土豆地雷
+Суперприём отделяет ещё одну Картофельную мину
 
 [STORE_PRODUCT_AVATAR_POTATOMINE]
-大招额外分裂一棵土豆地雷
+Суперприём отделяет ещё одну Картофельную мину
 
 [STORE_PRODUCT_AVATAR_SNAPDRAGON]
-大招的攻击距离增加
+Дальность атаки суперприёма больше
 
 [STORE_PRODUCT_AVATAR_BLOOMERANG]
 Суперприём выпускает огромный бумеранг
@@ -12904,70 +12904,70 @@ XX век, полные опасностей руины в джунглях.
 Суперприём бросает молниевую капусту
 
 [STORE_PRODUCT_AVATAR_SPRINGBEAN]
-大招能将僵尸震晕
+Суперприём оглушает зомби
 
 [STORE_PRODUCT_AVATAR_WALLNUT]
-大招获得更加坚固的水晶甲
+Суперприём даёт более прочную хрустальную броню
 
 [STORE_PRODUCT_AVATAR_TALLNUT]
-大招获得更加坚固的水晶甲
+Суперприём даёт более прочную хрустальную броню
 
 [STORE_PRODUCT_AVATAR_REPEATER]
-大招有概率发射各种子弹。
+Суперприём может выпускать снаряды разных видов.
 
 [STORE_PRODUCT_AVATAR_KERNELPULT]
-大招投出燃烧的黄油，造成更多伤害
+Суперприём бросает горящее масло с большим уроном
 
 [STORE_PRODUCT_AVATAR_COCONUTCANNON]
 Суперприём оглушает зомби по горизонтали
 
 [STORE_PRODUCT_AVATAR_PEAPOD]
-大招能发射燃烧的大豌豆
+Суперприём стреляет большими горящими горошинами
 
 [STORE_PRODUCT_AVATAR_SPLITPEA]
-大招能额外吐出大颗豌豆
+Суперприём выплёвывает ещё и большие горошины
 
 [STORE_PRODUCT_AVATAR_SQUASH]
-大招能多踩出一次
+Суперприём даёт ещё один прыжок
 
 [STORE_PRODUCT_AVATAR_MELONPULT]
-大招让西瓜燃烧起来！
+Суперприём поджигает арбузы!
 
 [STORE_PRODUCT_AVATAR_PEASHOOTER]
-大招吐出大颗豌豆
+Суперприём выплёвывает большие горошины
 
 [STORE_PRODUCT_AVATAR_TORCHWOOD]
-大招变身紫火树桩
+Суперприём превращает в пень с фиолетовым огнём
 
 [STORE_PRODUCT_AVATAR_ICEBURG]
-大招召唤雪球攻击
+Суперприём вызывает атаку снежками
 
 [STORE_PRODUCT_AVATAR_THREEPEATER]
-大招双倍时间！
+Суперприём длится вдвое дольше!
 
 [STORE_PRODUCT_AVATAR_WINTERMELON]
-大招让冰西瓜也能燃烧起来！
+Суперприём поджигает даже зимние арбузы!
 
 [STORE_PRODUCT_AVATAR_SNOWPEA]
-大招吐出大冰球攻击
+Суперприём выплёвывает большие ледяные шары
 
 [STORE_PRODUCT_AVATAR_SPIKEWEED]
-大招能戳飞僵尸并造成短时间眩晕
+Суперприём подбрасывает зомби шипами и ненадолго оглушает
 
 [STORE_PRODUCT_AVATAR_SPIKEROCK]
-大招能戳飞僵尸并造成眩晕
+Суперприём подбрасывает зомби шипами и оглушает
 
 [STORE_PRODUCT_AVATAR_BAMBOO]
 Суперприём выпускает больше бамбуковых ростков
 
 [STORE_PRODUCT_AVATAR_STARFRUIT]
-大招发射时会自动旋转，同时持续时间延长
+Суперприём вращается и длится дольше
 
 [STORE_PRODUCT_AVATAR_PEACH]
-大招释放的同时治愈周围的植物
+Суперприём заодно лечит растения вокруг
 
 [STORE_PRODUCT_AVATAR_LIGHTNINGREED]
-大招产生巨大的雷云攻击地图内的僵尸
+Суперприём создаёт огромную грозовую тучу, которая бьёт зомби на всём поле
 
 [STORE_PRODUCT_AVATAR_FIREGOURD]
 Суперприём выпускает волну огненного дракона!
@@ -12979,49 +12979,49 @@ XX век, полные опасностей руины в джунглях.
 Суперприём отделяет ещё один Чили боб
 
 [STORE_PRODUCT_AVATAR_TURNIP]
-大招额外分裂一棵白萝卜
+Суперприём отделяет ещё одну Белую редьку
 
 [STORE_PRODUCT_AVATAR_CITRON]
 Суперприём выпускает цепную молнию по ближайшим зомби
 
 [STORE_PRODUCT_AVATAR_PUFFSHROOM]
-大招伤害提升
+Урон суперприёма выше
 
 [STORE_PRODUCT_AVATAR_FUMESHROOM]
 Суперприём притягивает зомби спереди сбоку и бьёт их вместе
 
 [STORE_PRODUCT_AVATAR_HYPNOSHROOM]
-大招可以使吃掉它的僵尸变身为巨人
+Зомби, съевший Гипногриб с суперприёмом, превращается в гиганта
 
 [STORE_PRODUCT_AVATAR_SUNSHROOM]
-大招有概率额外产出金币
+Суперприём может дать ещё и монеты
 
 [STORE_PRODUCT_AVATAR_PEANUT]
-大招额外获得半身甲
+Суперприём даёт ещё и полуброню
 
 [STORE_PRODUCT_AVATAR_MAGNETSHROOM]
-大招可以攻击到其他路线上的僵尸
+Суперприём достаёт зомби в других рядах
 
 [STORE_PRODUCT_AVATAR_STREETLAMP]
-大招可以使场上所有的僵尸陷入停滞状态
+Суперприём останавливает всех зомби на поле
 
 [STORE_PRODUCT_AVATAR_ICESHROOM]
-大招可以额外生成一块冰层
+Суперприём создаёт ещё один слой льда
 
 [STORE_PRODUCT_AVATAR_FIRESHROOM]
 Огненная стена суперприёма взрывается, когда гаснет
 
 [STORE_PRODUCT_AVATAR_OAKSHOOTER]
-大招可以发射光箭
+Суперприём выпускает световые стрелы
 
 [STORE_PRODUCT_AVATAR_PAMEGRANATE]
-大招可以发射带有溅射效果的子弹
+Суперприём стреляет снарядами с уроном по площади
 
 [STORE_PRODUCT_AVATAR_SWEETPOTATO]
-大招可以额外使自己回复满血状态。
+Суперприём заодно полностью восстанавливает здоровье.
 
 [STORE_PRODUCT_AVATAR_LILYPAD]
-大招可以在3x3范围内生成莲叶。
+Суперприём создаёт кувшинки в зоне 3×3.
 
 [STORE_PRODUCT_AVATAR_BOWLINGBULB]
 Снаряды суперприёма получают разные стихийные свойства.
@@ -13030,19 +13030,19 @@ XX век, полные опасностей руины в джунглях.
 Суперприём дополнительно выпускает банан с уроном по большой площади.
 
 [STORE_PRODUCT_AVATAR_GUACODILE]
-大招可以来回啃食一次。
+Суперприём проходит туда и обратно, кусая дважды.
 
 [STORE_PRODUCT_AVATAR_TANGLEKELP]
-大招可以多攻击一只僵尸。
+Суперприём хватает на одного зомби больше.
 
 [STORE_PRODUCT_AVATAR_HOMINGTHISTLE]
-大招有概率发射冰火子弹。
+Суперприём может выпускать ледяные и огненные снаряды.
 
 [STORE_PRODUCT_AVATAR_LOTUSSHOWER]
-大招可以发射一枚超级鱼雷。
+Суперприём выпускает суперторпеду.
 
 [STORE_PRODUCT_AVATAR_LEMON]
-大招可以降下酸雨并对僵尸造成持续伤害。
+Суперприём вызывает кислотный дождь, который постоянно ранит зомби.
 
 [STORE_PRODUCT_AVATAR_CRACKER]
 Суперприём наносит больше урона и подбрасывает зомби взрывом.
@@ -13051,25 +13051,25 @@ XX век, полные опасностей руины в джунглях.
 Суперприём призывает ещё один каштан, который атакует зомби впереди.
 
 [STORE_PRODUCT_AVATAR_RAFFLESIA]
-大招可以使命中的僵尸眩晕。
+Суперприём оглушает поражённых зомби.
 
 [STORE_PRODUCT_AVATAR_ACORN]
 Суперприём поднимает два маленьких вихря, которые бьют первого встречного зомби.
 
 [STORE_PRODUCT_AVATAR_XSHOT]
-大招可以发射伤害更高的子弹。
+Суперприём стреляет снарядами с большим уроном.
 
 [STORE_PRODUCT_AVATAR_SUGARCANE]
-大招可以对踢飞的僵尸造成伤害。
+Суперприём ранит отброшенных пинком зомби.
 
 [STORE_PRODUCT_AVATAR_ROSESWORDMAN]
-大招可以发动特殊的剑技，造成额外的伤害。
+Суперприём — особый приём с мечом с дополнительным уроном.
 
 [STORE_PRODUCT_AVATAR_MAGICSHROOM]
-大招使魔术菇不会变出普通僵尸。
+Гриб-фокусник с суперприёмом не превращает зомби в обычных.
 
 [STORE_PRODUCT_AVATAR_SAPFLING]
-大招能够使所有经过的僵尸变成琥珀。
+Суперприём превращает в янтарь всех проходящих зомби.
 
 [STORE_PRODUCT_AVATAR_GHOSTPEPPER]
 Суперприём ненадолго оглушает зомби.
@@ -13132,22 +13132,22 @@ XX век, полные опасностей руины в джунглях.
 Фрагменты костюма: Бокс-чой
 
 [STORE_PRODUCT_AVATAR_SUNFLOWER_TITLE]
-向日葵装扮
+Костюм Подсолнуха
 
 [STORE_PRODUCT_AVATAR_POWERPLANT_TITLE]
-瓷砖萝卜装扮
+Костюм Плитко-репы
 
 [STORE_PRODUCT_AVATAR_POTATOMINE_TITLE]
-土豆地雷装扮
+Костюм Картофельной мины
 
 [STORE_PRODUCT_AVATAR_TWINSUNFLOWER_TITLE]
-双胞葵装扮
+Костюм Двойного подсолнуха
 
 [STORE_PRODUCT_AVATAR_POTATO_TITLE]
-土豆雷装扮
+Костюм Картофельной мины
 
 [STORE_PRODUCT_AVATAR_SNAPDRAGON_TITLE]
-火龙草装扮
+Костюм Драконолиста
 
 [STORE_PRODUCT_AVATAR_BLOOMERANG_TITLE]
 Костюм Цветущего бумеранга
@@ -13156,77 +13156,77 @@ XX век, полные опасностей руины в джунглях.
 Костюм Капустопульты
 
 [STORE_PRODUCT_AVATAR_SPRINGBEAN_TITLE]
-弹簧豆装扮
+Костюм Пружинистого боба
 
 [STORE_PRODUCT_AVATAR_WALLNUT_TITLE]
-小坚果装扮
+Костюм Стены-ореха
 
 [STORE_PRODUCT_AVATAR_TALLNUT_TITLE]
-高坚果装扮
+Костюм Высокого ореха
 
 [STORE_PRODUCT_AVATAR_REPEATER_TITLE]
-双射手装扮
+Костюм Повторителя
 
 [STORE_PRODUCT_AVATAR_KERNELPULT_TITLE]
-玉米装扮
+Костюм Зернопульты
 
 [STORE_PRODUCT_AVATAR_COCONUTCANNON_TITLE]
 Костюм Кокосовой пушки
 
 [STORE_PRODUCT_AVATAR_PEAPOD_TITLE]
-豌豆荚装扮
+Костюм Стручка гороха
 
 [STORE_PRODUCT_AVATAR_BONKCHOY_TITLE]
 Костюм Бокс-чоя
 
 
 [STORE_PRODUCT_AVATAR_GRAVEBUSTER_TITLE]
-噬碑藤装扮
+Костюм Могильного разрушителя
 
 [STORE_PRODUCT_AVATAR_SQUASH_TITLE]
-窝瓜装扮
+Костюм Кабачка
 
 [STORE_PRODUCT_AVATAR_SPLITPEA_TITLE]
-双向装扮
+Костюм Двойного гороха
 
 [STORE_PRODUCT_AVATAR_TORCHWOOD_TITLE]
-火树桩装扮
+Костюм Горящего пня
 
 [STORE_PRODUCT_AVATAR_PEASHOOTER_TITLE]
-豌豆装扮
+Костюм Горохострела
 
 [STORE_PRODUCT_AVATAR_ICEBURG_TITLE]
-冰冻生菜装扮
+Костюм Морозного салата
 
 [STORE_PRODUCT_AVATAR_MELONPULT_TITLE]
-西瓜装扮
+Костюм Арбузопульты
 
 [STORE_PRODUCT_AVATAR_WINTERMELON_TITLE]
-冰西瓜装扮
+Костюм Зимнего арбуза
 
 [STORE_PRODUCT_AVATAR_THREEPEATER_TITLE]
-三射手装扮
+Костюм Тристрела
 
 [STORE_PRODUCT_AVATAR_SNOWPEA_TITLE]
 Ледяной костюм
 
 [STORE_PRODUCT_AVATAR_SPIKEWEED_TITLE]
-地刺装扮
+Костюм Колючек
 
 [STORE_PRODUCT_AVATAR_SPIKEROCK_TITLE]
-钢地刺装扮
+Костюм Каменных колючек
 
 [STORE_PRODUCT_AVATAR_BAMBOO_TITLE]
 Костюм Бамбукового ростка
 
 [STORE_PRODUCT_AVATAR_STARFRUIT_TITLE]
-星星果装扮
+Костюм Звёздофрукта
 
 [STORE_PRODUCT_AVATAR_PEACH_TITLE]
-仙桃装扮
+Костюм Волшебного персика
 
 [STORE_PRODUCT_AVATAR_LIGHTNINGREED_TITLE]
-芦苇装扮
+Костюм Тростника-молнии
 
 [STORE_PRODUCT_AVATAR_CHILIBEAN_TITLE]
 Костюм Чили боба
@@ -13235,7 +13235,7 @@ XX век, полные опасностей руины в джунглях.
 Костюм Огненной горлянки
 
 [STORE_PRODUCT_AVATAR_TURNIP_TITLE]
-白萝卜装扮
+Костюм Белой редьки
 
 [STORE_PRODUCT_AVATAR_CITRON_TITLE]
 Костюм Цитрона
@@ -13250,46 +13250,46 @@ XX век, полные опасностей руины в джунглях.
 Костюм брокколи
 
 [STORE_PRODUCT_AVATAR_PAMEGRANATE_TITLE]
-石榴装扮
+Костюм Гранатомёта
 
 [STORE_PRODUCT_AVATAR_CHOMPER_TITLE]
 Костюм Зубастика
 
 [STORE_PRODUCT_AVATAR_SWEETPOTATO_TITLE]
-甜薯装扮
+Костюм Батата
 
 [STORE_PRODUCT_AVATAR_PUFFSHROOM_TITLE]
-小喷菇装扮
+Костюм Пыхтящего гриба
 
 [STORE_PRODUCT_AVATAR_FUMESHROOM_TITLE]
 Костюм Дымогриба
 
 [STORE_PRODUCT_AVATAR_HYPNOSHROOM_TITLE]
-魅惑菇装扮
+Костюм Гипногриба
 
 [STORE_PRODUCT_AVATAR_SUNSHROOM_TITLE]
-阳光菇装扮
+Костюм Солнечного гриба
 
 [STORE_PRODUCT_AVATAR_PEANUT_TITLE]
-花生装扮
+Костюм Арахиса
 
 [STORE_PRODUCT_AVATAR_MAGNETSHROOM_TITLE]
-磁力菇装扮
+Костюм Гриба-магнита
 
 [STORE_PRODUCT_AVATAR_STREETLAMP_TITLE]
-路灯花装扮
+Костюм Фонарного цветка
 
 [STORE_PRODUCT_AVATAR_ICESHROOM_TITLE]
-寒冰菇装扮
+Костюм Ледяного гриба
 
 [STORE_PRODUCT_AVATAR_FIRESHROOM_TITLE]
 Костюм Огнегриба
 
 [STORE_PRODUCT_AVATAR_OAKSHOOTER_TITLE]
-橡木弓手装扮
+Костюм Дубового лучника
 
 [STORE_PRODUCT_AVATAR_LILYPAD_TITLE]
-莲叶装扮
+Костюм Кувшинки
 
 [STORE_PRODUCT_AVATAR_BOWLINGBULB_TITLE]
 Костюм боулинга
@@ -13298,19 +13298,19 @@ XX век, полные опасностей руины в джунглях.
 Костюм Бананомёта
 
 [STORE_PRODUCT_AVATAR_GUACODILE_TITLE]
-鳄梨装扮
+Костюм Гуакодила
 
 [STORE_PRODUCT_AVATAR_TANGLEKELP_TITLE]
-水草装扮
+Костюм водорослей
 
 [STORE_PRODUCT_AVATAR_HOMINGTHISTLE_TITLE]
-导向装扮
+Костюм Самонаводящегося чертополоха
 
 [STORE_PRODUCT_AVATAR_LOTUSSHOWER_TITLE]
-莲蓬装扮
+Костюм Лотосовой лейки
 
 [STORE_PRODUCT_AVATAR_LEMON_TITLE]
-柠檬装扮
+Костюм Кислотного лимона
 
 [STORE_PRODUCT_AVATAR_CRACKER_TITLE]
 Костюм Бамбука-хлопушки
@@ -13319,25 +13319,25 @@ XX век, полные опасностей руины в джунглях.
 Костюм каштана
 
 [STORE_PRODUCT_AVATAR_RAFFLESIA_TITLE]
-大王花装扮
+Костюм Раффлезии
 
 [STORE_PRODUCT_AVATAR_ACORN_TITLE]
 Костюм Вихревого жёлудя
 
 [STORE_PRODUCT_AVATAR_XSHOT_TITLE]
-芜菁装扮
+Костюм брюквы
 
 [STORE_PRODUCT_AVATAR_SUGARCANE_TITLE]
-竹小弟装扮
+Костюм Бамбучонка
 
 [STORE_PRODUCT_AVATAR_ROSESWORDMAN_TITLE]
-玫瑰装扮
+Костюм розы
 
 [STORE_PRODUCT_AVATAR_MAGICSHROOM_TITLE]
-魔术菇装扮
+Костюм Гриба-фокусника
 
 [STORE_PRODUCT_AVATAR_SAPFLING_TITLE]
-树脂装扮
+Костюм смолы
 
 [STORE_PRODUCT_AVATAR_GHOSTPEPPER_TITLE]
 Призрачный костюм
@@ -13346,13 +13346,13 @@ XX век, полные опасностей руины в джунглях.
 Костюм Огненного горохострела
 
 [STORE_PRODUCT_AVATAR_PEPPERPULT_TITLE]
-辣椒投手装扮
+Костюм Перцопульты
 
 [STORE_PRODUCT_AVATAR_CHARDGUARD_TITLE]
 Костюм мангольда
 
 [STORE_PRODUCT_AVATAR_STUNION_TITLE]
-洋葱装扮
+Костюм лука
 
 [FESTIVAL_ENTRANCE_ADVICE]
 每日挑战现已开启！
@@ -15876,22 +15876,22 @@ Z公司技术支持僵尸从天而降，随后扔出可以爆炸的电脑
 Конвейер
 
 [STORE_PRODUCT_AVATAR_LASERBEAN_TITLE]
-激光豆装扮
+Костюм Лазерного боба
 
 [STORE_PRODUCT_AVATAR_LASER_BEAN_TITLE]
-激光豆装扮
+Костюм Лазерного боба
 
 [STORE_PRODUCT_AVATAR_LASERBEAN]
-大招可以发射高能激光，造成更多伤害
+Суперприём стреляет мощным лазером с большим уроном
 
 [STORE_PRODUCT_AVATAR_LASER_BEAN]
-大招可以发射高能激光，造成更多伤害
+Суперприём стреляет мощным лазером с большим уроном
 
 [STORE_PRODUCT_AVATAR_HOLONUT_TITLE]
-全息装扮
+Голографический костюм
 
 [STORE_PRODUCT_AVATAR_HOLONUT]
-大招可以额外生成一堵全息墙
+Суперприём создаёт ещё одну голографическую стену
 
 [STORE_PRODUCT_AVATAR_CARROTLAUNCHER]
 Суперприём выпускает мощную ракету, которая задерживает зомби
@@ -15906,22 +15906,22 @@ Z公司技术支持僵尸从天而降，随后扔出可以爆炸的电脑
 Суперприём хватает и съедает до трёх зомби впереди, а остальных сдувает назад. Глотает только зомби не выше ранга самого растения
 
 [STORE_PRODUCT_AVATAR_MAGNIFYINGGRASS_TITLE]
-棱镜草装扮
+Костюм Увеличительной травы
 
 [STORE_PRODUCT_AVATAR_MAGNIFYINGGRASS]
-大招可以发射威力更高的阳光射线
+Суперприём выпускает более мощный солнечный луч
 
 [STORE_PRODUCT_AVATAR_FIREPEASHOOTER]
 Суперприём создаёт фонтан энергии с дополнительным уроном
 
 [STORE_PRODUCT_AVATAR_PEPPERPULT]
-大招额外多释放一棵辣椒
+Суперприём выпускает ещё один перец
 
 [STORE_PRODUCT_AVATAR_CHARDGUARD]
 Суперприём наносит дополнительный урон
 
 [STORE_PRODUCT_AVATAR_STUNION]
-大招射程增加一格
+Дальность суперприёма на клетку больше
 
 [MAGNIFYINGGRASS_SKILL1_LEVEL1]
 Заряженная атака
@@ -16460,10 +16460,10 @@ Z公司技术支持僵尸从天而降，随后扔出可以爆炸的电脑
 Съедающие его зомби производят солнца при получении урона
 
 [STORE_PRODUCT_AVATAR_SUNBEAN]
-降低阳光消耗25
+Стоимость в солнце −25
 
 [STORE_PRODUCT_AVATAR_SUNBEAN_TITLE]
-阳光豆装扮
+Костюм Солнечного боба
 
 [MAGNETSHROOM]
 Гриб-магнит
@@ -17663,10 +17663,10 @@ Lv.1 新手上路(0积分)                8钻石
 «Предсмертный толчок» действует на 100% сильнее
 
 [STORE_PRODUCT_AVATAR_SHADOWSHROOM]
-可以对僵尸造成中毒效果并且减速
+Отравляет и замедляет зомби
 
 [STORE_PRODUCT_AVATAR_SHADOWSHROOM_TITLE]
-毒影装扮
+Ядовито-теневой костюм
 
 [SHADOWSHROOM_DESCRIPTION_HEADER]
 Теневой гриб - теневое растение, которое отравляет зомби, съедающих его, продолжительно нанося им урон
@@ -17849,10 +17849,10 @@ Lv.1 新手上路(0积分)                8钻石
 Эффект «Быстрого роста» +100%
 
 [STORE_PRODUCT_AVATAR_NIGHTSHADE]
-形成巨型叶子对僵尸造成巨大伤害
+Создаёт огромный лист с огромным уроном по зомби
 
 [STORE_PRODUCT_AVATAR_NIGHTSHADE_TITLE]
-夜影装扮
+Костюм Паслёна
 
 [NIGHTSHADE_DESCRIPTION_HEADER]
 Паслён это теневое растение, колотящее зомби своими листьями. Кидается и отращивает свои листья при питании от других теневых растений
@@ -17881,10 +17881,10 @@ Lv.1 新手上路(0积分)                8钻石
 Эффект «Дара луны» +100%
 
 [STORE_PRODUCT_AVATAR_MOONFLOWER]
-可以在3x3范围形成防御之墙保护在其范围内所有植物
+Создаёт защитную стену 3×3, которая укрывает все растения в зоне
 
 [STORE_PRODUCT_AVATAR_MOONFLOWER_TITLE]
-月光装扮
+Лунный костюм
 
 [MOONFLOWER_DESCRIPTION_HEADER]
 Лунный цветок излучает сияние, заряжающее соседние теневые растения
@@ -17911,10 +17911,10 @@ Lv.1 新手上路(0积分)                8钻石
 Эффект «Неувядающей» +100%
 
 [STORE_PRODUCT_AVATAR_GRIMROSE]
-大招可以额外形成2个影子触手把僵尸拉进土中
+Суперприём создаёт ещё 2 теневых щупальца, которые утаскивают зомби под землю
 
 [STORE_PRODUCT_AVATAR_GRIMROSE_TITLE]
-暗樱装扮
+Костюм Мрачной розы
 
 [GRIMROSE_DESCRIPTION_HEADER]
 Мрачная роза это теневое растение, утаскивающее до 3 зомби под землю, подобно Водорослям
@@ -22578,7 +22578,7 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Костюм Бобового спецназа
 
 [STORE_PRODUCT_AVATAR_HORSEBEAN_TITLE]
-蚕豆装扮
+Костюм Бобового спецназа
 
 [HORSEBEAN_SKILL_LEVEL1]
 В атаку!
@@ -22599,7 +22599,7 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Бобовые бойцы могут выстрелить сфокусированным лазером.
 
 [STORE_PRODUCT_AVATAR_HORSEBEAN]
-大招使间隔变短。
+Интервал суперприёма короче.
 
 [HORSEBEAN]
 Бобовый спецназ
@@ -22625,7 +22625,7 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Костюм Зимоцвета
 
 [STORE_PRODUCT_AVATAR_WINTERSWEET_TITLE]
-梅小美装扮
+Костюм Зимоцвета
 
 [WINTERSWEET_SKILL_LEVEL1]
 Цветение белой сливы
@@ -22640,7 +22640,7 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 «Цветение белой сливы» срабатывает на 100% чаще.
 
 [STORE_PRODUCT_AVATAR_WINTERSWEET]
-大招发射更多的梅花攻击敌人。
+Суперприём выпускает больше цветков сливы.
 
 [WINTERSWEET]
 Зимоцвет
@@ -22666,10 +22666,10 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Костюм НЛО
 
 [STORE_PRODUCT_AVATAR_SAUCER_TITLE]
-飞碟装扮
+Костюм НЛО
 
 [STORE_PRODUCT_AVATAR_SAUCER]
-大招可以使定身的时间延长
+Суперприём обездвиживает дольше
 
 [SAUCER]
 НЛО-дыня
@@ -22706,10 +22706,10 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Костюм Физалиса
 
 [STORE_PRODUCT_AVATAR_GROUNDCHERRY_TITLE]
-灯笼装扮
+Костюм Физалиса
 
 [STORE_PRODUCT_AVATAR_GROUNDCHERRY]
-大招时场上所有产生阳光的植物会立即生成一次阳光。
+Во время суперприёма все растения, дающие солнце, сразу дают его ещё раз.
 
 [GROUNDCHERRY]
 Физалис
@@ -22735,7 +22735,7 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Костюм Вертящегося ананаса
 
 [STORE_PRODUCT_AVATAR_PINEAPPLE_TITLE]
-菠萝装扮
+Костюм Вертящегося ананаса
 
 [PINEAPPLE_SKILL_LEVEL1]
 Быстрое вращение
@@ -22750,7 +22750,7 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Эффект «Быстрого вращения» +100%.
 
 [STORE_PRODUCT_AVATAR_PINEAPPLE]
-大招可以使子弹朝多个方向反弹。
+Снаряды суперприёма отскакивают в разные стороны.
 
 [PINEAPPLE]
 Вертящийся ананас
@@ -22822,7 +22822,7 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Костюм Хулиганской редьки
 
 [STORE_PRODUCT_AVATAR_GREENTURNIP_TITLE]
-捣蛋萝卜装扮
+Костюм Хулиганской редьки
 
 [GREENTURNIP_SKILL_LEVEL1]
 Лишний отскок
@@ -22837,7 +22837,7 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Ракета может отскочить ещё два раза.
 
 [STORE_PRODUCT_AVATAR_GREENTURNIP]
-大招使导弹到达底线时爆炸造成巨大的伤害。
+Ракеты суперприёма, долетев до края поля, взрываются с огромным уроном.
 
 [GREENTURNIP]
 Хулиганская редька
@@ -22948,7 +22948,7 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Костюм тыквы
 
 [STORE_PRODUCT_AVATAR_PUMPKINWITCH_TITLE]
-南瓜装扮
+Костюм тыквы
 
 [PUMPKINWITCH_SKILL_LEVEL1]
 Чары силы
@@ -22969,7 +22969,7 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 С вероятностью 30% бросает тыкву в ведьминой шляпе: такая марионетка атакует заклинаниями издалека, нанося урон и запрещая зомби лечиться.
 
 [STORE_PRODUCT_AVATAR_PUMPKINWITCH]
-大招投掷出的南瓜血量提升。
+У тыкв, брошенных суперприёмом, больше здоровья.
 
 [PUMPKINWITCH]
 Тыквенная ведьма
@@ -23129,10 +23129,10 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Костюм Обезьяньего киви
 
 [STORE_PRODUCT_AVATAR_KIWIFRUIT]
-大招可以把僵尸砸进地里，控制时间增长。
+Суперприём вбивает зомби в землю, контроль длится дольше.
 
 [STORE_PRODUCT_AVATAR_KIWIFRUIT_TITLE]
-猕猴桃装扮
+Костюм Обезьяньего киви
 
 [KIWIFRUIT_SKILL_LEVEL1]
 Полный контроль
@@ -23239,10 +23239,10 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Костюм Звёздофрукта-ангела
 
 [STORE_PRODUCT_AVATAR_PINKSTARFRUIT]
-大招旋转发射更强的红蓝大星星弹幕攻击所有僵尸。
+Суперприём, вращаясь, выпускает усиленный шквал больших красных и синих звёзд по всем зомби.
 
 [STORE_PRODUCT_AVATAR_PINKSTARFRUIT_TITLE]
-天使星星果装扮
+Костюм Звёздофрукта-ангела
 
 [PINKSTARFRUIT_SKILL_LEVEL1]
 Красная комета
@@ -23333,10 +23333,10 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Костюм Спичкоцвета-боксёра
 
 [STORE_PRODUCT_AVATAR_MATCHFLOWER]
-大招立刻变成大火状态，持续杀伤周围的僵尸，持续时间更长。
+Суперприём сразу разжигает сильное пламя, которое дольше жжёт зомби вокруг.
 
 [STORE_PRODUCT_AVATAR_MATCHFLOWER_TITLE]
-火柴花拳手装扮
+Костюм Спичкоцвета-боксёра
 
 [MATCHFLOWER_SKILL_LEVEL1]
 Мастер кулака
@@ -23426,10 +23426,10 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Костюм Кошачьего хвоста
 
 [STORE_PRODUCT_AVATAR_NEKOTAIL]
-大招发射更强力的电磁炮攻击僵尸，并附带雷暴范围伤害。
+Суперприём бьёт более мощной электромагнитной пушкой с грозовым уроном по площади.
 
 [STORE_PRODUCT_AVATAR_NEKOTAIL_TITLE]
-猫尾草装扮
+Костюм Кошачьего хвоста
 
 [NEKOTAIL_SKILL_LEVEL1]
 Электроиглы
@@ -23824,10 +23824,10 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Костюм Георгины
 
 [STORE_PRODUCT_AVATAR_STALLIA]
-大招可以使屏幕内的僵尸减速并中毒
+Суперприём замедляет и отравляет зомби на экране
 
 [STORE_PRODUCT_AVATAR_STALLIA_TITLE]
-大丽菊装扮
+Костюм Георгины
 
 [STALLIA_SKILL_LEVEL1]
 Долгое замедление
@@ -23923,10 +23923,10 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Костюм Красного жала
 
 [STORE_PRODUCT_AVATAR_REDSTINGER]
-大招可以发射两条旋转的能量光线，伤害增加。
+Суперприём выпускает два вращающихся энергетических луча, урон выше.
 
 [STORE_PRODUCT_AVATAR_REDSTINGER_TITLE]
-红针花装扮
+Костюм Красного жала
 
 [REDSTINGER_SKILL_LEVEL1]
 Всплеск силы
@@ -23963,10 +23963,10 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Костюм Лавы Гуавы
 
 [STORE_PRODUCT_AVATAR_LAVAGUAVA]
-大招的范围扩大为十字形
+Зона суперприёма — крест
 
 [STORE_PRODUCT_AVATAR_LAVAGUAVA_TITLE]
-岩浆番石榴装扮
+Костюм Лава Гуавы
 
 [LAVAGUAVA_SKILL_LEVEL1]
 Усиленная лава
@@ -24022,10 +24022,10 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Костюм Поганки
 
 [STORE_PRODUCT_AVATAR_TOADSTOOL]
-大招吞完僵尸后，吐出一团毒雾，使触碰到的僵尸中毒。
+Проглотив зомби суперприёмом, выдыхает ядовитое облако, отравляющее всех, кого коснётся.
 
 [STORE_PRODUCT_AVATAR_TOADSTOOL_TITLE]
-金蟾菇装扮
+Костюм Поганки
 
 [TOADSTOOL_SKILL_LEVEL1]
 Идеальное пищеварение
@@ -26350,10 +26350,10 @@ x {SPEED}
 Костюм Вьюнка-рупора
 
 [STORE_PRODUCT_AVATAR_MORNINGGLORY]
-大招发射一个音障，阻挡三行僵尸前进并造成持续伤害。
+Суперприём создаёт звуковой барьер, который останавливает зомби в трёх рядах и постоянно их ранит.
 
 [STORE_PRODUCT_AVATAR_MORNINGGLORY_TITLE]
-喇叭花装扮
+Костюм Вьюнка-рупора
 
 [MORNINGGLORY_SKILL_LEVEL1]
 Ритм ансамбля
@@ -32072,10 +32072,10 @@ Complete each step in the Эпическое задание chain for an awesome
 Настраивает динозавров против зомби
 
 [STORE_PRODUCT_AVATAR_PERFUMESHROOM_TITLE]
-香水蘑菇装扮
+Костюм Духогриба
 
 [STORE_PRODUCT_AVATAR_PERFUMESHROOM]
-降低种植CD20%
+Откат посадки −20%
 
 [PERM_LAWN_MOWER_TUTORIAL_1]
 Газонокосилка вас спасла!
@@ -33183,10 +33183,10 @@ HTTPS://WWW.EA.COM/WWF
 Костюм Уменьшающей фиалки
 
 [STORE_PRODUCT_AVATAR_SHRINKINGVIOLET]
-缩小紫罗兰可以把僵尸缩得更小，僵尸速度也会更慢。
+Уменьшающая фиалка уменьшает зомби ещё сильнее, и они ходят ещё медленнее.
 
 [STORE_PRODUCT_AVATAR_SHRINKINGVIOLET_TITLE]
-缩小紫罗兰装扮
+Костюм Уменьшающей фиалки
 
 [SHRINKINGVIOLET_SKILL_LEVEL1]
 Запугать великана
@@ -34572,10 +34572,10 @@ MC Зом-Би
 Костюм СвеклоБита
 
 [STORE_PRODUCT_AVATAR_PHATBEET]
-大招时能震飞部分僵尸。
+Суперприём подбрасывает часть зомби.
 
 [STORE_PRODUCT_AVATAR_PHATBEET_TITLE]
-魔音甜菜装扮
+Костюм СвеклоБита
 
 [PHATBEET_SKILL_LEVEL1]
 Звук, что не смолкает
@@ -34599,10 +34599,10 @@ MC Зом-Би
 Тимьяновое искажение переносит часть зомби на поле к правому краю.
 
 [STORE_PRODUCT_AVATAR_THYMEWARP]
-降低种植CD20%
+Откат посадки −20%
 
 [STORE_PRODUCT_AVATAR_THYMEWARP_TITLE]
-逆时草装扮
+Костюм Тимьянового искажения
 
 [THYMEWARP_SKILL_LEVEL1]
 Вихрь пространства-времени
@@ -34647,10 +34647,10 @@ MC Зом-Би
 Костюм Спорогриба
 
 [STORE_PRODUCT_AVATAR_SPORESHROOM]
-大招时能额外打出一次孢子攻击。
+Суперприём добавляет ещё одну атаку спорами.
 
 [STORE_PRODUCT_AVATAR_SPORESHROOM_TITLE]
-孢子菇装扮
+Костюм Спорогриба
 
 [SPORESHROOM_SKILL_LEVEL1]
 Психоделические споры
@@ -34740,10 +34740,10 @@ MC Зом-Би
 Костюм ВиноградоСтрела
 
 [STORE_PRODUCT_AVATAR_GRAPESHOT]
-爆炸后留下葡萄汁，一段时间内降低僵尸速度。
+После взрыва остаётся виноградный сок, который на время замедляет зомби.
 
 [STORE_PRODUCT_AVATAR_GRAPESHOT_TITLE]
-爆裂葡萄装扮
+Костюм ВиноградоСтрела
 
 [GRAPESHOT_SKILL_LEVEL1]
 Тренировка прыжков
@@ -36617,34 +36617,34 @@ x500更改名字
 Плюётся ядовитыми шарами и замедляет зомби.
 
 [STORE_PRODUCT_AVATAR_PRIMALSUNFLOWER_TITLE]
-原始向日葵装扮
+Костюм Первобытного подсолнуха
 
 [STORE_PRODUCT_AVATAR_PRIMALSUNFLOWER]
-使用大招时，额外获得一个大金币。
+При суперприёме даёт ещё одну большую монету.
 
 [STORE_PRODUCT_AVATAR_PRIMALPEASHOOTER_TITLE]
-原始豌豆装扮
+Костюм Первобытного горохострела
 
 [STORE_PRODUCT_AVATAR_PRIMALPEASHOOTER]
-使用大招时，追加一个熔岩球攻击。
+Суперприём добавляет атаку лавовым шаром.
 
 [STORE_PRODUCT_AVATAR_PRIMALWALLNUT_TITLE]
-原始坚果装扮
+Костюм Первобытного стены-ореха
 
 [STORE_PRODUCT_AVATAR_PRIMALWALLNUT]
-使用大招时获得黄金化石护体。
+При суперприёме покрывается золотой окаменелой бронёй.
 
 [STORE_PRODUCT_AVATAR_PRIMALPOTATOMINE_TITLE]
-原始土豆装扮
+Костюм Первобытной картофельной мины
 
 [STORE_PRODUCT_AVATAR_PRIMALPOTATOMINE]
-大招额外分裂一个原始土豆地雷。
+Суперприём отделяет ещё одну Первобытную картофельную мину.
 
 [STORE_PRODUCT_AVATAR_PRIMALRAFFLESIA_TITLE]
-原始大王花装扮
+Костюм Первобытной раффлезии
 
 [STORE_PRODUCT_AVATAR_PRIMALRAFFLESIA]
-使用大招时，每颗子弹都附带毒爆效果。
+При суперприёме каждый снаряд взрывается ядом.
 
 [STORE_PRODUCT_AVATAR_DRAGONROAR_TITLE]
 Костюм Драконьего рёва
@@ -36947,10 +36947,10 @@ x500更改名字
 Каждое заклинание Ведьмы-орешника может отскочить и так же подействовать на другого зомби.
 
 [STORE_PRODUCT_AVATAR_WITCHHAZEL_TITLE]
-金缕梅女巫装扮
+Костюм Ведьмы-орешника
 
 [STORE_PRODUCT_AVATAR_WITCHHAZEL]
-使金缕梅女巫释放大招时获得的植物同时也会施放大招。
+Растения, полученные Ведьмой-орешником при суперприёме, тоже применяют суперприём.
 
 [ELECTRICCURRANT]
 Электрическая смородина
@@ -37061,10 +37061,10 @@ x500更改名字
 每天参与冬日雪原活动可以获得大量奖品
 
 [STORE_PRODUCT_AVATAR_WHITEMELON_TITLE]
-白瓜装扮
+Костюм Белой дыни-сумоиста
 
 [STORE_PRODUCT_AVATAR_WHITEMELON]
-大招可以把僵尸击退到场外。
+Суперприём выбивает зомби за пределы поля.
 
 [WHITEMELON_DESCRIPTION_HEADER]
 Белая дыня-сумоист побеждает спокойствием и мощно отбрасывает зомби
@@ -37571,10 +37571,10 @@ x500更改名字
 Может метнуть издалека огненный шар с огромным уроном
 
 [STORE_PRODUCT_AVATAR_WASABIWHIP]
-形成一个地震波对周围的敌方单位造成伤害
+Создаёт сейсмическую волну, ранящую врагов вокруг
 
 [STORE_PRODUCT_AVATAR_WASABIWHIP_TITLE]
-炙热山葵装扮
+Костюм Васаби кнута
 
 [NATIONAL_LOGIN_REWARD_SUCCESS_MSG]
 领取成功，恭喜获得以下奖励
@@ -37636,10 +37636,10 @@ x500更改名字
 С некоторой вероятностью бросает клешню: она летит по прямой туда и обратно, раня цели, и возвращается к Пастернаку.
 
 [STORE_PRODUCT_AVATAR_PARSNIP]
-多释放一只冒着蒸汽红色防风蟹，对直线上敌方单位造成高伤害并且让敌方单位停顿1秒
+Выпускает ещё одного раскалённого красного краба-пастернака: большой урон по прямой и остановка врагов на 1 секунду
 
 [STORE_PRODUCT_AVATAR_PARSNIP_TITLE]
-防风草装扮
+Костюм Пастернака
 
 [PARSNIP_TOOLTIP]
 Кромсает зомби, а при контакте с ними убегает по дорожке
@@ -37673,10 +37673,10 @@ x500更改名字
 В максимальном размере атака Киви-зверя с вероятностью 10% отбрасывает мелких и средних зомби
 
 [STORE_PRODUCT_AVATAR_KIWIBEAST]
-野兽猕猴桃大招攻击将僵尸震飞
+Атака суперприёма Киви-зверя подбрасывает зомби
 
 [STORE_PRODUCT_AVATAR_KIWIBEAST_TITLE]
-野兽猕猴桃装扮
+Костюм Киви-зверя
 
 [KIWIBEAST_TOOLTIP]
 Становится сильнее по мере получения урона
@@ -37738,10 +37738,10 @@ x500更改名字
 Выпускает ледяную ракету с огромным уроном, которая через некоторое время ещё и взрывается по площади
 
 [STORE_PRODUCT_AVATAR_MISSILETOE]
-大招有概率掉落寒冰陨石并且留下冰坑对僵尸造成减速
+Суперприём может обрушить ледяной метеорит, который оставляет ледяную яму, замедляющую зомби
 
 [STORE_PRODUCT_AVATAR_MISSILETOE_TITLE]
-槲寄冰仙子装扮
+Костюм Ракетной фиалки
 
 [MISSILETOE_DESCRIPTION]
 {KEYWORD}Применение: {STAT}зажмите Ракетную фиалку и перетащите на цель
@@ -37757,13 +37757,13 @@ x500更改名字
 Выстреливает взрывными ледяными снарядами
 
 [STORE_PRODUCT_CHARGE_TITLE]
-充值大返利 装扮抽奖随意领
+Большой бонус за пополнение — розыгрыш костюмов
 
 [STORE_PRODUCT_CHARGE_ACCUMULATE]
-累积充值{NUM}元：
+Всего пополнено на {NUM} юаней:
 
 [STORE_PRODUCT_CHARGECANAWARD]
-充值{NUM}元领取
+Забрать за пополнение на {NUM} юаней
 
 [STORE_PRODUCT_ACTIVITY_DES]
 Об акции: пока она идёт, за пополнение на нужную сумму можно забрать соответствующую награду, а за пополнение на {NUM} юаней — ещё и ^ff0000^костюм!^oldclr^
@@ -37880,10 +37880,10 @@ x500更改名字
 Костюм Теневого горохострела
 
 [STORE_PRODUCT_AVATAR_SHADOWPEASHOOTER]
-大招可以多释放2颗紫色电球
+Суперприём выпускает ещё один призрачный шар.
 
 [STORE_PRODUCT_AVATAR_SHADOWPEASHOOTER_TITLE]
-电能豌豆装扮
+Костюм Теневого горохострела
 
 [MONOTROPA]
 Монотропа
@@ -37905,10 +37905,10 @@ x500更改名字
 Силой льда и снега превращает зомби в снеговиков
 
 [STORE_PRODUCT_AVATAR_MONOTROPA]
-暴风雪中随机砸冰块，对一个格内僵尸造成伤害且概率冰冻2秒。
+В метели падают глыбы льда: урон по зомби в клетке и шанс заморозить на 2 секунды.
 
 [STORE_PRODUCT_AVATAR_MONOTROPA_TITLE]
-水晶兰装扮
+Костюм Монотропы
 
 [MONOTROPA_SKILL_LEVEL1]
 Усиление стужи
@@ -37992,10 +37992,10 @@ x500更改名字
 Притягивает металлическую броню зомби и выпавшие серебряные и золотые монеты
 
 [STORE_PRODUCT_AVATAR_GOLDMAGNET]
-将所有吸收的金币与防具熔炼为一个巨大的金币沿直线向前滚动，对沿途所有僵尸造成碾压伤害，并推动路径上的中小型僵尸一起移动
+Переплавляет все притянутые монеты и броню в одну огромную монету, которая катится вперёд по прямой, давит всех зомби на пути и толкает перед собой мелких и средних зомби
 
 [STORE_PRODUCT_AVATAR_GOLDMAGNET_TITLE]
-吸金磁装扮
+Костюм Золотого магнита
 
 [GOLDMAGNET_SKILL_LEVEL1]
 Мощное поле
@@ -39514,10 +39514,10 @@ x500更改名字
 Тушит растения, подожжённые зомби с фейерверком, и замедляет проходящих зомби.
 
 [STORE_PRODUCT_AVATAR_ICELOTUS]
-可以熄灭花火僵尸点燃的植物，减速路过的僵尸。
+Тушит растения, подожжённые зомби с фейерверком, и замедляет проходящих зомби.
 
 [STORE_PRODUCT_AVATAR_ICELOTUS_TITLE]
-滴水冰莲装扮
+Костюм Ледяного лотоса
 
 [ICELOTUS_SKILL_LEVEL1]
 Больше воды
@@ -39592,10 +39592,10 @@ x500更改名字
 Рассеивает ядовитый туман Зомби-парфюмера и усиливает атаку растений вокруг
 
 [STORE_PRODUCT_AVATAR_POMEGRANATE]
-制造的水雾中包含冰晶，被冰晶笼罩的僵尸会被冻结
+Водяной туман содержит кристаллы льда: зомби в нём замерзают
 
 [STORE_PRODUCT_AVATAR_POMEGRANATE_TITLE]
-芦荟装扮
+Костюм Алоэ-лекаря
 
 [POMEGRANATE_SKILL_LEVEL1]
 Искристая капля
@@ -39635,10 +39635,10 @@ x500更改名字
 Костюм Гороховой хватки
 
 [STORE_PRODUCT_AVATAR_SNAPPEA]
-大招可以喷射多颗僵尸脑袋
+Суперприём выплёвывает несколько голов зомби
 
 [STORE_PRODUCT_AVATAR_SNAPPEA_TITLE]
-食人花豌豆装扮
+Костюм Гороховой хватки
 
 [SNAPPEA_SKILL_LEVEL1]
 Быстрое пищеварение
@@ -39728,10 +39728,10 @@ x500更改名字
 Превращает зомби в чертенят
 
 [STORE_PRODUCT_AVATAR_IMPPEAR_TITLE]
-桑葚爆破装扮
+Костюм Чёртовой груши
 
 [STORE_PRODUCT_AVATAR_IMPPEAR]
-有概率丢出巨大手雷对目标造成3X3范围的巨额伤害。
+Суперприём даёт ещё две штуки
 
 [THUNDERSNAPDRAGON]
 Громовой драконолист
@@ -39752,10 +39752,10 @@ x500更改名字
 Выплёвывает шаровые молнии, которые бьют током по зоне перед ним
 
 [STORE_PRODUCT_AVATAR_THUNDERSNAPDRAGON]
-连续吐出两颗大雷电球，伤害提升
+Выдыхает подряд два больших шара молний, урон выше
 
 [STORE_PRODUCT_AVATAR_THUNDERSNAPDRAGON_TITLE]
-雷龙草装扮
+Костюм Громового драконолиста
 
 [THUNDERSNAPDRAGON_SKILL_LEVEL1]
 Усиленная молния
@@ -39794,10 +39794,10 @@ x500更改名字
 Запускает ядерные ракеты с огромным уроном и оставляет радиацию, от которой зомби мутируют
 
 [STORE_PRODUCT_AVATAR_NUKELAUNCHER]
-额外发射三颗核弹，优先使巨人僵尸变异
+Выпускает ещё три ядерные бомбы, в первую очередь мутируя зомби-гигантов
 
 [STORE_PRODUCT_AVATAR_NUKELAUNCHER_TITLE]
-地星发射井装扮
+Костюм Звездовика-шахты
 
 [NUKELAUNCHER_SKILL_LEVEL1]
 Усиленная радиация
@@ -39924,10 +39924,10 @@ x500更改名字
 Зреет, заряжается и испепеляет
 
 [STORE_PRODUCT_AVATAR_ULTOMATO]
-二级和三级番茄释放大招后会保留一级番茄
+После суперприёма томатов 2 и 3 уровня остаётся томат 1 уровня
 
 [STORE_PRODUCT_AVATAR_ULTOMATO_TITLE]
-终极番茄装扮
+Костюм УльТомато
 
 [ULTOMATO_SKILL_LEVEL1]
 Быстрая зарядка
@@ -39974,10 +39974,10 @@ x500更改名字
 Костюм Бальзамина
 
 [STORE_PRODUCT_AVATAR_IMPATIENSSHOOTER]
-凤仙花装扮1
+Снарядов суперприёма вдвое больше, и они летят веером, а не прямо
 
 [STORE_PRODUCT_AVATAR_IMPATIENSSHOOTER_TITLE]
-千金藤装扮2
+Костюм Бальзамина-стрелка
 
 [IMPATIENSSHOOTER_SKILL_LEVEL1]
 Быстрая покраска
@@ -40016,10 +40016,10 @@ x500更改名字
 Костюм Стефании
 
 [STORE_PRODUCT_AVATAR_STEPHANIA]
-飞盾会燃起熊熊火焰。
+Летящий щит вспыхивает ярким пламенем.
 
 [STORE_PRODUCT_AVATAR_STEPHANIA_TITLE]
-千金藤装扮
+Костюм Стефании
 
 [STEPHANIA_SKILL_LEVEL1]
 Острые осколки
@@ -40059,10 +40059,10 @@ x500更改名字
 Тупистра-невидимка внезапно выскакивает из-под земли и атакует зомби рядом.
 
 [STORE_PRODUCT_AVATAR_TUPISTRASTALKER]
-在大招发动后，飞镖的碎片会留在原地一段时间，持续伤害路过僵尸
+После суперприёма осколки дротиков какое-то время лежат на месте и ранят проходящих зомби
 
 [STORE_PRODUCT_AVATAR_TUPISTRASTALKER_TITLE]
-潜行开口箭装扮
+Костюм Тупистры-невидимки
 
 [TUPISTRASTALKER_SKILL_LEVEL1]
 Быстрый рост
@@ -40145,10 +40145,10 @@ x500更改名字
 Костюм Горохопульты
 
 [STORE_PRODUCT_AVATAR_SLINGPEA]
-每一波子弹有50%的几率变成蓝火子弹，50%的几率变成黄色子弹
+Каждая волна снарядов с вероятностью 50% становится синим огнём, с вероятностью 50% — жёлтыми снарядами
 
 [STORE_PRODUCT_AVATAR_SLINGPEA_TITLE]
-豌豆迫击炮装扮
+Костюм Горохопульты
 
 [SLINGPEA_SKILL_LEVEL1]
 Прыгучая горошина
@@ -40189,10 +40189,10 @@ x500更改名字
 Костюм королевского трубача
 
 [STORE_PRODUCT_AVATAR_TULIPTRUMPETER]
-大招对3x3范围内的目标造成伤害并且治疗己方
+Суперприём ранит цели в зоне 3×3 и лечит своих
 
 [STORE_PRODUCT_AVATAR_TULIPTRUMPETER_TITLE]
-皇家号手装扮
+Костюм королевского трубача
 
 [TULIPTRUMPETER_SKILL_LEVEL1]
 Разливающийся звук
@@ -40245,10 +40245,10 @@ x500更改名字
 После взрыва Горячего финика на земле ненадолго остаются угли, постоянно ранящие зомби
 
 [STORE_PRODUCT_AVATAR_HOTDATE_TITLE]
-热辣海枣装扮
+Костюм Горячего финика
 
 [STORE_PRODUCT_AVATAR_HOTDATE]
-大招可以无敌3秒时间。
+Суперприём даёт неуязвимость на 3 секунды.
 
 [ICYCURRANT]
 Ледяной крыжовник
@@ -40283,10 +40283,10 @@ x500更改名字
 Теперь ледяные клетки наносят больше урона от холода!
 
 [STORE_PRODUCT_AVATAR_ICYCURRANT_TITLE]
-寒冰醋栗装扮
+Костюм Ледяного крыжовника
 
 [STORE_PRODUCT_AVATAR_ICYCURRANT]
-大招冰山爆炸对一格范围目标造成伤害
+Взрыв айсберга суперприёма ранит цели на 1 клетку вокруг
 
 [EGGPLANTNINJA]
 Баклажан-ниндзя
@@ -40345,10 +40345,10 @@ x500更改名字
 Придавливает зомби и кольцевые плитки-ловушки, а в гневе подбрасывает зомби рядом
 
 [STORE_PRODUCT_AVATAR_WAXGOURD]
-大招落地后会附加额外的伤害。
+Приземление суперприёма наносит дополнительный урон.
 
 [STORE_PRODUCT_AVATAR_WAXGOURD_TITLE]
-冬瓜装扮
+Костюм Воскового стража
 
 [WAXGOURD_SKILL_LEVEL1]
 Инстинкт гнева
@@ -40467,10 +40467,10 @@ x500更改名字
 Превращает зомби в чертенят
 
 [STORE_PRODUCT_AVATAR_IMPPEAR]
-大招数量额外增加两个
+Суперприём даёт ещё две штуки
 
 [STORE_PRODUCT_AVATAR_IMPPEAR_TITLE]
-小黄梨装扮
+Костюм Чёртовой груши
 
 [IMPPEAR_SKILL_LEVEL1]
 Усиленная мутация
@@ -40526,10 +40526,10 @@ x500更改名字
 Самоцветы после попадания в зомби отскакивают в случайную сторону
 
 [STORE_PRODUCT_AVATAR_POMEGRANATEJEWELER]
-可以喷出吸引宝石，吸引宝石上下两行的僵尸至宝石所在行
+Выпускает самоцвет-магнит, который стягивает зомби с рядов выше и ниже в свой ряд
 
 [STORE_PRODUCT_AVATAR_POMEGRANATEJEWELER_TITLE]
-宝石商石榴装扮
+Костюм Граната-ювелира
 
 [POMEGRANATEJEWELER_SKILL_LEVEL1]
 Делец
@@ -40626,10 +40626,10 @@ x500更改名字
 Костюм Жевательного ореха
 
 [STORE_PRODUCT_AVATAR_GUMNUT_TITLE]
-粘液桉果装扮
+Костюм Жевательного ореха
 
 [STORE_PRODUCT_AVATAR_GUMNUT]
-大招会吐出8个口香糖
+Суперприём выплёвывает 8 жвачек
 
 [STRAWBURST_DESCRIPTION]
 {KEYWORD}Черты: {STAT}красное растение
@@ -40646,10 +40646,10 @@ x500更改名字
 Взрывника выращивает ягоду с небольшими, средними или огромными повреждениями!
 
 [STORE_PRODUCT_AVATAR_STRAWBURST]
-爆炸草莓，召唤出的超大型草莓，炸开后会蹦出三个小草莓，再爆炸一次
+Призванная огромная клубника после взрыва разлетается на три маленькие, которые тоже взрываются
 
 [STORE_PRODUCT_AVATAR_STRAWBURST_TITLE]
-爆炸草莓装扮
+Костюм Взрывники
 
 [STRAWBURST_SKILL_LEVEL1]
 Ускоренный рост 1
@@ -40689,10 +40689,10 @@ x500更改名字
 Ядовитый горохострел стреляет ядовитыми горошинами, отравляющими и замедляющими зомби
 
 [STORE_PRODUCT_AVATAR_POISONPEASHOOTER]
-毒液豌豆射手的毒球形成的毒道会沸腾，造成更高的伤害
+Ядовитая дорожка от шаров Слизистого горохострела закипает и наносит больше урона
 
 [STORE_PRODUCT_AVATAR_POISONPEASHOOTER_TITLE]
-毒液豌豆装扮
+Костюм Слизистого горохострела
 
 [POISONPEASHOOTER_SKILL_LEVEL1]
 Знаток ядов
@@ -40732,10 +40732,10 @@ x500更改名字
 Светильник Джека испускает на небольшое расстояние струю пламени, со временем наносящую всё больше урона
 
 [STORE_PRODUCT_AVATAR_JACKOLANTERN]
-大招的幽灵火焰会溅出小火花，持续对周围造成伤害
+Призрачное пламя суперприёма разбрасывает искры, которые всё время ранят зомби вокруг
 
 [STORE_PRODUCT_AVATAR_JACKOLANTERN_TITLE]
-杰克南瓜灯装扮
+Костюм Светильника Джека
 
 [JACKOLANTERN_SKILL_LEVEL1]
 Больше огня
@@ -40775,10 +40775,10 @@ x500更改名字
 Хойя-копейщица метает копья в зомби
 
 [STORE_PRODUCT_AVATAR_LANCERHOYA]
-范围扩大为5×5，旋转会将僵尸浮空后砸向地面，造成额外伤害
+Зона увеличена до 5×5; вращение подбрасывает зомби и бьёт их о землю с дополнительным уроном
 
 [STORE_PRODUCT_AVATAR_LANCERHOYA_TITLE]
-长枪球兰装扮
+Костюм Хойи-копейщицы
 
 [LANCERHOYA_SKILL_LEVEL1]
 Быстрый замах
@@ -40906,10 +40906,10 @@ x500更改名字
 Размножается, чтобы охранять соседние растения
 
 [STORE_PRODUCT_AVATAR_GUARDSHROOM_TITLE]
-守卫菇装扮
+Костюм Гриба-стража
 
 [STORE_PRODUCT_AVATAR_GUARDSHROOM]
-大招可以吃掉的僵尸数量增加为7个
+Суперприём съедает до 7 зомби
 
 [GUARDSHROOM_SKILL_LEVEL1]
 Грибное усиление
@@ -40970,10 +40970,10 @@ x500更改名字
 Выпустите взрывоопасную спору с малого расстояния, которая нанесёт урон зомби в радиусе действия, но через короткое время исчезнет
 
 [STORE_PRODUCT_AVATAR_SEASHROOM_TITLE]
-海蘑菇装扮
+Костюм Морского гриба
 
 [STORE_PRODUCT_AVATAR_SEASHROOM]
-大招攻击力提升50%
+Атака суперприёма +50%
 
 [SEASHROOM_SKILL_LEVEL1]
 Живучесть
@@ -41025,10 +41025,10 @@ x500更改名字
 Робкий гриб, который стреляет снарядами со спорами в зомби на своём пути, но прячется, когда они подходят слишком близко
 
 [STORE_PRODUCT_AVATAR_SCAREDYSHROOM_TITLE]
-胆小菇装扮
+Костюм Трусо-гриба
 
 [STORE_PRODUCT_AVATAR_SCAREDYSHROOM]
-发射50发孢子，且可以穿透本行的僵尸
+Выпускает 50 спор, пронзающих зомби на линии
 
 [SCAREDYSHROOM_SKILL_LEVEL1]
 Двойной выстрел
@@ -41089,10 +41089,10 @@ x500更改名字
 Пыхтящую лозу можно сажать в воду, она отпугивает рыбу и зомби
 
 [STORE_PRODUCT_AVATAR_SEADERRIS_TITLE]
-噗噗鱼藤装扮
+Костюм Пыхтящей лозы
 
 [STORE_PRODUCT_AVATAR_SEADERRIS]
-种植冷却时间减少20%
+Перезарядка посадки −20%
 
 [SEADERRIS_SKILL_LEVEL1]
 Ещё пшик
@@ -41139,10 +41139,10 @@ x500更改名字
 Болеет за растение перед собой: повышает его атаку и восстанавливает здоровье
 
 [STORE_PRODUCT_AVATAR_HOYACORDATA]
-所有被施加大招效果的植物都有50%概率直接释放能量豆大招，但最多触发2颗
+Каждое растение под действием суперприёма с вероятностью 50% сразу применяет суперприём с удобрением (не больше 2 раз)
 
 [STORE_PRODUCT_AVATAR_HOYACORDATA_TITLE]
-粉丝心叶兰装扮
+Костюм Хойи-фанатки
 
 [HOYACORDATA_SKILL_LEVEL1]
 Тренировка выносливости
@@ -41220,13 +41220,13 @@ x500更改名字
 此技能生效时，当种植豌豆类植物时，会立即附带种植1棵豌豆类藤蔓。
 
 [STORE_PRODUCT_AVATAR_PEAVINE_TITLE]
-豌豆藤蔓装扮
+Костюм Гороховой лозы
 
 [PEAVINE_AVATAR_NAME]
 豌豆藤蔓装扮
 
 [STORE_PRODUCT_AVATAR_PEAVINE]
-大招有概率发射各种子弹。
+Суперприём может выпускать снаряды разных видов.
 
 [PEAVINE_NEW_SKILL_LEVEL1_DES]
 当有僵尸出现在豌豆藤蔓右侧时，会向僵尸发射直线飞行的豌豆子弹。如果上方种植的是豌豆类植物时，则有20%概率触发子弹复制，发射此植物基础特性的豌豆子弹。
@@ -41269,10 +41269,10 @@ x500更改名字
 Призывает пчёл, атакующих зомби
 
 [STORE_PRODUCT_AVATAR_MAYBEE_TITLE]
-蜜蜂铃兰装扮
+Костюм Пчеландыша
 
 [STORE_PRODUCT_AVATAR_MAYBEE]
-大招召唤的8只大型蜜蜂按照阵列向前飞行3格，对撞到的僵尸造成伤害
+8 больших пчёл суперприёма летят строем на 3 клетки вперёд и ранят всех, в кого врежутся
 
 [MAYBEE_SKILL_LEVEL1]
 Усиление пчёл
@@ -41351,13 +41351,13 @@ x500更改名字
 攻击方式改变，能凝聚出更大的油球，大油子弹命中后能对单格范围的所有僵尸溅射附加油。并且点燃后使僵尸陷入10%的火属性易伤状态。投出燃烧油子弹的概率提升20%。
 
 [STORE_PRODUCT_AVATAR_RAPEFLOWER_TITLE]
-油菜花投手装扮
+Костюм Рапсопульты
 
 [RAPEFLOWER_AVATAR_NAME]
 油菜花投手装扮
 
 [STORE_PRODUCT_AVATAR_RAPEFLOWER]
-大招的油子弹升级为燃烧的油子弹
+Масляные снаряды суперприёма становятся горящими
 
 [RAPEFLOWER_NEW_SKILL_LEVEL1_DES]
 当有僵尸出现在右侧时，会投掷油子弹。油子弹造成少量伤害并使僵尸进入沾油状态，此时再被火属性攻击命中会进入5秒^ef0123^灼烧Ⅰ^oldclr^状态，每秒受到50点伤害并使所在地块一起被点燃，对单格内造成同等伤害。如果油子弹命中的僵尸已经处于^ef0123^灼烧Ⅰ^oldclr^状态，则火上浇油产生150点伤害的火柱。有20%概率投掷出燃烧油子弹，直接点燃僵尸。
@@ -41483,13 +41483,13 @@ x500更改名字
 斯巴达竹可丢出长矛攻击2格之后的僵尸，若组成战阵则每隔3秒统一丢出长矛，对3*3范围内的僵尸造成伤害。
 
 [STORE_PRODUCT_AVATAR_SPARTANBAMBOO_TITLE]
-斯巴达竹装扮
+Костюм Спартанского бамбука
 
 [SPARTANBAMBOO_AVATAR_NAME]
 斯巴达竹装扮
 
 [STORE_PRODUCT_AVATAR_SPARTANBAMBOO]
-在冲击波释放完毕后，再次释放一次大范围的巨型冲击波。
+После ударной волны выпускает ещё одну огромную волну по большой площади.
 
 [SPARTANBAMBOO_NEW_SKILL_LEVEL1_DES]
 当僵尸出现在植物右侧两格时，使用手上的长矛对僵尸造成伤害，当左手上盾牌被打碎后，造成的伤害将变为3倍。斯巴达竹作为战争机器对障碍物和特定僵尸能够造成巨额伤害。
@@ -41549,13 +41549,13 @@ x500更改名字
 点击闪耀藤蔓消耗阳光发射子弹攻击僵尸，长按闪耀藤蔓消耗更多的阳光发射炮弹攻击僵尸
 
 [STORE_PRODUCT_AVATAR_SHINEVINE_TITLE]
-闪耀藤蔓装扮
+Костюм Сияющей лозы
 
 [SHINEVINE_AVATAR_NAME]
 闪耀藤蔓装扮
 
 [STORE_PRODUCT_AVATAR_SHINEVINE]
-释放大招时，有45%概率掉落100金币
+При суперприёме с вероятностью 45% выпадает 100 монет
 
 [SHINEVINE_NEW_SKILL_LEVEL1_DES]
 当僵尸出现在闪耀藤蔓本格时，将对僵尸进行近战攻击，对僵尸造成0.15秒的^848484^眩晕Ⅰ^oldclr^。闪耀藤蔓可以持续产出阳光，如果上方种植的是阳光植物时，为上方植物增加25阳光产量。如果上方种植的为棱镜草时，藤蔓自身不再产出阳光，棱镜草每隔一段时间自动攻击一次
@@ -41615,13 +41615,13 @@ x500更改名字
 老年状态下也会继续生产阳光，菜叶受损的状态下一段时间不受伤害及吹气后菜叶会复原。
 
 [STORE_PRODUCT_AVATAR_HAPPYLEEK_TITLE]
-阳光韭菜装扮
+Костюм Солнечного лука-порея
 
 [HAPPYLEEK_AVATAR_NAME]
 阳光韭菜装扮
 
 [STORE_PRODUCT_AVATAR_HAPPYLEEK]
-生产阳光后额外喷出一口留在场上的气体持续让僵尸换行
+Дав солнце, выдыхает облако газа, которое остаётся на поле и заставляет зомби менять ряд
 
 [HAPPYLEEK_NEW_SKILL_LEVEL1_DES]
 种植后持续生产阳光，一段时间后成长变为老年状态，停止生产阳光但有僵尸靠近时可喷出气体令其换行，在年轻和年老状态下被铲子铲不会消失，而是根据其状态掉落阳光并在一段时间后重新长出
@@ -41681,13 +41681,13 @@ x500更改名字
 暗夜菇有概率将能量球融合起来向前进攻，攻击到僵尸后分别朝上下方向分裂出两个小能量球，小能量球可造成伤害和眩晕效果。
 
 [STORE_PRODUCT_AVATAR_NIGHTCAP_TITLE]
-暗夜菇装扮
+Костюм Ночного колпака
 
 [NIGHTCAP_AVATAR_NAME]
 暗夜菇装扮
 
 [STORE_PRODUCT_AVATAR_NIGHTCAP]
-释放大招后还还将把最后一波子弹回收到植物身上对碰到的僵尸再次造成伤害
+После суперприёма последняя волна снарядов возвращается к растению и ещё раз ранит встречных зомби
 
 [NIGHTCAP_NEW_SKILL_LEVEL1_DES]
 当暗夜菇种植后所在地块出现毒液，对经过的僵尸造成持续伤害并^701edf^中毒Ⅰ^oldclr^。当植物受到攻击或控制时将进入暗夜形态，免疫此次攻击或控制，期间植物不会受到伤害，暗夜形态持续10秒，结束后进入10秒的冷却时间。当僵尸进入暗夜菇右侧4格时，暗夜菇将对4格内所有僵尸进行攻击，对僵尸造成伤害，并让僵尸减速以及^701edf^中毒Ⅰ^oldclr^。
@@ -41747,13 +41747,13 @@ x500更改名字
 柴堆藤蔓造成伤害时，有概率喷出地焰，对僵尸造成额外伤害，并击飞1段距离
 
 [STORE_PRODUCT_AVATAR_PYREVINE_TITLE]
-柴堆藤蔓装扮
+Костюм Лозы-костра
 
 [PYREVINE_AVATAR_NAME]
 柴堆藤蔓装扮
 
 [STORE_PRODUCT_AVATAR_PYREVINE]
-释放大招的火焰变为十字型
+Пламя суперприёма бьёт крестом
 
 [PYREVINE_NEW_SKILL_LEVEL1_DES]
 当柴堆藤蔓前方2格出现僵尸时，柴堆藤蔓将喷出火焰，每秒对僵尸造成伤害。藤蔓不受冰冻影响，并且每隔1.5秒融化3*3范围内的冰块
@@ -41812,13 +41812,13 @@ x500更改名字
 兔极头上的紫花可以进化成黄花，处于黄花状态时，手动重击额外附加击退效果。当兔极未处于攻击状态时，每经过6秒，紫花将成长1个阶段。
 
 [STORE_PRODUCT_AVATAR_WATERRABBIT_TITLE]
-兔极装扮
+Костюм Водяного кролика
 
 [WATERRABBIT_AVATAR_NAME]
 兔极装扮
 
 [STORE_PRODUCT_AVATAR_WATERRABBIT]
-释放大招后再次跃起对3*3范围内的僵尸造成伤害并使僵尸的啃食伤害降低80%，持续18秒
+После суперприёма снова подпрыгивает: урон по зомби в зоне 3×3 и их укусы слабее на 80% в течение 18 секунд
 
 [WATERRABBIT_NEW_SKILL_LEVEL1_DES]
 兔极每轮攻击共造成5段伤害，最后一击伤害翻倍并击退攻击的僵尸。1轮攻击结束，兔极头上长出紫花，紫花在每轮攻击后成长，每层紫花使兔极的攻击力额外增加20%，当紫花成熟后，手动点击兔极释放重击，对3*3范围内的僵尸造成伤害，并使僵尸啃食伤害降低80%，持续18秒，随后紫花消失。存在紫花时，普攻的击退效果提升。
@@ -41945,13 +41945,13 @@ x500更改名字
 Опустошив магазин, превращает ствол в ракетницу и выпускает 3 самонаводящиеся ракеты; попадая в зомби, они взрываются и наносят урон в зоне 3×3
 
 [STORE_PRODUCT_AVATAR_HELICONIAGUNNER_TITLE]
-蝎尾蕉机枪手装扮
+Костюм Геликонии-пулемётчицы
 
 [HELICONIAGUNNER_AVATAR_NAME]
 Костюм Геликонии-пулемётчицы
 
 [STORE_PRODUCT_AVATAR_HELICONIAGUNNER]
-大招旋转中每6发子弹会夹杂一发穿甲弹，穿甲弹可穿透僵尸并造成更大伤害
+Во время вращения суперприёма каждый 6-й снаряд — бронебойный: он пробивает зомби насквозь и наносит больше урона
 
 [HELICONIAGUNNER_NEW_SKILL_LEVEL1_DES]
 Когда в зоне атаки есть зомби, Геликония очень быстро стреляет в их сторону, в первую очередь по зомби левее, а не по ближайшим. Базовый магазин — 30 патронов, после него нужна перезарядка. На спине у растения ещё 3 выстрела сетью: они летят в самого левого зомби слева от неё, и пойманный зомби не может двигаться. Выстрелы сетью не восстанавливаются
@@ -42077,13 +42077,13 @@ x500更改名字
 Опутанные терновником зомби получают более сильный яд и теряют 3% максимального здоровья в секунду. Здоровье терновника выше.
 
 [STORE_PRODUCT_AVATAR_WIZARDTHORNS_TITLE]
-荆棘巫师装扮
+Костюм Колючего колдуна
 
 [WIZARDTHORNS_AVATAR_NAME]
 Костюм Колючего колдуна
 
 [STORE_PRODUCT_AVATAR_WIZARDTHORNS]
-大招召唤的大荆棘数量变为5捆并列
+Суперприём вызывает 5 связок больших колючек в ряд
 
 [WIZARDTHORNS_NEW_SKILL_LEVEL1_DES]
 Когда справа появляется зомби, колдун опутывает наземного зомби терновником: атака опутанного зомби ниже на 50%, а растение после этого отдыхает 10 секунд. У терновника в 2,5 раза больше здоровья, чем у самого растения, и он дважды в секунду ранит всех задевших его зомби. Летающих или уже опутанных зомби колдун пронзает шипом с уроном в 40 атак. Все атаки накладывают ^701edf^отравление I^oldclr^ — 10 урона в секунду.
@@ -42143,13 +42143,13 @@ x500更改名字
 Иногда распускается более яркий цветок: его пыльца не оглушает, а заставляет зомби идти вправо; очаровывает зомби до 10-го ранга
 
 [STORE_PRODUCT_AVATAR_TRISTERIXAPHYLLUS_TITLE]
-寄生仙钗装扮
+Костюм Омелы-шпильки
 
 [TRISTERIXAPHYLLUS_AVATAR_NAME]
 Костюм Омелы-шпильки
 
 [STORE_PRODUCT_AVATAR_TRISTERIXAPHYLLUS]
-大招引来的鸟的数量上升到6只
+Суперприём призывает уже 6 птиц
 
 [TRISTERIXAPHYLLUS_NEW_SKILL_LEVEL1_DES]
 Когда на поле есть зомби, лепестки раскрываются и обнажают сердцевину. Прилетает птица, съедает сердцевину омелы, летит к зомби и выплёвывает её ему на лицо — облепленный зомби не может двигаться. Затем на голове зомби расцветает омела: в момент цветения она выпускает пыльцу, которая очаровывает зомби с цветком и на 3 секунды оглушает остальных зомби в клетках крестом вокруг, после чего омела увядает
@@ -42279,10 +42279,10 @@ x500更改名字
 Костюм Гельсемия-электрика
 
 [STORE_PRODUCT_AVATAR_WIREGELSEMIUM]
-大招伤害增强50%。
+Урон суперприёма +50%.
 
 [STORE_PRODUCT_AVATAR_WIREGELSEMIUM_TITLE]
-电击钩吻装扮
+Костюм Гельсемия-электрика
 
 [WIREGELSEMIUM_NEW_SKILL_LEVEL1_DES]
 Коснитесь Гельсемия-электрика, чтобы появился прицел, затем коснитесь любой клетки поля: гельсемий выпустит громоотвод, который непрерывно ранит зомби, задевших провод, и зомби в зоне 3×3 вокруг точки падения. Если громоотвод соединится с другим гельсемием, урон того вырастет
@@ -42409,13 +42409,13 @@ x500更改名字
 忧郁藤蔓的攻击范围扩大；忧郁藤蔓如果在月光花所生成的月光领域中时会进入超暗影形态，忧郁藤蔓第五次攻击时会向四个方向额外喷吐烟雾，烟雾对命中的僵尸造成伤害，同时对僵尸造成15%的易伤效果
 
 [STORE_PRODUCT_AVATAR_gloomvine_TITLE]
-忧郁藤蔓装扮
+Костюм Мрачной лозы
 
 [gloomvine_AVATAR_NAME]
 忧郁藤蔓装扮
 
 [STORE_PRODUCT_AVATAR_gloomvine]
-忧郁藤蔓持续喷吐出气泡，对攻击范围内的僵尸造成伤害
+Мрачная лоза всё время выдувает пузыри, ранящие зомби в зоне атаки
 
 [gloomvine_NEW_SKILL_LEVEL1_DES]
 当僵尸出现在忧郁藤蔓的攻击范围内时，忧郁藤蔓将会对僵尸发起攻击；同时如果种植其上的植物为暗影家族植物，则该暗影家族植物将会直接进入暗影形态
@@ -42542,13 +42542,13 @@ x500更改名字
 Урон нот, идущих подряд, нарастает: каждая следующая нота наносит на 0,5 урона больше, вплоть до 3-кратного
 
 [STORE_PRODUCT_AVATAR_HEAVENDATURA_TITLE]
-留声曼陀罗装扮
+Костюм Граммофонной бругмансии
 
 [HEAVENDATURA_AVATAR_NAME]
 Костюм Граммофонной бругмансии
 
 [STORE_PRODUCT_AVATAR_HEAVENDATURA]
-声波可以额外将僵尸震离地面
+Звуковая волна ещё и подбрасывает зомби над землёй
 
 [HEAVENDATURA_NEW_SKILL_LEVEL1_DES]
 Нажмите на бругмансию, чтобы она издала ноту; проведите пальцем, чтобы сменить высоту ноты. Когда сквозь неё пролетает снаряд, она издаёт звуковую волну, которая наносит урон зомби в 1 клетке впереди, и звучит нота выбранной высоты. Если сажать бругмансии подряд, начиная с 3-й ноты зона урона становится 3×3, а с 5-й — 5×5
@@ -42608,13 +42608,13 @@ x500更改名字
 Цветок, оказавшийся сзади, стреляет маленькими звёздами: золотой — красными, которые летят вперёд и жгут огнём, серебряный — синими, которые находят цель по всему полю и бьют льдом
 
 [STORE_PRODUCT_AVATAR_TWINSHONEYSUCKLE_TITLE]
-日月金银花装扮
+Костюм Жимолости солнца и луны
 
 [TWINSHONEYSUCKLE_AVATAR_NAME]
 Костюм Жимолости солнца и луны
 
 [STORE_PRODUCT_AVATAR_TWINSHONEYSUCKLE]
-爆炸后产生与普攻时数量相同的红蓝星星
+После взрыва появляется столько же красных и синих звёзд, сколько при обычной атаке
 
 [TWINSHONEYSUCKLE_NEW_SKILL_LEVEL1_DES]
 После посадки серебряный цветок спереди время от времени выпускает луну, которая летит к ближайшему зомби на поле и бьёт льдом; взорвавшись, луна рассыпает синие звёзды, тоже бьющие льдом. Коснитесь растения, чтобы вывести вперёд золотой цветок: он бросает солнце в зомби на линии впереди и жжёт огнём по зоне; взорвавшись, солнце рассыпает красные звёзды, тоже жгущие огнём. Перезарядка у цветков своя.
@@ -42674,13 +42674,13 @@ x500更改名字
 После прыжка может впасть в ярость: в ярости атаки с некоторой вероятностью сразу убивают мелких и средних зомби или наносят механическим зомби и Гаргантюа большой урон и оглушают их. Ярость заканчивается, когда Варвень прыгает обратно
 
 [STORE_PRODUCT_AVATAR_RHUBARBARIAN_TITLE]
-蛮族大黄装扮
+Костюм Варвеня
 
 [RHUBARBARIAN_AVATAR_NAME]
 Костюм Варвеня
 
 [STORE_PRODUCT_AVATAR_RHUBARBARIAN]
-额外跳跃1次
+Ещё 1 прыжок
 
 [RHUBARBARIAN_NEW_SKILL_LEVEL1_DES]
 Варвень бьёт в ближнем бою одного зомби на клетку впереди, а ещё умеет прыгать: если зомби в 3 клетках впереди, он прыгает на клетку перед ним и начинает атаковать; если зомби слишком близко — прыгает на месте. При приземлении оглушает всех зомби на своей клетке и на клетку впереди; если Варвень прыгал вперёд, после оглушения он возвращается на свою клетку. У прыжка перезарядка в несколько секунд
@@ -42810,13 +42810,13 @@ x500更改名字
 Зона атаки Ледяных колючек расширяется до креста. Теряя шип, колючки взрываются: наносят урон и замораживают источник урона (Гаргантюа и т. п.), а зомби в зоне 3×3 получают небольшой урон и замедление
 
 [STORE_PRODUCT_AVATAR_ICEWEED_TITLE]
-寒冰地刺装扮
+Костюм Ледяных колючек
 
 [ICEWEED_AVATAR_NAME]
 Костюм Ледяных колючек
 
 [STORE_PRODUCT_AVATAR_ICEWEED]
-释放锯片后，向上下两行范围内额外发射两枚锯片，锯片对僵尸造成伤害和减速效果
+Выпустив пилу, дополнительно запускает ещё две пилы на линии сверху и снизу; пилы ранят и замедляют зомби
 
 [ICEWEED_NEW_SKILL_LEVEL1_DES]
 Ледяные колючки наносят урон проходящим по ним зомби, а также замедляют их
@@ -42945,10 +42945,10 @@ x500更改名字
 Костюм Наги-салак
 
 [STORE_PRODUCT_AVATAR_NAGASALAK]
-漩涡随机包含海洋生物一起旋转
+В водовороте случайно кружатся морские обитатели
 
 [STORE_PRODUCT_AVATAR_NAGASALAK_TITLE]
-娜迦蛇皮果装扮
+Костюм Наги-салак
 
 [NAGASALAK_NEW_SKILL_LEVEL1_DES]
 Нага-салак взмахивает змеиным хвостом и пускает вперёд водяной смерч: он проходит сквозь все цели и, касаясь зомби, ранит и замораживает их.
@@ -43011,10 +43011,10 @@ x500更改名字
 Костюм Башмачка-сокровищницы
 
 [STORE_PRODUCT_AVATAR_PAPHIOPEDILUM]
-扔出更多的道具
+Бросает больше предметов
 
 [STORE_PRODUCT_AVATAR_PAPHIOPEDILUM_TITLE]
-百宝兜兰装扮
+Костюм Башмачка-сокровищницы
 
 [PAPHIOPEDILUM_NEW_SKILL_LEVEL1_DES]
 Бросает навесом разные предметы (закуски, кусок масла, наковальню, бомбу, резиновый молоток)
@@ -43077,10 +43077,10 @@ x500更改名字
 Костюм Шишки-копировщика
 
 [STORE_PRODUCT_AVATAR_PINECLONE]
-使用能量豆大招时每个与其同名的克隆体会发射能量光球，为其提供 +10% 攻击力加成，持续 3 秒。克隆植物释放大招时，恢复至完整状态
+Когда растение применяет суперприём, каждый его клон выпускает энергетический шар, дающий ему +10% к атаке на 3 секунды. Когда суперприём применяет клон, он восстанавливается полностью
 
 [STORE_PRODUCT_AVATAR_PINECLONE_TITLE]
-复制松果装扮
+Костюм Шишки-копировщика
 
 [PINECLONE_NEW_SKILL_LEVEL1_DES]
 Посаженная на пустое место: создаёт клонов шишки на свободных клетках зоны 3×3. Посаженная на растение: все растения в зоне 3×3 временно становятся клонами этого растения;
@@ -43142,10 +43142,10 @@ x500更改名字
 Костюм Делоникса-карнавала
 
 [STORE_PRODUCT_AVATAR_PHOENIXFLOAT]
-花瓣雨造成的持续伤害和减速效果，持续时间延长至9秒。
+Постоянный урон и замедление от дождя лепестков длятся 9 секунд.
 
 [STORE_PRODUCT_AVATAR_PHOENIXFLOAT_TITLE]
-凤凰木花车装扮
+Костюм Делоникса-карнавала
 
 [PHOENIXFLOAT_NEW_SKILL_LEVEL1_DES]
 Делоникс время от времени вызывает платформу с оркестром, которая едет вправо и сталкивает встречных зомби на линии сверху и снизу; оркестр на платформе всё время играет и действует на зону 3×3 вокруг.
@@ -43337,10 +43337,10 @@ x500更改名字
 Костюм Гравидерева
 
 [STORE_PRODUCT_AVATAR_GRAVITREE]
-攻击发动时，额外在自身所在格砸下一颗巨型苹果，苹果爆炸对3X3范围造成伤害
+При атаке на его клетку дополнительно падает гигантское яблоко, которое взрывается и наносит урон в зоне 3×3
 
 [STORE_PRODUCT_AVATAR_GRAVITREE_TITLE]
-重力树装扮
+Костюм Гравидерева
 
 [GRAVITREE_NEW_SKILL_LEVEL1_DES]
 Когда зомби входят в зону 3×3, каждые 6 секунд обрушивает гравитационное давление: наносит зомби в зоне урон и замедляет их на 4 секунды. Летающих зомби вдавливает в землю и полностью обездвиживает
@@ -43668,10 +43668,10 @@ x500更改名字
 Костюм Кленового мечника
 
 [STORE_PRODUCT_AVATAR_MAPLEBLADE]
-大招造成伤害后，还会对命中的僵尸延后造成3段伤害。
+После удара суперприёма поражённые зомби получают ещё 3 отложенных удара.
 
 [STORE_PRODUCT_AVATAR_MAPLEBLADE_TITLE]
-枫影剑客装扮
+Костюм Кленового мечника
 
 [MAPLEBLADE_NEW_SKILL_LEVEL1_DES]
 Рубит мечом зомби перед собой и может применять умение «Кленовая тень: луна в воде».
@@ -43739,10 +43739,10 @@ x500更改名字
 Костюм Ревеня-усмирителя
 
 [STORE_PRODUCT_AVATAR_RHEUMNOBILE]
-立即吸收场上八个血量最低的僵尸立即炼化。可秒杀僵尸的阶数不超过植物本身阶数的2倍。
+Сразу поглощает и переплавляет восемь зомби с наименьшим здоровьем. Мгновенно убивает зомби с рангом до двух рангов растения.
 
 [STORE_PRODUCT_AVATAR_RHEUMNOBILE_TITLE]
-伏僵塔黄装扮
+Костюм Ревеня-усмирителя
 
 [RHEUMNOBILE_NEW_SKILL_LEVEL1_DES]
 Коснитесь ревеня — он стянет к себе зомби в клетке слева и справа и придавит их; через 60 секунд зомби в башне переплавятся. После переплавки ревень можно коснуться снова. Затягивает зомби не выше 2-го ранга.
@@ -44183,10 +44183,10 @@ x500更改名字
 Ещё повышает здоровье и атаку растений вокруг и сокращает интервал производства солнца
 
 [STORE_PRODUCT_AVATAR_OXYGENALGAE]
-大招立即产生125点阳光，并使得3*3区域内的植物攻击速度略微提升，持续10s
+Суперприём сразу даёт 125 солнца и на 10 секунд немного ускоряет атаку растений в зоне 3×3
 
 [STORE_PRODUCT_AVATAR_OXYGENALGAE_TITLE]
-氧气海藻装扮
+Костюм Кислородной водоросли
 
 [OXYGENALGAE_AVATAR_NAME]
 Костюм Кислородной водоросли
@@ -44324,7 +44324,7 @@ x500更改名字
 Может увлекать МегаГорохоМёт, в том числе слитый. Увлечённое растение после суперприёма с вероятностью 10% применяет его ещё раз; на Морестрел это не распространяется.
 
 [STORE_PRODUCT_AVATAR_SEASHOOTER]
-释放大招时，喷射的子弹数量增加。
+В суперприёме выпускает больше снарядов.
 
 [SEASHOOTER_NEW_SKILL_LEVEL1_DES]
 Стреляет по зомби в 3 направлениях. Применяя суперприём, увлекает за собой до 3 элитных растений семейства гороха в зоне 3×3 — они тоже применяют суперприём. Каждая лужа рядом после посадки даёт +5 к атаке, но снижает скорость атаки; в Подводном мире усиление атаки действует в полную силу.
@@ -44342,7 +44342,7 @@ x500更改名字
 Может увлекать МегаГорохоМёт, в том числе слитый. Увлечённое растение после суперприёма с вероятностью 10% применяет его ещё раз; на Морестрел это не распространяется.
 
 [STORE_PRODUCT_AVATAR_SEASHOOTER_TITLE]
-海豌豆装扮
+Костюм Морестрела
 
 [SEASHOOTER_AVATAR_NAME]
 Костюм Морестрела
@@ -44460,7 +44460,7 @@ x500更改名字
 攻击时，有几率喷出特殊子弹，特殊子弹击中僵尸时会产生范围3*3的毒气爆炸，并将僵尸身上的中毒效果扩散给附近的敌人。
 
 [STORE_PRODUCT_AVATAR_poisonvine]
-大招击中僵尸后，使受到伤害的僵尸眩晕1s。
+Попав в зомби, суперприём оглушает раненых зомби на 1 с.
 
 [poisonvine_NEW_SKILL_LEVEL1_DES]
 吐出毒气子弹制造毒雾攻击僵尸。当种植在青蛇藤蔓上的是毒系植物时，该植物的毒攻击伤害增加15%并且藤蔓自身的攻击力增加30%，攻击间隔减少10%。如果宿主存在概率打出毒攻击的手段，那么此概率会翻倍。
@@ -44478,7 +44478,7 @@ x500更改名字
 攻击时，有30%的概率喷出特殊子弹，特殊子弹击中僵尸时会产生范围3*3的毒气爆炸，并将僵尸身上的中毒效果扩散给附近的敌人。
 
 [STORE_PRODUCT_AVATAR_poisonvine_TITLE]
-青蛇藤蔓装扮
+Костюм Змеиной лозы
 
 [poisonvine_AVATAR_NAME]
 青蛇藤蔓装扮
@@ -44522,7 +44522,7 @@ x500更改名字
 Блокировав удар Гаргантюа, использует его силу и бьёт вперёд ветром от ладони на 3 клетки: ранит зомби, отбрасывает отражённого Гаргантюа на 3 клетки и подбрасывает мелких и средних зомби на этом пути
 
 [STORE_PRODUCT_AVATAR_PEONYCHI]
-可以额外吸引后方的僵尸到身前
+Притягивает к себе и зомби, стоящих позади
 
 [PEONYCHI_NEW_SKILL_LEVEL1_DES]
 Перебрасывает мелких и средних зомби себе за спину, блокирует удары Гаргантюа
@@ -44540,7 +44540,7 @@ x500更改名字
 Блокировав удар Гаргантюа, использует его силу и бьёт вперёд ветром от ладони на 3 клетки: ранит зомби, отбрасывает отражённого Гаргантюа на 3 клетки и подбрасывает мелких и средних зомби на этом пути
 
 [STORE_PRODUCT_AVATAR_PEONYCHI_TITLE]
-太极木槿装扮
+Костюм Гибискуса тайцзи
 
 [PEONYCHI_AVATAR_NAME]
 Костюм Гибискуса тайцзи
@@ -44646,7 +44646,7 @@ x500更改名字
 Большинство обычных снарядов зомби отбивает обратно в того, кто их бросил, а удар некоторых особо мощных снарядов принимает на себя вместо растений в зоне 3×3
 
 [STORE_PRODUCT_AVATAR_UMBRELLALEAF]
-现在能量豆大招也能够击退巨人僵尸了
+Теперь суперприём с удобрением отбрасывает и зомби-гигантов
 
 [UMBRELLALEAF_NEW_SKILL_LEVEL1_DES]
 Раскрытый отбрасывает большинство зомби, падающих в зону его действия
@@ -44664,7 +44664,7 @@ x500更改名字
 Большинство обычных снарядов зомби отбивает обратно в того, кто их бросил, а удар некоторых особо мощных снарядов принимает на себя вместо растений в зоне 3×3
 
 [STORE_PRODUCT_AVATAR_UMBRELLALEAF_TITLE]
-叶子保护伞装扮
+Костюм Зонтичного листа
 
 [UMBRELLALEAF_AVATAR_NAME]
 Костюм Зонтичного листа
@@ -44772,7 +44772,7 @@ x500更改名字
 Просветлённые зомби шалфея становятся «достигшими просветления» — с лотосом и роскошным колесом дхармы: солнце и обращение у них раз в 2,5 секунды, шанс обратить других зомби — 40%.
 
 [STORE_PRODUCT_AVATAR_SOLARSAGE]
-可额外将3x3范围内死亡的植物与同范围内5秒内死亡的僵尸（非精英、boss）复活为开悟僵尸（一次性植物每颗只能被复活一次）
+Дополнительно воскрешает погибшие в зоне 3×3 растения и зомби, погибших там же за последние 5 секунд (кроме элитных и боссов), как просветлённых зомби (каждое одноразовое растение — только один раз)
 
 [SOLARSAGE_NEW_SKILL_LEVEL1_DES]
 При посадке даёт 50 солнца. Когда к Просвещённому шалфею подходит зомби, шалфей исчезает, даёт 100 солнца и обращает коснувшегося его зомби в просветлённого зомби.
@@ -44790,7 +44790,7 @@ x500更改名字
 Просветлённые зомби шалфея становятся «достигшими просветления» — с лотосом и роскошным колесом дхармы: солнце и обращение у них раз в 2,5 секунды, шанс обратить других зомби — 40%.
 
 [STORE_PRODUCT_AVATAR_SOLARSAGE_TITLE]
-阳光鼠尾草装扮
+Костюм Просвещённого шалфея
 
 [SOLARSAGE_AVATAR_NAME]
 Костюм Просвещённого шалфея
@@ -44917,7 +44917,7 @@ x500更改名字
 Отдельно: пикирует на зону 3×3 и оставляет замедляющий лёд. На Обезьяньем киви: сливается с ним и вызывает огромный волшебный посох, который бьёт по всему экрану, подбрасывает и оглушает всех зомби на 6 секунд, а мелких и средних зомби с малым здоровьем сразу выбрасывает.
 
 [STORE_PRODUCT_AVATAR_LONGMALILY]
-大招释放时会产生额外的寒冰冲击波，全屏冻结僵尸4秒。
+Суперприём вызывает дополнительную ледяную волну, замораживающую всех зомби на экране на 4 секунды.
 
 [LONGMALILY_NEW_SKILL_LEVEL1_DES]
 Посаженный отдельно, Белый дракон-лотос обычной атакой раскалывает землю, нанося урон на одной клетке и ненадолго подбрасывая зомби. Его можно посадить на Обезьяньего киви — тогда он принимает облик дракона и кружит над ним: атака Обезьяньего киви +30%, скорость атаки +20%.
@@ -44935,7 +44935,7 @@ x500更改名字
 Обычная атака становится призраком белого дракона и пробивает всю линию. Для каждого задетого зомби ударная волна срабатывает отдельно (по первой цели — всегда).
 
 [STORE_PRODUCT_AVATAR_LONGMALILY_TITLE]
-藕花白龙装扮
+Костюм Белого дракона-лотоса
 
 [LONGMALILY_AVATAR_NAME]
 Костюм Белого дракона-лотоса
@@ -45035,10 +45035,10 @@ x500更改名字
 Выпускает волшебные снаряды в зомби впереди; по зомби с бронёй они наносят двойной урон.
 
 [STORE_PRODUCT_AVATAR_MOTON]
-大招能量球命中僵尸后，会使目标眩晕5秒
+Энергошар суперприёма оглушает попавшего зомби на 5 секунд
 
 [STORE_PRODUCT_AVATAR_MOTON_TITLE]
-魔藤装扮
+Костюм Чаролозы
 
 [MOTON_AVATAR_PLANTFOOD_DESCRIPTION]
 Энергетический шар суперприёма, попав в зомби, оглушает его на 5 секунд
@@ -45097,10 +45097,10 @@ x500更改名字
 Вероятность мгновенного убийства — 30%. Если цель летит или парит, Левитатер выпускает два зелёных вихря, которые выбрасывают с поля мелких и средних зомби наверняка, а Гаргантюа — с вероятностью 60%; действует на зомби до 10-го ранга
 
 [STORE_PRODUCT_AVATAR_LEVITATER_TITLE]
-悬浮洋芋装扮
+Костюм Левитатера
 
 [STORE_PRODUCT_AVATAR_LEVITATER]
-可使场上8个僵尸悬浮，其中一个悬浮为特殊旋风100%概率秒杀，其余僵尸仍为25%概率秒杀
+Поднимает в воздух 8 зомби на поле: одного из них подхватывает особый вихрь, убивающий наверняка, остальные по-прежнему погибают с вероятностью 25%
 
 [LEVITATER_AVATAR_NAME]
 Костюм Левитатера
@@ -45279,10 +45279,10 @@ x500更改名字
 Появившись, идёт вправо и атакует зомби на пути; каждые 10 секунд даёт солнце
 
 [STORE_PRODUCT_AVATAR_SUNFLOWERZOMBIE]
-无能量豆大招
+Нет суперприёма
 
 [STORE_PRODUCT_AVATAR_SUNFLOWERZOMBIE_TITLE]
-无装扮
+Без костюма
 
 [SUNFLOWERZOMBIE_AVATAR_PLANTFOOD_DESCRIPTION]
 Нет суперприёма
@@ -45312,10 +45312,10 @@ x500更改名字
 Тыкву можно сажать на другие растения, чтобы предоставить им дополнительную защиту
 
 [STORE_PRODUCT_AVATAR_PUMPKIN]
-大招获得更加坚固的水晶甲
+Суперприём даёт более прочную хрустальную броню
 
 [STORE_PRODUCT_AVATAR_PUMPKIN_TITLE]
-南瓜头装扮
+Костюм Тыквы
 
 [PUMPKIN_SKILL_LEVEL1]
 Конфеты жизни
@@ -45362,10 +45362,10 @@ x500更改名字
 Оливковая яма зарывается в землю и съедает зомби, которые по своей глупости на неё наступают
 
 [STORE_PRODUCT_AVATAR_OLIVEPIT]
-能将3X3范围内的飞行僵尸击落并吸引到坑道里面
+Сбивает летающих зомби в зоне 3×3 и затягивает их в яму
 
 [STORE_PRODUCT_AVATAR_OLIVEPIT_TITLE]
-橄榄坑装扮
+Костюм Оливковой ямы
 
 [OLIVEPIT_SKILL_LEVEL1]
 Усиленное пищеварение
@@ -45420,13 +45420,13 @@ x500更改名字
 После попадания снежка все зомби в ледяном тумане 3×3 с вероятностью 15% вмерзают в лёд
 
 [STORE_PRODUCT_AVATAR_WINTERRAMBUTAN_TITLE]
-寒霜白毛丹装扮
+Костюм Морозного рамбутана
 
 [WINTERRAMBUTAN_AVATAR_NAME]
 Костюм Морозного рамбутана
 
 [STORE_PRODUCT_AVATAR_WINTERRAMBUTAN]
-大招撞击后生成冰地块，踏上冰地块的僵尸都会被减速
+После удара суперприёма появляются ледяные клетки, замедляющие наступивших зомби
 
 [WINTERRAMBUTAN_NEW_SKILL_LEVEL1_DES]
 Когда справа появляется зомби, плюётся снежком: ранит цель и всех зомби в зоне 3×3 вокруг, а мелкий или средний зомби, в которого попал снежок, может вмёрзнуть в лёд. После 7 атак или если справа есть вмёрзший зомби, Рамбутан катится вправо: отбрасывает встречных зомби или сразу разбивает лёд с вмёрзшими.
@@ -45470,10 +45470,10 @@ x500更改名字
 Масляный салат, атакуя, разбрызгивает масло и залепляет им дальних зомби.
 
 [STORE_PRODUCT_AVATAR_HEADBUTTERLETTUCE]
-砸出更高的奶油波浪，攻击更大范围内的所有僵尸，同时会扔出4波黄油。
+Поднимает более высокую волну крема по большей площади и бросает 4 волны масла.
 
 [STORE_PRODUCT_AVATAR_HEADBUTTERLETTUCE_TITLE]
-奶油生菜装扮
+Костюм Масляного салата
 
 [HEADBUTTERLETTUCE_SKILL_LEVEL1]
 Погуще
@@ -45536,10 +45536,10 @@ x500更改名字
 Костюм МегаГорохоМёта
 
 [STORE_PRODUCT_AVATAR_MEGAGATLING]
-向右侧扇形范围发射210颗混合元素豌豆。处于元素形态时，大招只发射对应元素的豌豆
+Выпускает веером вправо 210 горошин смешанных стихий. В облике стихии суперприём выпускает горошины только этой стихии
 
 [STORE_PRODUCT_AVATAR_MEGAGATLING_TITLE]
-超级机枪射手装扮
+Костюм МегаГорохоМёта
 
 [MEGAGATLING_NEW_SKILL_LEVEL1_DES]
 На него можно сажать другой горох: тогда он получает особую способность этого гороха, а потраченное солнце сразу возвращается.
@@ -45634,10 +45634,10 @@ x500更改名字
 Колет зомби листьями, постепенно ускоряясь
 
 [STORE_PRODUCT_AVATAR_POKRA]
-毒刺子弹会生成毒雾路径伤害僵尸
+Ядовитые шипы оставляют дорожку ядовитого тумана, ранящую зомби
 
 [STORE_PRODUCT_AVATAR_POKRA_TITLE]
-尖刺秋葵装扮
+Костюм Тыкающей окры
 
 [POKRA_SKILL_LEVEL1]
 Серия шипов
@@ -45677,10 +45677,10 @@ x500更改名字
 Щитолистник-барабанщик сильно усиливает растения, а больше всех — оркестр
 
 [STORE_PRODUCT_AVATAR_HYDROCOTYLEDRUMMER]
-能为场上乐团植物（喇叭花、郁金香号手、魔音甜菜、芭蕉舞蹈家、幽灵辣椒）带来40%攻击力和35%攻速的提升，其余植物增加25%攻击和攻速
+Растениям-музыкантам на поле (Вьюнок-рупор, Тюльпан-трубач, СвеклоБит, Банан-танцовщица, Призрачный перец) атака +40% и скорость атаки +35%, остальным растениям атака и скорость атаки +25%
 
 [STORE_PRODUCT_AVATAR_HYDROCOTYLEDRUMMER_TITLE]
-铜钱草鼓手装扮
+Костюм Щитолистника-барабанщика
 
 [HYDROCOTYLEDRUMMER_SKILL_LEVEL1]
 Большой оркестр
@@ -45720,10 +45720,10 @@ x500更改名字
 В теневой форме заряжает листья и делает зомби уязвимыми.
 
 [STORE_PRODUCT_AVATAR_SHADOWVANILLA]
-暗影荚兰一般形态下的大招会留下暗影能量，而暗影形态的大招会额外吹出十字旋风。
+В обычном облике суперприём Теневой ванили оставляет теневую энергию, а в теневом — дополнительно выдувает крестовой вихрь.
 
 [STORE_PRODUCT_AVATAR_SHADOWVANILLA_TITLE]
-暗影荚兰装扮
+Костюм Теневой ванили
 
 [SHADOWVANILLA_SKILL_LEVEL1]
 Туманный водоворот
@@ -45957,10 +45957,10 @@ x500更改名字
 Костюм Взрывного риса-липучки
 
 [STORE_PRODUCT_AVATAR_STICKYBOMBRICE_TITLE]
-黏弹糯米装扮
+Костюм Взрывного риса-липучки
 
 [STORE_PRODUCT_AVATAR_STICKYBOMBRICE]
-大招发射的糯米团会变成紫米，在2.5秒之后会爆炸，每个紫糯米团造成3X3的范围伤害，同时会将僵尸击退半格距离
+Рисовые шарики суперприёма становятся фиолетовыми и через 2,5 секунды взрываются: каждый — урон по зоне 3×3 и отброс зомби на полклетки
 
 [CLAWGLORIOSA]
 Глориоза-коготь
@@ -46048,13 +46048,13 @@ x500更改名字
 Бросая тофу-индейку, может сразу бросить большую тёмно-зелёную толстую индейку: попав в зомби, она оглушает его на 1 секунду.
 
 [STORE_PRODUCT_AVATAR_TURKEYPULT_TITLE]
-火鸡投手装扮
+Костюм Индейкопульты
 
 [TURKEYPULT__AVATAR_NAME]
 Очки-сканер боевой мощи
 
 [STORE_PRODUCT_AVATAR_TURKEYPULT]
-投掷最多18只戴着铁皮盔甲头的豆腐火鸡，豆腐鸡的血量和攻击力提升
+Бросает до 18 тофу-индеек в железных шлемах; их здоровье и атака выше
 
 
 [MANGOSTEEN]
@@ -46094,13 +46094,13 @@ x500更改名字
 Помимо обычной атаки, мангостин набрасывает электросеть на первого мелкого или среднего зомби: тот не может двигаться до самой смерти, а пока опутанный зомби жив, новую сеть мангостин выпустить не может.
 
 [STORE_PRODUCT_AVATAR_MANGOSTEEN_TITLE]
-聚能山竹装扮
+Костюм Мангостина-накопителя
 
 [MANGOSTEEN__AVATAR_NAME]
 Костюм Мангостина-накопителя
 
 [STORE_PRODUCT_AVATAR_MANGOSTEEN]
-电圈达到最大后还会收缩回来再次对僵尸造成一次伤害，电圈收缩到山竹身上后造成一次爆炸以山竹为中心留下3×3范围的电力场对僵尸造成持续伤害。
+Достигнув максимума, электрокольцо сжимается обратно и ранит зомби ещё раз, а сойдясь на Мангостине — взрывается и оставляет вокруг него электрополе 3×3, которое постоянно ранит зомби.
 
 [PROTECT_DUMPLING_CHALLENGE_FAILED_TEXT]
 热腾腾的饺子被僵尸吃完了！
@@ -46148,13 +46148,13 @@ x500更改名字
 Урон атаки ещё +50%, смерч уносит зомби покрепче
 
 [STORE_PRODUCT_AVATAR_INFERNO_TITLE]
-烈焰火蕨装扮
+Костюм Инферно
 
 [INFERNO__AVATAR_NAME]
 Костюм Инферно
 
 [STORE_PRODUCT_AVATAR_INFERNO]
-当造成更强火龙卷的时候，吸引的相邻道路上的僵尸到本行，龙卷风结束时造成冲天火柱，造成爆炸伤害后消散。
+Усиленный огненный смерч стягивает зомби с соседних рядов в свой ряд, а в конце бьёт огненным столбом со взрывом и исчезает.
 
 [GARDENERGRASS]
 Пилопротея
@@ -46238,13 +46238,13 @@ x500更改名字
 С вероятностью 10% Гриб-шляпник бросает волшебную шляпу с большим уроном; первый поражённый зомби получает усиленное обращение времени и сразу переносится к правому краю экрана
 
 [STORE_PRODUCT_AVATAR_HATMUSHROOM_TITLE]
-疯帽菇装扮
+Костюм Гриба-шляпника
 
 [HATMUSHROOM__AVATAR_NAME]
 Костюм Гриба-шляпника
 
 [STORE_PRODUCT_AVATAR_HATMUSHROOM]
-被大招的帽子击中的首个僵尸将会被附加时空倒流效果
+Первый зомби, в которого попала шляпа суперприёма, получает эффект обращения времени вспять
 
 
 [HOCUSCROCUS]
@@ -46284,13 +46284,13 @@ x500更改名字
 После двух атак третья — усиленный луч, понижающий ранг (каждый зомби может потерять ранг только один раз)
 
 [STORE_PRODUCT_AVATAR_HOCUSCROCUS_TITLE]
-魔法番红花装扮
+Костюм Крокуса-фокусника
 
 [HOCUSCROCUS__AVATAR_NAME]
 Костюм Крокуса-фокусника
 
 [STORE_PRODUCT_AVATAR_HOCUSCROCUS]
-对场上最近的3个僵尸发射光线，同时留下附带持续缩小效果的魔法迷雾
+Бьёт лучами по 3 ближайшим зомби и оставляет волшебный туман, который постепенно уменьшает зомби
 
 [BYTTNERIAMETEORHAMMER]
 Биттнерия-кистень
@@ -46469,13 +46469,13 @@ x500更改名字
 При атаке под землю уходят оба кролика: после того как первый подбросит зомби, второй отбрасывает всех не крупных зомби позади на 2 клетки и наносит урон в 10% максимального здоровья.
 
 [STORE_PRODUCT_AVATAR_JEWELRABBIT_TITLE]
-双生卯兔装扮
+Костюм Кроликов-близнецов
 
 [JEWELRABBIT_AVATAR_NAME]
 Костюм Кроликов-близнецов
 
 [STORE_PRODUCT_AVATAR_JEWELRABBIT]
-大招范围扩大为5×5
+Зона суперприёма увеличена до 5×5
 
 
 [BURDOCKBATTER]
@@ -46652,13 +46652,13 @@ x500更改名字
 Получив смертельный урон, не погибает, а уходит под землю и воскресает, когда летучие мыши вокруг улетят
 
 [STORE_PRODUCT_AVATAR_VAMPORCINI_TITLE]
-吸血牛肝菌装扮
+Костюм Вампирогриба
 
 [VAMPORCINI_AVATAR_NAME]
 Костюм Вампирогриба
 
 [STORE_PRODUCT_AVATAR_VAMPORCINI]
-使蝙蝠翅膀更大更硬，拥有更多血量
+Крылья летучей мыши больше и крепче, здоровья больше
 
 
 [BEANCHEMIST]
@@ -46746,13 +46746,13 @@ x500更改名字
 Бальзамин может перейти в более сильный фиолетовый облик: фиолетовые снаряды липнут сильнее и могут взорваться, нанося урон по площади и обездвиживая.
 
 [STORE_PRODUCT_AVATAR_IMPATIENSSHOOTER_TITLE]
-凤仙花射手装扮
+Костюм Бальзамина-стрелка
 
 [IMPATIENSSHOOTER__AVATAR_NAME]
 Костюм Бальзамина-стрелка
 
 [STORE_PRODUCT_AVATAR_IMPATIENSSHOOTER]
-大招吐出的子弹数量翻倍，由向正前方飞行改为散射
+Снарядов суперприёма вдвое больше, и они летят веером, а не прямо
 
 [TIGERSTOOL]
 Тигровый гриб
@@ -46776,7 +46776,7 @@ x500更改名字
 Рыком оглушает зомби впереди, а затем атакует их призраками
 
 [STORE_PRODUCT_AVATAR_TIGERSTOOL]
-大招在啃咬后会追加2次伤害略低一点的爪击
+После укуса суперприём добавляет 2 удара когтями чуть слабее
 
 [TIGERSTOOL_SKILL_LEVEL1]
 Генное усиление
@@ -46797,10 +46797,10 @@ x500更改名字
 Тигровый гриб становится ядовитым: каждая атака может отравить зомби — 10 секунд по 10% максимального здоровья в секунду
 
 [STORE_PRODUCT_AVATAR_TIGERSTOOL_TITLE]
-虎头菇装扮
+Костюм Тигрового гриба
 
 [STORE_PRODUCT_AVATAR_TIGERSTOOL]
-大招在啃咬后会追加2次伤害略低一点的爪击
+После укуса суперприём добавляет 2 удара когтями чуть слабее
 
 [SPRINGPRINCESS]
 Принцесса-пружинка
@@ -46824,7 +46824,7 @@ x500更改名字
 Запускает пружины, которые ранят и отбрасывают зомби
 
 [STORE_PRODUCT_AVATAR_SPRINGPRINCESS]
-大招发射的弹簧可击退更远的距离，造成更多的伤害。
+Пружины суперприёма отбрасывают дальше и наносят больше урона.
 
 [SPRINGPRINCESS_SKILL_LEVEL1]
 Сильная пружина
@@ -46845,10 +46845,10 @@ x500更改名字
 При атаке может запустить разноцветную волшебную пружину: она сама прыгает под ноги ближайшему зомби и отбрасывает его, несколько раз подряд, а потом исчезает.
 
 [STORE_PRODUCT_AVATAR_SPRINGPRINCESS_TITLE]
-公主弹簧草装扮
+Костюм Принцессы-пружинки
 
 [STORE_PRODUCT_AVATAR_SPRINGPRINCESS]
-大招发射的弹簧可击退更远的距离，造成更多的伤害。
+Пружины суперприёма отбрасывают дальше и наносят больше урона.
 
 [ORCHIDMAGE]
 Орхидея-волшебница
@@ -46887,10 +46887,10 @@ x500更改名字
 Когда маленьких шаров 3, выпускает их все разом, и после взрыва на 3 секунды возникает чёрная дыра: она постоянно ранит и притягивает зомби вокруг, а зомби в центре затягиваются в неё.
 
 [STORE_PRODUCT_AVATAR_ORCHIDMAGE_TITLE]
-扇贝兰法师装扮
+Костюм Орхидеи-волшебницы
 
 [STORE_PRODUCT_AVATAR_ORCHIDMAGE]
-大招变为强化引力球，爆炸后吸引僵尸的距离翻倍
+Суперприём становится усиленным гравитационным шаром: после взрыва притягивает зомби вдвое дальше
 
 [ZOYBEANPOD]
 Стручковая фасоль
@@ -46929,10 +46929,10 @@ x500更改名字
 С вероятностью 15% появляется зомбоид-горохомёт
 
 [STORE_PRODUCT_AVATAR_ZOYBEANPOD_TITLE]
-僵尸豆荚装扮
+Костюм Стручковой фасоли
 
 [STORE_PRODUCT_AVATAR_ZOYBEANPOD]
-豆荚长大后裂开走出巨型豆腐僵尸手里拿的甜菜升级为长毛的萝卜，同时敲击的敌方僵尸有3秒眩晕。
+Из выросшего стручка выходит огромный тофу-зомби, у которого свёкла заменена лохматой редькой; поражённые им зомби оглушены на 3 секунды.
 
 [RIFLEBAMBOO]
 Бамбук-автоматчик
@@ -46975,10 +46975,10 @@ x500更改名字
 Снаряды становятся более крупными бурами; когда бур перестаёт крутиться, он взрывается по всей клетке
 
 [STORE_PRODUCT_AVATAR_RIFLEBAMBOO_TITLE]
-突击竹兵装扮
+Костюм Бамбука-автоматчика
 
 [STORE_PRODUCT_AVATAR_RIFLEBAMBOO]
-大钻头造成更强的缓速效果，造成伤害更高的爆炸，爆炸之后造成2秒眩晕
+Большой бур сильнее замедляет, взрывается с большим уроном и после взрыва оглушает на 2 секунды
 
 [DRAFTODIL]
 Сквозняцисс
@@ -47047,7 +47047,8 @@ x500更改名字
 Атакуя, вбивает зомби в землю
 
 [STORE_PRODUCT_AVATAR_HAMMERFLOWER]
-大招会锤击2次，将僵尸锤入土中
+Суперприём бьёт молотом 2 раза и вколачивает зомби в землю
+
 
 [HAMMERFLOWER_SKILL_LEVEL1]
 Ровный замах
@@ -47068,10 +47069,10 @@ x500更改名字
 Если глубоко вбитый в землю зомби снова получает тяжёлый удар, он погибает
 
 [STORE_PRODUCT_AVATAR_HAMMERFLOWER_TITLE]
-铁锤兰装扮
+Костюм Орхидеи-молота
 
 [STORE_PRODUCT_AVATAR_HAMMERFLOWER]
-大招会锤击2次，将僵尸锤入土中
+Суперприём бьёт молотом 2 раза и вколачивает зомби в землю
 
 
 [ENTS]
@@ -47156,10 +47157,10 @@ x500更改名字
 Снарядов ещё +1, пробитий у каждого снаряда ещё +1
 
 [STORE_PRODUCT_AVATAR_HEATHSEEKER_TITLE]
-石楠探索者装扮
+Костюм Теплоискателя
 
 [STORE_PRODUCT_AVATAR_HEATHSEEKER]
-降低种植冷却20%
+Перезарядка посадки −20%
 
 [BUDUHBOOM]
 Бадабум
@@ -48157,10 +48158,10 @@ x500更改名字
 Костюм Лотосового стрелка
 
 [STORE_PRODUCT_AVATAR_LOTUSSHOOTER_TITLE]
-莲藕装扮
+Костюм Лотосового стрелка
 
 [STORE_PRODUCT_AVATAR_LOTUSSHOOTER]
-额外形成水箭和酸液箭，水箭造成腐蚀效果，酸液箭造成范围伤害。
+Дополнительно выпускает водяные и кислотные стрелы: водяные разъедают, кислотные бьют по площади.
 
 
 [PASSIONFLOWER]
@@ -48199,10 +48200,10 @@ x500更改名字
 Костюм Пассифлоры
 
 [STORE_PRODUCT_AVATAR_PASSIONFLOWER_TITLE]
-番莲装扮
+Костюм Пассифлоры
 
 [STORE_PRODUCT_AVATAR_PASSIONFLOWER]
-形成钻石齿轮造成范围伤害
+Создаёт алмазную шестерню с уроном по площади
 
 [VANILLA]
 Ваниль-фен
@@ -48243,11 +48244,11 @@ x500更改名字
 Костюм Ванили-фена
 
 [STORE_PRODUCT_AVATAR_VANILLA_TITLE]
-吹风荚兰装扮
+Костюм Ванили-фена
 
 
 [STORE_PRODUCT_AVATAR_VANILLA]
-生成寒冰龙卷风有概率冰冻中体型僵尸与载具僵尸。
+Ледяной смерч может заморозить средних зомби и зомби на технике.
 
 [MULBERRY]
 Шелковица-подрывник
@@ -48285,10 +48286,10 @@ x500更改名字
 Костюм «Тутовый взрыв»
 
 [STORE_PRODUCT_AVATAR_MULBERRY_TITLE]
-桑葚爆破装扮
+Костюм «Тутовый взрыв»
 
 [STORE_PRODUCT_AVATAR_MULBERRY]
-有概率丢出巨大手雷对目标造成3X3范围的巨额伤害。
+Может бросить огромную гранату с огромным уроном по зоне 3×3.
 
 [CONVALLARIACHEMIST]
 Ландыш-аптекарь
@@ -49063,10 +49064,10 @@ vivo游戏中心特权
 Костюм Банана-танцовщицы
 
 [STORE_PRODUCT_AVATAR_PLANTAIN_TITLE]
-芭蕉舞蹈家装扮
+Костюм Банана-танцовщицы
 
 [STORE_PRODUCT_AVATAR_PLANTAIN]
-有概率释放彩灯龙卷风击退中型僵尸。
+Может выпустить смерч с разноцветными огоньками, отбрасывающий средних зомби.
 
 [PINECONE]
 Шишка-ковбой
@@ -49103,10 +49104,10 @@ vivo游戏中心特权
 Костюм «Ковбой с двумя револьверами»
 
 [STORE_PRODUCT_AVATAR_PINECONE_TITLE]
-双枪牛仔装扮
+Костюм «Ковбой с двумя револьверами»
 
 [STORE_PRODUCT_AVATAR_PINECONE]
-有概率额外多释放一次跟踪弹，并且伤害提高
+Может выпустить ещё один самонаводящийся снаряд, урон выше
 
 [ZMATCHSHOP_BUYTIMES_LIMIT]
 限购 ^FF0000 1 ^oldclr 次
@@ -49495,10 +49496,10 @@ Your current streak:
 Костюм «Королева нарциссов»
 
 [STORE_PRODUCT_AVATAR_NARCISSUSSHOOTER_TITLE]
-水仙皇后装扮
+Костюм «Королева нарциссов»
 
 [STORE_PRODUCT_AVATAR_NARCISSUSSHOOTER]
-大招变成彩色子弹并且击退中型僵尸2格。
+Суперприём стреляет разноцветными снарядами и отбрасывает средних зомби на 2 клетки.
 
 [HOLLYKNIGHT]
 Остролистовый барьер
@@ -49538,10 +49539,10 @@ Your current streak:
 Костюм Остролистового барьера
 
 [STORE_PRODUCT_AVATAR_HOLLYKNIGHT_TITLE]
-冬青骑士装扮
+Костюм Остролистового барьера
 
 [STORE_PRODUCT_AVATAR_HOLLYKNIGHT]
-大招带有电击效果可以麻痹僵尸1秒。
+Суперприём бьёт током и парализует зомби на 1 секунду.
 
 [SHADOWPEASHOOTER]
 Теневой горохострел
@@ -49579,10 +49580,10 @@ Your current streak:
 Костюм Теневого горохострела
 
 [STORE_PRODUCT_AVATAR_SHADOWPEASHOOTER_TITLE]
-暗影豌豆装扮
+Костюм Теневого горохострела
 
 [STORE_PRODUCT_AVATAR_SHADOWPEASHOOTER]
-大招额外释放一颗鬼影球。
+Суперприём выпускает ещё один призрачный шар.
 
 [PAY_CHECK_DIALOG_TITLE]
 Оплата
@@ -56325,16 +56326,16 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Откат посадки −20%
 
 [STORE_PRODUCT_AVATAR_GOLDLEAF_TITLE]
-黄金叶装扮
+Костюм Золотого листа
 
 [STORE_PRODUCT_AVATAR_GOLDLEAF]
-降低种植CD20%
+Откат посадки −20%
 
 [STORE_PRODUCT_AVATAR_HOTPOTATO_TITLE]
-烤马铃薯装扮
+Костюм Горячей картошки
 
 [STORE_PRODUCT_AVATAR_HOTPOTATO]
-降低种植CD20%
+Откат посадки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_AGAVE_1]
 Агава: новогодний костюм
@@ -57069,7 +57070,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Стоимость в солнце −25
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ICYCURRANT_1]
-Ледяная смородина: защитные очки
+Ледяной крыжовник: защитные очки
 
 [NEW_AVATAR_DESCRIPTION_ICYCURRANT_1]
 Заморозка дольше на 1 секунду
@@ -57167,28 +57168,28 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Стоимость в солнце −25
 
 [STORE_PRODUCT_AVATAR_HURRIKALE_TITLE]
-飓风围巾
+Шарф Капусты-пропеллера
 
 [STORE_PRODUCT_AVATAR_HURRIKALE]
-降低阳光消耗25
+Стоимость в солнце −25
 
 [STORE_PRODUCT_AVATAR_POWERLILY_TITLE]
-能量花眼镜
+Очки Силовой лилии
 
 [STORE_PRODUCT_AVATAR_POWERLILY]
-降低种植冷却20%
+Перезарядка посадки −20%
 
 [STORE_PRODUCT_AVATAR_JALAPENO_TITLE]
-火爆棕帽
+Коричневая шляпа Огненного перца
 
 [STORE_PRODUCT_AVATAR_JALAPENO]
-降低种植冷却20%
+Перезарядка посадки −20%
 
 [STORE_PRODUCT_AVATAR_INTENSIVECARROT_TITLE]
-复活萝卜眼镜
+Очки Интенсивной моркови
 
 [STORE_PRODUCT_AVATAR_INTENSIVECARROT]
-降低阳光消耗25
+Стоимость в солнце −25
 
 [NEW_AVATAR_DESCRIPTION_REPEATER_4]
 После каждого выстрела с шансом 50% сразу стреляет ещё раз
@@ -89246,10 +89247,10 @@ DJ芦荟
 Ламинария-страж сажается только в морскую воду, создаёт полосу замедления и сдерживает зомби и течения.
 
 [STORE_PRODUCT_AVATAR_KELPGUARD_TITLE]
-海带守卫装扮
+Костюм Ламинарии-стража
 
 [STORE_PRODUCT_AVATAR_KELPGUARD]
-僵尸被击退的格数增加为2格
+Зомби отбрасываются на 2 клетки
 
 [KELPGUARD_SKILL_LEVEL1]
 Упорство
@@ -89988,10 +89989,10 @@ Z-мех
 草垛可以在坑道地形时承载植物。
 
 [STORE_PRODUCT_AVATAR_UNCHARTED_HAYSTACK_TITLE]
-草垛装扮
+Костюм стога сена
 
 [STORE_PRODUCT_AVATAR_UNCHARTED_HAYSTACK]
-阳光消耗减少15点
+Стоимость в солнце −15
 
 [UNCHARTED_HAYSTACK_NEW_SKILL_LEVEL1_DES]
 种植草垛后，使坑道上方能够种植植物
@@ -93718,10 +93719,10 @@ x{NUM}
 Костюм Мангофье
 
 [STORE_PRODUCT_AVATAR_MANGOFIER]
-能量豆大招激光数量增加，伤害范围扩大，伤害间隔降低至0.3秒。
+В суперприёме больше лазеров, зона урона шире, а интервал урона сокращается до 0,3 секунды.
 
 [STORE_PRODUCT_AVATAR_MANGOFIER_TITLE]
-聚焦芒果装扮
+Костюм Мангофье
 
 [MANGOFIER_NEW_SKILL_LEVEL1_DES]
 2 секунды светит конусом лучей на зомби в 4 клетках справа, нанося урон каждые 0,5 секунды. На 4-й клетке образуется фокус: там урон самый большой, а с каждой клеткой от фокуса он уменьшается вдвое. Зомби, которых можно расплавить, за 6 секунд суммарного облучения фокусом обращаются в пепел; накопленный жар не сбрасывается. По зомби на других линиях или дальше 4 клеток на своей бьют огромные манго: не больше 1 цели на линию и не больше 5 линий сразу, урон на одной клетке.
@@ -94561,10 +94562,10 @@ x{NUM}
 Костюм Вереска-пылесоса
 
 [STORE_PRODUCT_AVATAR_HEATHERBOT]
-大招攻击判定更宽，对无法秒杀的僵尸伤害提高20%。
+Зона атаки суперприёма шире, урон по зомби, которых нельзя убить сразу, +20%.
 
 [STORE_PRODUCT_AVATAR_HEATHERBOT_TITLE]
-扫地岩须装扮
+Костюм Вереска-пылесоса
 
 [HEATHERBOT_NEW_SKILL_LEVEL1_DES]
 При каждом выезде зарядная станция выпускает пылесос. Он выбирает ближайшего зомби справа от растения и раз за разом чистит вокруг цели.
