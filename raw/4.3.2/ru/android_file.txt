@@ -15911,7 +15911,7 @@ LV.
 Отбейте большое нашествие зомби.
 
 [STARCHALLENGE_HIDDEN_NAME]
-Объявление
+Объявления
 
 [STARCHALLENGE_HIDDEN]
 Ремонт, объезд
@@ -27535,7 +27535,7 @@ BIG KAHUNKA
 {FLAVOR} В последнее время жизнь Кактуса сильно изменилась. Контракты на книги, кино, выступления на грузовиках… А она хочет оставаться скромной и, как всегда, просто стрелять колючками.
 
 [CACTUS_DESCRIPTION_HEADER]
-Кактус стреляет пронзающими шипами, поражающими сразу нескольких врагов. Прячется под землей, когда зомби рядом. Может растянуться и лопнуть зомби на шарике
+Кактус стреляет пронзающими шипами и ранит сразу нескольких врагов!
 
 [CACTUS_TOOLTIP]
 Стреляет пронзающими шипами и прячется под землю при приближении врагов
@@ -77462,22 +77462,22 @@ FPS：{NUM}
 Оранжевые
 
 [NEW_PLANT_UI_SORT_BY_VALUE_P_0]
-Здоровье
+Жизнь
 
 [NEW_PLANT_UI_SORT_BY_VALUE_P_1]
 Атака
 
 [NEW_PLANT_UI_SORT_BY_VALUE_P_2]
-Дальность
+Радиус
 
 [NEW_PLANT_UI_SORT_BY_VALUE_P_3]
-Посадка
+Откат
 
 [NEW_PLANT_UI_SORT_BY_VALUE_P_4]
-Поддержка
+Помощь
 
 [NEW_PLANT_UI_SORT_BY_VALUE_P_5]
-Контроль
+Помехи
 
 [NEW_PLANT_UI_SORT_BY_VALUE_P_6]
 Ранг
@@ -77498,22 +77498,22 @@ FPS：{NUM}
 Урон
 
 [NEW_PLANT_UI_PLANT_VALUE_HP_LABEL]
-Здоровье
+Жизнь
 
 [NEW_PLANT_UI_PLANT_VALUE_ATTACK_LABEL]
 Атака
 
 [NEW_PLANT_UI_PLANT_VALUE_RANGE_LABEL]
-Дальность
+Радиус
 
 [NEW_PLANT_UI_PLANT_VALUE_PLANT_LABEL]
-Посадка
+Откат
 
 [NEW_PLANT_UI_PLANT_VALUE_SUPPORT_LABEL]
-Поддержка
+Помощь
 
 [NEW_PLANT_UI_PLANT_VALUE_CONTROL_LABEL]
-Контроль
+Помехи
 
 [PLANT_SPECIAL_TAG_1]
 Горение I
