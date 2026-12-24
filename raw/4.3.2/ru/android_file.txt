@@ -8036,34 +8036,34 @@ X型
 装扮券
 
 [AVATAR_TICKET_DESCRIPTION]
-活动规则：
-1、玩家可以通过装扮券在植物装扮处购买部分植物初始装扮。
-2、玩家可以在装扮券商店和部分活动中获取装扮券。
-3、玩家首次在装扮券商店购买装扮券时将会额外获赠一定数量的装扮券奖励
-  装扮券礼包种类         购买获得数量       赠送数量
-6元小份装扮券礼包           60                 18
-30元中份装扮券礼包          330                132
-68元大份装扮券礼包          780                360
-128小箱装扮券礼包           1550               700
-328中箱装扮券礼包           4100               2050
-648大箱装扮券礼包           8450               4650
-3、装扮出售范围：
-（1）装扮券仅可兑换初始装扮，不包含主线赠送装扮、功能限定装扮、稀有装扮、新植物装扮等特殊投放装扮
-（2）部分稀有装扮将会不定期限时开放装扮券购买，新植物装扮将会随版本更新逐步开放购买
-4、后续项目组会不定期进行可供购买植物装扮更新，请关注更新公告
-5、购买植物装扮所需装扮券数量：
-    品质           购买所需装扮券数量
-白色植物                  60
-白色特殊植物              600
-绿色植物                  120
-蓝色植物                  180
-紫色植物                  250
-紫色特殊植物              500
-橙色植物                  400
-橙色特殊植物              800
+Правила:
+1. За купоны костюмов в разделе костюмов растений можно купить некоторые стартовые костюмы.
+2. Купоны костюмов можно получить в магазине купонов и в некоторых событиях.
+3. При первой покупке в магазине купонов вы получите дополнительные купоны в подарок
+  Набор купонов          Куплено            В подарок
+Малый набор, 6 юаней        60                 18
+Средний набор, 30 юаней     330                132
+Большой набор, 68 юаней     780                360
+Малый ящик, 128             1550               700
+Средний ящик, 328           4100               2050
+Большой ящик, 648           8450               4650
+3. Какие костюмы продаются:
+(1) за купоны можно получить только стартовые костюмы; костюмы из сюжета, особых режимов, редкие костюмы, костюмы новых растений и другие особые костюмы не продаются
+(2) некоторые редкие костюмы время от времени появляются за купоны на ограниченный срок, костюмы новых растений будут открываться с обновлениями
+4. Список костюмов для покупки будет время от времени обновляться — следите за объявлениями
+5. Сколько купонов нужно на костюм:
+    Качество           Купонов
+Белое растение             60
+Белое особое растение      600
+Зелёное растение           120
+Синее растение             180
+Фиолетовое растение        250
+Фиолетовое особое растение 500
+Оранжевое растение         400
+Оранжевое особое растение  800
 
 [AVATAR_TICKET_TITLE]
-装扮券说明
+О купонах костюмов
 
 [STORE_CATEGORY_NAME_COINS]
 Монеты
@@ -8790,256 +8790,253 @@ X型
 Монеты
 
 [BONUS_GOLD_1_DESCRIPTION]
-获得10000个金币
+Получите 10000 монет
 
 [BONUS_GOLD_2]
 Монеты
 
 [BONUS_GOLD_2_DESCRIPTION]
-获得20000个金币
+Получите 20000 монет
 
 [BONUS_GOLD_3]
 Монеты
 
 [BONUS_GOLD_3_DESCRIPTION]
-获得30000个金币
+Получите 30000 монет
 
 [BONUS_GOLD_4]
 Монеты
 
 [BONUS_GOLD_4_DESCRIPTION]
-获得20000个金币
+Получите 20000 монет
 
 [BONUS_GOLD_5]
 Монеты
 
 [BONUS_GOLD_5_DESCRIPTION]
-获得30000个金币
+Получите 30000 монет
 
 [BONUS_GOLD_6]
 Монеты
 
 [BONUS_GOLD_6_DESCRIPTION]
-获得50000个金币
+Получите 50000 монет
 
 [BONUS_GOLD_7]
 Монеты
 
 [BONUS_GOLD_7_DESCRIPTION]
-获得50000个金币
+Получите 50000 монет
 
 [BONUS_GOLD_8]
 Монеты
 
 [BONUS_GOLD_8_DESCRIPTION]
-获得50000个金币
+Получите 50000 монет
 
 [BONUS_GOLD_9]
 Монеты
 
 [BONUS_GOLD_9_DESCRIPTION]
-获得50000个金币
+Получите 50000 монет
 
 [BONUS_GOLD_10]
 Монеты
 
 [BONUS_GOLD_10_DESCRIPTION]
-获得50000个金币
+Получите 50000 монет
 
 [BONUS_GOLD_11]
 Монеты
 
 [BONUS_GOLD_11_DESCRIPTION]
-获得50000个金币
+Получите 50000 монет
 
 [BONUS_GOLD_12]
 Монеты
 
 [BONUS_GOLD_12_DESCRIPTION]
-获得50000个金币
+Получите 50000 монет
 
 [BONUS_GOLD_13]
 Монеты
 
 [BONUS_GOLD_13_DESCRIPTION]
-获得50000个金币
+Получите 50000 монет
 
 [BONUS_GOLD_14]
 Монеты
 
 [BONUS_GOLD_14_DESCRIPTION]
-获得50000个金币
+Получите 50000 монет
 
 [BONUS_GOLD_15]
 Монеты
 
 [BONUS_GOLD_15_DESCRIPTION]
-获得50000个金币
+Получите 50000 монет
 
 [BONUS_GOLD_16]
 Монеты
 
 [BONUS_GOLD_16_DESCRIPTION]
-获得50000个金币
+Получите 50000 монет
 
 [BONUS_GOLD_17]
 Монеты
 
 [BONUS_GOLD_17_DESCRIPTION]
-获得50000个金币
+Получите 50000 монет
 
 [BONUS_GOLD_18]
 Монеты
 
 [BONUS_GOLD_18_DESCRIPTION]
-获得50000个金币
+Получите 50000 монет
 
 [BONUS_DIAMOND_1]
 Алмазы
 
 [BONUS_DIAMOND_1_DESCRIPTION]
-获得18颗钻石
- 
+Получите 18 алмазов
 [BONUS_DIAMOND_2]
 Алмазы
 
 [BONUS_DIAMOND_2_DESCRIPTION]
-获得38颗钻石
- 
+Получите 38 алмазов
 [BONUS_DIAMOND_3]
 Алмазы
 
 [BONUS_DIAMOND_3_DESCRIPTION]
-获得58颗钻石
- 
+Получите 58 алмазов
 [BONUS_DIAMOND_4]
 Алмазы
 
 [BONUS_DIAMOND_4_DESCRIPTION]
-获得38颗钻石
+Получите 38 алмазов
 
 [BONUS_CARD_GOLD_250]
-100金币
+100 монет
 
 [BONUS_CARD_GOLD_250_DESCRIPTION]
-获得100个金币
+Получите 100 монет
 
 [BONUS_CARD_GOLD_500]
-500金币
+500 монет
 
 [BONUS_CARD_GOLD_500_DESCRIPTION]
-获得500个金币
+Получите 500 монет
 
 [BONUS_CARD_GOLD_1000]
-1000金币
+1000 монет
 
 [BONUS_CARD_GOLD_1000_DESCRIPTION]
-获得1000个金币
+Получите 1000 монет
 
 [BONUS_CARD_GOLD_5000]
-5000金币
+5000 монет
 
 [BONUS_CARD_GOLD_5000_DESCRIPTION]
-获得5000个金币
+Получите 5000 монет
 
 [BONUS_CARD_DIAMOND_5]
-5颗钻石
+5 алмазов
 
 [BONUS_CARD_DIAMOND_5_DESCRIPTION]
-获得5颗钻石
+Получите 5 алмазов
 
 [BONUS_CARD_DIAMOND_10]
-10颗钻石
+10 алмазов
 
 [BONUS_CARD_DIAMOND_10_DESCRIPTION]
-获得10颗钻石
+Получите 10 алмазов
 
 [BONUS_CARD_DIAMOND_50]
-50颗钻石
+50 алмазов
 
 [BONUS_CARD_DIAMOND_50_DESCRIPTION]
-获得50颗钻石
+Получите 50 алмазов
 
 [BONUS_MAGIC_FERTILIZER]
 Аксессуары
 
 [BONUS_MAGIC_FERTILIZER_DESCRIPTION]
-普通肥料
+Обычное удобрение
 
 [BONUS_MAGIC_DRUM]
 Аксессуары
 
 [BONUS_MAGIC_DRUM_DESCRIPTION]
-普通铁桶
+Обычное ведро
 
 [BONUS_MAGIC_SNOWFLAKE]
 Аксессуары
 
 [BONUS_MAGIC_SNOWFLAKE_DESCRIPTION]
-普通雪花挂坠
+Обычный кулон-снежинка
 
 [BONUS_MAGIC_FERTILIZER_2]
 Аксессуары
 
 [BONUS_MAGIC_FERTILIZER_DESCRIPTION_2]
-普通肥料
+Обычное удобрение
 
 [BONUS_MAGIC_TORCH]
 Аксессуары
 
 [BONUS_MAGIC_TORCH_DESCRIPTION]
-普通火把
+Обычный факел
 
 [BONUS_MAGIC_REGENERATION]
 Аксессуары
 
 [BONUS_MAGIC_REGENERATION_DESCRIPTION]
-普通医药箱
+Обычная аптечка
 
 [BONUS_MAGIC_POLE]
 Аксессуары
 
 [BONUS_MAGIC_POLE_DESCRIPTION]
-普通电线杆
+Обычный столб
 
 [BONUS_CARD_GARCHA_GIFT]
-抽奖好礼
+Подарок за лотерею
 
 [BONUS_CARD_KEY_EGYPT]
-埃及关卡钥匙
+Ключ: Древний Египет
 
 [BONUS_CARD_KEY_EGYPT_DESCRIPTION]
-获得埃及关卡钥匙一枚
+Получите ключ: Древний Египет
 
 [BONUS_CARD_KEY_PIRATE]
-海盗关卡钥匙
+Ключ: Пиратские моря
 
 [BONUS_CARD_KEY_PIRATE_DESCRIPTION]
-获得海盗关卡钥匙一枚
+Получите ключ: Пиратские моря
 
 [BONUS_CARD_KEY_COWBOY]
-西部关卡钥匙
+Ключ: Дикий Запад
 
 [BONUS_CARD_KEY_COWBOY_DESCRIPTION]
-获得西部关卡钥匙一枚
+Получите ключ: Дикий Запад
 
 [BONUS_CARD_KEY_KONGFU]
-功夫世界钥匙
+Ключ: Мир кунг-фу
 
 [BONUS_CARD_KEY_KONGFU_DESCRIPTION]
-获得功夫世界钥匙一枚
+Получите ключ: Мир кунг-фу
 
 [BONUS_CARD_KEY_DARK]
-黑暗时代钥匙
+Ключ: Тёмные века
 
 [BONUS_CARD_KEY_DARK_DESCRIPTION]
-获得黑暗时代钥匙一枚
+Получите ключ: Тёмные века
 
 [BONUS_CARD_KEY_BEACH]
-巨浪沙滩钥匙
+Ключ: Пляж большой волны
 
 [BONUS_CARD_KEY_BEACH_DESCRIPTION]
-获得巨浪沙滩钥匙一枚
+Получите ключ: Пляж большой волны
 
 [UPGRADE_6_SLOTS]
 +1 ячейка для растений
@@ -9634,10 +9631,10 @@ UC至尊大礼包
 立即充值
 
 [GEMS_RESTORE_BUSY_TIP]
-系统繁忙，请等待10秒钟后重试输入激活码
+Система занята. Подождите 10 секунд и введите код активации снова
 
 [GEMS_RESTORE_BUTTON_TITLE]
-点击领取
+Забрать
 
 [GEMS_RESTORE_DES]
 使用激活码领取道具
@@ -9670,10 +9667,10 @@ UC至尊大礼包
 Код активации не существует или уже использован!
 
 [GEMS_RESTORE_CODE_ERROR_TITLE]
-激活码错误
+Неверный код
 
 [GEMS_RESTORE_CODE_ERROR_CONTENT]
-激活码不存在或已被使用！
+Код активации не существует или уже использован!
 
 [GEMS_RESTORE_CODE_SUCCEED_TITLE]
 兑换激活码成功！
@@ -9682,163 +9679,132 @@ UC至尊大礼包
 激活码输入成功，您已经恢复{GEM_COUNT}钻石
 
 [GEMS_RESTORE_CODE_RECHARGE_SUCCEED_TITLE]
-特权恢复成功！
+Привилегии восстановлены!
 
 [GEMS_RESTORE_CODE_RECHARGE_SUCCEED_DESCRIPTION]
-道具恢复成功！
+Предметы восстановлены!
 
 [GEMS_RESTORE_CODE_RECHARGE_SPEEDUP_SUCCEED_CONTENT]
-激活码输入成功，您已经恢复两倍速度
+Код принят: восстановлена двойная скорость
 
 [GEMS_RESTORE_CODE_RECHARGE_CHERRYBOMB_SUCCEED_CONTENT]
-激活码输入成功，您已经恢复樱桃炸弹
+Код принят: восстановлено растение «Вишнёвая бомба»
 
 [GEMS_RESTORE_CODE_RECHARGE_DOUBLECOIN_SUCCEED_CONTENT]
-激活码输入成功，您已经恢复两倍金币
+Код принят: восстановлены двойные монеты
 
 [GEMS_RESTORE_CODE_RECHARGE_DOUBLELOTTERY_SUCCEED_CONTENT]
-激活码输入成功，您已经恢复两倍抽奖
+Код принят: восстановлена двойная лотерея
 
 [GEMS_RESTORE_CODE_RECHARGE_THREEPEATER_AVATAR_SUCCEED_CONTENT]
-激活码输入成功，您已经恢复三发射手装扮
+Код принят: восстановлен костюм «Тристрел»
 
 [GEMS_RESTORE_CODE_RECHARGE_CHERRYBOMB_AVATAR_SUCCEED_CONTENT]
-激活码输入成功，您已经恢复樱桃炸弹装扮{LEVEL_NUMBER}
+Код принят: восстановлен костюм «Вишнёвая бомба» {LEVEL_NUMBER}
 
 [GEMS_RESTORE_CODE_RECHARGE_ICEBURG_AVATAR_SUCCEED_CONTENT]
-激活码输入成功，您已经恢复冰冻生菜装扮
+Код принят: восстановлен костюм «Морозный салат»
 
 [GEMS_RESTORE_CODE_RECHARGE_WINTERMELON_AVATAR_LEVEL_SUCCEED_CONTENT]
 激活码输入成功，您已经恢复冰西瓜{LEVEL_NUMBER}阶和装扮
 
 [GEMS_RESTORE_CODE_RECHARGE_CITRON_AVATAR_LEVEL_SUCCEED_CONTENT]
-激活码输入成功，您已经恢复充能柚子{LEVEL_NUMBER}阶和装扮
+Код принят: восстановлены «Цитрон» ранга {LEVEL_NUMBER} и костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_PEAPOD_AVATAR_LEVEL_SUCCEED_CONTENT]
-激活码输入成功，您已经恢复豌豆荚{LEVEL_NUMBER}阶和装扮
+Код принят: восстановлены «Стручок гороха» ранга {LEVEL_NUMBER} и костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_SNOWPEA_AVATAR_LEVEL_SUCCEED_CONTENT]
-激活码输入成功，您已经恢复寒冰射手{LEVEL_NUMBER}阶和装扮
+Код принят: восстановлены «Ледяной горох» ранга {LEVEL_NUMBER} и костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_HOLONUT_AVATAR_LEVEL_SUCCEED_CONTENT]
-激活码输入成功，您已经恢复全息坚果{LEVEL_NUMBER}阶和装扮
+Код принят: восстановлены «Вечно-орех» ранга {LEVEL_NUMBER} и костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_TURNIP_AVATAR_LEVEL_SUCCEED_CONTENT]
 激活码输入成功，您已经恢复白萝卜{LEVEL_NUMBER}阶和装扮
 
 [GEMS_RESTORE_CODE_RECHARGE_STARFRUIT_AVATAR_LEVEL_SUCCEED_CONTENT]
-激活码输入成功，您已经恢复星星果{LEVEL_NUMBER}阶和装扮
+Код принят: восстановлены «Звёздофрукт» ранга {LEVEL_NUMBER} и костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_TORCHWOOD_AVATAR_LEVEL_SUCCEED_CONTENT]
 激活码输入成功，您已经恢复火炬树桩{LEVEL_NUMBER}阶和装扮
 
 [GEMS_RESTORE_CODE_RECHARGE_LIGHTNINGREED_AVATAR_LEVEL_SUCCEED_CONTENT]
-激活码输入成功，您已经恢复闪电芦苇{LEVEL_NUMBER}阶和装扮
+Код принят: восстановлены «Тростник-молния» ранга {LEVEL_NUMBER} и костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_BONKCHOY_AVATAR_LEVEL_SUCCEED_CONTENT]
-激活码输入成功，您已经恢复菜问{LEVEL_NUMBER}阶和装扮
+Код принят: восстановлены «Бокс-чой» ранга {LEVEL_NUMBER} и костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_LASER_BEAN_AVATAR_LEVEL_SUCCEED_CONTENT]
-激活码输入成功，您已经恢复激光豆{LEVEL_NUMBER}阶和装扮
+Код принят: восстановлены «Лазерный боб» ранга {LEVEL_NUMBER} и костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_FIREGOURD_AVATAR_LEVEL_SUCCEED_CONTENT]
-激活码输入成功，您已经恢复火龙草{LEVEL_NUMBER}阶和装扮
-
- 
- 
+Код принят: восстановлены «Драконолист» ранга {LEVEL_NUMBER} и костюм
 [GEMS_RESTORE_CODE_RECHARGE_SUNFLOWER_LV0_SUCCEED_CONTENT]
-一阶向日葵加装扮
-	   
+Подсолнух, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_TWINSUNFLOWER_LV0_SUCCEED_CONTENT]
 一阶双胞胎向日葵加装扮
 	   
 [GEMS_RESTORE_CODE_RECHARGE_GRAVEBUSTER_LV0_SUCCEED_CONTENT]
-一阶噬碑藤加装扮
-	   
+Могильный разрушитель, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_ICEBURG_LV0_SUCCEED_CONTENT]
-一阶冰冻生菜加装扮
-	   
+Морозный салат, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_CHERRY_BOMB_LV0_SUCCEED_CONTENT]
-一阶樱桃炸弹加装扮
-	   
+Вишнёвая бомба, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_TORCHWOOD_LV0_SUCCEED_CONTENT]
 一阶火炬树桩加装扮
 	   
 [GEMS_RESTORE_CODE_RECHARGE_CHILIBEAN_LV0_SUCCEED_CONTENT]
-一阶巴豆加装扮
-	   
+Чили боб, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_JALAPENO_LV0_SUCCEED_CONTENT]
-一阶火爆辣椒加装扮
-	   
+Огненный перец, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_SQUASH_LV0_SUCCEED_CONTENT]
-一阶窝瓜加装扮
-	   
+Кабачок, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_IMITATER_LV0_SUCCEED_CONTENT]
-一阶变身茄子加装扮
-	   
+Имитатор, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_PEASHOOTER_LV0_SUCCEED_CONTENT]
-一阶豌豆射手加装扮
-	   
+Горохострел, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_POTATOMINE_LV0_SUCCEED_CONTENT]
-一阶土豆地雷加装扮
-	   
+Картофельная мина, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_WALLNUT_LV0_SUCCEED_CONTENT]
 一阶坚果加装扮
 	   
 [GEMS_RESTORE_CODE_RECHARGE_REPEATER_LV0_SUCCEED_CONTENT]
-一阶双重射手加装扮
-	   
+Повторитель, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_THREEPEATER_LV0_SUCCEED_CONTENT]
-一阶三重射手加装扮
-	   
+Тристрел, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_TALLNUT_LV0_SUCCEED_CONTENT]
-一阶高坚果加装扮
-	   
+Высокий орех, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_BLOOMERANG_LV0_SUCCEED_CONTENT]
-一阶回旋镖射手加装扮
-	   
+Цветущий бумеранг, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_BONKCHOY_LV0_SUCCEED_CONTENT]
-一阶菜问加装扮
-	   
+Бокс-чой, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_CABBAGEPULT_LV0_SUCCEED_CONTENT]
-一阶卷心菜投手加装扮
-	   
+Капустопульта, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_SNOWPEA_LV0_SUCCEED_CONTENT]
-一阶寒冰射手加装扮
-	   
+Ледяной горох, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_KERNELPULT_LV0_SUCCEED_CONTENT]
-一阶玉米投手加装扮
-	   
+Зернопульта, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_POWERLILY_LV0_SUCCEED_CONTENT]
-一阶能量花加装扮
-	   
+Силовая лилия, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_SNAPDRAGON_LV0_SUCCEED_CONTENT]
-一阶火龙草加装扮
-	   
+Драконолист, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_SPIKEWEED_LV0_SUCCEED_CONTENT]
-一阶地刺加装扮
-	   
+Колючки, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_COCONUTCANNON_LV0_SUCCEED_CONTENT]
-一阶椰子加农炮加装扮
-	   
+Кокосовая пушка, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_LIGHTNINGREED_LV0_SUCCEED_CONTENT]
-一阶闪电芦苇加装扮
-	   
+Тростник-молния, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_SPIKEROCK_LV0_SUCCEED_CONTENT]
-一阶钢地刺加装扮
-	   
+Каменные колючки, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_SPLITPEA_LV0_SUCCEED_CONTENT]
-一阶双向射手加装扮
-	   
+Двойной горох, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_SPRINGBEAN_LV0_SUCCEED_CONTENT]
-一阶弹簧豆加装扮
-	   
+Пружинистый боб, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_MELONPULT_LV0_SUCCEED_CONTENT]
-一阶西瓜投手加装扮
-	   
+Арбузопульта, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_PEAPOD_LV0_SUCCEED_CONTENT]
-一阶豌豆荚加装扮
-	   
+Стручок гороха, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_WINTERMELON_LV0_SUCCEED_CONTENT]
 一阶冰西瓜投手加装扮
 	   
@@ -9846,320 +9812,221 @@ UC至尊大礼包
 一阶白萝卜加装扮
 	   
 [GEMS_RESTORE_CODE_RECHARGE_FIREGOURD_LV0_SUCCEED_CONTENT]
-一阶火葫芦加装扮
-	   
+Огненная горлянка, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_PEACH_LV0_SUCCEED_CONTENT]
-一阶仙桃加装扮
-	   
+Волшебный персик, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_BAMBOO_LV0_SUCCEED_CONTENT]
-一阶竹笋加装扮
-	   
+Бамбуковый росток, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_LASER_BEAN_LV0_SUCCEED_CONTENT]
-一阶激光豆加装扮
-	   
+Лазерный боб, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_BLOVER_LV0_SUCCEED_CONTENT]
-一阶三叶草加装扮
-	   
+Сдувер, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_CITRON_LV0_SUCCEED_CONTENT]
-一阶充能柚子加装扮
-	   
+Цитрон, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_EMPEA_LV0_SUCCEED_CONTENT]
-一阶脉冲黄桃加装扮
-	   
+Электромагнитный персик, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_HOLONUT_LV0_SUCCEED_CONTENT]
-一阶全息坚果加装扮
-	   
+Вечно-орех, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_MAGNIFYINGGRASS_LV0_SUCCEED_CONTENT]
-一阶棱镜草加装扮
-	   
+Увеличительная трава, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_POWERPLANT_LV0_SUCCEED_CONTENT]
-一阶瓷砖萝卜加装扮
-	   
+Плитко-репа, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_STARFRUIT_LV0_SUCCEED_CONTENT]
-一阶星星果加装扮
-	   
+Звёздофрукт, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_CARROTLAUNCHER_LV0_SUCCEED_CONTENT]
-一阶胡萝卜导弹车加装扮
-	   
+Морковная ракетница, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_PUFFSHROOM_LV0_SUCCEED_CONTENT]
-一阶小喷菇加装扮
-	   
+Пыхтящий гриб, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_FUMESHROOM_LV0_SUCCEED_CONTENT]
-一阶大喷菇加装扮
-	   
+Дымогриб, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_HYPNOSHROOM_LV0_SUCCEED_CONTENT]
-一阶魅惑菇加装扮
-	   
+Гипногриб, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_SUNSHROOM_LV0_SUCCEED_CONTENT]
-一阶阳光菇加装扮
-	   
+Солнечный гриб, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_SUNBEAN_LV0_SUCCEED_CONTENT]
-一阶阳光豆加装扮
-	   
+Солнечный боб, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_PEANUT_LV0_SUCCEED_CONTENT]
-一阶花生射手加装扮
-	   
+Арахис, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_MAGNETSHROOM_LV0_SUCCEED_CONTENT]
-一阶磁力菇加装扮
-	   
+Гриб-магнит, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_STREETLAMP_LV0_SUCCEED_CONTENT]
-一阶路灯花加装扮
-	   
+Фонарный цветок, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_COFFEEBEAN_LV0_SUCCEED_CONTENT]
-一阶咖啡豆加装扮
-	   
+Кофейное зерно, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_ICESHROOM_LV0_SUCCEED_CONTENT]
-一阶寒冰菇加装扮
-	   
+Ледяной гриб, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_FIRESHROOM_LV0_SUCCEED_CONTENT]
-一阶烈焰菇加装扮
-	   
+Огнегриб, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_OAKSHOOTER_LV0_SUCCEED_CONTENT]
-一阶橡木弓手加装扮
-	   
+Дубовый лучник, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_BROCCOLI_LV0_SUCCEED_CONTENT]
-一阶大力花菜加装扮
-	   
+Силач-брокколи, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_PAMEGRANATE_LV0_SUCCEED_CONTENT]
-一阶机枪石榴加装扮
-	   
+Гранатомёт, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_CHOMPER_LV0_SUCCEED_CONTENT]
-一阶大嘴花 加装扮
-	   
+Зубастик, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_LILYPAD_LV0_SUCCEED_CONTENT]
-一阶莲叶加装扮
-	   
+Кувшинка, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_BOWLINGBULB_LV0_SUCCEED_CONTENT]
-一阶保龄泡泡加装扮
-	   
+Боулинг-луковица, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_BANANA_LV0_SUCCEED_CONTENT]
-一阶香蕉火箭炮加装扮
-	   
+Бананомёт, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_GUACODILE_LV0_SUCCEED_CONTENT]
-一阶鳄梨加装扮
-	   
+Гуакодил, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_TANGLEKELP_LV0_SUCCEED_CONTENT]
-一阶缠绕水草 加装扮
-	   
+Водоросли, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_HOMINGTHISTLE_LV0_SUCCEED_CONTENT]
-一阶导向蓟加装扮
-	   
+Самонаводящийся чертополох, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_SWEETPOTATO_LV0_SUCCEED_CONTENT]
-一阶甜薯加装扮
-	   
+Батат, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_LOTUSSHOWER_LV0_SUCCEED_CONTENT]
-一阶莲小蓬加装扮
-	   
+Лотосовая лейка, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_LEMON_LV0_SUCCEED_CONTENT]
-一阶强酸柠檬加装扮
-	   
+Кислотный лимон, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_GHOSTPEPPER_LV0_SUCCEED_CONTENT]
-一阶幽灵辣椒加装扮
-	   
+Призрачный перец, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_CRACKER_LV0_SUCCEED_CONTENT]
-一阶竹员外加装扮
-	   
+Бамбук-хлопушка, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_HURRIKALE_LV0_SUCCEED_CONTENT]
-一阶飓风甘蓝加装扮
-	   
+Капуста-пропеллер, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_FIREPEASHOOTER_LV0_SUCCEED_CONTENT]
-一阶火焰豌豆加装扮
-	   
+Огненный горохострел, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_HOTPOTATO_LV0_SUCCEED_CONTENT]
-一阶烤马铃薯加装扮
-	   
+Горячая картошка, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_PEPPERPULT_LV0_SUCCEED_CONTENT]
-一阶辣椒投手加装扮
+Перцопульта, ранг 1 + костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_CHARDGUARD_LV0_SUCCEED_CONTENT]
-一阶甜菜护卫加装扮
-	   
+Мангольд-страж, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_STUNION_LV0_SUCCEED_CONTENT]
-一阶眩晕洋葱加装扮
-	   
+Ошеломительный лук, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_XSHOT_LV0_SUCCEED_CONTENT]
 一阶旋转芜菁加装扮
 	   
 [GEMS_RESTORE_CODE_RECHARGE_ACORN_LV0_SUCCEED_CONTENT]
-一阶旋风橡果加装扮
-	   
+Вихревой жёлудь, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_RAFFLESIA_LV0_SUCCEED_CONTENT]
-一阶大王花加装扮
-	   
+Раффлезия, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_CHESTNUT_LV0_SUCCEED_CONTENT]
-一阶板栗小队加装扮
-	   
+Отряд каштанов, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_SUGARCANE_LV0_SUCCEED_CONTENT]
-一阶竹小弟加装扮
-	   
+Бамбучонок, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_ROSESWORDMAN_LV0_SUCCEED_CONTENT]
-一阶玫瑰剑客加装扮
-	   
+Роза-фехтовальщица, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_MAGICSHROOM_LV0_SUCCEED_CONTENT]
-一阶魔术菇加装扮
-	   
+Гриб-фокусник, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_DOUBLESAMARA_LV0_SUCCEED_CONTENT]
-一阶旋涡枇杷加装扮
-	   
+Вихревая мушмула, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_ASPARAGUS_LV0_SUCCEED_CONTENT]
-一阶芦笋战机加装扮
-	   
+Спаржа-истребитель, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_ANTHURIUM_LV0_SUCCEED_CONTENT]
-一阶电离红掌加装扮
-	   
+Ионный антуриум, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_HORSEBEAN_LV0_SUCCEED_CONTENT]
-一阶豌豆突击队加装扮
-	   
+Бобовый спецназ, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_SAUCER_LV0_SUCCEED_CONTENT]
-一阶飞碟瓜加装扮
-	   
+НЛО-дыня, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_SAPFLING_LV0_SUCCEED_CONTENT]
-一阶树脂投手加装扮
-	   
+Смолопульта, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_DANDELION_LV0_SUCCEED_CONTENT]
-一阶蒲公英加装扮
-	   
+Одуванчик, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_GROUNDCHERRY_LV0_SUCCEED_CONTENT]
-一阶灯笼草加装扮
-	   
+Физалис, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_ELECTRICBLUEBERRY_LV0_SUCCEED_CONTENT]
-一阶电击蓝莓加装扮
-	   
+Электрическая голубика, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_BIRTHSUNFLOWER_LV0_SUCCEED_CONTENT]
-一阶向日葵歌手加装扮
-	   
+Подсолнух-певица, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_GREENTURNIP_LV0_SUCCEED_CONTENT]
-一阶捣蛋萝卜加装扮
-	   
+Хулиганская редька, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_ENDURIAN_LV0_SUCCEED_CONTENT]
-一阶榴莲加装扮
-	   
+Терпящий дуриан, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_COTTONYETI_LV0_SUCCEED_CONTENT]
-一阶棉小雪加装扮
-	   
+Хлопковый снежок, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_GOLDLEAF_LV0_SUCCEED_CONTENT]
-一阶金叶子加装扮
-	   
+Золотой лист, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_AKEE_LV0_SUCCEED_CONTENT]
-一阶阿开木加装扮
-	   
+Аки, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_REDSTINGER_LV0_SUCCEED_CONTENT]
-一阶红针花加装扮
-	   
+Красное жало, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_STALLIA_LV0_SUCCEED_CONTENT]
-一阶大丽菊加装扮
-	   
+Георгина, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_LAVAGAUVA_LV0_SUCCEED_CONTENT]
-一阶番石榴加装扮
-	   
+Лава Гуава, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_TOADSTOOL_LV0_SUCCEED_CONTENT]
-一阶金蟾菇加装扮
-	   
+Поганка, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_AGAVE_LV0_SUCCEED_CONTENT]
-一阶龙舌兰加装扮
-	   
+Агава, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_JACKFRUIT_LV0_SUCCEED_CONTENT]
-一阶菠萝蜜加装扮
-	   
+Джекфрут, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_KIWIFRUIT_LV0_SUCCEED_CONTENT]
-一阶猕猴桃加装扮
+Обезьяний киви, ранг 1 + костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_DRAGONFRUIT_LV0_SUCCEED_CONTENT]
-一阶火龙果加装扮
-	   
+Питайя, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_SUNFLOWER_LV3_SUCCEED_CONTENT]
-三阶向日葵
-	   
+Подсолнух, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_TWINSUNFLOWER_LV3_SUCCEED_CONTENT]
 三阶双胞胎向日葵
 	   
 [GEMS_RESTORE_CODE_RECHARGE_GRAVEBUSTER_LV3_SUCCEED_CONTENT]
-三阶噬碑藤
-	   
+Могильный разрушитель, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_ICEBURG_LV3_SUCCEED_CONTENT]
-三阶冰冻生菜
-	   
+Морозный салат, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_CHERRY_BOMB_LV3_SUCCEED_CONTENT]
-三阶樱桃炸弹
-	   
+Вишнёвая бомба, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_TORCHWOOD_LV3_SUCCEED_CONTENT]
 三阶火炬树桩
 	   
 [GEMS_RESTORE_CODE_RECHARGE_CHILIBEAN_LV3_SUCCEED_CONTENT]
-三阶巴豆
-	   
+Чили боб, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_JALAPENO_LV3_SUCCEED_CONTENT]
-三阶火爆辣椒
-	   
+Огненный перец, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_SQUASH_LV3_SUCCEED_CONTENT]
-三阶窝瓜
-	   
+Кабачок, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_IMITATER_LV3_SUCCEED_CONTENT]
-三阶变身茄子
-	   
+Имитатор, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_PEASHOOTER_LV3_SUCCEED_CONTENT]
-三阶豌豆射手
-	   
+Горохострел, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_POTATOMINE_LV3_SUCCEED_CONTENT]
-三阶土豆地雷
-	   
+Картофельная мина, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_WALLNUT_LV3_SUCCEED_CONTENT]
 三阶坚果
 	   
 [GEMS_RESTORE_CODE_RECHARGE_REPEATER_LV3_SUCCEED_CONTENT]
-三阶双重射手
-	   
+Повторитель, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_THREEPEATER_LV3_SUCCEED_CONTENT]
-三阶三重射手
-	   
+Тристрел, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_TALLNUT_LV3_SUCCEED_CONTENT]
-三阶高坚果
-	   
+Высокий орех, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_BLOOMERANG_LV3_SUCCEED_CONTENT]
-三阶回旋镖射手
-	   
+Цветущий бумеранг, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_BONKCHOY_LV3_SUCCEED_CONTENT]
-三阶菜问
-	   
+Бокс-чой, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_CABBAGEPULT_LV3_SUCCEED_CONTENT]
-三阶卷心菜投手
-	   
+Капустопульта, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_SNOWPEA_LV3_SUCCEED_CONTENT]
-三阶寒冰射手
-	   
+Ледяной горох, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_KERNELPULT_LV3_SUCCEED_CONTENT]
-三阶玉米投手
-	   
+Зернопульта, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_POWERLILY_LV3_SUCCEED_CONTENT]
-三阶能量花
-	   
+Силовая лилия, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_SNAPDRAGON_LV3_SUCCEED_CONTENT]
-三阶火龙草
-	   
+Драконолист, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_SPIKEWEED_LV3_SUCCEED_CONTENT]
-三阶地刺
-	   
+Колючки, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_COCONUTCANNON_LV3_SUCCEED_CONTENT]
-三阶椰子加农炮
-	   
+Кокосовая пушка, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_LIGHTNINGREED_LV3_SUCCEED_CONTENT]
-三阶闪电芦苇
-	   
+Тростник-молния, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_SPIKEROCK_LV3_SUCCEED_CONTENT]
-三阶钢地刺
-	   
+Каменные колючки, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_SPLITPEA_LV3_SUCCEED_CONTENT]
-三阶双向射手
-	   
+Двойной горох, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_SPRINGBEAN_LV3_SUCCEED_CONTENT]
-三阶弹簧豆
-	   
+Пружинистый боб, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_MELONPULT_LV3_SUCCEED_CONTENT]
-三阶西瓜投手
-	   
+Арбузопульта, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_PEAPOD_LV3_SUCCEED_CONTENT]
-三阶豌豆荚
-	   
+Стручок гороха, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_WINTERMELON_LV3_SUCCEED_CONTENT]
 三阶冰西瓜投手
 	   
@@ -10167,238 +10034,166 @@ UC至尊大礼包
 三阶白萝卜
 	   
 [GEMS_RESTORE_CODE_RECHARGE_FIREGOURD_LV3_SUCCEED_CONTENT]
-三阶火葫芦
-	   
+Огненная горлянка, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_PEACH_LV3_SUCCEED_CONTENT]
-三阶仙桃
-	   
+Волшебный персик, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_BAMBOO_LV3_SUCCEED_CONTENT]
-三阶竹笋
-	   
+Бамбуковый росток, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_LASER_BEAN_LV3_SUCCEED_CONTENT]
-三阶激光豆
-	   
+Лазерный боб, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_BLOVER_LV3_SUCCEED_CONTENT]
-三阶三叶草
-	   
+Сдувер, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_CITRON_LV3_SUCCEED_CONTENT]
-三阶充能柚子
-	   
+Цитрон, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_EMPEA_LV3_SUCCEED_CONTENT]
-三阶脉冲黄桃
-	   
+Электромагнитный персик, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_HOLONUT_LV3_SUCCEED_CONTENT]
-三阶全息坚果
-	   
+Вечно-орех, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_MAGNIFYINGGRASS_LV3_SUCCEED_CONTENT]
-三阶棱镜草
-	   
+Увеличительная трава, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_POWERPLANT_LV3_SUCCEED_CONTENT]
-三阶瓷砖萝卜
-	   
+Плитко-репа, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_STARFRUIT_LV3_SUCCEED_CONTENT]
-三阶星星果
-	   
+Звёздофрукт, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_CARROTLAUNCHER_LV3_SUCCEED_CONTENT]
-三阶胡萝卜导弹车
-	   
+Морковная ракетница, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_PUFFSHROOM_LV3_SUCCEED_CONTENT]
-三阶小喷菇
-	   
+Пыхтящий гриб, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_FUMESHROOM_LV3_SUCCEED_CONTENT]
-三阶大喷菇
-	   
+Дымогриб, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_HYPNOSHROOM_LV3_SUCCEED_CONTENT]
-三阶魅惑菇
-	   
+Гипногриб, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_SUNSHROOM_LV3_SUCCEED_CONTENT]
-三阶阳光菇
+Солнечный гриб, ранг 3
 
 [GEMS_RESTORE_CODE_RECHARGE_SUNBEAN_LV3_SUCCEED_CONTENT]
-三阶阳光豆
-	   
+Солнечный боб, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_PEANUT_LV3_SUCCEED_CONTENT]
-三阶花生射手
-	   
+Арахис, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_MAGNETSHROOM_LV3_SUCCEED_CONTENT]
-三阶磁力菇
-	   
+Гриб-магнит, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_STREETLAMP_LV3_SUCCEED_CONTENT]
-三阶路灯花
-	   
+Фонарный цветок, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_COFFEEBEAN_LV3_SUCCEED_CONTENT]
-三阶咖啡豆
-	   
+Кофейное зерно, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_ICESHROOM_LV3_SUCCEED_CONTENT]
-三阶寒冰菇
-	   
+Ледяной гриб, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_FIRESHROOM_LV3_SUCCEED_CONTENT]
-三阶烈焰菇
-	   
+Огнегриб, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_OAKSHOOTER_LV3_SUCCEED_CONTENT]
-三阶橡木弓手
-	   
+Дубовый лучник, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_BROCCOLI_LV3_SUCCEED_CONTENT]
-三阶大力花菜
-	   
+Силач-брокколи, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_PAMEGRANATE_LV3_SUCCEED_CONTENT]
-三阶机枪石榴
-	   
+Гранатомёт, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_CHOMPER_LV3_SUCCEED_CONTENT]
-三阶大嘴花 
-	   
+Зубастик, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_LILYPAD_LV3_SUCCEED_CONTENT]
-三阶莲叶
-	   
+Кувшинка, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_BOWLINGBULB_LV3_SUCCEED_CONTENT]
-三阶保龄泡泡
-	   
+Боулинг-луковица, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_BANANA_LV3_SUCCEED_CONTENT]
-三阶香蕉火箭炮
-	   
+Бананомёт, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_GUACODILE_LV3_SUCCEED_CONTENT]
-三阶鳄梨
-	   
+Гуакодил, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_TANGLEKELP_LV3_SUCCEED_CONTENT]
-三阶缠绕水草 
-	   
+Водоросли, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_HOMINGTHISTLE_LV3_SUCCEED_CONTENT]
-三阶导向蓟
-	   
+Самонаводящийся чертополох, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_SWEETPOTATO_LV3_SUCCEED_CONTENT]
-三阶甜薯
-	   
+Батат, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_LOTUSSHOWER_LV3_SUCCEED_CONTENT]
-三阶莲小蓬
-	   
+Лотосовая лейка, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_LEMON_LV3_SUCCEED_CONTENT]
-三阶强酸柠檬
-	   
+Кислотный лимон, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_GHOSTPEPPER_LV3_SUCCEED_CONTENT]
-三阶幽灵辣椒
-	   
+Призрачный перец, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_CRACKER_LV3_SUCCEED_CONTENT]
-三阶竹员外
-	   
+Бамбук-хлопушка, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_HURRIKALE_LV3_SUCCEED_CONTENT]
-三阶飓风甘蓝
-	   
+Капуста-пропеллер, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_FIREPEASHOOTER_LV3_SUCCEED_CONTENT]
-三阶火焰豌豆
-	   
+Огненный горохострел, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_HOTPOTATO_LV3_SUCCEED_CONTENT]
-三阶烤马铃薯
-	   
+Горячая картошка, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_PEPPERPULT_LV3_SUCCEED_CONTENT]
-三阶辣椒投手
+Перцопульта, ранг 3
 
 [GEMS_RESTORE_CODE_RECHARGE_CHARDGUARD_LV3_SUCCEED_CONTENT]
-三阶甜菜护卫
-	   
+Мангольд-страж, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_STUNION_LV3_SUCCEED_CONTENT]
-三阶眩晕洋葱
-	   
+Ошеломительный лук, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_XSHOT_LV3_SUCCEED_CONTENT]
 三阶旋转芜菁
 	   
 [GEMS_RESTORE_CODE_RECHARGE_ACORN_LV3_SUCCEED_CONTENT]
-三阶旋风橡果
-	   
+Вихревой жёлудь, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_RAFFLESIA_LV3_SUCCEED_CONTENT]
-三阶大王花
-	   
+Раффлезия, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_CHESTNUT_LV3_SUCCEED_CONTENT]
-三阶板栗小队
-	   
+Отряд каштанов, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_SUGARCANE_LV3_SUCCEED_CONTENT]
-三阶竹小弟
-	   
+Бамбучонок, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_ROSESWORDMAN_LV3_SUCCEED_CONTENT]
-三阶玫瑰剑客
-	   
+Роза-фехтовальщица, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_MAGICSHROOM_LV3_SUCCEED_CONTENT]
-三阶魔术菇
-	   
+Гриб-фокусник, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_DOUBLESAMARA_LV3_SUCCEED_CONTENT]
-三阶旋涡枇杷
-	   
+Вихревая мушмула, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_ASPARAGUS_LV3_SUCCEED_CONTENT]
-三阶芦笋战机
-	   
+Спаржа-истребитель, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_ANTHURIUM_LV3_SUCCEED_CONTENT]
-三阶电离红掌
-	   
+Ионный антуриум, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_HORSEBEAN_LV3_SUCCEED_CONTENT]
-三阶豌豆突击队
-	   
+Бобовый спецназ, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_SAUCER_LV3_SUCCEED_CONTENT]
-三阶飞碟瓜
-	   
+НЛО-дыня, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_SAPFLING_LV3_SUCCEED_CONTENT]
-三阶树脂投手
-	   
+Смолопульта, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_DANDELION_LV3_SUCCEED_CONTENT]
-三阶蒲公英
-	   
+Одуванчик, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_GROUNDCHERRY_LV3_SUCCEED_CONTENT]
-三阶灯笼草
-	   
+Физалис, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_ELECTRICBLUEBERRY_LV3_SUCCEED_CONTENT]
-三阶电击蓝莓
-	   
+Электрическая голубика, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_BIRTHSUNFLOWER_LV3_SUCCEED_CONTENT]
-三阶向日葵歌手
-	   
+Подсолнух-певица, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_GREENTURNIP_LV3_SUCCEED_CONTENT]
-三阶捣蛋萝卜
-	   
+Хулиганская редька, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_ENDURIAN_LV3_SUCCEED_CONTENT]
-三阶榴莲
-	   
+Терпящий дуриан, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_COTTONYETI_LV3_SUCCEED_CONTENT]
-三阶棉小雪
-	   
+Хлопковый снежок, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_GOLDLEAF_LV3_SUCCEED_CONTENT]
-三阶金叶子
-	   
+Золотой лист, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_AKEE_LV3_SUCCEED_CONTENT]
-三阶阿开木
-	   
+Аки, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_REDSTINGER_LV3_SUCCEED_CONTENT]
-三阶红针花
-	   
+Красное жало, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_STALLIA_LV3_SUCCEED_CONTENT]
-三阶大丽菊
-	   
+Георгина, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_LAVAGAUVA_LV3_SUCCEED_CONTENT]
-三阶番石榴
-	   
+Лава Гуава, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_TOADSTOOL_LV3_SUCCEED_CONTENT]
 三阶金蟾菇
 	   
 [GEMS_RESTORE_CODE_RECHARGE_AGAVE_LV3_SUCCEED_CONTENT]
-三阶龙舌兰
-	   
+Агава, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_JACKFRUIT_LV3_SUCCEED_CONTENT]
-三阶菠萝蜜
-	   
+Джекфрут, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_KIWIFRUIT_LV3_SUCCEED_CONTENT]
-三阶猕猴桃
+Обезьяний киви, ранг 3
 
 [GEMS_RESTORE_CODE_RECHARGE_DRAGONFRUIT_LV3_SUCCEED_CONTENT]
-三阶火龙果
-	   
+Питайя, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_PUMPKINWITCH_LV3_SUCCEED_CONTENT]
-三阶南瓜巫师
-	   
+Тыквенная ведьма, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_PINEAPPLE_LV3_SUCCEED_CONTENT]
-三阶旋转菠萝
-	   
+Вертящийся ананас, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_PUMPKINWITCH_LV0_SUCCEED_CONTENT]
-一阶南瓜巫师加装扮
-	   
+Тыквенная ведьма, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_PINEAPPLE_LV0_SUCCEED_CONTENT]
-一阶旋转菠萝加装扮
+Вертящийся ананас, ранг 1 + костюм
 
 [PLANT_BAG_PLANT_GET_TITLE]
 Вы получили набор
@@ -10935,7 +10730,7 @@ UC至尊大礼包
 Число растений
 
 [AVATAR_NUM_TITLE]
-装扮数量
+Костюмов
 
 [HOW_MANY_GEMS]
 {GEM_COUNT}颗
@@ -13308,46 +13103,46 @@ XX век, полные опасностей руины в джунглях.
 金币 x %d
 
 [AVATAR_PIECE_OF_SUNFLOWER]
-向日葵装扮碎片
+Фрагменты костюма: Подсолнух
 
 [AVATAR_PIECE_OF_TWINSUNFLOWER]
-双胞胎向日葵装扮碎片
+Фрагменты костюма: Двойной подсолнух
 
 [AVATAR_PIECE_OF_POTATPMINE]
-土豆地雷装扮碎片
+Фрагменты костюма: Картофельная мина
 
 [AVATAR_PIECE_OF_SNAPDRAGON]
-火龙草装扮碎片
+Фрагменты костюма: Драконолист
 
 [AVATAR_PIECE_OF_BLOOMERANG]
-回旋镖射手装扮碎片
+Фрагменты костюма: Цветущий бумеранг
 
 [AVATAR_PIECE_OF_CABBGEPULT]
-卷心菜投手装扮碎片
+Фрагменты костюма: Капустопульта
 
 [AVATAR_PIECE_OF_SPRINGBEAN]
-弹簧豆装扮碎片
+Фрагменты костюма: Пружинистый боб
 
 [AVATAR_PIECE_OF_WALLNUT]
-小坚果装扮碎片
+Фрагменты костюма: Стена-орех
 
 [AVATAR_PIECE_OF_TALLNUT]
-高坚果装扮碎片
+Фрагменты костюма: Высокий орех
 
 [AVATAR_PIECE_OF_REPEATER]
-双重射手装扮碎片
+Фрагменты костюма: Повторитель
 
 [AVATAR_PIECE_OF_KERNELPULT]
-玉米投手装扮碎片
+Фрагменты костюма: Зернопульта
 
 [AVATAR_PIECE_OF_COCONUTCANNON]
-椰子加农炮装扮碎片
+Фрагменты костюма: Кокосовая пушка
 
 [AVATAR_PIECE_OF_PEAPOD]
-豌豆荚装扮碎片
+Фрагменты костюма: Стручок гороха
 
 [AVATAR_PIECE_OF_BONKCHOY]
-菜问装扮碎片
+Фрагменты костюма: Бокс-чой
 
 [STORE_PRODUCT_AVATAR_SUNFLOWER_TITLE]
 向日葵装扮
@@ -16049,10 +15844,10 @@ Z公司技术支持僵尸从天而降，随后扔出可以爆炸的电脑
 Подмога с неба — день {LEVEL_NUMBER}
 
 [BONUS_CARD_KEY_FUTURE]
-未来世界钥匙
+Ключ: Далёкое будущее
 
 [BONUS_CARD_KEY_FUTURE_DESCRIPTION]
-获得未来世界钥匙一枚
+Получите ключ: Далёкое будущее
 
 [FUTURE_KEYGATE_HEADER]
 未来之门
@@ -16393,28 +16188,28 @@ Z公司技术支持僵尸从天而降，随后扔出可以爆炸的电脑
 — Горошек
 
 [BONUS_KEY_EGYPT_SHORT]
-埃及钥匙
+Ключ Египта
 
 [BONUS_KEY_PIRATE_SHORT]
-海盗钥匙
+Ключ пиратов
 
 [BONUS_KEY_COWBOY_SHORT]
-西部钥匙
+Ключ Запада
 
 [BONUS_KEY_KONGFU_SHORT]
-功夫钥匙
+Ключ кунг-фу
 
 [BONUS_KEY_FUTURE_SHORT]
-未来钥匙
+Ключ будущего
 
 [BONUS_KEY_DARK_SHORT]
-黑暗钥匙
+Ключ веков
 
 [BONUS_KEY_BEACH_SHORT]
-沙滩钥匙
+Ключ пляжа
 
 [BONUS_KEY_ICEAGE_SHORT]
-冰河钥匙
+Ключ ледника
 
 [DISPLAY_ACTION_NORMAL]
 普通攻击
@@ -16450,7 +16245,7 @@ Z公司技术支持僵尸从天而降，随后扔出可以爆炸的电脑
 无法使用云存备份存档<{NUMBER}>，正在使用本地存档进行游戏。
 
 [AVATAR_BUTTON_CONTENT]
-更多装扮即将开放
+Скоро новые костюмы
 
 [PLANT_OBTAIN_TITLE_1]
 Обмен звёзд
@@ -17276,461 +17071,460 @@ Lv.1 新手上路(0积分)                8钻石
 ^FF0000^ Этот аксессуар в избранном ^oldclr^. Потратить 10 алмазов на его сброс?
 
 [BONUS_CARD_PIECE_ICESHROOM]
-寒冰菇碎片
+Фрагменты: Ледяной гриб
 
 [BONUS_CARD_PIECE_ICESHROOM_DESCRIPTION]
-获得寒冰菇碎片
+Получите фрагменты: Ледяной гриб
 
 [BONUS_CARD_PIECE_FIRESHROOM]
-烈焰菇碎片
+Фрагменты: Огнегриб
 
 [BONUS_CARD_PIECE_FIRESHROOM_DESCRIPTION]
-获得烈焰菇碎片
+Получите фрагменты: Огнегриб
 
 [BONUS_CARD_PIECE_CARROTLAUNCHER]
-胡萝卜碎片
+Фрагменты: Морковная ракетница
 
 [BONUS_CARD_PIECE_CARROTLAUNCHER_DESCRIPTION]
-获得胡萝卜导弹车碎片
+Получите фрагменты: Морковная ракетница
 
 [BONUS_CARD_PIECE_DANDELION]
-蒲公英碎片
+Фрагменты: Одуванчик
 
 [BONUS_CARD_PIECE_DANDELION_DESCRIPTION]
-获得蒲公英碎片
+Получите фрагменты: Одуванчик
 
 [BONUS_CARD_PIECE_BROCCOLI]
-大力花菜碎片
+Фрагменты: Силач-брокколи
 
 [BONUS_CARD_PIECE_BROCCOLI_DESCRIPTION]
-获得大力花菜碎片
+Получите фрагменты: Силач-брокколи
 
 [BONUS_CARD_PIECE_PAMEGRANATE]
-石榴碎片
+Фрагменты: Гранатомёт
 
 [BONUS_CARD_PIECE_PAMEGRANATE_DESCRIPTION]
-获得机枪石榴碎片
+Получите фрагменты: Гранатомёт
 
 [BONUS_CARD_PIECE_SUNFLOWER]
-向日葵碎片
+Фрагменты: Подсолнух
 
 [BONUS_CARD_PIECE_SUNFLOWER_DESCRIPTION]
-获得向日葵碎片
+Получите фрагменты: Подсолнух
 
 [BONUS_CARD_PIECE_PEASHOOTER]
-豌豆碎片
+Фрагменты: Горохострел
 
 [BONUS_CARD_PIECE_PEASHOOTER_DESCRIPTION]
-获得豌豆射手碎片
+Получите фрагменты: Горохострел
 
 [BONUS_CARD_PIECE_WALLNUT]
-坚果碎片
+Фрагменты: Стена-орех
 
 [BONUS_CARD_PIECE_WALLNUT_DESCRIPTION]
-获得坚果碎片
+Получите фрагменты: Стена-орех
 
 [BONUS_CARD_PIECE_POTATOMINE]
-地雷碎片
+Фрагменты: Картофельная мина
 
 [BONUS_CARD_PIECE_POTATOMINE_DESCRIPTION]
-获得土豆地雷碎片
+Получите фрагменты: Картофельная мина
 
 [BONUS_CARD_PIECE_ICEBURG]
-生菜碎片
+Фрагменты: Морозный салат
 
 [BONUS_CARD_PIECE_ICEBURG_DESCRIPTION]
-获得冰冻生菜碎片
+Получите фрагменты: Морозный салат
 
 [BONUS_CARD_PIECE_TWINSUNFLOWER]
-双胞碎片
+Фрагменты: Двойной подсолнух
 
 [BONUS_CARD_PIECE_TWINSUNFLOWER_DESCRIPTION]
-获得双胞向日葵碎片
+Получите фрагменты: Двойной подсолнух
 
 [BONUS_CARD_PIECE_BLOOMERANG]
-回旋镖碎片
+Фрагменты: Цветущий бумеранг
 
 [BONUS_CARD_PIECE_BLOOMERANG_DESCRIPTION]
-获得回旋镖射手碎片
+Получите фрагменты: Цветущий бумеранг
 
 [BONUS_CARD_PIECE_BONKCHOY]
-菜问碎片
+Фрагменты: Бокс-чой
 
 [BONUS_CARD_PIECE_BONKCHOY_DESCRIPTION]
-获得菜问碎片
+Получите фрагменты: Бокс-чой
 
 [BONUS_CARD_PIECE_REPEATER]
-双重碎片
+Фрагменты: Повторитель
 
 [BONUS_CARD_PIECE_REPEATER_DESCRIPTION]
-获得双重射手碎片
+Получите фрагменты: Повторитель
 
 [BONUS_CARD_PIECE_CABBAGEPULT]
-卷心菜碎片
+Фрагменты: Капустопульта
 
 [BONUS_CARD_PIECE_CABBAGEPULT_DESCRIPTION]
-获得卷心菜投手碎片
+Получите фрагменты: Капустопульта
 
 [BONUS_CARD_PIECE_TORCHWOOD]
-树桩碎片
+Фрагменты: Горящий пень
 
 [BONUS_CARD_PIECE_TORCHWOOD_DESCRIPTION]
-获得火炬树桩碎片
+Получите фрагменты: Горящий пень
 
 [BONUS_CARD_PIECE_SNOWPEA]
-寒冰碎片
+Фрагменты: Ледяной горох
 
 [BONUS_CARD_PIECE_SNOWPEA_DESCRIPTION]
-获得寒冰射手碎片
+Получите фрагменты: Ледяной горох
 
 [BONUS_CARD_PIECE_CHERRY_BOMB]
-樱桃碎片
+Фрагменты: Вишнёвая бомба
 
 [BONUS_CARD_PIECE_CHERRY_BOMB_DESCRIPTION]
-获得樱桃炸弹碎片
+Получите фрагменты: Вишнёвая бомба
 
 [BONUS_CARD_PIECE_GRAVEBUSTER]
-噬碑藤碎片
+Фрагменты: Могильный разрушитель
 
 [BONUS_CARD_PIECE_GRAVEBUSTER_DESCRIPTION]
-获得噬碑藤碎片
+Получите фрагменты: Могильный разрушитель
 
 [BONUS_CARD_PIECE_SPRINGBEAN]
-弹簧豆碎片
+Фрагменты: Пружинистый боб
 
 [BONUS_CARD_PIECE_SPRINGBEAN_DESCRIPTION]
-获得弹簧豆碎片
+Получите фрагменты: Пружинистый боб
 
 [BONUS_CARD_PIECE_SPIKEWEED]
-地刺碎片
+Фрагменты: Колючки
 
 [BONUS_CARD_PIECE_SPIKEWEED_DESCRIPTION]
-获得地刺碎片
+Получите фрагменты: Колючки
 
 [BONUS_CARD_PIECE_SNAPDRAGON]
-保龄泡泡碎片
+Фрагменты: Боулинг-луковица
 
 [BONUS_CARD_PIECE_SNAPDRAGON_DESCRIPTION]
-获得保龄泡泡碎片
+Получите фрагменты: Боулинг-луковица
 
 [BONUS_CARD_PIECE_POWERLILY]
-能量花碎片
+Фрагменты: Силовая лилия
 
 [BONUS_CARD_PIECE_POWERLILY_DESCRIPTION]
-获得能量花碎片
+Получите фрагменты: Силовая лилия
 
 [BONUS_CARD_PIECE_TALLNUT]
-高坚果碎片
+Фрагменты: Высокий орех
 
 [BONUS_CARD_PIECE_TALLNUT_DESCRIPTION]
-获得高坚果碎片
+Получите фрагменты: Высокий орех
 
 [BONUS_CARD_PIECE_SPIKEROCK]
-钢地刺碎片
+Фрагменты: Каменные колючки
 
 [BONUS_CARD_PIECE_SPIKEROCK_DESCRIPTION]
-获得钢地刺碎片
+Получите фрагменты: Каменные колючки
 
 [BONUS_CARD_PIECE_COCONUTCANNON]
-椰子碎片
+Фрагменты: Кокосовая пушка
 
 [BONUS_CARD_PIECE_COCONUTCANNON_DESCRIPTION]
-获得椰子加农炮碎片
+Получите фрагменты: Кокосовая пушка
 
 [BONUS_CARD_PIECE_KERNELPULT]
-玉米碎片
+Фрагменты: Зернопульта
 
 [BONUS_CARD_PIECE_KERNELPULT_DESCRIPTION]
-获得玉米投手碎片
+Получите фрагменты: Зернопульта
 
 [BONUS_CARD_PIECE_LIGHTNINGREED]
-芦苇碎片
+Фрагменты: Тростник-молния
 
 [BONUS_CARD_PIECE_LIGHTNINGREED_DESCRIPTION]
-获得闪电芦苇碎片
+Получите фрагменты: Тростник-молния
 
 [BONUS_CARD_PIECE_SQUASH]
-窝瓜碎片
+Фрагменты: Кабачок
 
 [BONUS_CARD_PIECE_SQUASH_DESCRIPTION]
-获得窝瓜碎片
+Получите фрагменты: Кабачок
 
 [BONUS_CARD_PIECE_CHILIBEAN]
-巴豆碎片
+Фрагменты: Чили боб
 
 [BONUS_CARD_PIECE_CHILIBEAN_DESCRIPTION]
-获得巴豆碎片
+Получите фрагменты: Чили боб
 
 [BONUS_CARD_PIECE_JALAPENO]
-辣椒碎片
+Фрагменты: Огненный перец
 
 [BONUS_CARD_PIECE_JALAPENO_DESCRIPTION]
-获得火爆辣椒碎片
+Получите фрагменты: Огненный перец
 
 [BONUS_CARD_PIECE_SPLITPEA]
-双向碎片
+Фрагменты: Двойной горох
 
 [BONUS_CARD_PIECE_SPLITPEA_DESCRIPTION]
-获得双向射手碎片
+Получите фрагменты: Двойной горох
 
 [BONUS_CARD_PIECE_THREEPEATER]
-三重碎片
+Фрагменты: Тристрел
 
 [BONUS_CARD_PIECE_THREEPEATER_DESCRIPTION]
-获得三重射手碎片
+Получите фрагменты: Тристрел
 
 [BONUS_CARD_PIECE_WINTERMELON]
-冰西瓜碎片
+Фрагменты: Зимний арбуз
 
 [BONUS_CARD_PIECE_WINTERMELON_DESCRIPTION]
-获得冰西瓜碎片
+Получите фрагменты: Зимний арбуз
 
 [BONUS_CARD_PIECE_MELONPULT]
-西瓜投手碎片
+Фрагменты: Арбузопульта
 
 [BONUS_CARD_PIECE_MELONPULT_DESCRIPTION]
-获得西瓜投手碎片
+Получите фрагменты: Арбузопульта
 
 [BONUS_CARD_PIECE_PEAPOD]
-豌豆荚碎片
+Фрагменты: Стручок гороха
 
 [BONUS_CARD_PIECE_PEAPOD_DESCRIPTION]
-获得豌豆荚碎片
+Получите фрагменты: Стручок гороха
 
 [BONUS_CARD_PIECE_IMITATER]
-茄子碎片
+Фрагменты: Имитатор
 
 [BONUS_CARD_PIECE_IMITATER_DESCRIPTION]
-获得变身茄子碎片
+Получите фрагменты: Имитатор
 
 [BONUS_CARD_PIECE_BAMBOO]
-竹笋碎片
+Фрагменты: Бамбуковый росток
 
 [BONUS_CARD_PIECE_BAMBOO_DESCRIPTION]
-获得竹笋碎片
+Получите фрагменты: Бамбуковый росток
 
 [BONUS_CARD_PIECE_TURNIP]
-白萝卜碎片
+Фрагменты: Белая редька
 
 [BONUS_CARD_PIECE_TURNIP_DESCRIPTION]
-获得白萝卜碎片
+Получите фрагменты: Белая редька
 
 [BONUS_CARD_PIECE_FIREGOURD]
-火葫芦碎片
+Фрагменты: Огненная горлянка
 
 [BONUS_CARD_PIECE_FIREGOURD_DESCRIPTION]
-获得火葫芦碎片
+Получите фрагменты: Огненная горлянка
 
 [BONUS_CARD_PIECE_PEACH]
-仙桃碎片
+Фрагменты: Волшебный персик
 
 [BONUS_CARD_PIECE_PEACH_DESCRIPTION]
-获得仙桃碎片
+Получите фрагменты: Волшебный персик
 
 [BONUS_CARD_PIECE_BLOVER]
-三叶草碎片
+Фрагменты: Сдувер
 
 [BONUS_CARD_PIECE_BLOVER_DESCRIPTION]
-获得三叶草碎片
+Получите фрагменты: Сдувер
 
 [BONUS_CARD_PIECE_EMPEA]
-黄桃碎片
+Фрагменты: Электромагнитный персик
 
 [BONUS_CARD_PIECE_EMPEA_DESCRIPTION]
-获得脉冲黄桃碎片
+Получите фрагменты: Электромагнитный персик
 
 [BONUS_CARD_PIECE_MAGNIFYINGGRASS]
-棱镜草碎片
+Фрагменты: Увеличительная трава
 
 [BONUS_CARD_PIECE_MAGNIFYINGGRASS_DESCRIPTION]
-获得棱镜草碎片
+Получите фрагменты: Увеличительная трава
 
 [BONUS_CARD_PIECE_POWERPLANT]
-萝卜碎片
+Фрагменты: Плитко-репа
 
 [BONUS_CARD_PIECE_POWERPLANT_DESCRIPTION]
-获得瓷砖萝卜碎片
+Получите фрагменты: Плитко-репа
 
 [BONUS_CARD_PIECE_LASER_BEAN]
-激光豆碎片
+Фрагменты: Лазерный боб
 
 [BONUS_CARD_PIECE_LASER_BEAN_DESCRIPTION]
-获得激光豆碎片
+Получите фрагменты: Лазерный боб
 
 [BONUS_CARD_PIECE_HOLONUT]
-全息碎片
+Фрагменты: Вечно-орех
 
 [BONUS_CARD_PIECE_HOLONUT_DESCRIPTION]
-获得全息坚果碎片
+Получите фрагменты: Вечно-орех
 
 [BONUS_CARD_PIECE_STARFRUIT]
-星星果碎片
+Фрагменты: Звёздофрукт
 
 [BONUS_CARD_PIECE_STARFRUIT_DESCRIPTION]
-获得星星果碎片
+Получите фрагменты: Звёздофрукт
 
 [BONUS_CARD_PIECE_CITRON]
-柚子碎片
+Фрагменты: Цитрон
 
 [BONUS_CARD_PIECE_CITRON_DESCRIPTION]
-获得充能柚子碎片
+Получите фрагменты: Цитрон
 
 [BONUS_CARD_PIECE_SUNSHROOM]
-阳光菇碎片
+Фрагменты: Солнечный гриб
 
 [BONUS_CARD_PIECE_SUNSHROOM_DESCRIPTION]
-获得阳光菇碎片
+Получите фрагменты: Солнечный гриб
 
 [BONUS_CARD_PIECE_STREETLAMP]
-路灯花碎片
+Фрагменты: Фонарный цветок
 
 [BONUS_CARD_PIECE_STREETLAMP_DESCRIPTION]
-获得路灯花碎片
+Получите фрагменты: Фонарный цветок
 
 [BONUS_CARD_PIECE_COFFEEBEAN]
-咖啡豆碎片
+Фрагменты: Кофейное зерно
 
 [BONUS_CARD_PIECE_COFFEEBEAN_DESCRIPTION]
-获得咖啡豆碎片
+Получите фрагменты: Кофейное зерно
 
 [BONUS_CARD_PIECE_PUFFSHROOM]
-小喷菇碎片
+Фрагменты: Пыхтящий гриб
 
 [BONUS_CARD_PIECE_PUFFSHROOM_DESCRIPTION]
-获得小喷菇碎片
+Получите фрагменты: Пыхтящий гриб
 
 [BONUS_CARD_PIECE_SUNBEAN]
-阳光豆碎片
+Фрагменты: Солнечный боб
 
 [BONUS_CARD_PIECE_SUNBEAN_DESCRIPTION]
-获得阳光豆碎片
+Получите фрагменты: Солнечный боб
 
 [BONUS_CARD_PIECE_MAGNETSHROOM]
-磁力菇碎片
+Фрагменты: Гриб-магнит
 
 [BONUS_CARD_PIECE_MAGNETSHROOM_DESCRIPTION]
-获得磁力菇碎片
+Получите фрагменты: Гриб-магнит
 
 [BONUS_CARD_PIECE_FUMESHROOM]
-大喷菇碎片
+Фрагменты: Дымогриб
 
 [BONUS_CARD_PIECE_FUMESHROOM_DESCRIPTION]
-获得大喷菇碎片
+Получите фрагменты: Дымогриб
 
 [BONUS_CARD_PIECE_HYPNOSHROOM]
-魅惑菇碎片
+Фрагменты: Гипногриб
 
 [BONUS_CARD_PIECE_HYPNOSHROOM_DESCRIPTION]
-获得魅惑菇碎片
+Получите фрагменты: Гипногриб
 
 [BONUS_CARD_PIECE_PEANUT]
-花生射手碎片
+Фрагменты: Арахис
 
 [BONUS_CARD_PIECE_PEANUT_DESCRIPTION]
-获得花生射手碎片
+Получите фрагменты: Арахис
 
 [BONUS_CARD_PIECE_OAKSHOOTER]
-橡木碎片
+Фрагменты: Дубовый лучник
 
 [BONUS_CARD_PIECE_OAKSHOOTER_DESCRIPTION]
-获得橡木弓手碎片
+Получите фрагменты: Дубовый лучник
 
 [BONUS_CARD_PIECE_CRACKER]
-竹员外碎片
+Фрагменты: Бамбук-хлопушка
 
 [BONUS_CARD_PIECE_CRACKER_DESCRIPTION]
-获得竹员外碎片
+Получите фрагменты: Бамбук-хлопушка
 
 [BONUS_CARD_PIECE_CHOMPER]
-大嘴花碎片
+Фрагменты: Зубастик
 
 [BONUS_CARD_PIECE_CHOMPER_DESCRIPTION]
-获得大嘴花碎片
+Получите фрагменты: Зубастик
 
 [BONUS_CARD_PIECE_SWEETPOTATO]
-甜薯碎片
+Фрагменты: Батат
 
 [BONUS_CARD_PIECE_SWEETPOTATO_DESCRIPTION]
-获得甜薯碎片
+Получите фрагменты: Батат
 
 [BONUS_CARD_PIECE_SAPFLING]
-树脂投手碎片
+Фрагменты: Смолопульта
 
 [BONUS_CARD_PIECE_SAPFLING_DESCRIPTION]
-获得树脂投手碎片
+Получите фрагменты: Смолопульта
 
 [BONUS_CARD_PIECE_GHOSTPEPPER]
-幽灵辣椒碎片
+Фрагменты: Призрачный перец
 
 [BONUS_CARD_PIECE_GHOSTPEPPER_DESCRIPTION]
-获得幽灵辣椒碎片
+Получите фрагменты: Призрачный перец
 
 [BONUS_CARD_PIECE_LILYPAD]
-莲叶碎片
+Фрагменты: Кувшинка
 
 [BONUS_CARD_PIECE_LILYPAD_DESCRIPTION]
-获得莲叶碎片
+Получите фрагменты: Кувшинка
 
 [BONUS_CARD_PIECE_BOWLINGBULB]
-保龄泡泡碎片
+Фрагменты: Боулинг-луковица
 
 [BONUS_CARD_PIECE_BOWLINGBULB_DESCRIPTION]
-获得保龄泡泡碎片
+Получите фрагменты: Боулинг-луковица
 
 [BONUS_CARD_PIECE_BANANA]
-香蕉火箭炮碎片
+Фрагменты: Бананомёт
 
 [BONUS_CARD_PIECE_BANANA_DESCRIPTION]
-获得香蕉火箭炮碎片
+Получите фрагменты: Бананомёт
 
 [BONUS_CARD_PIECE_GUACODILE]
-鳄梨碎片
+Фрагменты: Гуакодил
 
 [BONUS_CARD_PIECE_GUACODILE_DESCRIPTION]
-获得鳄梨碎片
+Получите фрагменты: Гуакодил
 
 [BONUS_CARD_PIECE_TANGLEKELP]
-缠绕水草碎片
+Фрагменты: Водоросли
 
 [BONUS_CARD_PIECE_TANGLEKELP_DESCRIPTION]
-获得缠绕水草碎片
+Получите фрагменты: Водоросли
 
 [BONUS_CARD_PIECE_HOMINGTHISTLE]
-导向蓟碎片
+Фрагменты: Самонаводящийся чертополох
 
 [BONUS_CARD_PIECE_HOMINGTHISTLE_DESCRIPTION]
-获得导向蓟碎片
+Получите фрагменты: Самонаводящийся чертополох
 
 [BONUS_CARD_PIECE_LOTUSSHOWER]
-莲小蓬碎片
+Фрагменты: Лотосовая лейка
 
 [BONUS_CARD_PIECE_LOTUSSHOWER_DESCRIPTION]
-获得莲小蓬碎片
+Получите фрагменты: Лотосовая лейка
 
 [BONUS_CARD_PIECE_LEMON]
-强酸柠檬碎片
+Фрагменты: Кислотный лимон
 
 [BONUS_CARD_PIECE_LEMON_DESCRIPTION]
-获得强酸柠檬碎片
+Получите фрагменты: Кислотный лимон
 
 [BONUS_ACCESSORY_PIECE_EPIC_FERTILIZER]
-肥料碎片
+Фрагменты: удобрение
 
 [BONUS_ACCESSORY_PIECE_EPIC_FERTILIZER_DESCRIPTION]
-获得高级肥料碎片
+Получите фрагменты: улучшенное удобрение
 
 [BONUS_ACCESSORY_PIECE_EPIC_DRUM]
-铁桶碎片
+Фрагменты: ведро
 
 [BONUS_ACCESSORY_PIECE_EPIC_DRUM_DESCRIPTION]
-获得精制铁桶碎片
+Получите фрагменты: прочное ведро
 
 [BONUS_ACCESSORY_PIECE_EPIC_EXPLODE]
-火药桶碎片
+Фрагменты: пороховая бочка
 
 [BONUS_ACCESSORY_PIECE_EPIC_EXPLODE_DESCRIPTION]
-获得高级火药桶碎片
-
+Получите фрагменты: улучшенная пороховая бочка
 
 [DANGER_ROOM_FESTIVAL_LEVEL_ONE_TITLE_WELCOME]
 欢迎来到无尽挑战——危机初现
@@ -35144,154 +34938,154 @@ MC Зом-Би
 Проверьте, правильно ли введён код активации
 
 [GEMS_RESTORE_CODE_RECHARGE_GOLDLEAF_LV0_SUCCEED_CONTENT]
-一阶黄金叶加装扮
+Золотой лист, ранг 1 + костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_AKEE_LV0_SUCCEED_CONTENT]
-一阶阿开木木加装扮
+Аки, ранг 1 + костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_REDSTINGER_LV0_SUCCEED_CONTENT]
-一阶红针花加装扮
+Красное жало, ранг 1 + костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_STALLIA_LV0_SUCCEED_CONTENT]
-一阶大丽菊加装扮
+Георгина, ранг 1 + костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_LAVAGAUVA_LV0_SUCCEED_CONTENT]
-一阶番石榴加装扮
+Лава Гуава, ранг 1 + костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_TOADSTOOL_LV0_SUCCEED_CONTENT]
-一阶金蟾菇加装扮
+Поганка, ранг 1 + костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_COTTONYETI_LV0_SUCCEED_CONTENT]
-一阶棉小雪加装扮
+Хлопковый снежок, ранг 1 + костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_JACKFRUIT_LV0_SUCCEED_CONTENT]
-一阶菠萝蜜加装扮
+Джекфрут, ранг 1 + костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_AGAVE_LV0_SUCCEED_CONTENT]
-一阶龙舌兰加装扮
+Агава, ранг 1 + костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_KIWIFRUIT_LV0_SUCCEED_CONTENT]
-一阶猕猴桃加装扮
+Обезьяний киви, ранг 1 + костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_WINTERSWEET_LV0_SUCCEED_CONTENT]
 一阶梅小美加装扮
 
 [GEMS_RESTORE_CODE_RECHARGE_DRAGONFRUIT_LV0_SUCCEED_CONTENT]
-一阶火龙果加装扮
+Питайя, ранг 1 + костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_PINKSTARFRUIT_LV0_SUCCEED_CONTENT]
-一阶天使星星果加装扮
+Звёздофрукт-ангел, ранг 1 + костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_MATCHFLOWER_LV0_SUCCEED_CONTENT]
-一阶火柴花加装扮
+Спичкоцвет, ранг 1 + костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_FLAMELADY_LV0_SUCCEED_CONTENT]
-一阶火焰花加装扮
+Огненная королева, ранг 1 + костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_GATLINGPEA_LV0_SUCCEED_CONTENT]
-一阶机枪豌豆加装扮
+Горохомёт, ранг 1 + костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_PHATBEET_LV0_SUCCEED_CONTENT]
-一阶魔音甜菜加装扮
+СвеклоБит, ранг 1 + костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_THYMEWARP_LV0_SUCCEED_CONTENT]
-一阶逆时草加装扮
+Тимьяновое искажение, ранг 1 + костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_CELERYSTALKER_LV0_SUCCEED_CONTENT]
-一阶潜伏芹菜加装扮
+Сельдерей лазутчик, ранг 1 + костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_SPORESHROOM_LV0_SUCCEED_CONTENT]
-一阶孢子菇加装扮
+Спорогриб, ранг 1 + костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_GARLIC_LV0_SUCCEED_CONTENT]
-一阶大蒜加装扮
+Чеснок, ранг 1 + костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_INTENSIVECARROT_LV0_SUCCEED_CONTENT]
-一阶复活萝卜加装扮
+Интенсивная морковь, ранг 1 + костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_CACTUS_LV0_SUCCEED_CONTENT]
-一阶仙人掌加装扮
+Кактус, ранг 1 + костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_NEKOTAIL_LV0_SUCCEED_CONTENT]
-一阶猫尾草加装扮
+Кошачий хвост, ранг 1 + костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_MORNINGGLORY_LV0_SUCCEED_CONTENT]
-一阶喇叭花加装扮
+Вьюнок-рупор, ранг 1 + костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_AKEE_LV3_SUCCEED_CONTENT]
-三阶阿开木木
+Аки, ранг 3
 
 [GEMS_RESTORE_CODE_RECHARGE_REDSTINGER_LV3_SUCCEED_CONTENT]
-三阶红针花
+Красное жало, ранг 3
 
 [GEMS_RESTORE_CODE_RECHARGE_STALLIA_LV3_SUCCEED_CONTENT]
-三阶大丽菊
+Георгина, ранг 3
 
 [GEMS_RESTORE_CODE_RECHARGE_LAVAGAUVA_LV3_SUCCEED_CONTENT]
-三阶番石榴
+Лава Гуава, ранг 3
 
 [GEMS_RESTORE_CODE_RECHARGE_TOADSTOOL_LV3_SUCCEED_CONTENT]
 三阶金蟾菇
 
 [GEMS_RESTORE_CODE_RECHARGE_COTTONYETI_LV3_SUCCEED_CONTENT]
-三阶棉小雪
+Хлопковый снежок, ранг 3
 
 [GEMS_RESTORE_CODE_RECHARGE_JACKFRUIT_LV3_SUCCEED_CONTENT]
-三阶菠萝蜜
+Джекфрут, ранг 3
 
 [GEMS_RESTORE_CODE_RECHARGE_AGAVE_LV3_SUCCEED_CONTENT]
-三阶龙舌兰
+Агава, ранг 3
 
 [GEMS_RESTORE_CODE_RECHARGE_KIWIFRUIT_LV3_SUCCEED_CONTENT]
-三阶猕猴桃
+Обезьяний киви, ранг 3
 
 [GEMS_RESTORE_CODE_RECHARGE_WINTERSWEET_LV3_SUCCEED_CONTENT]
 三阶梅小美
 
 [GEMS_RESTORE_CODE_RECHARGE_DRAGONFRUIT_LV3_SUCCEED_CONTENT]
-三阶火龙果
+Питайя, ранг 3
 
 [GEMS_RESTORE_CODE_RECHARGE_PINKSTARFRUIT_LV3_SUCCEED_CONTENT]
-三阶天使星星果
+Звёздофрукт-ангел, ранг 3
 
 [GEMS_RESTORE_CODE_RECHARGE_MATCHFLOWER_LV3_SUCCEED_CONTENT]
-三阶火柴花
+Спичкоцвет, ранг 3
 
 [GEMS_RESTORE_CODE_RECHARGE_FLAMELADY_LV3_SUCCEED_CONTENT]
-三阶火焰花
+Огненная королева, ранг 3
 
 [GEMS_RESTORE_CODE_RECHARGE_GATLINGPEA_LV3_SUCCEED_CONTENT]
-三阶机枪豌豆
+Горохомёт, ранг 3
 
 [GEMS_RESTORE_CODE_RECHARGE_PHATBEET_LV3_SUCCEED_CONTENT]
-三阶魔音甜菜
+СвеклоБит, ранг 3
 
 [GEMS_RESTORE_CODE_RECHARGE_THYMEWARP_LV3_SUCCEED_CONTENT]
-三阶逆时草
+Тимьяновое искажение, ранг 3
 
 [GEMS_RESTORE_CODE_RECHARGE_CELERYSTALKER_LV3_SUCCEED_CONTENT]
-三阶潜伏芹菜
+Сельдерей лазутчик, ранг 3
 
 [GEMS_RESTORE_CODE_RECHARGE_SPORESHROOM_LV3_SUCCEED_CONTENT]
-三阶孢子菇
+Спорогриб, ранг 3
 
 [GEMS_RESTORE_CODE_RECHARGE_GARLIC_LV3_SUCCEED_CONTENT]
-三阶大蒜
+Чеснок, ранг 3
 
 [GEMS_RESTORE_CODE_RECHARGE_INTENSIVECARROT_LV3_SUCCEED_CONTENT]
-三阶复活萝卜
+Интенсивная морковь, ранг 3
 
 [GEMS_RESTORE_CODE_RECHARGE_CACTUS_LV3_SUCCEED_CONTENT]
-三阶仙人掌
+Кактус, ранг 3
 
 [GEMS_RESTORE_CODE_RECHARGE_NEKOTAIL_LV3_SUCCEED_CONTENT]
-三阶猫尾草
+Кошачий хвост, ранг 3
 
 [GEMS_RESTORE_CODE_RECHARGE_MORNINGGLORY_LV3_SUCCEED_CONTENT]
-三阶喇叭花
+Вьюнок-рупор, ранг 3
 
 [GEMS_RESTORE_CODE_RECHARGE_ROSESWORDMAN_LV2_SUCCEED_CONTENT]
-二阶玫瑰剑客
+Роза-фехтовальщица, ранг 2
 
 [STARCHALLENGE_SKYCITY_FINALE]
 Победите истребитель-трансформер Доктора Зомбосса.
@@ -47500,10 +47294,10 @@ SDK初始化失败
 Позволяет сажать нелетающие растения на крышу
 
 [BONUS_CARD_PIECE_FLOWERPOT]
-花盆碎片
+Фрагменты: Цветочный горшок
 
 [BONUS_CARD_PIECE_FLOWERPOT_DESCRIPTION]
-获得花盆碎片
+Получите фрагменты: Цветочный горшок
 
 [STORE_PRODUCT_AVATAR_FLOWERPOT_TITLE]
 花盆装扮
@@ -47532,10 +47326,10 @@ SDK初始化失败
 Позволяет сажать обычные растения на Луне
 
 [BONUS_CARD_PIECE_COSMOSS]
-宇宙苔藓碎片
+Фрагменты: Космический мох
 
 [BONUS_CARD_PIECE_COSMOSS_DESCRIPTION]
-获得宇宙苔藓碎片
+Получите фрагменты: Космический мох
 
 [STORE_PRODUCT_AVATAR_COSMOSS_TITLE]
 宇宙苔藓装扮
@@ -51967,7 +51761,7 @@ X{NUM}刷新
 Макс. уровень
 
 [BONUS_ATTRIBUTES]
-加成属性
+Бонусы
 
 [PLANT_CLASSIFY]
 Категории растений
@@ -54499,7 +54293,7 @@ VIP剩余时间
 礼包已失效,请刷新界面
 
 [BUNDLE_OUT_OF_TIME]
-礼包已过期
+Срок набора истёк
 
 [CARNIVAL_DESCRIPTION_TITLE]
 狂欢嘉年华活动说明
@@ -57706,9 +57500,9 @@ BOSS关卡
 Сообщение
 
 [BONUS_ROLL_TEXT]
-剧院逛累了？
-现在可以一次使用10个
-或100个电力豆，直接获得奖励
+Устали гулять по театру?
+Теперь можно потратить сразу 10
+или 100 энергобобов и сразу получить награду
 
 [ROLL_1]
 1电力豆
@@ -88523,308 +88317,308 @@ FPS：{NUM}
 恭喜您被选中成为今日最幸运玩家
 
 [AVATARCOLLECTIONS_TITLE]
-收藏册
+Коллекция
 
 [AVATARCOLLECTION_DESCRIPTION_TITLE]
-功能说明
+Как это работает
 
 [AVATARCOLLECTION_DESCRIPTION]
-1、收藏册中拥有不同的主题内容，每一个主题内容下都会有若干个符合主题且需要收藏的物品，玩家可以查看所需收藏品的详细信息。
-2、当玩家将某一主题下需要收藏的物品都收集完毕后，会获得一个符合主题的超级奖励。
+1. В коллекции есть разные темы, и в каждой — несколько предметов, которые нужно собрать. Можно посмотреть подробности о каждом из них.
+2. Когда все предметы темы собраны, вы получаете суперприз в её стиле.
 
 [AVATARCOLLECTIONS_PROGRESS]
-收集进度:{NUMBER1}/{NUMBER2}
+Собрано: {NUMBER1}/{NUMBER2}
 
 [AVATARCOLLECTIONS_THEME_TITLE0]
-圣诞快乐！
+С Рождеством!
 
 [AVATARCOLLECTIONS_THEME_DES0]
-缤纷圣诞，心愿闪亮！
+Яркое Рождество — сияющие желания!
 
 [AVATARCOLLECTIONS_THEME_TITLE1]
-新年到
+Новый год
 
 [AVATARCOLLECTIONS_THEME_DES1]
-新年福到，福星高照！
+Новый год пришёл — счастье в дом!
 
 [AVATARCOLLECTIONS_THEME_TITLE2]
-童心未泯
+Вечное детство
 
 [AVATARCOLLECTIONS_THEME_DES2]
-纯真如初，梦想依旧！
+Чисто, как в детстве, и мечты всё те же!
 
 [AVATARCOLLECTIONS_HEAD_ID_25657]
-童心未泯
+Вечное детство
 
 [AVATARCOLLECTIONS_HEAD_DES_ID_25657]
-纯真如初，梦想依旧！
+Чисто, как в детстве, и мечты всё те же!
 
 [AVATARCOLLECTIONS_THEME_TITLE3]
-惊魂万圣夜
+Ночь Хеллоуина
 
 [AVATARCOLLECTIONS_THEME_DES3]
-南瓜灯亮，惊魂夜魅！
+Тыквы горят — ночь ужасов!
 
 [AVATARCOLLECTIONS_THEME_TITLE4]
-现代科技
+Хай-тек
 
 [AVATARCOLLECTIONS_THEME_DES4]
-科技赋能，火力无限！
+Технологии дают силу, огневая мощь — без предела!
 
 [AVATARCOLLECTIONS_HEAD_ID_25658]
-现代科技
+Хай-тек
 
 [AVATARCOLLECTIONS_HEAD_DES_ID_25658]
-科技赋能，火力无限！
+Технологии дают силу, огневая мощь — без предела!
 
 [AVATARCOLLECTIONS_THEME_TITLE5]
-别忘了绅士
+Истинный джентльмен
 
 [AVATARCOLLECTIONS_THEME_DES5]
-风度翩翩，优雅永存！
+Изящество и элегантность — навсегда!
 
 [AVATARCOLLECTIONS_THEME_TITLE6]
-童趣派对
+Детский праздник
 
 [AVATARCOLLECTIONS_THEME_DES6]
-童年的玩具最好玩！
+Игрушки из детства — самые лучшие!
 
 [AVATARCOLLECTIONS_HEAD_ID_25679]
-童趣派对
+Детский праздник
 
 [AVATARCOLLECTIONS_HEAD_DES_ID_25679]
-童年的玩具最好玩！
+Игрушки из детства — самые лучшие!
 
 [AVATARCOLLECTIONS_THEME_TITLE7]
-就是这么豪
+Шикуем!
 
 [AVATARCOLLECTIONS_THEME_DES7]
-金钱在手，天下我有！
+Деньги в руках — весь мир у ног!
 
 [AVATARCOLLECTIONS_HEAD_ID_25680]
-就是这么豪
+Шикуем!
 
 [AVATARCOLLECTIONS_HEAD_DES_ID_25680]
-金钱在手，天下我有！
+Деньги в руках — весь мир у ног!
 
 [AVATARCOLLECTIONS_THEME_TITLE8]
-武侠国风
+Мир уся
 
 [AVATARCOLLECTIONS_THEME_DES8]
-千秋万载，一统江湖！
+На тысячу лет — единый мир боевых искусств!
 
 [AVATARCOLLECTIONS_THEME_TITLE9]
-大智若愚
+Мудрый простак
 
 [AVATARCOLLECTIONS_THEME_DES9]
-一加一等于二吗？
+Один плюс один — разве два?
 
 [AVATARCOLLECTIONS_HEAD_ID_25682]
-大智若愚
+Мудрый простак
 
 [AVATARCOLLECTIONS_HEAD_DES_ID_25682]
-一加一等于二吗？
+Один плюс один — разве два?
 
 [AVATARCOLLECTIONS_THEME_TITLE10]
-大闹天宫
+Переполох в небесах
 
 [AVATARCOLLECTIONS_THEME_DES10]
-十万天兵有什么好怕的
+Чего бояться сотни тысяч небесных воинов?
 
 [AVATARCOLLECTIONS_HEAD_ID_25681]
-大闹天宫
+Переполох в небесах
 
 [AVATARCOLLECTIONS_HEAD_DES_ID_25681]
-十万天兵有什么好怕的
+Чего бояться сотни тысяч небесных воинов?
 
 [AVATARCOLLECTIONS_THEME_TITLE11]
-青春活力
+Юная энергия
 
 [AVATARCOLLECTIONS_THEME_DES11]
-纪念我们逝去的青春
+В память о нашей ушедшей юности
 
 [AVATARCOLLECTIONS_THEME_TITLE12]
-神秘力量
+Тайная сила
 
 [AVATARCOLLECTIONS_THEME_DES12]
-聚能！进化！电击！
+Заряд! Эволюция! Разряд!
 
 [AVATARCOLLECTIONS_HEAD_ID_25683]
-神秘力量
+Тайная сила
 
 [AVATARCOLLECTIONS_HEAD_DES_ID_25683]
-聚能！进化！电击！
+Заряд! Эволюция! Разряд!
 
 [AVATARCOLLECTIONS_THEME_TITLE13]
-夏日派对
+Летняя вечеринка
 
 [AVATARCOLLECTIONS_THEME_DES13]
-热力全开，嗨翻夏日
+Полный жар — жаркое лето!
 
 [AVATARCOLLECTIONS_HEAD_ID_25715]
-全息投影
+Голограмма
 
 [AVATARCOLLECTIONS_HEAD_DES_ID_25715]
-来去无影，拳路无踪
+Приходит и уходит без тени, удары — без следа
 
 [AVATARCOLLECTIONS_THEME_TITLE14]
-海底迷踪
+Тайны глубин
 
 [AVATARCOLLECTIONS_THEME_DES14]
-蔚蓝海域，暗潮涌动
+Лазурное море, тёмные течения в глубине
 
 [AVATARCOLLECTIONS_HEAD_ID_25716]
-海底迷踪
+Тайны глубин
 
 [AVATARCOLLECTIONS_HEAD_DES_ID_25716]
-蔚蓝海域，暗潮涌动
+Лазурное море, тёмные течения в глубине
 
 [AVATARCOLLECTIONS_THEME_TITLE15]
-究极进化
+Предельная эволюция
 
 [AVATARCOLLECTIONS_THEME_DES15]
-挣脱枷锁，血脉暴走
+Сбросить оковы — дать волю крови
 
 [AVATARCOLLECTIONS_HEAD_ID_25774]
-究极进化
+Предельная эволюция
 
 [AVATARCOLLECTIONS_HEAD_DES_ID_25774]
-挣脱枷锁，血脉暴走
+Сбросить оковы — дать волю крови
 
 [AVATARCOLLECTIONS_THEME_TITLE16]
-异界穿梭
+Сквозь миры
 
 [AVATARCOLLECTIONS_THEME_DES16]
-破除次元壁，穿行回廊间
+Сломать стену измерений и пройти по коридорам миров
 
 [AVATARCOLLECTIONS_HEAD_ID_25775]
-异界穿梭
+Сквозь миры
 
 [AVATARCOLLECTIONS_HEAD_DES_ID_25775]
-破除次元壁，穿行回廊间
+Сломать стену измерений и пройти по коридорам миров
 
 [AVATARCOLLECTIONS_HEAD_ID_25807]
-凛冬将至
+Зима близко
 
 [AVATARCOLLECTIONS_HEAD_DES_ID_25807]
-风携雪，雨夹霜，百地覆苍蔽寒芒
+Ветер несёт снег, дождь с инеем — земля укрыта холодным блеском
 
 [AVATARCOLLECTIONS_HEAD_ID_25866]
-万物有灵
+Всё живое
 
 [AVATARCOLLECTIONS_HEAD_DES_ID_25866]
-在每一个最微小的角落，找寻生命的真谛
+Искать смысл жизни в каждом крошечном уголке
 
 [AVATARCOLLECTIONS_HEAD_ID_25869]
-恶魔之影
+Тень демона
 
 [AVATARCOLLECTIONS_HEAD_DES_ID_25869]
-憎恶、狩猎、最终成为恶魔，这是每位恶魔猎手的宿命
+Ненавидеть, охотиться и в конце концов стать демоном — такова судьба каждого охотника на демонов
 
 [AVATARCOLLECTIONS_HEAD_ID_25904]
-影焰燃灯
+Фонарь теней
 
 [AVATARCOLLECTIONS_HEAD_DES_ID_25904]
-夜幕深处，点亮指引魂魄的冥灯
+В глубине ночи зажечь фонарь, что ведёт души
 
 [AVATARCOLLECTIONS_HEAD_ID_25922]
-万界终点
+Конец миров
 
 [AVATARCOLLECTIONS_HEAD_DES_ID_25922]
-他将带来万界终结
+Он принесёт конец всем мирам
 
 [AVATARCOLLECTIONS_HEAD_ID_25951]
-剑之哀伤
+Скорбь меча
 
 [AVATARCOLLECTIONS_HEAD_DES_ID_25951]
-在极北寒冰中孕育的魔剑，始终缠绕撕碎万物的剑气
+Демонический меч, рождённый в вечных льдах крайнего севера, всегда окутан аурой, что рвёт всё на части
 
 [AVATARCOLLECTIONS_HEAD_ID_25952]
-花与蝶之歌
+Песнь цветов и бабочек
 
 [AVATARCOLLECTIONS_HEAD_DES_ID_25952]
-在蝴蝶的梦中，始终烙印着遥远花园的记忆
+В снах бабочки навсегда запечатлена память о далёком саде
 
 [AVATARCOLLECTIONS_HEAD_ID_25979]
-苍龙御风
+Дракон ветров
 
 [AVATARCOLLECTIONS_HEAD_DES_ID_25979]
-青风藏翠影，苍龙化神兵
+Зелёный ветер прячет изумрудную тень, лазурный дракон становится божественным оружием
 
 [AVATARCOLLECTIONS_HEAD_ID_25808]
-金鞍贺岁
+Золотое седло
 
 [AVATARCOLLECTIONS_HEAD_DES_ID_25808]
-马踏新春，时来运转
+Конь вступает в Новый год — и удача поворачивается к вам
 
 [AVATARCOLLECTIONS_THEME_TITLE17]
-无尽星空
+Бескрайний космос
 
 [AVATARCOLLECTIONS_THEME_DES17]
-凝视黑洞，直到黑洞回望
+Смотри в чёрную дыру, пока она не посмотрит в ответ
 
 [AVATARCOLLECTIONS_THEME_TITLE18]
-凛冬将至
+Зима близко
 
 [AVATARCOLLECTIONS_THEME_DES18]
-冰与风同往，霜与雪共降
+Лёд идёт с ветром, иней — со снегом
 
 [AVATARCOLLECTIONS_THEME_TITLE19]
-金鞍贺岁
+Золотое седло
 
 [AVATARCOLLECTIONS_THEME_DES19]
-马年行大运，金鞍送吉祥
+Год Коня приносит удачу, золотое седло — счастье
 
 [AVATARCOLLECTIONS_THEME_TITLE20]
-寻迹敦煌
+По следам Дуньхуана
 
 [AVATARCOLLECTIONS_THEME_DES20]
-丝路寻迹，辉耀敦煌
+По следам Шёлкового пути — сияние Дуньхуана
 
 [AVATARCOLLECTIONS_THEME_TITLE21]
-万物有灵
+Всё живое
 
 [AVATARCOLLECTIONS_THEME_DES21]
-万物皆有灵，十方映生机
+У всего есть душа, и всюду жизнь
 
 [AVATARCOLLECTIONS_THEME_TITLE22]
-恶魔之影
+Тень демона
 
 [AVATARCOLLECTIONS_THEME_DES22]
-拘魔为影，狩猎恶徒
+Пленить демона тенью и охотиться на злодеев
 
 [AVATARCOLLECTIONS_THEME_TITLE23]
-影焰燃灯
+Фонарь теней
 
 [AVATARCOLLECTIONS_THEME_DES23]
-燃魂之火，必以魂熄
+Огонь, что сжигает души, гаснет лишь душой
 
 [AVATARCOLLECTIONS_THEME_TITLE24]
-万界终点
+Конец миров
 
 [AVATARCOLLECTIONS_THEME_DES24]
-司掌终焉，毁灭万界
+Властвовать концом и разрушить все миры
 
 [AVATARCOLLECTIONS_THEME_TITLE25]
-剑之哀伤
+Скорбь меча
 
 [AVATARCOLLECTIONS_THEME_DES25]
-必须要有一位魔剑剑主！
+У демонического меча должен быть хозяин!
 
 [AVATARCOLLECTIONS_THEME_TITLE26]
-花与蝶之歌
+Песнь цветов и бабочек
 
 [AVATARCOLLECTIONS_THEME_DES26]
-繁花开处，蝶舞翩翩
+Где цветут цветы, там кружатся бабочки
 
 [AVATARCOLLECTIONS_THEME_TITLE27]
-苍龙御风
+Дракон ветров
 
 [AVATARCOLLECTIONS_THEME_DES27]
-风中传来龙吟
+Ветер доносит рёв дракона
 
 [AVATARCOLLECTIONS_NOT_EXIST]
-未拥有
+Нет в наличии
 
 [PLANTING_NOT_ON_SNOWMAN]
 Нельзя сажать на снеговика
@@ -90242,10 +90036,10 @@ Z-мех
 此植物无能量豆大招
 
 [BONUS_CARD_PIECE_UNCHARTED_HAYSTACK]
-草垛碎片
+Фрагменты: стог сена
 
 [BONUS_CARD_PIECE_UNCHARTED_HAYSTACK_DESCRIPTION]
-获得草垛碎片
+Получите фрагменты: стог сена
 
 [PLANTING_NEED_UNCHARTED_HAYSTACK_FIRST]
 Сначала положите стог сена
