@@ -1506,13 +1506,13 @@ $
 Рекорд:
 
 [DANGER_ROOM_HIGHEST_LEVEL_REACHED]
-最高冲击关卡: %d
+Лучший уровень: %d
 
 [DANGER_ROOM_LEVEL_NAME]
 Опасный остров - Уровень {LEVEL_NUMBER}
 
 [DANGER_ROOM_LEVEL_NUMBER]
-第 {LEVEL_NUMBER} 关
+Уровень {LEVEL_NUMBER}
 
 [DANGER_ROOM_LIVES_LEFT]
 Жизней осталось:
@@ -1539,16 +1539,16 @@ $
 Сундук мертвеца - Уровень {LEVEL_NUMBER}
 
 [DANGER_ROOM_SKYCITY_LEVEL_NAME]
-飞行机坟场 - 第 {LEVEL_NUMBER} 关
+Кладбище самолётов — уровень {LEVEL_NUMBER}
 
 [DANGER_ROOM_SKYCITY_TITLE_WELCOME]
-欢迎来到飞行机坟场！
+Добро пожаловать на Кладбище самолётов!
 
 [DANGER_ROOM_KONGFU_LEVEL_NAME]
-扫地武僧的坟墓 - 第 {LEVEL_NUMBER} 关
+Гробница монаха-подметальщика — уровень {LEVEL_NUMBER}
 
 [DANGER_ROOM_KONGFU_TITLE_WELCOME]
-欢迎来到扫地武僧的坟墓！
+Добро пожаловать в Гробницу монаха-подметальщика!
 
 [DANGER_ROOM_PIRATE_TITLE_WELCOME]
 Добро пожаловать в Сундук мертвеца!
@@ -1560,7 +1560,7 @@ $
 Восстанавливает до {MOWER_COUNT} пропавших косилок в начале уровня
 
 [DANGER_ROOM_REWARD_MOWER_DESC_SINGULAR]
-在关卡开始时恢复一个失去的小推车。
+Восстанавливает 1 пропавшую газонокосилку в начале уровня.
 
 [DANGER_ROOM_REWARD_PLANTFOOD_DESC]
 Вы начинаете уровень с {PF_COUNT} дополнительными удобрениями
@@ -1687,7 +1687,7 @@ x {NUMBER}
 第一赛季
 
 [CUSTOMER]
-创意庭院
+Творческий двор
 
 [RANK_AVATAR_CONTENT_CONTENT]
 致在第一赛季的创意庭院中努力创作的玩家
@@ -7256,7 +7256,7 @@ X型
 Магазин
 
 [DANGERROOM_TRAINING_RECORD_LEVEL]
-记录{NUMBER}关
+Рекорд: {NUMBER} ур.
 
 [WORLD_NAME_COMING_SOON]
 Скоро
@@ -10763,10 +10763,10 @@ UC至尊大礼包
 请前往App Store下载正式版本进行游戏
 
 [DANGERROOM_CLOSED_TITLE]
-无法开始
+Не удаётся начать
 
 [DANGERROOM_CLOSED]
-可能是网络故障，或者无尽模式已经结束
+Возможно, сбой сети или бесконечный режим уже закончился
 
 [NETWORK_NOT_CONNECTED_ON_FIRST_LOGIN]
 При первом запуске новой версии игре нужно загрузить данные из сети. Включите интернет.
@@ -12499,8 +12499,8 @@ UC至尊大礼包
 Вершина владения внутренней силой. Крайне опасен.
 
 [ELITE_ZOMBIE_TIPS_TEXT_KONGFU_ZOMBOSS_QIGONG]
-气功教主可以释放金钟罩技能。
-金钟罩共有冰、火两个属性，需要使用对应的克制属性对韧性条造成伤害，金钟罩持续期间，气功教主会缓慢为自己恢复血量，直至阶段上限。
+Патриарх цигун может применять Золотой колокол.
+У колокола два свойства — лёд и огонь: урон по шкале стойкости наносит только противоположная стихия. Пока колокол действует, Патриарх цигун медленно восстанавливает здоровье до предела этапа.
 
 [ZOMBIE_KONGFU_ZOMBOSS_EXPLOSIVE]
 Пороховой демон
@@ -13616,7 +13616,7 @@ PopCap Games представляет
 {NPC_ENTER:crazydave}{SAY}10 капсул и 100 алмазов уже у тебя - не забудь открыть. Удачи!
 
 [CUSTOMER_TEL_INFO]
-客服QQ：4008932088 服务时间：9:00-18:00
+Поддержка QQ: 4008932088, время работы: 9:00–18:00
 
 [WISH_PANEL_TEXT_CONTENT]
 许愿池会在每天^00FF00 晚上12点^oldclr 自动刷新
@@ -16644,7 +16644,7 @@ Z公司技术支持僵尸从天而降，随后扔出可以爆炸的电脑
 Водные растения сажаются только в воду
 
 [DANGER_ROOM_BUTTON_RESET]
-更换未选中的卡片
+Сменить невыбранные карты
 
 [STORE_CATEGORY_NAME_LUCKYLEAF_DESC]
 Счастливый клад
@@ -16697,16 +16697,16 @@ Z公司技术支持僵尸从天而降，随后扔出可以爆炸的电脑
 Фрагменты: {PIECES}
 
 [DANGER_ROOM_PLAYER_TITLE]
-称   号:
+Звание:
 
 [DANGER_ROOM_PLAYER_HIGHEST_SCORE]
-最高积分:
+Рекорд очков:
 
 [DANGER_ROOM_PLAYER_CURRENT_REWARD]
-当前奖励:
+Текущая награда:
 
 [DANGER_ROOM_PLAYER_REWARD_GET]
-奖励发放:
+Выдача наград:
 
 [DANGER_ROOM_PLAYER_REWARD_GET_VALUE]
 {DAY_COUNT} дн.
@@ -16715,33 +16715,33 @@ Z公司技术支持僵尸从天而降，随后扔出可以爆炸的电脑
 x {REWARD_COUNT}
 
 [DANGER_ROOM_PLAYER_BTN_EXCHANGE]
-前往植物兑换
+Обмен растений
 
 [DANGER_ROOM_PLAYER_BTN_RULE]
-详细规则
+Подробные правила
 
 [DANGER_ROOM_PLAYER_BTN_REWARD]
 Забрать награду
 
 [DANGERROOM_REQUEST_RANK_LIST]
-显示排行榜
+Рейтинг
 
 [DANGER_ROOM_TIP_TITLE_1]
-危机初现
+Первые признаки беды
 
 [DANGER_ROOM_TIP_TITLE_2]
-激烈交锋
+Жаркая схватка
 
 [DANGER_ROOM_TIP_TITLE_3]
-僵尸围城
+Осада зомби
 
 [DANGER_ROOM_TIP_TITLE_4]
-最后之战
+Последняя битва
 
 [DANGER_ROOM_TIP_CONTENT]
-进    度：{PROGRESS_COUNT}/{MAX_COUNT}
-过关奖励：x{REWARD_COUNT}
-积    分：{SCORE_COUNT}
+Прогресс: {PROGRESS_COUNT}/{MAX_COUNT}
+Награда: x{REWARD_COUNT}
+Очки: {SCORE_COUNT}
 
 [GIFT_GET_TITLE]
 Бонусный набор
@@ -16771,34 +16771,34 @@ x {REWARD_COUNT}
 100000金币，双重射手，50钻石
 
 [DANGER_ROOM_TITLE_LEVEL_1]
-Lv.9神话缔造者
+Ур. 9 Творец легенд
 
 [DANGER_ROOM_TITLE_LEVEL_2]
-Lv.8僵尸终结者
+Ур. 8 Терминатор зомби
 
 [DANGER_ROOM_TITLE_LEVEL_3]
-Lv.7僵尸屠夫
+Ур. 7 Мясник зомби
 
 [DANGER_ROOM_TITLE_LEVEL_4]
-Lv.6僵尸克星
+Ур. 6 Гроза зомби
 
 [DANGER_ROOM_TITLE_LEVEL_5]
-Lv.5僵尸杀手
+Ур. 5 Убийца зомби
 
 [DANGER_ROOM_TITLE_LEVEL_6]
-Lv.4猎僵大师
+Ур. 4 Мастер-охотник
 
 [DANGER_ROOM_TITLE_LEVEL_7]
-Lv.3熟练猎手
+Ур. 3 Опытный охотник
 
 [DANGER_ROOM_TITLE_LEVEL_8]
-Lv.2菜鸟猎手
+Ур. 2 Охотник-новичок
 
 [DANGER_ROOM_TITLE_LEVEL_9]
-Lv.1新手上路
+Ур. 1 Первые шаги
 
 [DANGER_ROOM_ACCOUNT_DESC]
-你已经通关 ^00e46e 第{LEVEL_COUNT}层 ^oldclr ，获得 ^00e46e {SCORE_COUNT} ^oldclr 无尽积分，当前称号为 ^00e46e {ACCOUNT_NAME} ^oldclr ！
+Вы прошли ^00e46e {LEVEL_COUNT} этаж ^oldclr, получили ^00e46e {SCORE_COUNT} ^oldclr бесконечных очков, ваше звание — ^00e46e {ACCOUNT_NAME} ^oldclr!
 
 [NOT_IN_ACTIVITY_TIME]
 不在活动时间内
@@ -16831,13 +16831,13 @@ Lv.1新手上路
 没有足够次数
 
 [DANGERROOM_BUYLIFE_FAILED_TITLE]
-购买失败
+Покупка не удалась
 
 [DANGERROOM_START_FAILED]
-无法开始无尽模式
+Не удаётся начать бесконечный режим
 
 [DANGERROOM_BUYLIFE_FAILED]
-可能是网络故障，请稍后重试。
+Возможно, сбой сети, попробуйте позже.
 
 [NOT_ENOUGH_LIFE_SOLD_OUT]
 今日无尽挑战次数已用光
@@ -16847,7 +16847,7 @@ Lv.1新手上路
 只需50钻即可购买一次挑战次数，确认要购买吗？
 
 [DANGERROOM_BUY_BUTTON]
-买买买！
+Купить!
 
 [DANGERROOM_NOT_BUY_BUTTON]
 Я подумаю
@@ -16886,8 +16886,8 @@ Lv.1新手上路
 Получено!
 
 [DANGERROOM_BONUS_REOBETAINED]
-补领钻石成功
-共计补领了{GEMS}钻石
+Алмазы получены
+Всего получено {GEMS} алмазов
 
 [REWARD_GET_TIP_TEXT]
 你在上期无尽挑战中最高获得{SCORE_COUNT}分，获得称号：{ACCOUNT_NAME}，获得排名奖励{REWARD_COUNT}{REWARD_NAME}。
@@ -16896,19 +16896,19 @@ Lv.1新手上路
 Не удалось получить
 
 [DANGERROOM_LEVEL_REWARD_BTN]
-补领奖励
+Забрать награду
 
 [REWARD_GET_TIP_FAILED_TEXT]
 没有可以领取的无尽奖励，可能是奖励并未开放或您已领取过本次奖励。
 
 [DANGERROOM_BONUS_UNCONNECTED_INLEVEL]
-由于网络故障，奖励中的钻石领取失败！
-（金币和碎片可正常领取）
-在网络改善后
-排行榜处或跳关时可补领钻石奖励。
+Из-за сбоя сети алмазы из награды не получены!
+(Монеты и фрагменты получены как обычно)
+Когда связь наладится,
+заберите алмазы в рейтинге или при пропуске уровней.
 
 [DANGERROOM_BONUS_UNCONNECTED]
-由于没有网络连接，无尽奖励领取失败！
+Нет подключения к сети — награда бесконечного испытания не получена!
 
 [RANK_INFO]
 排名信息
@@ -16997,7 +16997,7 @@ Lv.1 新手上路(0积分)                8钻石
 明日
 
 [DANGERROOM_PLANTSTORE_NEED_CONNECT]
-自动刷新需要联网
+Для автообновления нужен интернет
 
 [STEADY_MAX]
 已强化到最高等级
@@ -17514,16 +17514,16 @@ Lv.1 新手上路(0积分)                8钻石
 Получите фрагменты: улучшенная пороховая бочка
 
 [DANGER_ROOM_FESTIVAL_LEVEL_ONE_TITLE_WELCOME]
-欢迎来到无尽挑战——危机初现
+Бесконечное испытание — Первые признаки беды
 
 [DANGER_ROOM_FESTIVAL_LEVEL_TWO_TITLE_WELCOME]
-欢迎来到无尽挑战——激烈交锋
+Бесконечное испытание — Жаркая схватка
 
 [DANGER_ROOM_FESTIVAL_LEVEL_THREE_TITLE_WELCOME]
-欢迎来到无尽挑战——僵尸围城
+Бесконечное испытание — Осада зомби
 
 [DANGER_ROOM_FESTIVAL_LEVEL_FOUR_TITLE_WELCOME]
-欢迎来到无尽挑战——最后之战
+Бесконечное испытание — Последняя битва
 
 [SNAKE_HIT_BLOCK_MESSAGE]
 怎么回事，脑袋好痛……
@@ -18348,10 +18348,10 @@ Lv.1 新手上路(0积分)                8钻石
 今日已售完，明天有新货
 
 [BOSS_FIGHT_START]
-挑战BOSS
+Вызов БОССУ
 
 [BOSS_FIGHT_CLOSED]
-BOSS挑战活动未开放。
+Испытание БОССА сейчас закрыто.
 
 [BOSS_FIGHT_TIME_OPENED]
 00:00:00
@@ -18363,7 +18363,7 @@ BOSS挑战活动未开放。
 Событие завершено
 
 [BOSS_FIGHT_COMPLETED]
-您已完成今日的BOSS挑战！
+Вы уже прошли испытание БОССА сегодня!
 
 [SALES_TITLE]
 新年特惠
@@ -20994,7 +20994,7 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Получает урон, только если сбить её с Гаргантюа-гвардейца. Сбежав, может вернуться на поле
 
 [ELITE_ZOMBIE_TIPS_TEXT_FAIRY_TALE_IMP_ELITE]
-^573701^经过特训后能够免疫控制、变形、秒杀^oldclr^
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству^oldclr^
 
 [ZOMBIE_DARK_JUGGLER_ELITE]
 Элитный зомби-шут
@@ -21006,7 +21006,7 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Время от времени Элитный зомби-шут поглощает все снаряды на поле, а потом, двигаясь вверх и вниз, выпускает их обратно
 
 [ELITE_ZOMBIE_TIPS_TEXT_DARK_JUGGLER_ELITE]
-^573701^经过特训后能够免疫控制、变形、秒杀^oldclr^
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству^oldclr^
 
 [ZOMBIE_LADDER]
 Зомби с лестницей
@@ -24389,77 +24389,77 @@ QQ поддержки:  4008932088
 补单失败，未查询到缺失的订单，请稍候再试。
 
 [DANGERROOM_SKIP_LEVEL_TITLE]
-跳过关卡
+Пропустить уровни
 
 [DANGERROOM_SKIP_LEVEL_MSG]
-跳过关卡
+Пропустить уровни
 
 [DANGERROOM_SKIP_LEVEL_NEXT_BOSS_MSG]
-跳{NUMS}关
+Пропустить {NUMS} ур.
 
 [DANGERROOM_ENTER_LEVEL_MSG]
-进入关卡
+Начать уровень
 
 [DANGERROOM_SKIP_TXT]
-您昨天已通过第{LEVEL}层，获得直接跳至{TOLEVEL}层权限，是否确认跳过？（跳过关卡同样可以获得奖励）
+Вчера вы прошли {LEVEL} этаж и можете сразу перейти на {TOLEVEL}. Пропустить? (За пропущенные уровни награды тоже выдаются)
 
 [DANGERROOM_NEW_RANK_TITLE]
-我的排名：{RANK}
+Моё место: {RANK}
 
 [DANGERROOM_NEW_TITLE]
-我的称号：{TITLE}
+Моё звание: {TITLE}
 
 [DANGERROOM_NEW_HIGHEST_SCORE_TXT]
-最高积分：{SCORE}
+Рекорд очков: {SCORE}
 
 [DANGERROOM_DEFAULT_NAME]
-踏实的磁力菇
+Надёжный Гриб-магнит
 
 [DANGERROOM_DEFAULT_SCORE]
 100
 
 [DANGERROOM_REWARD_MSG]
-出战植物碎片
+Фрагменты растений в бою
 
 [DANGERROOM_RULE_BTN_TXT]
-规则说明
+Правила
 
 [DANGERROOM_REWARD_BTN_TXT]
-积分奖励
+Награды за очки
 
 [DANGERROOM_RULE_TXT]
-1. 通常情况下，无尽挑战模式于每周四、五、六、日开放，特殊节假日开放时间会进行调整。
+1. Обычно бесконечное испытание открыто по четвергам, пятницам, субботам и воскресеньям; в праздники расписание может меняться.
  
-2. 每期无尽挑战都会更换不同的世界，在未开放日会对下期的世界进行预告。 同时，会列出攻打这个世界的推荐植物和购买商店。
+2. Каждый этап проходит в новом мире. В закрытые дни показывается мир следующего этапа, рекомендуемые растения и магазины.
+ 
+3. Открыта бесконечная тренировка! Выберите мир и оттачивайте мастерство, но учтите: на тренировке очки и медали не начисляются.
+ 
+4. В открытые дни можно за алмазы несколько раз начать испытание заново; по субботам и воскресеньям один сброс бесплатный. Незаконченное испытание переносится на следующий открытый день, но не на следующий этап.
+ 
+5. За каждый новый пройденный уровень начисляются очки: текущие и лучшие за этап. При сбросе текущие очки обнуляются, а лучшие за этап — нет; рейтинг строится по лучшим очкам за этап.
+ 
+6. За новые уровни дают медали, их можно тратить в магазине медалей. Кроме того, по пятницам, субботам и воскресеньям в 24:00 подводятся итоги рейтинга и выдаются медали по месту.
+ 
+7. При непрерывной игре солнце, Тактические огурцы, газонокосилки, применения артефактов и оставшиеся на поле растения переходят на следующий уровень. После сброса всё возвращается к начальным значениям.
+ 
+8. Тактические огурцы здесь считаются отдельно от других режимов.
+ 
+9. Каждое растение можно посадить ограниченное число раз; после посадки запас уменьшается, пока не кончится. За каждый пройденный уровень запас некоторых растений немного восстанавливается.
+ 
+10. Каждый 5-й уровень — уровень босса. Перед ним можно вытянуть карту дополнительной способности: одну берёте бесплатно, вторая стоит алмазов.
+ 
+11. Со второй попытки этапа можно пропускать уровни, но только до лучшего достигнутого в этом этапе.
+ 
+12. В бесконечных уровнях появляются таинственные особые зомби: за их уничтожение дают особые награды и эффекты.
+ 
+13. В бесконечном режиме активные навыки всех артефактов делят общее число применений. Артефакт можно менять между уровнями, но остаток применений переходит дальше. Когда применения кончились, пассивные навыки продолжают действовать; после сброса всё возвращается к начальным значениям.
+ 
 
-3. 无尽训练场现已开启！大家可以去无尽训练场中，选择想要挑战的世界，锻炼自己的技术，不过要注意的是，训练模式中是不会获得积分和勋章的。
- 
-4. 在开放日，每天玩家可以花费钻石获得多次从头挑战无尽模式的机会，周六和周日的开放日，玩家可免费获得一次重置次数。当日未完成的无尽挑战，延续到下个开放日，但不能延续到下个周期。
- 
-5. 每次通过新的关卡，玩家都会获得积分：当前积分和本期最高积分，每次玩家重置挑战后，当前积分会清零，但本期最高积分不会清零，排行榜是以本期最高积分作为排名依据。
- 
-6. 通过新的关卡后，会获得勋章，勋章可在勋章商店进行购物。同时每周五、六、日24点会进行排行榜结算，根据当时所处排行榜位置发放勋章。
- 
-7. 连续挑战无尽模式，每个关卡的阳光数量、战术黄瓜、小推车数量、神器主动使用次数以及场上剩余植物都将继承到下个关卡。 但会在重置后恢复初始值。
- 
-8. 战术黄瓜数量和其他模式的战术黄瓜数量无关，单独计算。
- 
-9. 每种植物的使用数量有个数限制，种植后，数量会减少，直到这个数量用完，每次通过一个关卡，少量植物的使用数量都会适量恢复。
- 
-10. 5的倍数关卡为boss关，在boss关前会有一次额外能力的抽卡功能，玩家可免费选择一种带上场， 选择第二张需要消耗钻石。
- 
-11. 每期第二次挑战后能够进行跳关，但是只能跳到本期最高打到过的关卡。
- 
-12. 在无尽关卡中，会出现一些神秘的特殊僵尸，打死他们会有特殊的奖励和效果。
-
-13. 所有神器的主动技能在无尽模式中共用总使用次数，每关之间可以随意切换携带神器，但总使用次数会继承到下个关卡，在次数消耗完后，神器被动仍然生效，重置后恢复初始值。
- 
 
 
- 
 
 [DANGERROOM_RULE_TXT2]
-排行榜当日结算奖励：
+Награды рейтинга за день:
 
 [MINIGAME_RULE_TXT2]
 趣味竞赛挑战说明
@@ -24482,129 +24482,129 @@ QQ поддержки:  4008932088
 
 
 [DANGERROOM_RULE_TITLE]
-游戏规则
+Правила игры
 
 [DANGERROOM_CURRENT_SCORE]
-当前积分
+Текущие очки
 
 [DANGERROOM_GET_REWARD]
-点击屏幕获得过关奖励
+Нажмите на экран, чтобы забрать награду
 
 [DANGERROOM_START_LEVEL]
 Начать испытание
 
 [DANGERROOM_TRAINING_LEVEL]
-开始训练
+Начать тренировку
 
 [DANGERROOM_CONTINUE_TRAINING_LEVEL]
-继续训练
+Продолжить тренировку
 
 [DANGERROOM_NEXT_LEVEL]
-继续挑战
+Дальше
 
 [DANGERROOM_RETURN_ENTRY]
-返回入口
+Ко входу
 
 [DANGERROOM_NEXT_LEVEL_LONG]
-点击屏幕继续挑战
+Нажмите на экран, чтобы продолжить
 
 [DANGERROOM_RESET]
-重置
+Сбросить
 
 [DANGERROOM_RESET_SUCCESS]
-重置成功
+Сброшено
 
 [DANGERROOM_MEDAL_SHOP]
-无尽商店
+Магазин бесконечного режима
 
 [DANGERROOM_TASK]
-每周任务
+Задания недели
 
 [DANGERROOM_TRAINING_ROOM]
-无尽训练
+Бесконечная тренировка
 
 [DANGERROOM_GET_PLANT]
-购买植物
+Купить растения
 
 [DANGERROOM_RECOMMEND_PRESENT]
-推荐礼包
+Рекомендуемый набор
 
 [DANGERROOM_MEDAL_DESC]
-维持排名，今日可获得
+Удержите место — сегодня получите
 
 [DANGERROOM_START_NOTICE]
-每周四至周日开放
+Открыто с четверга по воскресенье
 
 [DANGERROOM_AWARD_DESC1]
-下次获胜奖励：
+Награда за следующую победу:
 
 [DANGERROOM_CHALLENGE_TIMES]
-今日剩余挑战次数：
+Осталось попыток сегодня:
 
 [DANGERROOM_CURRENT_LEVEL]
-第{NUM}关
+Уровень {NUM}
 
 [DANGERROOM_CURRENT_LEVEL_DEFAULT]
-第1关
+Уровень 1
 
 [DANGERROOM_MAIN_SCORE]
-当前最高：
+Лучший сейчас:
 
 [DANGERROOM_MAX_SCORE]
-本期最高：
+Лучший за этап:
 
 [DANGERROOM_GET_SCORE]
-获得积分 : 
+Получено очков :
 
 [DANGERROOM_SCORE_REWARD_REVIEW]
-预览
+Просмотр
 
 [DANGERROOM_ACTIVITY_DESC]
-活动即将开始，你准备好了吗？
+Акция скоро начнётся, вы готовы?
 
 [DANGERROOM_ACTIVITY_DESC_START]
-开始时间：
+Начало:
 
 [DANGERROOM_ACTIVITY_DESC_END]
-剩余时间：
+Осталось:
 
 [DANGERROOM_ADD_PLANTS]
-植物数量增加：
+Больше растений:
 
 [DANGERROOM_LEVEL_END_TRAINING_NOTICE]
-训练中不会累计排行榜的分数和无尽勋章哦
+На тренировке очки рейтинга и бесконечные медали не начисляются
 
 [DANGERROOM_WORLD_TRAVEL]
 {WORLDNAME}: путешествие
 
 [DANGERROOM_USER_SCORE]
-我的积分
+Мои очки
 
 [DANGERROOM_RESETCHALLENGE_TIPS]
-需要花费^00e46e {COST}钻石 ^oldclr 重置吗？
+Сбросить за ^00e46e {COST} алмазов ^oldclr?
 
 [DANGERROOM_RESETFREE_TIPS]
-是否免费重置？
+Сбросить бесплатно?
 
 [DANGERROOM_FAILED_TIPS]
-无尽挑战已失败，
+Бесконечное испытание провалено,
 
 [DANGERROOM_REWARD_RANK_TIP]
-恭喜你在上一期的无尽挑战活动中获得奖励:
+Поздравляем! Ваша награда за прошлое бесконечное испытание:
 
 [DANGERROOM_NO_PLANT_TIP]
-当前没有植物可用，无法继续挑战！
+Нет доступных растений — продолжить нельзя!
 
 [DANGERROOM_RANK_IN]
-排名：{N}
+Место: {N}
 
 [DANGERROOM_RANK_OUT]
-排名：前{N}%
+Место: лучшие {N}%
 
 [DANGERROOM_LOSE_TIP]
-植物实力不够？
-赶快增强植物的能力，
-来冲刺更多的无尽关卡吧！
+Растениям не хватает сил?
+Скорее усильте растения
+и проходите дальше!
 
 [SCORE_RANK_LIST]
 积分排行榜
@@ -24628,10 +24628,10 @@ QQ поддержки:  4008932088
 Подсказка
 
 [DANGERROOM_TRAINING_QUIT_HINT_TEXT]
-确定要终止训练吗？关卡进度将会重置，世界要重新选择哦！
+Прервать тренировку? Прогресс уровней сбросится, мир придётся выбрать заново!
 
 [DANGERROOM_TRAINING_QUIT_HINT_TEXT_2]
-确定要选择其他世界吗？当前世界关卡进度将会重置！
+Выбрать другой мир? Прогресс в текущем мире сбросится!
 
 [REACH_DANGER_ROOM_LIMIT]
 您已经达到本次无尽的最后一关, 更多关卡敬请期待!
@@ -24652,16 +24652,16 @@ QQ поддержки:  4008932088
 预计超越               名玩家
 
 [DANGERROOM_TRAINING_START_HINT]
-您已开始无尽训练
+Бесконечная тренировка началась
 
 [DANGERROOM_TRAINING_CHOOSE_WORLD_HINT]
-已选世界：{NAME}
+Выбран мир: {NAME}
 
 [DANGERROOM_TRAINING_NOTICE_1]
-训练中不会累计排行榜分数和无尽勋章哦
+На тренировке очки рейтинга и бесконечные медали не начисляются
 
 [DANGERROOM_TRAINING_NOTICE_2]
-训练模式不限次数，可随时挑战
+Тренировка без ограничений, играйте когда угодно
 
 [CURRENT_SCORE]
 当前积分: {NUM}
@@ -24692,7 +24692,7 @@ QQ поддержки:  4008932088
 确认购买碎片？
 
 [DANGERROOM_LOADING]
-进度加载中...
+Загрузка прогресса...
 
 [CONSUMPTION_GEM_REWARD]
 钻石x{GEM}
@@ -26188,7 +26188,7 @@ x {SPEED}
 12颗
 
 [BOSS_CHALLENGE_LOTTERY_MATERIAL_COST]
-挑战宝石:{COUNT}
+Самоцветы испытания: {COUNT}
 
 [LOTTERY_NET_ERROR]
 网络连接失败，请保持在良好的联网状态下抽奖。
@@ -26204,7 +26204,7 @@ x {SPEED}
 新手充值礼
 
 [BOSS_CHALLENGE_REWARD_RANK_TIP]
-恭喜你在上一期的周年挑战活动中排名 ^FF0000^ {RANK} ^oldclr^, 获得奖励:
+Поздравляем! В прошлом испытании годовщины вы заняли ^FF0000^ {RANK} ^oldclr^ место. Ваша награда:
 
 [MINIGAME_REWARD_RANK_TIP]
 恭喜你在上一期的迷你游戏活动中排名 ^FF0000^ {RANK} ^oldclr^, 获得奖励:
@@ -26213,16 +26213,16 @@ x {SPEED}
 恭喜你获得奖励:
 
 [BOSS_CHALLENGE_REWARD_FAIL_TIP]
-获取奖励失败， <Error Code : {NUM}>
+Не удалось получить награду, <Error Code : {NUM}>
 
 [BOSS_CHALLENGE_NO_REWARD_TIP]
-很遗憾, 您在上一周的活动中未能获得成绩, 无法获得奖励, 请记得积极参加活动哟。
+К сожалению, на прошлой неделе у вас нет результата, поэтому наград нет. Не забывайте участвовать!
 
 [PERCENT]
 前{NUM}%
 
 [BOSS_CHALLENGE_TIME]
-用时: ^FFFF00 {TIME}
+Время: ^FFFF00 {TIME}
 
 [LIMITED_GACHA_TITLE]
 限时宝物
@@ -26377,25 +26377,25 @@ x {SPEED}
 В данный момент нет доступной рекламы.  Повторите попытку позже
 
 [BOSS_CHALLENGE_INFO1]
-1、本次活动为竞速模式，越快击败BOSS，在排行榜上的成绩越高。
+1. Это гонка на время: чем быстрее вы победите БОССА, тем выше результат в рейтинге.
 
 [BOSS_CHALLENGE_INFO2]
-2、每期活动时长为一周，排行榜奖励在下一期活动时发放。
+2. Каждый этап акции длится неделю, награды рейтинга выдаются в следующем этапе.
 
 [BOSS_CHALLENGE_INFO3]
-3、每期排名由每日最高成绩的分数之和决定，请尽量每天都参加。
+3. Место в рейтинге — сумма лучших результатов за каждый день, так что участвуйте ежедневно.
 
 [BOSS_CHALLENGE_TITLE]
-排行榜奖励预览
+Награды рейтинга
 
 [BOSS_CHALLENGE_INFO_LAST_ITEM]
-5000名以后
+После 5000-го места
 
 [BOSS_CHALLENGE_INFO_RANK]
-{RANK}名
+{RANK} место
 
 [BOSS_CHALLENGE_HEAD_ID_10000]
-这是个头像
+Это аватар
 
 [PVZ_ERROR_76113]
 已存在进行中订单，请退出重进领取
@@ -27596,7 +27596,7 @@ MC Зом-Би
 Храм цветения - Уровень {LEVEL_NUMBER}
 
 [DANGER_ROOM_HEIAN_LEVEL_NAME]
-平安的疾风-第 {LEVEL_NUMBER} 关
+Вихрь Хэйан — уровень {LEVEL_NUMBER}
 
 [DANGER_ROOM_LOSTCITY_TITLE_WELCOME]
 Добро пожаловать в Храм цветения!
@@ -27607,28 +27607,28 @@ MC Зом-Би
 Добро пожаловать на Шоссе в сад!
 
 [DANGER_ROOM_STEAM_LEVEL_NAME]
-蒸汽危机-第 {LEVEL_NUMBER} 关
+Паровой кризис — уровень {LEVEL_NUMBER}
 
 [DANGER_ROOM_STEAM_TITLE_WELCOME]
-欢迎来到蒸汽危机！
+Добро пожаловать в Паровой кризис!
 
 [DANGER_ROOM_TALE_LEVEL_NAME]
-兔子洞仙境-第 {LEVEL_NUMBER} 关
+Страна чудес за кроличьей норой — уровень {LEVEL_NUMBER}
 
 [DANGER_ROOM_TALE_TITLE_WELCOME]
-欢迎来到兔子洞仙境！
+Добро пожаловать в Страну чудес за кроличьей норой!
 
 [DANGER_ROOM_RENAI_LEVEL_NAME]
-复兴大剧院-第 {LEVEL_NUMBER} 关
+Театр Возрождения — уровень {LEVEL_NUMBER}
 
 [DANGER_ROOM_RENAI_TITLE_WELCOME]
-欢迎来到复兴大剧院！
+Добро пожаловать в Театр Возрождения!
 
 [DANGER_ROOM_ATLANTIS_LEVEL_NAME]
-海底世界-第 {LEVEL_NUMBER} 关
+Подводный мир — уровень {LEVEL_NUMBER}
 
 [DANGER_ROOM_ATLANTIS_TITLE_WELCOME]
-欢迎来到海底世界！
+Добро пожаловать в Подводный мир!
 
 [DANGER_ROOM_REWARD_FLAME_THROWER]
 Вы получаете бесплатный Поджигающий усилитель
@@ -29232,7 +29232,7 @@ Complete each step in the Эпическое задание chain for an awesome
 观看广告
 
 [JOUST_STORE_REFRESH_AD]
-{NUMBER}或 ^FF0000 观看1次广告 ^oldclr 刷新商店？（剩余 ^FF0000 {LEFT} ^oldclr 次）
+Обновить магазин за {NUMBER} или ^FF0000 1 просмотр рекламы ^oldclr? (осталось ^FF0000 {LEFT} ^oldclr)
 
 [GARLIC]
 Чеснок
@@ -34782,85 +34782,85 @@ MC Зом-Би
 {PLAYER} в экстремальной гонке
 
 [BOSS_CHALLENGE_HEAD_ID_25003]
-周年冠军头像
+Аватар чемпиона годовщины
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25003]
 Даже геймдизайнер не может вас обыграть!
 
 [BOSS_CHALLENGE_HEAD_ID_25004]
-周年亚军头像
+Аватар серебряного призёра годовщины
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25004]
 Пока вы смотрите на вершину, множество людей смотрит на вас!
 
 [BOSS_CHALLENGE_HEAD_ID_25005]
-周年季军头像
+Аватар бронзового призёра годовщины
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25005]
 Знак мастера, достойного пьедестала: о ваших победах узнают все!
 
 [BOSS_CHALLENGE_HEAD_ID_25006]
-周年巅峰头像
+Аватар вершины годовщины
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25006]
 Элита из элит, сильнейший из сильных!
 
 [BOSS_CHALLENGE_HEAD_ID_25007]
-周年大师头像
+Аватар мастера годовщины
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25007]
 Одно это доказывает, что вы — один на десять тысяч!
 
 [BOSS_CHALLENGE_HEAD_ID_25008]
-周年勇士头像
+Аватар храбреца годовщины
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25008]
 Знак лучших игроков: никто не знает эту игру лучше вас!
 
 [BOSS_CHALLENGE_HEAD_ID_25009]
-周年纪念头像
+Памятный аватар годовщины
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25009]
 Три года вместе — спасибо, что были с нами! Путешествие во времени прекрасно благодаря вам!
 
 [BOSS_CHALLENGE_HEAD_ID_25010]
-周年冠军头像II
+Аватар чемпиона годовщины II
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25010]
 Геймдизайнер снова проиграл вам!
 
 [BOSS_CHALLENGE_HEAD_ID_25011]
-周年亚军头像II
+Аватар серебряного призёра годовщины II
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25011]
 Пока вы смотрите на вершину, множество людей смотрит на вас!
 
 [BOSS_CHALLENGE_HEAD_ID_25012]
-周年季军头像II
+Аватар бронзового призёра годовщины II
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25012]
 Знак мастера, достойного пьедестала: о ваших победах узнают все!
 
 [BOSS_CHALLENGE_HEAD_ID_25013]
-周年巅峰头像II
+Аватар вершины годовщины II
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25013]
 Элита из элит, сильнейший из сильных!
 
 [BOSS_CHALLENGE_HEAD_ID_25014]
-周年大师头像II
+Аватар мастера годовщины II
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25014]
 Одно это доказывает, что вы — один на десять тысяч!
 
 [BOSS_CHALLENGE_HEAD_ID_25015]
-周年勇士头像II	
+Аватар храбреца годовщины II
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25015]
 Знак лучших игроков: никто не знает эту игру лучше вас!
 
 [BOSS_CHALLENGE_HEAD_ID_25016]
-周年纪念头像II
+Памятный аватар годовщины II
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25016]
 Три года вместе — спасибо, что были с нами! Путешествие во времени прекрасно благодаря вам!
@@ -35084,154 +35084,154 @@ MC Зом-Би
 花费^00FF00{NUMBER}钻石^oldclr试试手气吧。
 
 [BOSS_CHALLENGE_HEAD_ID_25017]
-冬日挑战冠军
+Чемпион зимнего испытания
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25017]
 Поздравляем со званием «Сильнейший зимнего турнира».
 
 [BOSS_CHALLENGE_HEAD_ID_25018]
-冬日挑战亚军
+Серебряный призёр зимнего испытания
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25018]
 Por una Cabeza！
 
 [BOSS_CHALLENGE_HEAD_ID_25019]
-冬日挑战季军
+Бронзовый призёр зимнего испытания
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25019]
 Сверчок на третьем месте…
 
 [BOSS_CHALLENGE_HEAD_ID_25020]
-冬日挑战大神
+Легенда зимнего испытания
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25020]
 В десятке лучших зимнего испытания!
 
 [BOSS_CHALLENGE_HEAD_ID_25021]
-冬日挑战大师
+Мастер зимнего испытания
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25021]
-冬日挑战中前100名！
+В сотне лучших зимнего испытания!
 
 [BOSS_CHALLENGE_HEAD_ID_25022]
-冬日挑战高手
+Знаток зимнего испытания
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25022]
-冬日挑战中前1000名！
+В тысяче лучших зимнего испытания!
 
 [BOSS_CHALLENGE_HEAD_ID_25023]
-冬日挑战优胜
+Победитель зимнего испытания
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25023]
-冬日挑战中前5000名！
+В пяти тысячах лучших зимнего испытания!
 
 [BOSS_CHALLENGE_HEAD_ID_25024]
-冬日挑战者
+Участник зимнего испытания
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25024]
-致在冬日挑战中获得成绩的优秀玩家。
+Лучшим игрокам, отличившимся в зимнем испытании.
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25100]
-致在埃及无尽挑战中获得成绩的玩家。 
+Игрокам, отличившимся в бесконечном испытании «Древний Египет».
 
 [BOSS_CHALLENGE_HEAD_ID_25100]
-埃及无尽挑战者
+Покоритель бесконечного Египта
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25110]
-致在海盗无尽挑战中获得成绩的玩家。 
+Игрокам, отличившимся в бесконечном испытании «Пиратские моря».
 
 [BOSS_CHALLENGE_HEAD_ID_25110]
-海盗无尽挑战者
+Покоритель бесконечных Пиратских морей
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25120]
-致在西部无尽挑战中获得成绩的玩家。 
+Игрокам, отличившимся в бесконечном испытании «Дикий Запад».
 
 [BOSS_CHALLENGE_HEAD_ID_25120]
-西部无尽挑战者
+Покоритель бесконечного Дикого Запада
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25130]
-致在功夫无尽挑战中获得成绩的玩家。 
+Игрокам, отличившимся в бесконечном испытании «Мир кунг-фу».
 
 [BOSS_CHALLENGE_HEAD_ID_25130]
-功夫无尽挑战者
+Покоритель бесконечного Мира кунг-фу
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25140]
-致在未来无尽挑战中获得成绩的玩家。 
+Игрокам, отличившимся в бесконечном испытании «Далёкое будущее».
 
 [BOSS_CHALLENGE_HEAD_ID_25140]
-未来无尽挑战者
+Покоритель бесконечного Будущего
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25150]
-致在黑暗无尽挑战中获得成绩的玩家。 
+Игрокам, отличившимся в бесконечном испытании «Тёмные века».
 
 [BOSS_CHALLENGE_HEAD_ID_25150]
-黑暗无尽挑战者
+Покоритель бесконечных Тёмных веков
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25160]
-致在海滩无尽挑战中获得成绩的玩家。 
+Игрокам, отличившимся в бесконечном испытании «Пляж большой волны».
 
 [BOSS_CHALLENGE_HEAD_ID_25160]
-海滩无尽挑战者
+Покоритель бесконечного Пляжа
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25170]
-致在冰河无尽挑战中获得成绩的玩家。 
+Игрокам, отличившимся в бесконечном испытании «Ледниковые пещеры».
 
 [BOSS_CHALLENGE_HEAD_ID_25170]
-冰河无尽挑战者
+Покоритель бесконечных Ледниковых пещер
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25180]
-致在天空无尽挑战中获得成绩的玩家。 
+Игрокам, отличившимся в бесконечном испытании «Небесный город».
 
 [BOSS_CHALLENGE_HEAD_ID_25180]
-天空无尽挑战者
+Покоритель бесконечного Небесного города
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25190]
-致在失落无尽挑战中获得成绩的玩家。 
+Игрокам, отличившимся в бесконечном испытании «Затерянный город».
 
 [BOSS_CHALLENGE_HEAD_ID_25190]
-失落无尽挑战者
+Покоритель бесконечного Затерянного города
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25200]
-致在摇滚无尽挑战中获得成绩的玩家。 
+Игрокам, отличившимся в бесконечном испытании «Неоновый миксованный тур».
 
 [BOSS_CHALLENGE_HEAD_ID_25200]
-摇滚无尽挑战者
+Покоритель бесконечного Неонового тура
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25210]
-致在摩登无尽挑战中获得成绩的玩家。 
+Игрокам, отличившимся в бесконечном испытании «Настоящее время».
 
 [BOSS_CHALLENGE_HEAD_ID_25210]
-摩登无尽挑战者
+Покоритель бесконечного Настоящего времени
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25490]
-致在蒸汽无尽挑战中获得成绩的玩家。 
+Игрокам, отличившимся в бесконечном испытании «Эпоха пара».
 
 [BOSS_CHALLENGE_HEAD_ID_25490]
-蒸汽无尽挑战者
+Покоритель бесконечной Эпохи пара
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25500]
-致在童话无尽挑战中获得成绩的玩家。 
+Игрокам, отличившимся в бесконечном испытании «Сказочный лес».
 
 [BOSS_CHALLENGE_HEAD_ID_25650]
-复兴无尽挑战者
+Покоритель бесконечной Эпохи Возрождения
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25650]
-致在复兴无尽挑战中获得成绩的玩家。 
+Игрокам, отличившимся в бесконечном испытании «Эпоха Возрождения».
 
 [BOSS_CHALLENGE_HEAD_ID_25500]
-童话无尽挑战者
+Покоритель бесконечного Сказочного леса
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25300]
-致在恐龙危机无尽挑战中获得成绩的玩家。 
+Игрокам, отличившимся в бесконечном испытании «Юрское болото».
 
 [BOSS_CHALLENGE_HEAD_ID_25300]
-恐龙危机无尽挑战者
+Покоритель бесконечного Юрского болота
 
 [BOSS_CHALLENGE_HEAD_DES_ID_25967]
-致在地宫无尽挑战中获得成绩的玩家。 
+Игрокам, отличившимся в бесконечном испытании «Подземный дворец».
 
 [BOSS_CHALLENGE_HEAD_ID_25967]
-地宫无尽挑战者
+Покоритель бесконечного Подземного дворца
 
 [DAVE_TREASURE_HEAD_DES_ID_25307]
 Игрокам, получившим главную награду события «Тайная сокровищница».
@@ -37469,16 +37469,16 @@ x500更改名字
 12颗
 
 [BOSS_CHALLENGE_LOTTERY_NATIONAL_MATERIAL_COST]
-国庆宝石:{COUNT}
+Праздничные самоцветы: {COUNT}
 
 [MAT_CHRISMAS_MEDAL]
 Самоцветы
 
 [BOSS_CHALLENGE_LOTTERY_CHRISMAS_MATERIAL_COST]
-圣诞宝石:{COUNT}
+Рождественские самоцветы: {COUNT}
 
 [BOSS_CHALLENGE_LOTTERY_5TH_MATERIAL_COST]
-蓝水晶:{COUNT}
+Синие кристаллы: {COUNT}
 
 [MAT_NATIONAL_CURRENCY]
 Праздничные фрагменты обмена
@@ -47581,64 +47581,64 @@ x500更改名字
 限购{NUMBER}次
 
 [DANGERROOM_SPECIAL_OFFER_EXTRA_TITLE]
-无尽推荐礼包
+Рекомендуемые бесконечные наборы
 
 [DANGERROOM_SPECIAL_OFFER_EXTRA_DESC]
-每个礼包只可购买一次，每周四12:00都会刷新通关进度和购买状态哦~
+Каждый набор можно купить один раз. По четвергам в 12:00 прогресс и покупки обновляются~
 
 [DANGERROOM_SPECIAL_OFFER_EXTRA_PRICE_DESC_NUM]
-通关第{NUMS}关可解锁
+Откроется после {NUMS}-го уровня
 
 [DANGERROOM_SPECIAL_OFFER_EXTRA_PRICE_DESC1]
-通关第1关可解锁
+Откроется после 1-го уровня
 
 [DANGERROOM_SPECIAL_OFFER_EXTRA_PRICE_DESC2]
-通关第10关可解锁
+Откроется после 10-го уровня
 
 [DANGERROOM_SPECIAL_OFFER_EXTRA_PRICE_DESC3]
-通关第20关可解锁
+Откроется после 20-го уровня
 
 [DANGERROOM_SPECIAL_OFFER_EXTRA_PRICE_DESC4]
-通关第30关可解锁
+Откроется после 30-го уровня
 
 [DANGERROOM_SPECIAL_OFFER_EXTRA_PRICE_DESC5]
-通关第40关可解锁
+Откроется после 40-го уровня
 
 [DANGERROOM_SPECIAL_OFFER_EXTRA_PRICE_DESC6]
-通关第50关可解锁
+Откроется после 50-го уровня
 
 [DANGERROOM_SPECIAL_OFFER_EXTRA_PRICE_DESC7]
-通关第60关可解锁
+Откроется после 60-го уровня
 
 [DANGERROOM_SPECIAL_OFFER_TITLE]
-无尽限时礼包
+Временные бесконечные наборы
 
 [DANGERROOM_SPECIAL_OFFER_BUNDLE_NAME_600000]
-无尽礼包1
+Бесконечный набор 1
 
 [DANGERROOM_SPECIAL_OFFER_BUNDLE_NAME_600001]
-无尽礼包2
+Бесконечный набор 2
 
 [DANGERROOM_SPECIAL_OFFER_BUNDLE_NAME_600002]
-无尽礼包3
+Бесконечный набор 3
 
 [DANGERROOM_SPECIAL_OFFER_BUNDLE_NAME_600003]
-无尽礼包4
+Бесконечный набор 4
 
 [DANGERROOM_SPECIAL_OFFER_BUNDLE_NAME_600004]
-无尽礼包5
+Бесконечный набор 5
 
 [DANGERROOM_SPECIAL_OFFER_BUNDLE_NAME_600005]
-无尽礼包6
+Бесконечный набор 6
 
 [DANGERROOM_SPECIAL_OFFER_BUNDLE_NAME_600006]
-无尽礼包7
+Бесконечный набор 7
 
 [DANGERROOM_SPECIAL_PURCHASE_BTN_NORMAL_PRICE]
-原价{NUMBER}元
+Было {NUMBER} юаней
 
 [DANGERROOM_SPECIAL_PURCHASE_BTN_DISCOUNT_PRICE]
-{NUMBER}元购买
+Купить за {NUMBER} юаней
 
 [PLANT_SPECIAL_OFFER_TITLE]
 Благодарственный набор растений
@@ -47660,10 +47660,10 @@ x500更改名字
 
 
 [ENDLESS_CATEGORY_NAME_PLANT_SPECIAL_OFFER_DESC]
-购买无尽礼包
+Купить бесконечный набор
 
 [ENDLESS_CATEGORY_NAME_PLANT_SPECIAL_OFFER_SHORT_DESC]
-无尽礼包
+Бесконечный набор
 
 [PRODUCT_LION_DANCE_01]
 Купить малый набор хлопушек
@@ -49152,13 +49152,13 @@ ID_NAME_{INDEX}
 Battlez matches reward Crowns. Win Streaks reward bonus Crowns. Earn as many Crowns as you can to climb to the top of your leaderboard!
 
 [JOUST_HOWTOPLAY_4_DESCRIPTION]
-进入你的排行榜前3名，你就能晋升到一个更有竞争力的联赛，获得更好的回报，也能挑战更强的对手。
+Попав в тройку лучших таблицы, вы перейдёте в более сильную лигу: награды лучше, соперники сильнее.
 
 [JOUST_HOWTOPLAY_5_DESCRIPTION]
-每一期的超Z联赛，于周五下午15:00开启，全部赛程为5周，第6周为结算周。在第6周的周五上午09:00结束。当期活动结束后，下期活动将全部进行等级重置。
+Каждый сезон Супер-Z лиги начинается в пятницу в 15:00 и длится 5 недель, 6-я неделя — подведение итогов. Сезон заканчивается в пятницу 6-й недели в 09:00. После окончания сезона лиги всех игроков сбрасываются.
 
 [JOUST_HOWTOPLAY_6_DESCRIPTION]
-玩家每天有一个免费的钥匙，免费钥匙次数使用完成后，才开启倒计时8小时，而不是每8个小时给你一个免费钥匙。如果玩家在此期间，花费钻石或者人民币购买了钥匙，免费的倒计时会停止。只有当玩家的钥匙数为0的时候，才会进入免费钥匙倒计时。
+Каждый день у игрока есть один бесплатный ключ. Только после того, как он потрачен, начинается 8-часовой отсчёт до следующего — ключ не выдаётся просто каждые 8 часов. Если за это время купить ключи за алмазы или деньги, отсчёт останавливается. Отсчёт бесплатного ключа идёт, только когда ключей 0.
 
 [JOUST_LEAGUE_NAME_BRICK]
 Кирпичная лига
@@ -49240,7 +49240,7 @@ Play (Free Ticket) TEMP
 Хотите получить ещё немного времени, чтобы набрать нужный счёт?
 
 [JOUST_POINT_OF_LOSS_CONFIRM_DESCRIPTION]
-时间增加了30秒。祝你好运！
+Время увеличено на 30 секунд. Удачи!
 
 [JOUST_POINT_OF_LOSS_CONFIRM_PLAY]
 Начать игру
@@ -49258,7 +49258,7 @@ Your current streak:
 +30 СЕКУНД
 
 [JOUST_RESULTS_WINSTREAK_CALL_TO_ACTION]
-连续获胜赢得更好的奖励，最高可连胜49场！
+Побеждайте подряд ради лучших наград — до 49 побед подряд!
 
 [JOUST_RESULTS_WINSTREAK_TITLE]
 Текущая серия наград
@@ -49294,13 +49294,13 @@ Your current streak:
 Соберите больше всего корон в своей лиге, чтобы победить в турнире!
 
 [JOUST_TOURNAMENT_LEAGUE_REWARDS_DESCRIPTION2]
-每届联赛前三名的挑战者将上升一个联赛，而倒数三名将下降一个联赛。
+Первые три игрока каждой лиги поднимаются на лигу выше, последние три — опускаются на лигу ниже.
 
 [JOUST_TOURNAMENT_LEAGUE_REWARDS_HEADER]
 Турнирные лиги и награды
 
 [JOUST_TOURNAMENT_LEAGUE_REWARDS_SUBHEADER]
-联赛最高奖励
+Лучшие награды лиги
 
 [JOUST_TOURNAMENT_NO_REWARDS]
 Нет наград
@@ -49315,10 +49315,10 @@ Your current streak:
 С этими перчатками вы быстрее освоитесь!
 
 [JOUST_TOURNAMENT_REWARDS_TIPS]
-获得奖励：
+Награды:
 
 [JOUST_LEAGUE_NAME_COPPER]
-青铜联赛
+Бронзовая лига
 
 [JOUST_LEAGUE_NAME_COPPER_SHORT]
 Бронза
@@ -49354,28 +49354,28 @@ Your current streak:
 Побеждайте зомби и набирайте очки. Чтобы выиграть, наберите больше соперника.
 
 [JOUST_COUNT_TIME]
-距离当期活动结束还有{NUMBER}天
+До конца этапа: {NUMBER} дн.
 
 [JOUST_NETWORK_ERROR_TITLE]
 Ошибка данных
 
 [JOUST_NETWORK_ERROR_TIMEOUT]
-网络连接超时，请重新尝试。
+Время ожидания сети истекло, попробуйте ещё раз.
 
 [JOUST_NETWORK_ERROR_INVALID_MATCH]
-比赛匹配信息出错，请重新尝试。
+Ошибка подбора соперника, попробуйте ещё раз.
 
 [JOUST_NETWORK_ERROR_EXPIRED]
-联赛已过期。
+Лига истекла.
 
 [JOUST_NETWORK_ERROR_UNKNOWN]
-未知错误，请重新尝试。
+Неизвестная ошибка, попробуйте ещё раз.
 
 [JOUST_NO_TICKET_TITLE]
-挑战次数不足
+Не хватает попыток
 
 [JOUST_NO_TICKET_TEXT]
-请购买更多的挑战次数后再来尝试。
+Купите ещё попыток и возвращайтесь.
 
 [MAT_BOSSRUSH_CRYSTAL]
 Синий кристалл
@@ -51476,22 +51476,22 @@ x{NUM}
 Совершить 3 похода растений за день
 
 [DANGERROOM_TASK_NAME_1_1]
-完成第10关
+Пройти 10-й уровень
 
 [DANGERROOM_TASK_NAME_1_2]
-完成第30关
+Пройти 30-й уровень
 
 [DANGERROOM_TASK_NAME_1_3]
-完成第50关
+Пройти 50-й уровень
 
 [DANGERROOM_TASK_NAME_1_4]
-完成第80关
+Пройти 80-й уровень
 
 [DANGERROOM_TASK_NAME_1_5]
-完成第100关
+Пройти 100-й уровень
 
 [DANGERROOM_TASK_NAME_1_6]
-完成第149关
+Пройти 149-й уровень
 
 [BATTLEORDER_TASK_NAME_1_1]
 Войти в игру
@@ -57676,7 +57676,7 @@ BOSS发现了你的踪迹，
 Театральная монета
 
 [DANGERROOM_SELECT_INFO]
-已选择植物：{NUMBER_1}/{NUMBER_2}
+Выбрано растений: {NUMBER_1}/{NUMBER_2}
 
 [NARRATIVE_DANGERROOM_SELECT_TUTORIAL_1]
 {NPC_ENTER:winnie}{PLAYFUL:winnie}Ого, у вас уже много растений.
@@ -59140,13 +59140,13 @@ Would you like to purchase a Security Gourd to push zombies back and add 30 seco
 击杀僵尸后掉落阳光
 
 [JOUST_LEAGUE_NAME_WOOD_SHORT_1]
-原木
+Дерево
 
 [JOUST_LEAGUE_NAME_IRON_SHORT_2]
-砖块
+Кирпичная
 
 [JOUST_LEAGUE_NAME_COPPER_SHORT_3]
-黑铁
+Железо
 
 [JOUST_LEAGUE_NAME_SILVER_SHORT_4]
 Бронза
@@ -59161,32 +59161,32 @@ Would you like to purchase a Security Gourd to push zombies back and add 30 seco
 Алмазы
 
 [JOUST_LEAGUE_NAME_BRICK_SHORT_8]
-传奇
+Легенда
 
 
 [JOUST_LEAGUE_NAME_WOOD_1]
-原木联赛
+Деревянная лига
 
 [JOUST_LEAGUE_NAME_IRON_2]
-砖块联赛
+Кирпичная лига
 
 [JOUST_LEAGUE_NAME_COPPER_3]
-黑铁联赛
+Железная лига
 
 [JOUST_LEAGUE_NAME_SILVER_4]
-青铜联赛
+Бронзовая лига
 
 [JOUST_LEAGUE_NAME_GOLD_5]
-白银联赛
+Серебряная лига
 
 [JOUST_LEAGUE_NAME_JADE_6]
-黄金联赛
+Золотая лига
 
 [JOUST_LEAGUE_NAME_CRYSTAL_7]
-钻石联赛
+Алмазная лига
 
 [JOUST_LEAGUE_NAME_BRICK_8]
-传奇联赛
+Легендарная лига
 
 
 [RIFTA_SHOP_ITEM_LOCK_DESCRIPTION_1]
@@ -63548,10 +63548,10 @@ ca=对我通关很有帮助|娱乐性大于实用性|整体偏弱或有副作用
 是否花费 {NUMS} 魂石购买？
 
 [CUSTOM_LEVEL_SHOP_BUY_CONFIRM2]
-是否花费 {NUMS} 创作币购买？
+Купить за {NUMS} монет творца?
 
 [CUSTOM_LEVEL_SHOP_BUY_CONFIRM1]
-是否花费 {NUMS} 游玩币购买？
+Купить за {NUMS} игровых монет?
 
 [PVZ1MODE_SHOP_BUY_TIME]
 限购次数 : {NUM1} / {NUM2}
@@ -63589,10 +63589,10 @@ ca=对我通关很有帮助|娱乐性大于实用性|整体偏弱或有副作用
 Не хватает валюты
 
 [CUSTOM_LEVEL_COIN2_NOT_ENOUGH]
-创作币不足
+Не хватает монет творца
 
 [CUSTOM_LEVEL_COIN1_NOT_ENOUGH]
-游玩币不足
+Не хватает игровых монет
 
 [MAT_CUSTOMLEVEL_CREATE_COIN]
 Монета творца
@@ -70484,247 +70484,247 @@ pH值大危机-第8天
 斗兽对决，一分高下
 
 [MEMORY_LEVEL_NAME_01]
-回忆之旅第一天
+Путешествие в прошлое: день 1
 
 [MEMORY_LEVEL_NAME_02]
-回忆之旅第二天
+Путешествие в прошлое: день 2
 
 [MEMORY_LEVEL_NAME_03]
-回忆之旅第三天
+Путешествие в прошлое: день 3
 
 [MEMORY_LEVEL_NAME_04]
-回忆之旅第四天
+Путешествие в прошлое: день 4
 
 [MEMORY_LEVEL_NAME_05]
-回忆之旅第五天
+Путешествие в прошлое: день 5
 
 [MEMORY_LEVEL_NAME_06]
-回忆之旅第六天
+Путешествие в прошлое: день 6
 
 [MEMORY_LEVEL_NAME_07]
-回忆之旅第七天
+Путешествие в прошлое: день 7
 
 [MEMORY_LEVEL_NAME_08]
-回忆之旅第八天
+Путешествие в прошлое: день 8
 
 [MEMORY_LEVEL_NAME_09]
-回忆之旅第一天
+Путешествие в прошлое: день 1
 
 [MEMORY_LEVEL_NAME_10]
-回忆之旅第二天
+Путешествие в прошлое: день 2
 
 [MEMORY_LEVEL_NAME_11]
-回忆之旅第三天
+Путешествие в прошлое: день 3
 
 [MEMORY_LEVEL_NAME_12]
-回忆之旅第四天
+Путешествие в прошлое: день 4
 
 [MEMORY_LEVEL_NAME_13]
-回忆之旅第五天
+Путешествие в прошлое: день 5
 
 [MEMORY_LEVEL_NAME_14]
-回忆之旅第六天
+Путешествие в прошлое: день 6
 
 [MEMORY_LEVEL_NAME_15]
-回忆之旅第七天
+Путешествие в прошлое: день 7
 
 [MEMORY_LEVEL_NAME_16]
-回忆之旅第八天
+Путешествие в прошлое: день 8
 
 [MEMORY_LEVEL_NAME_17]
-回忆之旅第一天
+Путешествие в прошлое: день 1
 
 [MEMORY_LEVEL_NAME_18]
-回忆之旅第二天
+Путешествие в прошлое: день 2
 
 [MEMORY_LEVEL_NAME_19]
-回忆之旅第三天
+Путешествие в прошлое: день 3
 
 [MEMORY_LEVEL_NAME_20]
-回忆之旅第四天
+Путешествие в прошлое: день 4
 
 [MEMORY_LEVEL_NAME_21]
-回忆之旅第五天
+Путешествие в прошлое: день 5
 
 [MEMORY_LEVEL_NAME_22]
-回忆之旅第六天
+Путешествие в прошлое: день 6
 
 [MEMORY_LEVEL_NAME_23]
-回忆之旅第七天
+Путешествие в прошлое: день 7
 
 [MEMORY_LEVEL_NAME_24]
-回忆之旅第八天
+Путешествие в прошлое: день 8
 
 [MEMORY_LEVEL_NAME_25]
-回忆之旅第一天
+Путешествие в прошлое: день 1
 
 [MEMORY_LEVEL_NAME_26]
-回忆之旅第二天
+Путешествие в прошлое: день 2
 
 [MEMORY_LEVEL_NAME_27]
-回忆之旅第三天
+Путешествие в прошлое: день 3
 
 [MEMORY_LEVEL_NAME_28]
-回忆之旅第四天
+Путешествие в прошлое: день 4
 
 [MEMORY_LEVEL_NAME_29]
-回忆之旅第五天
+Путешествие в прошлое: день 5
 
 [MEMORY_LEVEL_NAME_30]
-回忆之旅第六天
+Путешествие в прошлое: день 6
 
 [MEMORY_LEVEL_NAME_31]
-回忆之旅第七天
+Путешествие в прошлое: день 7
 
 [MEMORY_LEVEL_NAME_32]
-回忆之旅第八天
+Путешествие в прошлое: день 8
 
 [MEMORY_LEVEL_NAME_33]
-回忆之旅第一天
+Путешествие в прошлое: день 1
 
 [MEMORY_LEVEL_NAME_34]
-回忆之旅第二天
+Путешествие в прошлое: день 2
 
 [MEMORY_LEVEL_NAME_35]
-回忆之旅第三天
+Путешествие в прошлое: день 3
 
 [MEMORY_LEVEL_NAME_36]
-回忆之旅第四天
+Путешествие в прошлое: день 4
 
 [MEMORY_LEVEL_NAME_37]
-回忆之旅第五天
+Путешествие в прошлое: день 5
 
 [MEMORY_LEVEL_NAME_38]
-回忆之旅第六天
+Путешествие в прошлое: день 6
 
 [MEMORY_LEVEL_NAME_39]
-回忆之旅第七天
+Путешествие в прошлое: день 7
 
 [MEMORY_LEVEL_NAME_40]
-回忆之旅第八天
+Путешествие в прошлое: день 8
 
 [MEMORY_LEVEL_NAME_41]
-回忆之旅第一天
+Путешествие в прошлое: день 1
 
 [MEMORY_LEVEL_NAME_42]
-回忆之旅第二天
+Путешествие в прошлое: день 2
 
 [MEMORY_LEVEL_NAME_43]
-回忆之旅第三天
+Путешествие в прошлое: день 3
 
 [MEMORY_LEVEL_NAME_44]
-回忆之旅第四天
+Путешествие в прошлое: день 4
 
 [MEMORY_LEVEL_NAME_45]
-回忆之旅第五天
+Путешествие в прошлое: день 5
 
 [MEMORY_LEVEL_NAME_46]
-回忆之旅第六天
+Путешествие в прошлое: день 6
 
 [MEMORY_LEVEL_NAME_47]
-回忆之旅第七天
+Путешествие в прошлое: день 7
 
 [MEMORY_LEVEL_NAME_48]
-回忆之旅第八天
+Путешествие в прошлое: день 8
 
 [MEMORY_LEVEL_NAME_49]
-回忆之旅第一天
+Путешествие в прошлое: день 1
 
 [MEMORY_LEVEL_NAME_50]
-回忆之旅第二天
+Путешествие в прошлое: день 2
 
 [MEMORY_LEVEL_NAME_51]
-回忆之旅第三天
+Путешествие в прошлое: день 3
 
 [MEMORY_LEVEL_NAME_52]
-回忆之旅第四天
+Путешествие в прошлое: день 4
 
 [MEMORY_LEVEL_NAME_53]
-回忆之旅第五天
+Путешествие в прошлое: день 5
 
 [MEMORY_LEVEL_NAME_54]
-回忆之旅第六天
+Путешествие в прошлое: день 6
 
 [MEMORY_LEVEL_NAME_55]
-回忆之旅第七天
+Путешествие в прошлое: день 7
 
 [MEMORY_LEVEL_NAME_56]
-回忆之旅第八天
+Путешествие в прошлое: день 8
 
 [MEMORY_LEVEL_NAME_57]
-回忆之旅第一天
+Путешествие в прошлое: день 1
 
 [MEMORY_LEVEL_NAME_58]
-回忆之旅第二天
+Путешествие в прошлое: день 2
 
 [MEMORY_LEVEL_NAME_59]
-回忆之旅第三天
+Путешествие в прошлое: день 3
 
 [MEMORY_LEVEL_NAME_60]
-回忆之旅第四天
+Путешествие в прошлое: день 4
 
 [MEMORY_LEVEL_NAME_61]
-回忆之旅第五天
+Путешествие в прошлое: день 5
 
 [MEMORY_LEVEL_NAME_62]
-回忆之旅第六天
+Путешествие в прошлое: день 6
 
 [MEMORY_LEVEL_NAME_63]
-回忆之旅第七天
+Путешествие в прошлое: день 7
 
 [MEMORY_LEVEL_NAME_64]
-回忆之旅第八天
+Путешествие в прошлое: день 8
 
 [MEMORY_LEVEL_NAME_MINIGAME_OVERWHELM]
-排山倒海
+Сокрушительный натиск
 
 [MEMORY_LEVEL_NAME_01_H]
-回忆之旅(困难)第一天
+Путешествие в прошлое (сложно): день 1
 
 [MEMORY_LEVEL_NAME_02_H]
-回忆之旅(困难)第二天
+Путешествие в прошлое (сложно): день 2
 
 [MEMORY_LEVEL_NAME_03_H]
-回忆之旅(困难)第三天
+Путешествие в прошлое (сложно): день 3
 
 [MEMORY_LEVEL_NAME_04_H]
-回忆之旅(困难)第四天
+Путешествие в прошлое (сложно): день 4
 
 [MEMORY_LEVEL_NAME_05_H]
-回忆之旅(困难)第五天
+Путешествие в прошлое (сложно): день 5
 
 [MEMORY_LEVEL_NAME_06_H]
-回忆之旅(困难)第六天
+Путешествие в прошлое (сложно): день 6
 
 [MEMORY_LEVEL_NAME_07_H]
-回忆之旅(困难)第七天
+Путешествие в прошлое (сложно): день 7
 
 [MEMORY_LEVEL_NAME_08_H]
-回忆之旅(困难)第八天
+Путешествие в прошлое (сложно): день 8
 
 [MEMORY_LEVEL_NAME_09_H]
-回忆之旅(困难)第九天
+Путешествие в прошлое (сложно): день 9
 
 [MEMORY_LEVEL_NAME_10_H]
-回忆之旅(困难)第十天
+Путешествие в прошлое (сложно): день 10
 
 [MEMORY_LEVEL_NAME_11_H]
-回忆之旅(困难)第十一天
+Путешествие в прошлое (сложно): день 11
 
 [MEMORY_LEVEL_NAME_12_H]
-回忆之旅(困难)第十二天
+Путешествие в прошлое (сложно): день 12
 
 [MEMORY_LEVEL_NAME_13_H]
-回忆之旅(困难)第十三天
+Путешествие в прошлое (сложно): день 13
 
 [MEMORY_LEVEL_NAME_14_H]
-回忆之旅(困难)第十四天
+Путешествие в прошлое (сложно): день 14
 
 [MEMORY_LEVEL_NAME_15_H]
-回忆之旅(困难)第十五天
+Путешествие в прошлое (сложно): день 15
 
 [MEMORY_LEVEL_NAME_16_H]
-回忆之旅(困难)第十六天
+Путешествие в прошлое (сложно): день 16
 
 [PLAYERS_TRIP_TO_MEMORY_TUTORIAL1]
 风平浪静的一天
@@ -70736,94 +70736,94 @@ pH值大危机-第8天
 平安时代
 
 [MEMORY2_TUTORIAL_LEVEL_NAME]
-旧时光
+Былые времена
 
 [MEMORY_LEVEL_NAME_001_H]
-喷子战争
+Война стрелков
 
 [MEMORY_LEVEL_NAME_002_H]
-王道热血漫
+Классический сёнэн
 
 [MEMORY_LEVEL_NAME_003_H]
-蘑菇菇与豌豆豆
+Грибочки и горошки
 
 [MEMORY_LEVEL_NAME_004_H]
-奶妈对决
+Дуэль лекарей
 
 [MEMORY_LEVEL_NAME_005_H]
-气球塔防
+Оборона от шариков
 
 [MEMORY_LEVEL_NAME_006_H]
-猴子塔防
+Обезьянья оборона
 
 [MEMORY_LEVEL_NAME_007_H]
-好快！
+Как быстро!
 
 [MEMORY_LEVEL_NAME_008_H]
-电击治疗
+Электротерапия
 
 [MEMORY_LEVEL_NAME_009_H]
-天与地的夹缝
+Между небом и землёй
 
 [MEMORY_LEVEL_NAME_010_H]
-让豌豆飞一会
+Пусть горох полетает
 
 [MEMORY_LEVEL_NAME_011_H]
-恶心人
+Какая гадость
 
 [MEMORY_LEVEL_NAME_012_H]
-男人至死是少年
+Мужчины навсегда мальчишки
 
 [MEMORY_LEVEL_NAME_013_H]
-鸡汤来咯
+А вот и бульончик
 
 [MEMORY_LEVEL_NAME_014_H]
-爱的爆爆
+Взрывная любовь
 
 [MEMORY_LEVEL_NAME_015_H]
-双料僵尸
+Двойные зомби
 
 [MEMORY_LEVEL_NAME_016_H]
-为什么又是罐子
+Опять эти вазы?
 
 [MEMORY_LEVEL_S2_NAME_001_H]
-美丽冻人
+Морозная красота
 
 [MEMORY_LEVEL_S2_NAME_002_H]
-冰火两重天
+Лёд и пламя
 
 [MEMORY_LEVEL_S2_NAME_003_H]
-恐怖！小鸡突袭
+Ужас! Налёт цыплят
 
 [MEMORY_LEVEL_S2_NAME_004_H]
-冰与风
+Лёд и ветер
 
 [MEMORY_LEVEL_S2_NAME_005_H]
-恼羞成怒
+Вне себя от злости
 
 [MEMORY_LEVEL_S2_NAME_006_H]
-捅了鸡窝
+Разворошили курятник
 
 [MEMORY_LEVEL_S2_NAME_007_H]
-缩骨功
+Сжатие костей
 
 [MEMORY_LEVEL_S2_NAME_008_H]
-源源不断
+Нескончаемый поток
 
 [MEMORY_LEVEL_S2_NAME_009_H]
-豌豆七步诗
+Гороховая поэма в семь шагов
 
 [MEMORY_LEVEL_S2_NAME_010_H]
-特洛伊冲锋
+Троянская атака
 
 [MEMORY_LEVEL_S2_NAME_011_H]
-桶中窥僵
+Зомби в ведре
 
 [MEMORY_LEVEL_S2_NAME_012_H]
-触手电击
+Удар щупальцем
 
 [MEMORY_LEVEL_S2_NAME_013_H]
-爱与死亡与卷心菜
+Любовь, смерть и капуста
 
 [MEMORY_LEVEL_S2_NAME_014_H]
 你就是大名鼎鼎的
@@ -71999,187 +71999,187 @@ NO41平行宇宙秘境说明
 时空裂缝出现了！
 
 [CUSTOM_LEVEL_TUTORIAL_1]
-创作从修改开始，让我们修改一个关卡熟悉操作的流程
+Творчество начинается с правки: давайте изменим уровень и освоимся
 
 [CUSTOM_LEVEL_TUTORIAL_2]
-点击“修改”关卡按钮来修改关卡
+Нажмите «Изменить», чтобы править уровень
 
 [CUSTOM_LEVEL_TUTORIAL_3]
-让我们为关卡添加一颗种子
+Добавим в уровень одно растение
 
 [CUSTOM_LEVEL_TUTORIAL_4]
-选择极其厉害的植物可以帮助通关
+Очень сильное растение поможет пройти уровень
 
 [CUSTOM_LEVEL_TUTORIAL_5]
-通过调整地面元素可以增加或降低游戏难度
+Элементы поля делают игру легче или сложнее
 
 [CUSTOM_LEVEL_TUTORIAL_6]
-点击展开地面元素
+Нажмите, чтобы открыть элементы поля
 
 [CUSTOM_LEVEL_TUTORIAL_7]
-放置墓碑可以增加游戏的难度
+Надгробия усложняют игру
 
 [CUSTOM_LEVEL_TUTORIAL_8]
-让我们编辑一下僵尸试试
+Теперь попробуем изменить зомби
 
 [CUSTOM_LEVEL_TUTORIAL_9]
-4波僵尸的进程较短，请点击对第5波进行设置
+4 волны — это коротко, нажмите, чтобы настроить 5-ю волну
 
 [CUSTOM_LEVEL_TUTORIAL_10]
-将上方的僵尸拖入下方第3行的空位中，即可在第5波的第3行生成一个僵尸
+Перетащите зомби сверху в пустую ячейку 3-го ряда внизу — он появится в 3-м ряду на 5-й волне
 
 [CUSTOM_LEVEL_TUTORIAL_11]
-点击空白区域即可关闭僵尸编辑界面
+Нажмите на пустое место, чтобы закрыть редактор зомби
 
 [CUSTOM_LEVEL_TUTORIAL_12]
-最后我们来尝试编辑一下事件
+Напоследок попробуем настроить событие
 
 [CUSTOM_LEVEL_TUTORIAL_13]
-事件配置完成后会在相应的波数出现，让我们添加沙尘暴事件
+Настроенное событие наступит на своей волне. Добавим песчаную бурю
 
 [CUSTOM_LEVEL_TUTORIAL_14]
-我们来编辑这个沙尘暴事件
+Настроим эту песчаную бурю
 
 [CUSTOM_LEVEL_TUTORIAL_15]
-点击“编辑”
+Нажмите «Изменить»
 
 [CUSTOM_LEVEL_TUTORIAL_16]
-通过配置沙尘暴的区间来改变沙尘暴的位置
+Диапазон бури задаёт, где она пройдёт
 
 [CUSTOM_LEVEL_TUTORIAL_17]
-将上方的僵尸拖入下方的僵尸设置内即可放置僵尸
+Перетащите зомби сверху в настройки зомби внизу
 
 [CUSTOM_LEVEL_TUTORIAL_18]
-点击关闭按钮返回创作列表
+Нажмите «Закрыть», чтобы вернуться к списку
 
 [CUSTOM_LEVEL_TUTORIAL_19]
-现在，让我们对关卡进行发布
+Теперь опубликуем уровень
 
 [CUSTOM_LEVEL_TUTORIAL_20]
-点击发布按钮发布关卡
+Нажмите «Опубликовать»
 
 [CUSTOM_LEVEL_TUTORIAL_21]
-通过切换页签，排行榜或进行筛选可以选择喜欢的关卡进行挑战
+Вкладки, рейтинги и фильтры помогут найти уровень по душе
 
 [CUSTOM_LEVEL_TUTORIAL_22]
-选择关卡时可以参考评价系统
+При выборе уровня смотрите на оценки
 
 [CUSTOM_LEVEL_TUTORIAL_23]
-点击“挑战”按钮进入关卡进行游戏
+Нажмите «Играть», чтобы начать уровень
 
 [CUSTOM_LEVEL_AUTHOR]
-关卡作者: {NAME}
+Автор уровня: {NAME}
 
 [CUSTOM_LEVEL_INVALID_LEVEL_ID]
-未搜索到该关卡，请重新输入关卡id
+Уровень не найден, введите ID уровня ещё раз
 
 [CUSTOM_LEVEL_MAINMENU_TITLE]
-选择关卡
+Выбор уровня
 
 [CUSTOM_LEVEL_MAINMENU_TITLE_CHOOSE_LEVEL]
-选择关卡
+Выбор уровня
 
 [CUSTOM_LEVEL_MAINMENU_TITLE_CREATE_LEVEL]
-创作关卡
+Создание
 
 [CUSTOM_LEVEL_MAINMENU_TITLE_SHOP]
 Магазин
 
 [CUSTOM_LEVEL_MAINMENU_TITLE_MOTIVATE]
-激励
+Поощрения
 
 [CUSTOM_LEVEL_MOTIVATE_GO_BUTTON]
-前往创作平台
+На платформу авторов
 
 [CUSTOM_LEVEL_MOTIVATE_DESCRIPTION]
-庭院积分详细信息请前往创作平台查询，可在创作平台使用庭院积分兑换包含实物奖励在内的丰富奖品。
+Подробности об очках двора смотрите на платформе авторов. Там их можно обменять на разные призы, в том числе настоящие.
 
 [CUSTOM_LEVEL_CHOOSE_LEVEL_GUESS_LIKE]
-为你推荐
+Для вас
 
 [CUSTOM_LEVEL_CHOOSE_LEVEL_MOST_PLAY]
-最多人玩
+Популярные
 
 [CUSTOM_LEVEL_CHOOSE_LEVEL_MOST_LIKE]
-最受好评
+Лучшие оценки
 
 [CUSTOM_LEVEL_CHOOSE_LEVEL_NEWEST]
-最新
+Новые
 
 [CUSTOM_LEVEL_CHOOSE_LEVEL_FILTER]
-筛选条件
+Фильтры
 
 [CUSTOM_LEVEL_CHOOSE_LEVEL_FILTER_BTN]
-筛选
+Фильтр
 
 [CUSTOM_LEVEL_CHOOSE_LEVEL_MY_FAVOR]
-我的收藏
+Избранное
 
 [CUSTOM_LEVEL_CHOOSE_LEVEL_SEARCH]
-搜索
+Поиск
 
 [CUSTOM_LEVEL_CHOOSE_LEVEL_LIKE_DESC]
-{NUMS}万
+{NUMS}×10 тыс.
 
 [CUSTOM_LEVEL_CHOOSE_LEVEL_HAS_FAVOR_NUM]
-已收藏：{NUMS}/100
+В избранном: {NUMS}/100
 
 [CUSTOM_LEVEL_CHOOSE_LEVEL_REFRESH_COOL_DOWN_DESC]
-刷新冷却中
+Обновление недоступно
 
 [CUSTOM_LEVEL_LEADER_BOARD_TITLE]
-排行榜
+Новый игрок
 
 [CUSTOM_LEVEL_SEARCH_DEFAULT_DESC]
-输入关卡id
+Введите ID уровня
 
 [CUSTOM_LEVEL_CHOOSE_LEVEL_LIKE_NUM]
-{NUMS}万
+{NUMS}×10 тыс.
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_TITLE]
-关卡详情
+Об уровне
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_COPY_TITLE]
-可复制
+Можно копировать
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_DISABLE_COPY_TITLE]
-不可复制
+Копировать нельзя
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_BTN_FAVOR]
-收藏
+В избранное
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_BTN_UNDO_FAVOR]
-取消收藏
+Убрать из избранного
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_BTN_DOWNLOAD]
-下载
+Скачать
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_BTN_HAS_DOWNLOADED]
-已下载
+Скачано
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_BTN_UPLOAD]
-发布
+Опубликовать
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_BTN_HAS_UPLOAD]
-已发布
+Опубликован
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_BTN_DELETE]
-删除
+Удалить
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_BTN_MODIFY]
-修改
+Изменить
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_BTN_SHARE]
 Поделиться
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_SHARE_SAVE_GALLERY_TITLE]
-保存到本地
+Сохранить на устройство
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_SHARE_SAVE_GALLERY_SUCCESS]
-保存到本地成功
+Сохранено на устройство
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_SHARE_SAVE_GALLERY_FAILED]
-保存到本地失败
+Не удалось сохранить на устройство
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_SHARE_SHARE_TITLE]
 Поделиться
@@ -72188,90 +72188,90 @@ NO41平行宇宙秘境说明
 Отправлено!
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_SHARE_SHARE_FAILED]
-分享失败，请检查是否正确安装分享平台客户端
+Не удалось поделиться. Проверьте, установлено ли приложение для отправки
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_SHARE_SHARE_CANCELED]
-分享取消
+Отправка отменена
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_BTN_SAVE_TO_LOCAL]
-保存到本地
+Сохранить на устройство
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_BTN_RETURN]
 Назад
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_BTN_CHALLENGE]
-挑战
+Играть
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_BTN_COPYCHANGE]
-允许其他玩家下载关卡
+Разрешить другим игрокам скачивать уровень
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_TEXT_BESTRECORD]
-作者最佳记录 ：{NAME}
+Лучший результат автора : {NAME}
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_TEXT_HAS_FAVOR]
-已收藏 {NUMS}/100
+В избранном {NUMS}/100
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_TEXT_CREATE_CAPABILITY]
-创作空间 {NUMS}/100
+Место для уровней {NUMS}/100
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_TEXT_MODIFY_NAME_TITLE]
-修改关卡名
+Изменить название
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_TEXT_WORLD]
-世界: {NAME}
+Мир: {NAME}
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_TEXT_EVALUATION]
-评价级别 : 
+Оценка :
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_TEXT_PLAY_STYLE]
-玩法 : ^356D14 {NAME} ^oldclr
+Правила : ^356D14 {NAME} ^oldclr
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_TEXT_NAME]
-关卡名 : {NAME}
+Название : {NAME}
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_TEXT_ID]
-关卡ID : {NAME}
+ID уровня : {NAME}
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_COPYID]
-已复制id
+ID скопирован
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_TEXT_UPLOAD_DATE]
-上传日期 : {NAME}
+Загружен : {NAME}
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_TEXT_UPDATE_DATE]
-更新日期 : {NAME}
+Обновлён : {NAME}
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_TEXT_AUTHOR]
-作者 : 
+Автор :
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_TEXT_HAS_UPLOAD]
-已发布
+Опубликован
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_UPLOAD_SUCCESS_TITLE]
-系统
+Система
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_UPLOAD_SUCCESS_DESC]
-发布成功
-关卡ID  :  {NUMS}
+Опубликовано
+ID уровня  :  {NUMS}
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_UPLOAD_NOT_FINISH_LEVEL_DESC]
-请先完成关卡挑战
+Сначала пройдите уровень сами
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_UPLOAD_LEVELNAME_TOO_LONG_DESC]
-关卡名字长度异常
+Недопустимая длина названия
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_DELETE_HINT]
-删除关卡将清除该关卡的所有数据和游玩记录，
-且无法恢复，请慎重操作
+Удаление уровня сотрёт все его данные и историю прохождений
+без возможности восстановления. Будьте внимательны
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_VERSION_INCOMPATIBLE_HINT]
-当前版本过低，请前往升级游戏以体验最新内容。
+Версия игры устарела. Обновите игру, чтобы получить новое содержимое.
 
 [CUSTOM_LEVEL_LEVEL_DETAIL_DOWNLOAD_SUCCESS_HINT]
-关卡下载成功！
+Уровень скачан!
 
 [CUSTOM_LEVEL_DEFAULT_TIPS]
-操作成功
+Готово
 
 [REPORT]
 举报
@@ -72283,140 +72283,140 @@ NO41平行宇宙秘境说明
 已收藏
 
 [CUSTOM_LEVEL_REPORT_TIPS]
-举报提示
+Жалоба
 
 [CUSTOM_LEVEL_REPORTED]
-已举报
+Жалоба отправлена
 
 [CUSTOM_LEVEL_REPORT_SURE]
-确定要举报该关卡吗？
+Пожаловаться на этот уровень?
 
 [CUSTOM_LEVEL_PLAY_COIN_FULL]
-今日可获得的代币已到上限
+На сегодня монет больше не будет
 
 [CUSTOM_LEVEL_PLAY_COIN_LIMIT]
-今日上限：{NUM1}/{NUM2}
+Лимит на сегодня: {NUM1}/{NUM2}
 
 [CUSTOM_LEVEL_NO_REWARD]
-通关时长不到30秒
-无法获得游玩币
+Пройдено быстрее 30 секунд —
+игровые монеты не начисляются
 
 [CUSTOM_LEVEL_REWARED]
-当前关卡已获得过游玩币
+Игровые монеты за этот уровень уже получены
 
 [CUSTOM_LEVEL_ERROR]
-游戏代币结算异常
+Ошибка расчёта игровых монет
 
 [CUSTOM_LEVEL_SUPPORT_TIPS]
-点赞提示
+Нравится
 
 [CUSTOM_LEVEL_SUPPORT_SURE]
-确定要点赞该关卡吗？
+Поставить уровню «нравится»?
 
 [CUSTOM_LEVEL_SUPPORT_APPRAISE]
-点赞评价
+Нравится
 
 [CUSTOM_LEVEL_NOT_SUPPORT_TIPS]
-点踩提示
+Не нравится
 
 [CUSTOM_LEVEL_NOT_SUPPORT_SURE]
-确定要点踩该关卡吗？
+Поставить уровню «не нравится»?
 
 [CUSTOM_LEVEL_FLTER_WORLD_SELECT_TITLE]
-世界选择
+Мир
 
 [CUSTOM_LEVEL_FLTER_STYLE_SELECT_TITLE]
-玩法选择
+Правила
 
 [CUSTOM_LEVEL_FILTER_ALL]
-全部
+Все
 
 [CUSTOM_LEVEL_WORLD_TYPE_0]
-神秘埃及
+Древний Египет
 
 [CUSTOM_LEVEL_WORLD_TYPE_1]
-海盗港湾
+Пиратские моря
 
 [CUSTOM_LEVEL_WORLD_TYPE_2]
-西部世界
+Дикий Запад
 
 [CUSTOM_LEVEL_WORLD_TYPE_3]
-功夫世界
+Мир кунг-фу
 
 [CUSTOM_LEVEL_WORLD_TYPE_4]
-未来世界
+Далёкое будущее
 
 [CUSTOM_LEVEL_WORLD_TYPE_5]
-黑暗世界
+Тёмные века
 
 [CUSTOM_LEVEL_WORLD_TYPE_6]
-巨浪沙滩
+Пляж большой волны
 
 [CUSTOM_LEVEL_WORLD_TYPE_7]
-冰河世界
+Ледниковые пещеры
 
 [CUSTOM_LEVEL_WORLD_TYPE_8]
-僵尸迷阵
+Пугалка Блиц
 
 [CUSTOM_LEVEL_WORLD_TYPE_9]
-邪恶戴夫
+Злой Дэйв
 
 [CUSTOM_LEVEL_WORLD_TYPE_10]
-剧院惊魂
+Ужас в театре
 
 [CUSTOM_LEVEL_CHOOSE_LEVEL_RANK_TYPE_0]
-总排行
+За всё время
 
 [CUSTOM_LEVEL_CHOOSE_LEVEL_RANK_TYPE_1]
-月排行
+За месяц
 
 [CUSTOM_LEVEL_CHOOSE_LEVEL_RANK_TYPE_2]
-周排行
+За неделю
 
 [CUSTOM_LEVEL_CREATE_LEVEL_TITLE]
-创建关卡
+Создать уровень
 
 [CUSTOM_LEVEL_CREATE_LEVEL_CHOOSE_PLAY_STYPE_TITLE]
-选择玩法
+Выбор правил
 
 [CUSTOM_LEVEL_CREATE_LEVEL_CHOOSE_MODE_TITLE]
-选择模式
+Выбор режима
 
 [CUSTOM_LEVEL_CREATE_LEVEL_MODE_TYPE_0]
-自选植物
+Свой выбор растений
 
 [CUSTOM_LEVEL_CREATE_LEVEL_MODE_TYPE_1]
-传送带
+Конвейер
 
 [CUSTOM_LEVEL_CREATE_LEVEL_MODE_TYPE_2]
-坚不可摧
+Последний рубеж
 
 [CUSTOM_LEVEL_CREATE_LEVEL_MODE_TYPE_3]
-坚不可摧
+Последний рубеж
 
 [CUSTOM_LEVEL_LEVEL_MODE_TYPE_0]
-自选植物
+Свой выбор растений
 
 [CUSTOM_LEVEL_LEVEL_MODE_TYPE_1]
-传送带
+Конвейер
 
 [CUSTOM_LEVEL_LEVEL_MODE_TYPE_2]
-坚不可摧
+Последний рубеж
 
 [CUSTOM_LEVEL_LEVEL_MODE_TYPE_3]
-僵尸迷阵
+Пугалка Блиц
 
 [CUSTOM_LEVEL_LEVEL_MODE_TYPE_4]
-疯狂博士
+Безумный доктор
 
 [CUSTOM_LEVEL_LEVEL_MODE_TYPE_5]
-剧院惊魂
+Ужас в театре
 
 [CUSTOM_LEVEL_LEVEL_MODE_TYPE_6]
-单枪匹马
+В одиночку
 
 [CUSTOM_LEVEL_LEVEL_MODE_TYPE_7]
-砸罐子
+Разбей вазу
 
 [LEVEL_EDITOR_TOWER_DEFEND_BOARDGRID_SETTING_TITLE]
 Выбор клеток
@@ -72425,95 +72425,95 @@ NO41平行宇宙秘境说明
 Солнце на эволюцию
 
 [CUSTOM_LEVEL_TOWER_DEFEND_LEVELUP_TITLE]
-进化目标植物
+Эволюция растения
 
 [CUSTOM_LEVEL_TOWER_DEFEND_SWITCH_ZOMBIE_EDITOR_TITLE]
-僵尸编辑
+Зомби
 
 [CUSTOM_LEVEL_TOWER_DEFEND_SWITCH_PLANT_EDITOR_TITLE]
-植物编辑
+Растения
 
 [LEVEL_EDITOR_SINGLE_HANDED_SLIDER_TITLE]
 Зомби до эволюции
 
 [CUSTOM_LEVEL_SINGLE_HANDED_LEVELUP_TITLE]
-进化目标植物
+Эволюция растения
 
 [CUSTOM_LEVEL_VASE_BREAKER_BOTTLE_NUM]
-当前配置的植物和僵尸数量为： {NUMS} / {MAX}
+Растений и зомби сейчас: {NUMS} / {MAX}
 
 [CUSTOM_LEVEL_VASE_BREAKER_SELECT_FIRST_HINT_TITLE]
-请先设置
-罐子数量
+Сначала задайте
+число ваз
 
 [CUSTOM_LEVEL_VASE_BREAKER_AUTO_SET_TITLE]
-当前配置的植物或僵尸数量不满足要求，自动配置会将多余或缺少的数量均分到每一个目标身上。
+Число растений или зомби не подходит. Автонастройка поровну распределит лишнее или недостающее между всеми целями.
 
 [CUSTOM_LEVEL_VASE_BREAKER_SET_NUMBER_BUTTON]
-罐子数量设置
+Число ваз
 
 [CUSTOM_LEVEL_VASE_BREAKER_SET_NUMBER_HINT]
-罐子数量只能是5的倍数
+Число ваз должно быть кратно 5
 
 [CUSTOM_LEVEL_VASE_BREAKER_SELECT_PLANT_OR_ZOMBIE]
-请选择植物或者僵尸
+Выберите растение или зомби
 
 [CUSTOM_LEVEL_VASE_BREAKER_SET_NUMBER]
-设置数量
+Задать число
 
 [CUSTOM_LEVEL_VASE_BREAKER_PLANT_TITLE]
 Растения
 
 [CUSTOM_LEVEL_VASE_BREAKER_ZOMBIE_TITLE]
-僵尸
+Зомби
 
 [CUSTOM_LEVEL_VASE_BREAKER_AUTO_SET_BUTTON]
-自动配置
+Автонастройка
 
 [CUSTOM_LEVEL_VASE_BREAKER_RETURN_BUTTON]
-返回配置
+К настройке
 
 [CUSTOM_LEVEL_EVALUATION_RATE_1]
-好评如潮
+Очень положительные
 
 [CUSTOM_LEVEL_EVALUATION_RATE_2]
-多半好评
+В основном положительные
 
 [CUSTOM_LEVEL_EVALUATION_RATE_3]
-褒贬不一
+Смешанные
 
 [CUSTOM_LEVEL_EVALUATION_RATE_4]
-多半差评
+В основном отрицательные
 
 [CUSTOM_LEVEL_EVALUATION_RATE_5]
-差评如潮
+Очень отрицательные
 
 [CUSTOM_LEVEL_SETTING_RECOMMEND]
-“为你推荐” 功能设置
+Настройка «Для вас»
 
 [CUSTOM_LEVEL_SETTING_RECOMMEND_DESCRIPTION]
-本页可配置首页 “为你推荐” 功能的开启情况，禁用该功能后，您将失去发现最新和有趣的关卡的机会
+Здесь включается и выключается раздел «Для вас» на главной. Отключив его, вы не будете видеть новые и интересные уровни
 
 [CUSTOM_LEVEL_SETTING_RECOMMEND_DISABLE]
-禁用 “为你推荐” 功能
+Отключить «Для вас»
 
 [CUSTOM_LEVEL_SETTING_RECOMMEND_ENABLE]
-启用 “为你推荐” 功能
+Включить «Для вас»
 
 [CUSTOM_LEVEL_SETTING_PHONE]
-关联手机号
+Привязать телефон
 
 [CUSTOM_LEVEL_SETTING_PHONE_DESCRIPTION]
-关联手机号后，即可在创作者平台登录并申请开通创作激励功能。首次成功关联手机号，可以获得大量钻石奖励哦！
+После привязки номера можно войти на платформу авторов и подать заявку на поощрения авторов. За первую привязку номера — много алмазов!
 
 [CUSTOM_LEVEL_SETTING_PHONE_HINT1]
-当前未关联手机号，关联后可获得奖励
+Телефон не привязан, за привязку полагается награда
 
 [CUSTOM_LEVEL_SETTING_PHONE_HINT2]
-已关联手机号（{NUMBER1}）,{NUMBER2}天后可重新关联
+Привязан номер ({NUMBER1}), перепривязать можно через {NUMBER2} дн.
 
 [CUSTOM_LEVEL_SETTING_PHONE_HINT3]
-已关联手机号（{NUMBER1}）,当前可重新关联
+Привязан номер ({NUMBER1}), можно перепривязать
 
 [GOTO_LINK]
 立即关联
@@ -72525,10 +72525,10 @@ NO41平行宇宙秘境说明
 重新关联
 
 [CUSTOM_LEVEL_SETTING_LINKED]
-（已关联）
+(привязан)
 
 [CUSTOM_LEVEL_SETTING_NOT_LINKED]
-（未关联）
+(не привязан)
 
 [PHONE_NUMBER]
 手机号
@@ -72564,27 +72564,27 @@ NO41平行宇宙秘境说明
 《用户使用许可服务协议》
 
 [CUSTOM_LEVEL_LINKED_SUCCESS]
-手机号关联成功
+Номер телефона привязан
 
 [CUSTOM_LEVEL_SETTING_LINKED_DESCRIPTION]
-关联手机号可以在创作者后台登录并使用创作者激励功能
-首次成功关联手机号后可以获得关联奖励，仅支持中国大陆手机号(+86)
-^FF0000^每60天可以重新关联一次手机号^oldclr^
+Привязанный номер телефона позволяет входить в кабинет автора и пользоваться поощрениями авторов
+За первую привязку номера полагается награда. Поддерживаются только номера материкового Китая (+86)
+^FF0000^Номер можно перепривязать раз в 60 дней^oldclr^
 
 [CUSTOM_LEVEL_SETTING_CERTIFICATION]
-成为认证创作者
+Стать проверенным автором
 
 [CUSTOM_LEVEL_SETTING_CERTIFICATION_DESCRIPTION]
-成为认证创作者，通过创作高质量关卡获得【庭院积分】，可在创作平台兑换对应的奖励
+Станьте проверенным автором: создавайте качественные уровни, получайте [очки двора] и обменивайте их на награды на платформе авторов
 
 [CUSTOM_LEVEL_SETTING_CERTIFICATION_TERM1]
-历史发布关卡数≥3个
+Опубликовано уровней: ≥3
 
 [CUSTOM_LEVEL_SETTING_CERTIFICATION_TERM2]
-历史收获的总游玩数≥25次
+Всего прохождений ваших уровней: ≥25
 
 [CUSTOM_LEVEL_SETTING_CERTIFICATION_HINT]
-已申请认证，请等待审核
+Заявка подана, ждите проверки
 
 [CERTIFICATION_SUCCESS]
 认证成功
@@ -72605,55 +72605,55 @@ NO41平行宇宙秘境说明
 审核中
 
 [CUSTOM_LEVEL_SETTING_UNDER_REVIEW_TIPS]
-已提交认证，请耐心等待认证结果
+Заявка отправлена, дождитесь результата проверки
 
 [CUSTOM_LEVEL_SETTING_VERIFIED]
-（已认证）
+(проверен)
 
 [CUSTOM_LEVEL_SETTING_NOT_VERIFIED]
-（未认证）
+(не проверен)
 
 [CUSTOM_LEVEL_SETTING_ACTIVATION]
-激活创作者权益
+Активировать права автора
 
 [CUSTOM_LEVEL_SETTING_ACTIVATION_DESCRIPTION]
-在关联手机号界面中绑定手机号，并使用绑定的手机号在创作平台登录并确认，即可申请开通创作激励功能。使用创作激励功能，可以为自己的关卡设置激励道具选项，邀请小伙伴们游玩关卡并使用道具。获取【庭院积分】收益，结算后可以在创作者平台兑换超丰厚的奖品！
+Привяжите номер телефона на экране привязки, войдите с ним на платформу авторов и подтвердите — после этого можно подать заявку на поощрения авторов. С ними вы сможете добавлять в свои уровни поощрительные предметы, приглашать друзей играть и пользоваться предметами. Вы получаете [очки двора], которые после подсчёта можно обменять на щедрые призы на платформе авторов!
 
 [CUSTOM_LEVEL_SETTING_GOTO_CREATOR_PLATFORM]
-前往创作者平台
+На платформу авторов
 
 [CUSTOM_LEVEL_SETTING_ACTIVATED]
-（已激活）
+(активировано)
 
 [CUSTOM_LEVEL_SETTING_NOT_ACTIVATED]
-（未激活）
+(не активировано)
 
 [CUSTOM_LEVEL_SETTING_MUST_LINKED]
-（须先关联手机）
+(сначала привяжите телефон)
 
 [CUSTOM_LEVEL_ALLOW_BUY_SUNMONEY]
-允许购买阳光
+Разрешить покупку солнца
 
 [CUSTOM_LEVEL_ALLOW_BUY_PLANTFOOD]
-允许购买能量豆
+Разрешить покупку Удобрения
 
 [CUSTOM_LEVEL_ALLOW_BUY_MOWER]
-允许购买小推车
+Разрешить покупку газонокосилки
 
 [CUSTOM_LEVEL_ALLOW_BUY_HAMMER]
-允许购买锤子
+Разрешить покупку молотка
 
 [CAN_NOT_SET]
 无法设置
 
 [CUSTOM_LEVEL_SETTING_CLOSE_RECOMMEND_TITLE]
-禁用 “为你推荐”功能
+Отключить «Для вас»
 
 [CUSTOM_LEVEL_SETTING_HINT_DESC]
-禁用“为你推荐”功能，您将失去发现最新和有趣的关卡的机会。
+Отключив «Для вас», вы не будете видеть новые и интересные уровни.
 
 [CUSTOM_LEVEL_SETTING_HINT_TITLE]
-禁用提示
+Отключение
 
 [LINE_NUM]
 第{NUM}行
@@ -72707,109 +72707,109 @@ NO41平行宇宙秘境说明
 Обычных зомби очаровывает; элитному зомби при попадании снижает стойкость к магии на 10.
 
 [ELITE_ZOMBIE_TIPS_TITLE]
-^2f8101^精英僵尸^oldclr^
+^2f8101^Элитный зомби^oldclr^
 
 [ELITE_ZOMBIE_TIPS_TEXT_ICEAGE_ARMOR3_ELITE]
-^573701^当场地内出现3个或以上同类型僵尸时，将在短暂准备时间后触发融合效果，多个僵尸融合成一个大僵尸。融合后的僵尸变大、血量和攻击力继承融合前的僵尸、视作精英僵尸免疫控制效果。^oldclr^
+^573701^Когда на поле 3 и больше зомби этого типа, после короткой подготовки они сливаются в одного большого зомби. Он крупнее, наследует здоровье и атаку слившихся зомби и, как элитный, невосприимчив к контролю.^oldclr^
 
 [ELITE_ZOMBIE_TIPS_TEXT_ICEAGE_HUNTER_ELITE]
-^573701^经过特训后能够免疫控制、变形、秒杀，在3秒内受到一定伤害后进入无敌状态，一段时间后恢复常态。^oldclr^
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству. Получив за 3 секунды определённый урон, становится неуязвимым, через некоторое время возвращается в норму.^oldclr^
 
 [ELITE_ZOMBIE_TIPS_TEXT_ICEAGE_WEASELHOARDER_ELITE]
-^573701^经过特训后能够免疫控制、变形、秒杀，在3秒内受到一定伤害后进入无敌状态，一段时间后恢复常态。^oldclr^
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству. Получив за 3 секунды определённый урон, становится неуязвимым, через некоторое время возвращается в норму.^oldclr^
 
 [ELITE_ZOMBIE_TIPS_TEXT_ICEAGE_WEASEL_ELITE]
-^573701^经过特训后能够免疫控制、变形、秒杀，在3秒内受到一定伤害后进入无敌状态，一段时间后恢复常态。^oldclr^
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству. Получив за 3 секунды определённый урон, становится неуязвимым, через некоторое время возвращается в норму.^oldclr^
 
 [ELITE_ZOMBIE_TIPS_TEXT_ICEAGE_CHIEF_ELITE]
-^573701^经过特训后能够免疫控制、变形、秒杀，在3秒内受到一定伤害后进入无敌状态，一段时间后恢复常态。^oldclr^
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству. Получив за 3 секунды определённый урон, становится неуязвимым, через некоторое время возвращается в норму.^oldclr^
 
 [ELITE_ZOMBIE_TIPS_TEXT_BUBBLE_MACHINE_IMP]
-^573701^经过特训后能够免疫控制、变形、秒杀，在3秒内受到一定伤害后进入无敌状态，一段时间后恢复常态。^oldclr^
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству. Получив за 3 секунды определённый урон, становится неуязвимым, через некоторое время возвращается в норму.^oldclr^
 
 [ELITE_ZOMBIE_TIPS_TEXT_BUMPERCAR_ELITE]
-^573701^经过特训后能够免疫控制、变形、秒杀，在3秒内受到一定伤害后进入无敌状态，一段时间后恢复常态。^oldclr^
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству. Получив за 3 секунды определённый урон, становится неуязвимым, через некоторое время возвращается в норму.^oldclr^
 
 [ELITE_ZOMBIE_TIPS_TEXT_ZOMBIE_VAN]
-^573701^经过特训后能够免疫控制、变形、秒杀，在3秒内受到一定伤害后进入无敌状态，一段时间后恢复常态。^oldclr^
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству. Получив за 3 секунды определённый урон, становится неуязвимым, через некоторое время возвращается в норму.^oldclr^
 
 [ELITE_ZOMBIE_TIPS_TEXT_PLANTWARS_MIRROR_QUEEN_PHASE3]
-^573701^经过特训后能够免疫控制、变形、秒杀，在3秒内受到一定伤害后进入无敌状态，一段时间后恢复常态。^oldclr^
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству. Получив за 3 секунды определённый урон, становится неуязвимым, через некоторое время возвращается в норму.^oldclr^
 
 [ELITE_ZOMBIE_TIPS_TEXT_DARK_WIZARD_ELITE]
-^573701^经过特训后能够免疫控制、变形、秒杀，在3秒内受到一定伤害后进入无敌状态，一段时间后恢复常态。^oldclr^
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству. Получив за 3 секунды определённый урон, становится неуязвимым, через некоторое время возвращается в норму.^oldclr^
 
 [ELITE_ZOMBIE_TIPS_TEXT_DARK_KING_ELITE]
-^573701^经过特训后能够免疫控制、变形、秒杀，在3秒内受到一定伤害后进入无敌状态，一段时间后恢复常态。^oldclr^
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству. Получив за 3 секунды определённый урон, становится неуязвимым, через некоторое время возвращается в норму.^oldclr^
 
 [ELITE_ZOMBIE_TIPS_TEXT_ELITE_SKYCITY_ELECTRIC]
-^573701^经过特训后能够免疫控制、变形、秒杀，每次受到的伤害将会降低至500点。^oldclr^
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству; урон от каждого удара снижается до 500.^oldclr^
 
 [ELITE_ZOMBIE_TIPS_TEXT_ELITE_SKYCITY_ELECTRIC_PVZ1_NORMAL]
-^573701^经过特训后能够免疫控制、变形、秒杀，每次受到的伤害将会降低至500点。^oldclr^
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству; урон от каждого удара снижается до 500.^oldclr^
 
 [ELITE_ZOMBIE_TIPS_TEXT_ELITE_SKYCITY_ELECTRIC_PVZ1_HARD]
-^573701^经过特训后能够免疫控制、变形、秒杀，每次受到的伤害将会降低至500点。^oldclr^
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству; урон от каждого удара снижается до 500.^oldclr^
 
 [ELITE_ZOMBIE_TIPS_TEXT_ELITE_ROMAN_HEALER]
-^573701^经过特训后能够免疫控制、变形、秒杀，每次受到的伤害将会降低至500点。^oldclr^
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству; урон от каждого удара снижается до 500.^oldclr^
 
 [ELITE_ZOMBIE_TIPS_TEXT_ELITE_ROMAN_HEALER_PVZ1_NORMAL]
-^573701^经过特训后能够免疫控制、变形、秒杀，每次受到的伤害将会降低至500点。^oldclr^
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству; урон от каждого удара снижается до 500.^oldclr^
 
 [ELITE_ZOMBIE_TIPS_TEXT_ELITE_ROMAN_HEALER_PVZ1_HARD]
-^573701^经过特训后能够免疫控制、变形、秒杀，每次受到的伤害将会降低至500点。^oldclr^
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству; урон от каждого удара снижается до 500.^oldclr^
 
 [ELITE_ZOMBIE_TIPS_TEXT_ELITE_ROMAN_BALLISTA]
-^573701^经过特训后能够免疫控制、变形、秒杀，每次受到的伤害将会降低至500点。^oldclr^
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству; урон от каждого удара снижается до 500.^oldclr^
 
 [ELITE_ZOMBIE_TIPS_TEXT_ELITE_ROMAN_BALLISTA_PVZ1_NORMAL]
-^573701^经过特训后能够免疫控制、变形、秒杀，每次受到的伤害将会降低至500点。^oldclr^
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству; урон от каждого удара снижается до 500.^oldclr^
 
 [ELITE_ZOMBIE_TIPS_TEXT_ELITE_ROMAN_BALLISTA_PVZ1_HARD]
-^573701^经过特训后能够免疫控制、变形、秒杀，每次受到的伤害将会降低至500点。^oldclr^
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству; урон от каждого удара снижается до 500.^oldclr^
 
 [ELITE_ZOMBIE_TIPS_TEXT_ELITE_HEIAN_ONMYOJI]
-^573701^经过特训后能够免疫控制、变形、秒杀，每次受到的伤害将会降低至500点。^oldclr^
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству; урон от каждого удара снижается до 500.^oldclr^
 
 [ELITE_ZOMBIE_TIPS_TEXT_ELITE_HEIAN_ONMYOJI_PVZ1_NORMAL]
-^573701^经过特训后能够免疫控制、变形、秒杀，每次受到的伤害将会降低至500点。^oldclr^
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству; урон от каждого удара снижается до 500.^oldclr^
 
 [ELITE_ZOMBIE_TIPS_TEXT_ELITE_HEIAN_ONMYOJI_PVZ1_HARD]
-^573701^经过特训后能够免疫控制、变形、秒杀，每次受到的伤害将会降低至500点。^oldclr^
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству; урон от каждого удара снижается до 500.^oldclr^
 
 [ELITE_ZOMBIE_TIPS_TEXT_ICEYEARMONSTER]
-^573701^经过特训后能够免疫控制、变形、秒杀，在3秒内受到一定伤害后进入无敌状态，一段时间后恢复常态。^oldclr^
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству. Получив за 3 секунды определённый урон, становится неуязвимым, через некоторое время возвращается в норму.^oldclr^
 
 [ELITE_ZOMBIE_TIPS_TEXT_BUMPERCAR]
-^573701^经过特训后能够免疫控制、变形、秒杀，每次受到的伤害将会降低至500点。^oldclr^
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству; урон от каждого удара снижается до 500.^oldclr^
 
 [ELITE_ZOMBIE_TIPS_TEXT_ZOMBIE_YEARMONSTER]
-^573701^经过特训后能够免疫控制、变形、秒杀^oldclr^
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству^oldclr^
 
 [ELITE_ZOMBIE_TIPS_TEXT_PUMPKIN_KNIGHT]
-^573701^经过特训后能够免疫控制、变形、秒杀^oldclr^
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству^oldclr^
 
 [ELITE_ZOMBIE_TIPS_TEXT_MIRROR_QUEEN_PHASE1]
-^573701^经过特训后能够免疫控制、变形、秒杀^oldclr^
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству^oldclr^
 
 [ELITE_ZOMBIE_TIPS_TEXT_GENERAL_CAESAR_PHASE1]
-^573701^经过特训后能够免疫控制、变形、秒杀^oldclr^
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству^oldclr^
 
 [ELITE_ZOMBIE_TIPS_TEXT_GENERAL_ZMECH_PHASE1]
-^573701^先进的机甲能够免疫控制、变形、秒杀^oldclr^
+^573701^Продвинутый мех невосприимчив к контролю, превращению и мгновенному убийству^oldclr^
 
 [ELITE_ZOMBIE_TIPS_TEXT_PUMPKIN_NECROMANCER]
-^573701^经过特训后能够免疫控制、变形、秒杀^oldclr^
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству^oldclr^
 
 [ELITE_ZOMBIE_TIPS_TEXT_WITCH]
-^573701^经过特训后能够免疫控制、变形、秒杀^oldclr^
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству^oldclr^
 
 [ELITE_ZOMBIE_TIPS_TEXT_PUMPKIN_HOUSE_GHOST]
-^573701^经过特训后能够免疫控制、变形、秒杀^oldclr^
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству^oldclr^
 
 [ELITE_ZOMBIE_TIPS_TEXT_GENERAL_TREADMILL_PHASE1]
-^573701^经过特训后能够免疫控制、变形、秒杀^oldclr^
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству^oldclr^
 
 [PLANT_WARS_CREDIT_TEXT_LABEL]
 Очки:
@@ -75717,7 +75717,7 @@ Lv.{NUMBER}
 Сообщение
 
 [DANGERROOM_FAILED_BOOST_NETWORK_CONTENT]
-网络出错，请保持网络正确连接。
+Ошибка сети, проверьте подключение.
 
 [ZOMBIE_NEW_PVP_ZOMBIE_GATLINGPEA]
 Зомби-горохомёт
@@ -87855,7 +87855,7 @@ FPS：{NUM}
 [ZOMBIE_RENAI_HAMLET_DESCRIPTION_HEADER]
 У тысячи читателей — тысяча Гамлетов, а у тысячи растений — один-единственный зомби! Как бы он ни менялся, ему не уйти!
 [ELITE_ZOMBIE_TIPS_TEXT_RENAI_HAMLET]
-^573701^经过特训后能够免疫控制、变形、秒杀,拥有更高的抗性
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству, а также повышенную стойкость
 
 [ZOMBIE_RENAI_SHERLOCK]
 Зомби-Шерлок
@@ -87864,7 +87864,7 @@ FPS：{NUM}
 [ZOMBIE_RENAI_SHERLOCK_DESCRIPTION_HEADER]
 Зомби-Шерлок — профессиональный актёр судебных сцен. С того момента, как его вытащили на свидетельскую трибуну, и до самого приговора всё — тщательно продуманное представление. Но этот процесс — часть сценария куда масштабнее, и выйти за его рамки не поможет даже самая искусная игра.
 [ELITE_ZOMBIE_TIPS_TEXT_RENAI_SHERLOCK]
-^573701^经过特训后能够免疫控制、变形、秒杀,拥有更高的抗性
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству, а также повышенную стойкость
 
 [ZOMBIE_RENAI_ROMEO]
 Зомби-Ромео
@@ -87873,7 +87873,7 @@ FPS：{NUM}
 [ZOMBIE_RENAI_ROMEO_DESCRIPTION_HEADER]
 Зомби-Ромео никак не поймёт сцену, где по сценарию нужно рыдать перед роскошной виллой и упасть замертво. Ведь такой виллы у него никогда не будет — вот она, настоящая трагедия для зомби.
 [ELITE_ZOMBIE_TIPS_TEXT_RENAI_ROMEO]
-^573701^经过特训后能够免疫控制、变形、秒杀,拥有更高的抗性
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству, а также повышенную стойкость
 
 [ZOMBIE_RENAI_JULIET]
 Зомби-Джульетта
@@ -87882,7 +87882,7 @@ FPS：{NUM}
 [ZOMBIE_RENAI_JULIET_DESCRIPTION_HEADER]
 Зомби-Джульетта очнулась на сцене. Она не поддаётся чужой воле, у неё свои стремления и цели, и она верит в любовь, что сильнее смерти. Говорят, что женщины-зомби — настоящие актрисы, и для Зомби-Джульетты это комплимент.
 [ELITE_ZOMBIE_TIPS_TEXT_RENAI_JULIET]
-^573701^经过特训后能够免疫控制、变形、秒杀,拥有更高的抗性
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству, а также повышенную стойкость
 
 [PVZ2UNCHARTED_SHOP_TITLE]
 秘境商店
@@ -88834,7 +88834,7 @@ x{NUMS} Выполнить
 Смена линии: время от времени переходит в конец другой линии и идёт по ней.
 
 [ELITE_ZOMBIE_TIPS_TEXT_JOURNEY_TO_THE_WEST_RED_BOY]
-^573701^经过特训后能够免疫控制、变形、秒杀^oldclr^
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству^oldclr^
 
 [ZOMBIE_JOURNEY_TO_THE_WEST_GARGANTUAR]
 Гаргантюа с молотом
@@ -88913,7 +88913,7 @@ x{NUMS} Выполнить
 Смена линии: вперёд не идёт, а время от времени перемещается на другую линию.
 
 [ELITE_ZOMBIE_TIPS_TEXT_JOURNEY_TO_THE_WEST_HUANGMEI]
-^573701^经过特训后能够免疫控制、变形、秒杀^oldclr^
+^573701^Особая подготовка даёт невосприимчивость к контролю, превращению и мгновенному убийству^oldclr^
 
 [ADVERTISEMENT_HEAD_ID_25696]
 时间加速
@@ -89475,7 +89475,7 @@ DJ芦荟
 Разбейте торт и узнайте, что в нём спрятано
 
 [ELITE_ZOMBIE_TIPS_TEXT_CAKETANK]
-超大的体型能够免疫控制、变形、秒杀
+Огромный размер даёт невосприимчивость к контролю, превращению и мгновенному убийству
 
 [ZOMBIE_CHRISTMAS_CAKETANK]
 Ёлка-танк
@@ -89487,7 +89487,7 @@ DJ芦荟
 Разбейте ёлку и узнайте, что в ней спрятано
 
 [ELITE_ZOMBIE_TIPS_TEXT_CHRISTMAS_CAKETANK]
-超大的体型能够免疫控制、变形、秒杀
+Огромный размер даёт невосприимчивость к контролю, превращению и мгновенному убийству
 
 
 [UI_ZENGARDEN_BAG_ITEM_TITLE]
