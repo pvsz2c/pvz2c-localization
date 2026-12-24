@@ -4950,10 +4950,10 @@ Chinese_China
 Открыть App Store, чтобы купить монеты?
 
 [PURCHASE_COMPLETE]
-感谢购买 {PRODUCT_NAME}！
+Спасибо за покупку: {PRODUCT_NAME}!
 
 [PURCHASE_DOUBLE_COMPLETE]
-感谢购买 %s，并获得首次充值双倍返还的钻石奖励！
+Спасибо за покупку: %s! За первое пополнение начислены двойные алмазы!
 
 [PURCHASE_CONFIRMED]
 Покупка подтверждена!
@@ -4968,25 +4968,25 @@ Chinese_China
 Обработка покупки...
 
 [PURCHASE_DIALOG_HEADER_EXTRA]
-付费购买
+Платная покупка
 
 [PURCHASE_PLANTTRIAL_DIALOG_HEADER]
-购买植物奇遇
+Купить знакомство с растением
 
 [PURCHASE_DIALOG_BODY_CONNECT]
-正在连接服务器
+Подключение к серверу
 
 [PURCHASE_RESTORE_DIALOG_BODY_CONNECT]
-正在寻找丢失的宝物
+Ищем потерянные сокровища
 
 [PURCHASE_ERROR]
 В данный момент мы не можем связаться с магазином.  Повторите попытку позже
 
 [PURCHASE_ERROR_VALIDATE_BODY]
-服务器繁忙，请稍后重试。
+Сервер занят, попробуйте позже.
 
 [PURCHASE_CHEAT_VALIDATE_BODY]
-验证失败。
+Проверка не пройдена.
 
 [PURCHASE_ERROR_BODY]
 Мы не можем завершить вашу покупку.
@@ -4996,7 +4996,7 @@ Chinese_China
 Ошибка
 
 [PURCHASE_MAX_BODY]
-今日还可充值%d元。
+Сегодня можно пополнить ещё на %d юаней.
 
 [PURCHASE_ERROR_NOT_AUTHORIZED_BODY]
 У вас нет прав на покупки на этом устройстве
@@ -5005,16 +5005,16 @@ Chinese_China
 Ошибка: пользователь не авторизован
 
 [PURCHASE_ERROR_SERVICE_UNAVAILABLE_BODY]
-未连接网络或应用商店暂时故障
+Нет интернета или магазин приложений временно не работает
 
 [PURCHASE_ERROR_SERVICE_UNAVAILABLE_HEADER]
 Ошибка: услуга недоступна
 
 [PURCHASE_ERROR_PRODUCT_NOT_FOUND_HEADER]
-错误：商品不可用
+Ошибка: товар недоступен
 
 [PURCHASE_ERROR_PRODUCT_NOT_FOUND_BODY]
-此商品暂时无法购买，请稍后重试。
+Этот товар сейчас недоступен, попробуйте позже.
 
 [PURCHASE_KEY_GATE]
 Купить ключ, чтобы открыть врата?
@@ -5026,7 +5026,7 @@ Chinese_China
 Купить Удобрение?
 
 [PURCHASE_PLANTFOOD_WITH_COINS]
-花费%d钻石买一个能量豆？
+Купить удобрение за %d алмазов?
 
 [RENAME_BUTTON]
 ПЕРЕИМЕНОВАТЬ
@@ -6738,10 +6738,10 @@ SS
 X型
 
 [STORE_BEST_DEAL]
-成交
+Сделка
 
 [STORE_COMING_SOON]
-即将推出
+Скоро
 
 [STORE_MERCH_LINK]
 КУПИТЬ ПРОДУКЦИЮ
@@ -8033,7 +8033,7 @@ X型
 Не удалось начать новую игру.
 
 [STORE_CATEGORY_NAME_AVATAR_TICKET]
-装扮券
+Купоны костюма
 
 [AVATAR_TICKET_DESCRIPTION]
 Правила:
@@ -8087,10 +8087,10 @@ X型
 幸运宝藏活动说明
 
 [STORE_CATEGORY_NAME_PVP_COINS]
-星币
+Звёздные монеты
 
 [STORE_CATEGORY_NAME_STAMINA]
-补充体力
+Пополнить энергию
 
 [STORE_CATEGORY_NAME_GEMS]
 Алмазы
@@ -8099,19 +8099,19 @@ X型
 Солнце
 
 [STORE_CATEGORY_NAME_FUELS]
-能量电池
+Топливо Пенни
 
 [STORE_CATEGORY_NAME_MYSTERY]
-神秘水晶
+Таинственный кристалл
 
 [STORE_CATEGORY_NAME_PVZ1MODE_TIME_ENERGY]
-时空稳定器
+Стабилизатор времени
 
 [STORE_CATEGORY_NAME_PLANTS]
 Растения
 
 [STORE_CATEGORY_NAME_PLANTS_STONE]
-无尽兑换
+Обмен в бесконечном режиме
 
 [STORE_CATEGORY_NAME_BUNDLES]
 Набор
@@ -8120,7 +8120,7 @@ X型
 Костюмы
 
 [STORE_CATEGORY_NAME_FUEL]
-电池
+Топливо
 
 [PRODUCT_STAMINA_10_DESC]
 10 ед. энергии
@@ -9559,10 +9559,10 @@ cd冷却验证异常。
 版本已经升级，请更新以便更好的体验游戏。
 
 [PURCHASE_RESTORE_DIALOG_HEADER]
-忘记领取的宝物
+Незабранная покупка
 
 [PURCHASE_RESTORE_DIALOG_DESC]
-这里有您上次充值后忘记领取的宝物: “{PRODUCT_NAME}”
+Вы забыли забрать покупку после прошлого пополнения: «{PRODUCT_NAME}»
 
 [RETURN_GOLD_DIALOG_HEADER]
 返还金币
@@ -10224,7 +10224,7 @@ UC至尊大礼包
 Пополнить
 
 [RECHARGE_GET_VIP_TITLE]
-充值即享特权
+Пополните — получите привилегии
 
 [BUY_PLANT_TITLE]
 植物碎片不足
@@ -10772,587 +10772,587 @@ UC至尊大礼包
 При первом запуске новой версии игре нужно загрузить данные из сети. Включите интернет.
 
 [RECHARGE_REWARD_TITLE]
-充值{RECHARGE_COUNT}元奖励
+Награда за пополнение на {RECHARGE_COUNT} юаней
 
 [RECHARGE_REWARD_PLANT_PIECES]
-恭喜你获得了樱桃炸弹碎片x30，立刻升级去感受他更加强大的威力吧！
+Поздравляем! Вы получили фрагменты Вишнёвой бомбы ×30! Улучшите её и почувствуйте, насколько она мощнее!
 
 [RECHARGE_REWARD_BAG]
-恭喜你获得随机植物礼包！
+Поздравляем! Вы получили набор со случайным растением!
 
 [RECHARGE_REWARD_COIN]
-恭喜你开启双倍金币奖励！过关后的金币收入将会翻倍！
+Поздравляем! Включены двойные монеты: за прохождение уровней монет будет вдвое больше!
 
 [RECHARGE_REWARD_LOTTERY]
-恭喜你开启每日2次幸运转盘功能！
+Поздравляем! Теперь колесо удачи можно крутить 2 раза в день!
 
 [RECHARGE_REWARD_SPEEDUP]
-恭喜你开启游戏内2倍速功能，赶紧进入游戏内体验吧！
+Поздравляем! Включено ускорение игры ×2 — скорее попробуйте!
 
 [RECHARGE_REWARD_BOMB]
-恭喜你获得樱桃炸弹！进入游戏感受它的威力吧！
+Поздравляем! Вы получили Вишнёвую бомбу! Испытайте её мощь в игре!
 
 [RECHARGE_PIECE]
-恭喜你获得樱桃炸弹碎片x30！立刻升级来增强它的威力吧！
+Поздравляем! Вы получили фрагменты Вишнёвой бомбы ×30! Улучшите её, чтобы она стала мощнее!
 
 [RECHARGE_REWARD_PLANT_SELECT_PURPLE_3_1]
-植物三选一
+Одно растение из трёх
 
 [RECHARGE_REWARD_PLANT_SELECT_PURPLE_3_1_DES]
-恭喜你获得了累充奖励！赶紧选择一颗植物吧！
+Поздравляем с наградой за пополнения! Выберите растение!
 
 [RECHARGE_REWARD_PLANT_SELECT_ORANGE_3_1]
-植物三选一
+Одно растение из трёх
 
 [RECHARGE_REWARD_PLANT_SELECT_ORANGE_3_1_DES]
-恭喜你获得了累充奖励！赶紧选择一颗植物吧！
+Поздравляем с наградой за пополнения! Выберите растение!
 
 [RECHARGE]
 Пополнить
 
 [RECHARGE_PACKAGE_REWARD_TITLE]
-充值礼包
+Набор за пополнение
 
 [RECHARGE_PACKAGE_FIRST_RECHARGE_TITLE]
 Набор за первое пополнение
 
 [RECHARGE_TOTAL_NUM]
-已充值{NUMBER}元
+Пополнено: {NUMBER} юаней
 
 [RECHARGE_TOTAL_NUM_INVISIBLE]
-已充值****元
+Пополнено: **** юаней
 
 [RECHARGE_HIDE_BTN]
-隐藏
+Скрыть
 
 [RECHARGE_SHOW_BTN]
-显示
+Показать
 
 [RECHARGE_NOTICE_TITLE]
-累计充值有好礼！
+Подарки за пополнения!
 
 [RECHARGE_NOTICE_DESC_FOR_LOTTERY]
-游戏内累计充满2元，游戏内获得双倍金币收入，购买金币植物更迅速！
-累计充满6元，每日可参与2次幸运抽奖！幸运大礼随你挑！
-累计充值满10元，即可获得超值随机植物礼包！
-累计充满20元，永久开启游戏内2倍速，战斗僵尸更给力！
-累计充满30元，立即获赠游戏内大神器--樱桃炸弹！大范围高伤害！
-从此秒杀僵尸不是梦！
+Пополните в сумме на 2 юаня — монеты в игре удвоятся, растения за монеты покупать быстрее!
+На 6 юаней — 2 счастливых розыгрыша каждый день! Выбирайте большие призы!
+На 10 юаней — выгодный набор со случайным растением!
+На 20 юаней — ускорение ×2 в игре навсегда, бить зомби веселее!
+На 30 юаней — мощное оружие: Вишнёвая бомба! Большой урон по площади!
+Теперь мгновенно уничтожать зомби — не мечта!
 
 [RECHARGE_NOTICE_DESC]
-游戏内累计充满2元，游戏内获得双倍金币收入，购买金币植物更迅速！
-累计充值满10元，即可获得超值随机植物礼包！
-累计充满20元，永久开启游戏内2倍速，战斗僵尸更给力！
-累计充满30元，立即获赠游戏内大神器--樱桃炸弹！大范围高伤害！
-从此秒杀僵尸不是梦！
+Пополните в сумме на 2 юаня — монеты в игре удвоятся, растения за монеты покупать быстрее!
+На 10 юаней — выгодный набор со случайным растением!
+На 20 юаней — ускорение ×2 в игре навсегда, бить зомби веселее!
+На 30 юаней — мощное оружие: Вишнёвая бомба! Большой урон по площади!
+Теперь мгновенно уничтожать зомби — не мечта!
 
 [TOTAL_LOGIN_DAYS]
 {DAY_COUNT} дн.
 
 [STORE_GIFT_LUXURY_GIFT]
-至尊无敌大礼包
+Непобедимый высший набор
 
 [STORE_GIFT_ONSALE_GIFT]
-圣诞促销大礼包
+Большой рождественский набор со скидкой
 
 [STORE_GIFT_LABORDAY_ICEBURG_GIFT]
-冰冻生菜装扮
+Костюм Морозного салата
 
 [STORE_GIFT_LABORDAY_CHERRYBOOM_GIFT]
-樱桃装扮
+Костюм Вишнёвой бомбы
 
 [STORE_GIFT_LABORDAY_ONE_GIFT]
-攻守兼备包
+Набор «Атака и защита»
 
 [STORE_GIFT_LABORDAY_TWO_GIFT]
-好评双件套
+Набор «Любимцы игроков»
 
 [STORE_GIFT_LABORDAY_THREE_GIFT]
-加农炮组合
+Пушечный комплект
 
 [STORE_GIFT_LABORDAY_FOUR_GIFT]
-豌豆组合包
+Гороховый комплект
 
 [STORE_GIFT_LABORDAY_FIVE_GIFT]
-杀鸡放火包
+Набор «Огонь и молния»
 
 [STORE_GIFT_LABORDAY_SIX_GIFT]
-功夫双件套
+Набор кунг-фу из двух растений
 
 [STORE_GIFT_LABORDAY_SEVEN_GIFT]
-玉米组合包
+Кукурузный комплект
 
 [STORE_GIFT_LUXURY_GIFT_DESC]
-包含冰西瓜、变身茄子、椰子加农炮、闪电芦苇、钢地刺、高坚果的高富帅碾压大礼包。
+Сокрушительный набор для богачей: Зимний арбуз, Имитатор, Кокосовая пушка, Тростник-молния, Каменные колючки, Высокий орех.
 
 [STORE_GIFT_ONSALE_GIFT_DESC]
-包含冰西瓜、闪电芦苇、高坚果的新手促销礼包。
+Набор для новичка со скидкой: Зимний арбуз, Тростник-молния, Высокий орех.
 
 [STORE_GIFT_LABORDAY_ICEBURG_GIFT_DESC]
-冰冻生菜装扮
-^009900 (限时5.1-5.7)^oldclr
+Костюм Морозного салата
+^009900 (только 01.05–07.05)^oldclr
 
 [STORE_GIFT_LABORDAY_CHERRYBOOM_GIFT_DESC]
-樱桃炸弹装扮
-^009900 (限时5.1-5.7)^oldclr
+Костюм Вишнёвой бомбы
+^009900 (только 01.05–07.05)^oldclr
 
 [STORE_GIFT_LABORDAY_ICEBURG_DESC]
-最新冰冻生菜装扮！
+Новый костюм Морозного салата!
 
 [STORE_GIFT_LABORDAY_ICEBURG_DESC_NO_PLANT]
-你还没有解锁冰冻生菜植物，是否继续购买冰冻生菜装扮？
+У вас ещё нет Морозного салата. Всё равно купить его костюм?
 
 [STORE_GIFT_LABORDAY_THREEPEATER_DESC]
-最新三重射手装扮！
+Новый костюм Тристрела!
 
 [STORE_GIFT_LABORDAY_THREEPEATER_DESC_NO_PLANT]
-你还没有解锁三重射手植物，是否继续购买三重射手装扮？
+У вас ещё нет Тристрела. Всё равно купить его костюм?
 
 [STORE_GIFT_LABORDAY_CHEERBOOM_DESC]
-最新樱桃炸弹装扮！
+Новый костюм Вишнёвой бомбы!
 
 [STORE_GIFT_LABORDAY_CHEERBOOM_DESC_NO_PLANT]
-你还没有解锁樱桃炸弹植物，是否继续购买樱桃炸弹装扮？
+У вас ещё нет Вишнёвой бомбы. Всё равно купить её костюм?
 
 [STORE_GIFT_LABORDAY_ONE_GIFT_DESC]
-冰西瓜＋高坚果
-^009900 (本日限定)^oldclr
+Зимний арбуз + Высокий орех
+^009900 (только сегодня)^oldclr
 
 [STORE_GIFT_LABORDAY_TWO_GIFT_DESC]
-双重射手装扮＋菜问装扮
-^009900 (本日限定)^oldclr
+Костюм Повторителя + костюм Бокс-чоя
+^009900 (только сегодня)^oldclr
 
 [STORE_GIFT_LABORDAY_THREE_GIFT_DESC]
-椰子加农炮＋椰子加农炮装扮
-^009900 (本日限定)^oldclr
+Кокосовая пушка + её костюм
+^009900 (только сегодня)^oldclr
 
 [STORE_GIFT_LABORDAY_FOUR_GIFT_DESC]
-豌豆荚＋豌豆荚装扮
-^009900 (本日限定)^oldclr
+Стручок гороха + его костюм
+^009900 (только сегодня)^oldclr
 
 [STORE_GIFT_LABORDAY_FIVE_GIFT_DESC]
-闪电芦苇＋火炬树桩
-^009900 (本日限定)^oldclr
+Тростник-молния + Горящий пень
+^009900 (только сегодня)^oldclr
 
 [STORE_GIFT_LABORDAY_SIX_GIFT_DESC]
-火葫芦＋仙桃
-^009900 (本日限定)^oldclr
+Огненная горлянка + Волшебный персик
+^009900 (только сегодня)^oldclr
 
 [STORE_GIFT_LABORDAY_SEVEN_GIFT_DESC]
-玉米投手＋玉米投手装扮
-^009900 (本日限定)^oldclr
+Зернопульта + её костюм
+^009900 (только сегодня)^oldclr
 
 [STORE_GIFT_DIALOG_TITLE_BUY_IT]
 Купить набор
 
 [STORE_GIFT_DIALOG_TITLE_NO_PLNAT]
-尚未获得植物
+Растения ещё нет
 
 [STORE_GIFT_LABORDAY_CRACKER_GIFT]
-竹员外礼包
+Набор «Бамбук-хлопушка»
 
 [STORE_GIFT_LABORDAY_CRACKER_GIFT_DESC]
-^009900 限时6.20-6.30^oldclr
-进阶竹员外与装扮
+^009900 Только 20.06–30.06^oldclr
+Бамбук-хлопушка: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_CHESTNUT_GIFT]
-板栗礼包
+Набор «Отряд каштанов»
 
 [STORE_GIFT_LABORDAY_CHESTNUT_GIFT_DESC]
-^009900 限时6.20-6.30^oldclr
-进阶板栗小队与装扮
+^009900 Только 20.06–30.06^oldclr
+Отряд каштанов: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_PEPPERPULT_GIFT]
-辣椒礼包
+Набор «Перцопульта»
 
 [STORE_GIFT_LABORDAY_PEPPERPULT_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶辣椒投手与装扮
+^009900 Только до 16.09^oldclr
+Перцопульта: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_RAFFLESIA_GIFT]
-大王花礼包
+Набор «Раффлезия»
 
 [STORE_GIFT_LABORDAY_RAFFLESIA_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶大王花与装扮
+^009900 Только до 16.09^oldclr
+Раффлезия: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_ACORN_GIFT]
-橡果礼包
+Набор «Вихревой жёлудь»
 
 [STORE_GIFT_LABORDAY_ACORN_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶旋风橡果与装扮
+^009900 Только до 16.09^oldclr
+Вихревой жёлудь: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_WINTERMELON_GIFT]
-冰西瓜礼包
+Набор «Зимний арбуз»
 
 [STORE_GIFT_LABORDAY_WINTERMELON_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶冰西瓜投手与装扮
+^009900 Только до 16.09^oldclr
+Зимний арбуз: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_FIRESHROOM_GIFT]
-烈焰菇礼包
+Набор «Огнегриб»
 
 [STORE_GIFT_LABORDAY_FIRESHROOM_GIFT_DESC]
-^009900 限时6.20-6.30^oldclr
-进阶烈焰菇与装扮
+^009900 Только 20.06–30.06^oldclr
+Огнегриб: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_ICESHROOM_GIFT]
-寒冰菇礼包
+Набор «Ледяной гриб»
 
 [STORE_GIFT_LABORDAY_ICESHROOM_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶寒冰菇与装扮
+^009900 Только до 16.09^oldclr
+Ледяной гриб: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_BANANA_GIFT]
-香蕉礼包
+Набор «Бананомёт»
 
 [STORE_GIFT_LABORDAY_BANANA_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶香蕉火箭炮与装扮
+^009900 Только до 16.09^oldclr
+Бананомёт: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_LEMON_GIFT]
-柠檬礼包
+Набор «Кислотный лимон»
 
 [STORE_GIFT_LABORDAY_LEMON_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶强酸柠檬与装扮
+^009900 Только до 16.09^oldclr
+Кислотный лимон: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_LOTUSSHOWER_GIFT]
-莲小蓬礼包
+Набор «Лотосовая лейка»
 
 [STORE_GIFT_LABORDAY_LOTUSSHOWER_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶莲小蓬与装扮
+^009900 Только до 16.09^oldclr
+Лотосовая лейка: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_BOWLINGBULB_GIFT]
-保龄礼包
+Набор «Боулинг-луковица»
 
 [STORE_GIFT_LABORDAY_BOWLINGBULB_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶保龄泡泡与装扮
+^009900 Только до 16.09^oldclr
+Боулинг-луковица: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_TANGLEKELP_GIFT]
-水草礼包
+Набор «Водоросли»
 
 [STORE_GIFT_LABORDAY_TANGLEKELP_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶缠绕水草与装扮
+^009900 Только до 16.09^oldclr
+Водоросли: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_GUACODILE_GIFT]
-鳄梨礼包
+Набор «Гуакодил»
 
 [STORE_GIFT_LABORDAY_GUACODILE_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶鳄梨与装扮
+^009900 Только до 16.09^oldclr
+Гуакодил: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_HOMINGTHISTLE_GIFT]
-导向蓟礼包
+Набор «Самонаводящийся чертополох»
 
 [STORE_GIFT_LABORDAY_HOMINGTHISTLE_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶导向蓟与装扮
+^009900 Только до 16.09^oldclr
+Самонаводящийся чертополох: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_CARROTLAUNCHER_GIFT]
-胡萝卜礼包
+Набор «Морковная ракетница»
 
 [STORE_GIFT_LABORDAY_CARROTLAUNCHER_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶胡萝卜导弹车与装扮
+^009900 Только до 16.09^oldclr
+Морковная ракетница: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_DANDELION_GIFT]
-蒲公英礼包
+Набор «Одуванчик»
 
 [STORE_GIFT_LABORDAY_DANDELION_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶蒲公英与装扮
+^009900 Только до 16.09^oldclr
+Одуванчик: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_BROCCOLI_GIFT]
-大力花菜礼包
+Набор «Силач-брокколи»
 
 [STORE_GIFT_LABORDAY_BROCCOLI_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶大力花菜与装扮
+^009900 Только до 16.09^oldclr
+Силач-брокколи: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_PAMEGRANATE_GIFT]
-石榴礼包
+Набор «Гранатомёт»
 
 [STORE_GIFT_LABORDAY_PAMEGRANATE_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶机枪石榴与装扮
+^009900 Только до 16.09^oldclr
+Гранатомёт: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_CHOMPER_GIFT]
-大嘴花礼包
+Набор «Зубастик»
 
 [STORE_GIFT_LABORDAY_CHOMPER_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶大嘴花与装扮
+^009900 Только до 16.09^oldclr
+Зубастик: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_OAKSHOOTER_GIFT]
-弓手礼包
+Набор «Дубовый лучник»
 
 [STORE_GIFT_LABORDAY_OAKSHOOTER_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶橡木弓手与装扮
+^009900 Только до 16.09^oldclr
+Дубовый лучник: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_MAGNETSHROOM_GIFT]
-磁力菇礼包
+Набор «Гриб-магнит»
 
 [STORE_GIFT_LABORDAY_MAGNETSHROOM_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶磁力菇与装扮
+^009900 Только до 16.09^oldclr
+Гриб-магнит: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_PEANUT_GIFT]
-花生射手礼包
+Набор «Арахис»
 
 [STORE_GIFT_LABORDAY_PEANUT_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶花生射手与装扮
+^009900 Только до 16.09^oldclr
+Арахис: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_SUNSHROOM_GIFT]
-阳光菇礼包
+Набор «Солнечный гриб»
 
 [STORE_GIFT_LABORDAY_SUNSHROOM_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶阳光菇与装扮
+^009900 Только до 16.09^oldclr
+Солнечный гриб: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_HYPNOSHROOM_GIFT]
-魅惑菇礼包
+Набор «Гипногриб»
 
 [STORE_GIFT_LABORDAY_HYPNOSHROOM_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶魅惑菇与装扮
+^009900 Только до 16.09^oldclr
+Гипногриб: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_FUMESHROOM_GIFT]
-大喷菇礼包
+Набор «Дымогриб»
 
 [STORE_GIFT_LABORDAY_FUMESHROOM_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶大喷菇与装扮
+^009900 Только до 16.09^oldclr
+Дымогриб: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_PUFFSHROOM_GIFT]
-小喷菇礼包
+Набор «Пыхтящий гриб»
 
 [STORE_GIFT_LABORDAY_PUFFSHROOM_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶小喷菇与装扮
+^009900 Только до 16.09^oldclr
+Пыхтящий гриб: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_HOLONUT_GIFT]
-全息礼包
+Набор «Вечно-орех»
 
 [STORE_GIFT_LABORDAY_HOLONUT_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶全息坚果与装扮
+^009900 Только до 16.09^oldclr
+Вечно-орех: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_CITRON_GIFT]
-柚子礼包
+Набор «Цитрон»
 
 [STORE_GIFT_LABORDAY_CITRON_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶充能柚子与装扮
+^009900 Только до 16.09^oldclr
+Цитрон: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_STARFRUIT_GIFT]
-星星果礼包
+Набор «Звёздофрукт»
 
 [STORE_GIFT_LABORDAY_STARFRUIT_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶星星果与装扮
+^009900 Только до 16.09^oldclr
+Звёздофрукт: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_LASER_BEAN_GIFT]
-激光豆礼包
+Набор «Лазерный боб»
 
 [STORE_GIFT_LABORDAY_LASER_BEAN_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶激光豆与装扮
+^009900 Только до 16.09^oldclr
+Лазерный боб: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_MAGNIFYINGGRASS_GIFT]
-棱镜草礼包
+Набор «Увеличительная трава»
 
 [STORE_GIFT_LABORDAY_MAGNIFYINGGRASS_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶棱镜草与装扮
+^009900 Только до 16.09^oldclr
+Увеличительная трава: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_BAMBOO_GIFT]
-竹笋礼包
+Набор «Бамбуковый росток»
 
 [STORE_GIFT_LABORDAY_BAMBOO_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶竹笋与装扮
+^009900 Только до 16.09^oldclr
+Бамбуковый росток: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_TURNIP_GIFT]
-白萝卜礼包
+Набор «Белая редька»
 
 [STORE_GIFT_LABORDAY_TURNIP_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶白萝卜与装扮
+^009900 Только до 16.09^oldclr
+Белая редька: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_FIREGOURD_GIFT]
-火葫芦礼包
+Набор «Огненная горлянка»
 
 [STORE_GIFT_LABORDAY_FIREGOURD_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶火葫芦与装扮
+^009900 Только до 16.09^oldclr
+Огненная горлянка: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_PEACH_GIFT]
-仙桃礼包
+Набор «Волшебный персик»
 
 [STORE_GIFT_LABORDAY_PEACH_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶仙桃与装扮
+^009900 Только до 16.09^oldclr
+Волшебный персик: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_THREEPEATER_GIFT]
-三重礼包
+Набор «Тристрел»
 
 [STORE_GIFT_LABORDAY_THREEPEATER_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶三重射手与装扮
+^009900 Только до 16.09^oldclr
+Тристрел: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_TALLNUT_GIFT]
-高坚果礼包
+Набор «Высокий орех»
 
 [STORE_GIFT_LABORDAY_TALLNUT_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶高坚果与装扮
+^009900 Только до 16.09^oldclr
+Высокий орех: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_REPEATER_GIFT]
-双重礼包
+Набор «Повторитель»
 
 [STORE_GIFT_LABORDAY_REPEATER_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶双重射手与装扮
+^009900 Только до 16.09^oldclr
+Повторитель: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_PEAPOD_GIFT]
-豌豆荚礼包
+Набор «Стручок гороха»
 
 [STORE_GIFT_LABORDAY_PEAPOD_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶豌豆荚与装扮
+^009900 Только до 16.09^oldclr
+Стручок гороха: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_MELONPULT_GIFT]
-西瓜投手礼包
+Набор «Арбузопульта»
 
 [STORE_GIFT_LABORDAY_MELONPULT_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶西瓜投手与装扮
+^009900 Только до 16.09^oldclr
+Арбузопульта: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_COCONUTCANNON_GIFT]
-椰子礼包
+Набор «Кокосовая пушка»
 
 [STORE_GIFT_LABORDAY_COCONUTCANNON_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶椰子加农炮与装扮
+^009900 Только до 16.09^oldclr
+Кокосовая пушка: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_LIGHTNINGREED_GIFT]
-芦苇礼包
+Набор «Тростник-молния»
 
 [STORE_GIFT_LABORDAY_LIGHTNINGREED_GIFT_DESC]
-^009900 限时6.20-6.30^oldclr
-进阶闪电芦苇与装扮
+^009900 Только 20.06–30.06^oldclr
+Тростник-молния: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_KERNELPULT_GIFT]
-玉米礼包
+Набор «Зернопульта»
 
 [STORE_GIFT_LABORDAY_KERNELPULT_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶玉米投手与装扮
+^009900 Только до 16.09^oldclr
+Зернопульта: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_TORCHWOOD_GIFT]
-树桩礼包
+Набор «Горящий пень»
 
 [STORE_GIFT_LABORDAY_TORCHWOOD_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶火炬树桩与装扮
+^009900 Только до 16.09^oldclr
+Горящий пень: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_SNOWPEA_GIFT]
-寒冰礼包
+Набор «Ледяной горох»
 
 [STORE_GIFT_LABORDAY_SNOWPEA_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶寒冰射手与装扮
+^009900 Только до 16.09^oldclr
+Ледяной горох: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_SPLITPEA_GIFT]
-双向礼包
+Набор «Двойной горох»
 
 [STORE_GIFT_LABORDAY_SPLITPEA_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶双向射手与装扮
+^009900 Только до 16.09^oldclr
+Двойной горох: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_CHILIBEAN_GIFT]
-巴豆礼包
+Набор «Чили боб»
 
 [STORE_GIFT_LABORDAY_CHILIBEAN_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶巴豆与装扮
+^009900 Только до 16.09^oldclr
+Чили боб: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_SQUASH_GIFT]
-窝瓜礼包
+Набор «Кабачок»
 
 [STORE_GIFT_LABORDAY_SQUASH_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶窝瓜与装扮
+^009900 Только до 16.09^oldclr
+Кабачок: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_SNAPDRAGON_GIFT]
-火龙草礼包
+Набор «Драконолист»
 
 [STORE_GIFT_LABORDAY_SNAPDRAGON_GIFT_DESC]
-^009900 限时6.20-6.30^oldclr
-进阶火龙草与装扮
+^009900 Только 20.06–30.06^oldclr
+Драконолист: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_SPRINGBEAN_GIFT]
-弹簧豆礼包
+Набор «Пружинистый боб»
 
 [STORE_GIFT_LABORDAY_SPRINGBEAN_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶弹簧豆与装扮
+^009900 Только до 16.09^oldclr
+Пружинистый боб: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_BONKCHOY_GIFT]
-菜问礼包
+Набор «Бокс-чой»
 
 [STORE_GIFT_LABORDAY_BONKCHOY_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶菜问与装扮
+^009900 Только до 16.09^oldclr
+Бокс-чой: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_TWINSUNFLOWER_GIFT]
-双胞礼包
+Набор «Двойной подсолнух»
 
 [STORE_GIFT_LABORDAY_TWINSUNFLOWER_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶双胞胎向日葵与装扮
+^009900 Только до 16.09^oldclr
+Двойной подсолнух: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_BLOOMERANG_GIFT]
-回旋镖礼包
+Набор «Цветущий бумеранг»
 
 [STORE_GIFT_LABORDAY_BLOOMERANG_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶回旋镖投手与装扮
+^009900 Только до 16.09^oldclr
+Цветущий бумеранг: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_CABBAGEPULT_GIFT]
-卷心菜礼包
+Набор «Капустопульта»
 
 [STORE_GIFT_LABORDAY_CABBAGEPULT_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶卷心菜投手与装扮
+^009900 Только до 16.09^oldclr
+Капустопульта: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_WALLNUT_GIFT]
-坚果礼包
+Набор «Стена-орех»
 
 [STORE_GIFT_LABORDAY_WALLNUT_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶坚果与装扮
+^009900 Только до 16.09^oldclr
+Стена-орех: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_SUNFLOWER_GIFT]
-向日葵礼包
+Набор «Подсолнух»
 
 [STORE_GIFT_LABORDAY_SUNFLOWER_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶向日葵与装扮
+^009900 Только до 16.09^oldclr
+Подсолнух: повышенный ранг и костюм
 
 [STORE_GIFT_LABORDAY_PEASHOOTER_GIFT]
-豌豆礼包
+Набор «Горохострел»
 
 [STORE_GIFT_LABORDAY_PEASHOOTER_GIFT_DESC]
-^009900 限时即日起至9.16^oldclr
-进阶豌豆射手与装扮
+^009900 Только до 16.09^oldclr
+Горохострел: повышенный ранг и костюм
 
 [CHERRY_BOMB_PIECE]
 樱桃碎片
@@ -11365,34 +11365,34 @@ UC至尊大礼包
 ^009900 (限时10.1-10.12)^oldclr
 
 [STORE_GIFT_DIALOG_CONTENT_NO_PLNAT]
-您尚未获得该植物，装扮无法使用，确认是否要购买装扮吗？
+У вас ещё нет этого растения, костюм пока нельзя использовать. Всё равно купить костюм?
 
 [STORE_GIFT_DIALOG_DAY_ONE_TYPE_ONE]
-活动日礼包打折销售，原价^00FF00 %d金币^oldclr 的礼包只需要^00FF00 %d金币^oldclr 即可获得！
+Скидка дня на набор: вместо ^00FF00 %d монет^oldclr — всего ^00FF00 %d монет^oldclr!
 
 [STORE_GIFT_DIALOG_DAY_ONE_TYPE_TWO]
-你已经拥有了^00FF00 %s^oldclr ，原价^00FF00 %d金币^oldclr 的礼包只需要^00FF00 %d金币^oldclr 即可获得！
+У вас уже есть ^00FF00 %s^oldclr, поэтому набор вместо ^00FF00 %d монет^oldclr стоит всего ^00FF00 %d монет^oldclr!
 
 [STORE_GIFT_DIALOG_OTHERDAY_TYPE_ONE]
-活动日礼包打折销售，原价^00FF00 %d钻石^oldclr 的礼包只需要^00FF00 %d钻石^oldclr 即可获得！
+Скидка дня на набор: вместо ^00FF00 %d алмазов^oldclr — всего ^00FF00 %d алмазов^oldclr!
 
 [STORE_GIFT_DIALOG_OTHERDAY_TYPE_TWO]
-你已经拥有了^00FF00 %s^oldclr ，原价^00FF00 %d钻石^oldclr 的礼包只需要^00FF00 %d钻石^oldclr 即可获得！
+У вас уже есть ^00FF00 %s^oldclr, поэтому набор вместо ^00FF00 %d алмазов^oldclr стоит всего ^00FF00 %d алмазов^oldclr!
 
 [STORE_GIFT_DIALOG_OTHERDAY_TYPE_THREE]
-你已经拥有了^00FF00 %s^oldclr 和^00FF00 %d^oldclr 个^00FF00 %s^oldclr ，原价^00FF00 %d钻石^oldclr 的礼包只需要^00FF00 %d钻石^oldclr 即可获得！
+У вас уже есть ^00FF00 %s^oldclr и ^00FF00 %d^oldclr × ^00FF00 %s^oldclr, поэтому набор вместо ^00FF00 %d алмазов^oldclr стоит всего ^00FF00 %d алмазов^oldclr!
 
 [STORE_GIFT_DIALOG_OTHERDAY_TYPE_FOUR]
-你已经拥有了^00FF00 %d^oldclr 个^00FF00 %s^oldclr 和^00FF00 %d^oldclr 个^00FF00 %s^oldclr ，原价^00FF00 %d钻石^oldclr 的礼包只需要^00FF00 %d钻石^oldclr 即可获得！
+У вас уже есть ^00FF00 %d^oldclr × ^00FF00 %s^oldclr и ^00FF00 %d^oldclr × ^00FF00 %s^oldclr, поэтому набор вместо ^00FF00 %d алмазов^oldclr стоит всего ^00FF00 %d алмазов^oldclr!
 
 [STORE_GIFT_DIALOG_OTHERDAY_TYPE_FIVE]
-你已经拥有了^00FF00 %d^oldclr 个^00FF00 %s^oldclr ，原价^00FF00 %d金币^oldclr 的礼包只需要^00FF00 %d金币^oldclr 即可获得！
+У вас уже есть ^00FF00 %d^oldclr × ^00FF00 %s^oldclr, поэтому набор вместо ^00FF00 %d монет^oldclr стоит всего ^00FF00 %d монет^oldclr!
 
 [STORE_GIFT_DIALOG_OTHERDAY_TYPE_SIX]
-你已经拥有了^00FF00 %d/%d^oldclr 的^00FF00 %s^oldclr 和^00FF00 %d/%d^oldclr 的^00FF00 %s^oldclr ，原价^00FF00 %d钻石^oldclr 的礼包只需要^00FF00 %d钻石^oldclr 即可获得！
+У вас уже есть ^00FF00 %d/%d^oldclr ^00FF00 %s^oldclr и ^00FF00 %d/%d^oldclr ^00FF00 %s^oldclr, поэтому набор вместо ^00FF00 %d алмазов^oldclr стоит всего ^00FF00 %d алмазов^oldclr!
 
 [STORE_GIFT_DIALOG_OTHERDAY_TYPE_SEVEN]
-你已经拥有了^00FF00 %s^oldclr 和^00FF00 %d/%d^oldclr 的^00FF00 %s^oldclr ，原价^00FF00 %d钻石^oldclr 的礼包只需要^00FF00 %d钻石^oldclr 即可获得！
+У вас уже есть ^00FF00 %s^oldclr и ^00FF00 %d/%d^oldclr ^00FF00 %s^oldclr, поэтому набор вместо ^00FF00 %d алмазов^oldclr стоит всего ^00FF00 %d алмазов^oldclr!
 
 [REPEATER_AVATAR_NAME]
 Костюм Повторителя
@@ -11530,55 +11530,55 @@ UC至尊大礼包
 活动时间！获得双倍的金币奖励！
 
 [RECHARGE_DOUBLE_COINS]
-累计充值特权！获得双倍的金币奖励！
+Бонус за пополнения: двойные монеты!
 
 [ACTIVITY_RECHARGE_URFOLD_COINS]
 活动时间及累计充值特权双重奖励！获得四倍的金币奖励！
 
 [STORE_GIFT_LUXURY_GIFT_BUY_FINISH]
-恭喜您已获得至尊无敌大礼包！ 
-礼包包含冰西瓜、变身茄子、椰子加农炮、闪电芦苇、钢地刺、高坚果
+Поздравляем! Вы получили непобедимый высший набор! 
+В наборе: Зимний арбуз, Имитатор, Кокосовая пушка, Тростник-молния, Каменные колючки, Высокий орех
 
 [STORE_GIFT_ONSALE_GIFT_BUY_FINISH]
-恭喜您已获得圣诞促销大礼包！
-礼包包含冰西瓜、闪电芦苇、高坚果的新手促销礼包。
+Поздравляем! Вы получили большой рождественский набор со скидкой!
+В наборе для новичка: Зимний арбуз, Тростник-молния, Высокий орех.
 
 [STORE_GIFT_LABORDAY_ICEBURG_GIFT_BUY_FINISH]
-恭喜您已获得冰冻生菜装扮礼包！
+Поздравляем! Вы получили набор с костюмом Морозного салата!
 
 [STORE_GIFT_LABORDAY_THREEPEATER_GIFT_BUY_FINISH]
-恭喜您已获得三重射手装扮装扮礼包！
+Поздравляем! Вы получили набор с костюмом Тристрела!
 
 [STORE_GIFT_LABORDAY_CHERRYBOOM_GIFT_BUY_FINISH]
-恭喜您已获得樱桃炸弹装扮装扮礼包！
+Поздравляем! Вы получили набор с костюмом Вишнёвой бомбы!
 
 [STORE_GIFT_LABORDAY_ONE_GIFT_BUY_FINISH]
-恭喜您已获得攻守兼备植物套装！
-礼包包含冰西瓜，高坚果。
+Поздравляем! Вы получили набор растений «Атака и защита»!
+В наборе: Зимний арбуз, Высокий орех.
 
 [STORE_GIFT_LABORDAY_TWO_GIFT_BUY_FINISH]
-恭喜您已获得好评装扮两件套！
-礼包包含双重射手装扮，菜问装扮。
+Поздравляем! Вы получили два любимых костюма!
+В наборе: костюмы Повторителя и Бокс-чоя.
 
 [STORE_GIFT_LABORDAY_THREE_GIFT_BUY_FINISH]
-恭喜您已获得加农炮组合包！
-礼包包含椰子加农炮，椰子加农炮装扮。
+Поздравляем! Вы получили пушечный комплект!
+В наборе: Кокосовая пушка и её костюм.
 
 [STORE_GIFT_LABORDAY_FOUR_GIFT_BUY_FINISH]
-恭喜您已获得豌豆组合包！
-礼包包含豌豆荚，豌豆荚装扮。
+Поздравляем! Вы получили гороховый комплект!
+В наборе: Стручок гороха и его костюм.
 
 [STORE_GIFT_LABORDAY_FIVE_GIFT_BUY_FINISH]
-恭喜您已获得杀鸡放火包！
-礼包包含闪电芦苇，火炬树桩。
+Поздравляем! Вы получили набор «Огонь и молния»!
+В наборе: Тростник-молния, Горящий пень.
 
 [STORE_GIFT_LABORDAY_SIX_GIFT_BUY_FINISH]
-恭喜您已获得功夫植物两件套！
-礼包包含火葫芦，仙桃。
+Поздравляем! Вы получили набор кунг-фу из двух растений!
+В наборе: Огненная горлянка, Волшебный персик.
 
 [STORE_GIFT_LABORDAY_SEVEN_GIFT_BUY_FINISH]
-恭喜您已获得玉米组合包！
-礼包包含玉米投手，玉米投手装扮。
+Поздравляем! Вы получили кукурузный комплект!
+В наборе: Зернопульта и её костюм.
 
 [STORE_SALE_ALL_GIFT]
 您已购买了本期所有的礼包！
@@ -12844,7 +12844,7 @@ XX век, полные опасностей руины в джунглях.
 Ускоряет перезарядку посадки.
 
 [STORE_PRODUCT_AVATAR_FLATTENEDSHROOM]
-大招会使分身增加1个。
+Суперприём создаёт на одного двойника больше.
 
 [STORE_PRODUCT_AVATAR_JACKFRUIT]
 增加堵住地道口后的生命值。
@@ -12856,13 +12856,13 @@ XX век, полные опасностей руины в джунглях.
 变换后的植物种植冷却减少。
 
 [STORE_PRODUCT_AVATAR_BRAMBLE_TITLE]
-原始荆棘装扮
+Костюм Робкой колючки
 
 [STORE_PRODUCT_AVATAR_COFFEEBEAN_TITLE]
-咖啡豆装扮
+Костюм Кофейного зерна
 
 [STORE_PRODUCT_AVATAR_FLATTENEDSHROOM_TITLE]
-平顶菇装扮
+Костюм Гриба-крышки
 
 [STORE_PRODUCT_AVATAR_JACKFRUIT_TITLE]
 菠萝蜜装扮
@@ -12898,10 +12898,10 @@ XX век, полные опасностей руины в джунглях.
 大招的攻击距离增加
 
 [STORE_PRODUCT_AVATAR_BLOOMERANG]
-大招发射出巨大的回旋镖
+Суперприём выпускает огромный бумеранг
 
 [STORE_PRODUCT_AVATAR_CABBAGEPULT]
-大招能扔出闪电卷心菜
+Суперприём бросает молниевую капусту
 
 [STORE_PRODUCT_AVATAR_SPRINGBEAN]
 大招能将僵尸震晕
@@ -12919,7 +12919,7 @@ XX век, полные опасностей руины в джунглях.
 大招投出燃烧的黄油，造成更多伤害
 
 [STORE_PRODUCT_AVATAR_COCONUTCANNON]
-大招能够震晕横向的僵尸
+Суперприём оглушает зомби по горизонтали
 
 [STORE_PRODUCT_AVATAR_PEAPOD]
 大招能发射燃烧的大豌豆
@@ -12958,7 +12958,7 @@ XX век, полные опасностей руины в джунглях.
 大招能戳飞僵尸并造成眩晕
 
 [STORE_PRODUCT_AVATAR_BAMBOO]
-大招能刺出更多的竹笋
+Суперприём выпускает больше бамбуковых ростков
 
 [STORE_PRODUCT_AVATAR_STARFRUIT]
 大招发射时会自动旋转，同时持续时间延长
@@ -12970,25 +12970,25 @@ XX век, полные опасностей руины в джунглях.
 大招产生巨大的雷云攻击地图内的僵尸
 
 [STORE_PRODUCT_AVATAR_FIREGOURD]
-大招释放出火龙波！
+Суперприём выпускает волну огненного дракона!
 
 [STORE_PRODUCT_AVATAR_BONKCHOY]
-大招释放旋风拳，攻击大范围的僵尸
+Суперприём — вихревой удар по зомби на большой площади
 
 [STORE_PRODUCT_AVATAR_CHILIBEAN]
-大招额外分裂一棵巴豆
+Суперприём отделяет ещё один Чили боб
 
 [STORE_PRODUCT_AVATAR_TURNIP]
 大招额外分裂一棵白萝卜
 
 [STORE_PRODUCT_AVATAR_CITRON]
-大招释放出闪电链，攻击附近的僵尸
+Суперприём выпускает цепную молнию по ближайшим зомби
 
 [STORE_PRODUCT_AVATAR_PUFFSHROOM]
 大招伤害提升
 
 [STORE_PRODUCT_AVATAR_FUMESHROOM]
-大招可以将侧前方的僵尸吸附过来一起攻击
+Суперприём притягивает зомби спереди сбоку и бьёт их вместе
 
 [STORE_PRODUCT_AVATAR_HYPNOSHROOM]
 大招可以使吃掉它的僵尸变身为巨人
@@ -13009,7 +13009,7 @@ XX век, полные опасностей руины в джунглях.
 大招可以额外生成一块冰层
 
 [STORE_PRODUCT_AVATAR_FIRESHROOM]
-大招生成的火墙在熄灭时将附带爆炸效果
+Огненная стена суперприёма взрывается, когда гаснет
 
 [STORE_PRODUCT_AVATAR_OAKSHOOTER]
 大招可以发射光箭
@@ -13024,10 +13024,10 @@ XX век, полные опасностей руины в джунглях.
 大招可以在3x3范围内生成莲叶。
 
 [STORE_PRODUCT_AVATAR_BOWLINGBULB]
-大招发射的子弹带有各种元素特性。
+Снаряды суперприёма получают разные стихийные свойства.
 
 [STORE_PRODUCT_AVATAR_BANANA]
-大招可以额外发射一枚大范围伤害的香蕉。
+Суперприём дополнительно выпускает банан с уроном по большой площади.
 
 [STORE_PRODUCT_AVATAR_GUACODILE]
 大招可以来回啃食一次。
@@ -13045,16 +13045,16 @@ XX век, полные опасностей руины в джунглях.
 大招可以降下酸雨并对僵尸造成持续伤害。
 
 [STORE_PRODUCT_AVATAR_CRACKER]
-大招可以造成更高伤害并炸飞僵尸。
+Суперприём наносит больше урона и подбрасывает зомби взрывом.
 
 [STORE_PRODUCT_AVATAR_CHESTNUT]
-大招可以额外召唤一个板栗攻击前方僵尸。
+Суперприём призывает ещё один каштан, который атакует зомби впереди.
 
 [STORE_PRODUCT_AVATAR_RAFFLESIA]
 大招可以使命中的僵尸眩晕。
 
 [STORE_PRODUCT_AVATAR_ACORN]
-大招可以带起两股小旋风，攻击遇到的第一个僵尸。
+Суперприём поднимает два маленьких вихря, которые бьют первого встречного зомби.
 
 [STORE_PRODUCT_AVATAR_XSHOT]
 大招可以发射伤害更高的子弹。
@@ -13072,13 +13072,13 @@ XX век, полные опасностей руины в джунглях.
 大招能够使所有经过的僵尸变成琥珀。
 
 [STORE_PRODUCT_AVATAR_GHOSTPEPPER]
-大招可以使僵尸眩晕一小段时间。
+Суперприём ненадолго оглушает зомби.
 
 [STORE_PRODUCT_AVATAR_CHERRY_BOMB]
-大招炸死僵尸可以获得阳光。
+За зомби, убитых суперприёмом, даётся солнце.
 
 [STORE_PRODUCT_AVATAR_CHERRY_BOMB_TITLE]
-樱桃装扮
+Костюм Вишнёвой бомбы
 
 [BUTTON_TEXT_OF_ACCEPT]
 Подтвердить
@@ -13150,10 +13150,10 @@ XX век, полные опасностей руины в джунглях.
 火龙草装扮
 
 [STORE_PRODUCT_AVATAR_BLOOMERANG_TITLE]
-回旋镖装扮
+Костюм Цветущего бумеранга
 
 [STORE_PRODUCT_AVATAR_CABBAGEPULT_TITLE]
-卷心菜装扮
+Костюм Капустопульты
 
 [STORE_PRODUCT_AVATAR_SPRINGBEAN_TITLE]
 弹簧豆装扮
@@ -13171,13 +13171,13 @@ XX век, полные опасностей руины в джунглях.
 玉米装扮
 
 [STORE_PRODUCT_AVATAR_COCONUTCANNON_TITLE]
-椰子炮装扮
+Костюм Кокосовой пушки
 
 [STORE_PRODUCT_AVATAR_PEAPOD_TITLE]
 豌豆荚装扮
 
 [STORE_PRODUCT_AVATAR_BONKCHOY_TITLE]
-菜问装扮
+Костюм Бокс-чоя
 
 
 [STORE_PRODUCT_AVATAR_GRAVEBUSTER_TITLE]
@@ -13217,7 +13217,7 @@ XX век, полные опасностей руины в джунглях.
 钢地刺装扮
 
 [STORE_PRODUCT_AVATAR_BAMBOO_TITLE]
-竹笋装扮
+Костюм Бамбукового ростка
 
 [STORE_PRODUCT_AVATAR_STARFRUIT_TITLE]
 星星果装扮
@@ -13229,31 +13229,31 @@ XX век, полные опасностей руины в джунглях.
 芦苇装扮
 
 [STORE_PRODUCT_AVATAR_CHILIBEAN_TITLE]
-巴豆装扮
+Костюм Чили боба
 
 [STORE_PRODUCT_AVATAR_FIREGOURD_TITLE]
-火葫芦装扮
+Костюм Огненной горлянки
 
 [STORE_PRODUCT_AVATAR_TURNIP_TITLE]
 白萝卜装扮
 
 [STORE_PRODUCT_AVATAR_CITRON_TITLE]
-充能柚子装扮
+Костюм Цитрона
 
 [STORE_PRODUCT_AVATAR_CARROTLAUNCHER_TITLE]
-胡萝卜装扮
+Костюм моркови
 
 [STORE_PRODUCT_AVATAR_DANDELION_TITLE]
-蒲公英装扮
+Костюм Одуванчика
 
 [STORE_PRODUCT_AVATAR_BROCCOLI_TITLE]
-花菜装扮
+Костюм брокколи
 
 [STORE_PRODUCT_AVATAR_PAMEGRANATE_TITLE]
 石榴装扮
 
 [STORE_PRODUCT_AVATAR_CHOMPER_TITLE]
-大嘴花装扮
+Костюм Зубастика
 
 [STORE_PRODUCT_AVATAR_SWEETPOTATO_TITLE]
 甜薯装扮
@@ -13262,7 +13262,7 @@ XX век, полные опасностей руины в джунглях.
 小喷菇装扮
 
 [STORE_PRODUCT_AVATAR_FUMESHROOM_TITLE]
-大喷菇装扮
+Костюм Дымогриба
 
 [STORE_PRODUCT_AVATAR_HYPNOSHROOM_TITLE]
 魅惑菇装扮
@@ -13283,7 +13283,7 @@ XX век, полные опасностей руины в джунглях.
 寒冰菇装扮
 
 [STORE_PRODUCT_AVATAR_FIRESHROOM_TITLE]
-烈焰菇装扮
+Костюм Огнегриба
 
 [STORE_PRODUCT_AVATAR_OAKSHOOTER_TITLE]
 橡木弓手装扮
@@ -13292,10 +13292,10 @@ XX век, полные опасностей руины в джунглях.
 莲叶装扮
 
 [STORE_PRODUCT_AVATAR_BOWLINGBULB_TITLE]
-保龄装扮
+Костюм боулинга
 
 [STORE_PRODUCT_AVATAR_BANANA_TITLE]
-香蕉装扮
+Костюм Бананомёта
 
 [STORE_PRODUCT_AVATAR_GUACODILE_TITLE]
 鳄梨装扮
@@ -13313,16 +13313,16 @@ XX век, полные опасностей руины в джунглях.
 柠檬装扮
 
 [STORE_PRODUCT_AVATAR_CRACKER_TITLE]
-竹员外装扮
+Костюм Бамбука-хлопушки
 
 [STORE_PRODUCT_AVATAR_CHESTNUT_TITLE]
-板栗装扮
+Костюм каштана
 
 [STORE_PRODUCT_AVATAR_RAFFLESIA_TITLE]
 大王花装扮
 
 [STORE_PRODUCT_AVATAR_ACORN_TITLE]
-橡果装扮
+Костюм Вихревого жёлудя
 
 [STORE_PRODUCT_AVATAR_XSHOT_TITLE]
 芜菁装扮
@@ -13340,16 +13340,16 @@ XX век, полные опасностей руины в джунглях.
 树脂装扮
 
 [STORE_PRODUCT_AVATAR_GHOSTPEPPER_TITLE]
-幽灵装扮
+Призрачный костюм
 
 [STORE_PRODUCT_AVATAR_FIREPEASHOOTER_TITLE]
-火焰射手装扮
+Костюм Огненного горохострела
 
 [STORE_PRODUCT_AVATAR_PEPPERPULT_TITLE]
 辣椒投手装扮
 
 [STORE_PRODUCT_AVATAR_CHARDGUARD_TITLE]
-甜菜装扮
+Костюм мангольда
 
 [STORE_PRODUCT_AVATAR_STUNION_TITLE]
 洋葱装扮
@@ -13661,7 +13661,7 @@ PopCap Games представляет
 挂件宝藏
 
 [RECHARGE_CAN_GOT]
-充值获得
+За пополнение
 
 [NATIONAL_CAN_GOT]
 2015国庆纪念活动
@@ -13715,25 +13715,25 @@ LV.
 {CHALLENGE_NAME} — день {DAY_COUNT}
 
 [STORE_CATEGORY_NAME_GACHA]
-宝物
+Сокровища
 
 [STORE_CATEGORY_NAME_EVENT1_SHORT_DESC]
 Сокровища Пенни
 
 [STORE_CATEGORY_NAME_EVENT10_SHORT_DESC]
-潘妮的宝物x10
+Сокровища Пенни ×10
 
 [STORE_CATEGORY_NAME_EVENT1_DESC]
-可以获得植物、装扮或碎片
+Растение, костюм или фрагменты
 
 [STORE_CATEGORY_NAME_EVENT10_DESC]
-至少能获得一棵完整的植物
+Как минимум одно целое растение
 
 [STORE_CATEGORY_GACHA_BUTTON_BUY_10_TIMES]
-300开启
+Открыть за 300
 
 [STORE_CATEGORY_GACHA_BUTTON_BUY_1_TIMES]
-35开启
+Открыть за 35
 
 [SPRING_GIFT_DES]
 ^ffff00^{PLANT_NAME}^oldclr^ ^ff0000^直升三阶^oldclr^
@@ -13776,19 +13776,19 @@ LV.
 如果问题依然存在，请脑子们尝试重启客户端再进行领取。
 
 [STORE_CATEGORY_NAME_REDPACK]
-扭蛋
+Капсулы
 
 [STORE_CATEGORY_NAME_REDPACK1_SHORT_DESC]
-钻石x10。赠送 扭蛋x1 
+Алмазы ×10. В подарок капсула ×1
 
 [STORE_CATEGORY_NAME_REDPACK10_SHORT_DESC]
-钻石x120。赠送 扭蛋x15
+Алмазы ×120. В подарок капсулы ×15
 
 [STORE_CATEGORY_NAME_REDPACK1_DESC]
-购买钻石x10。送一个扭蛋
+Купить 10 алмазов и получить 1 капсулу в подарок
 
 [STORE_CATEGORY_NAME_REDPACK10_DESC]
-购买钻石x120。送十五个扭蛋
+Купить 120 алмазов и получить 15 капсул в подарок
 
 [PLANT_PROPERTY_BASE]
 Базовые свойства
@@ -15894,16 +15894,16 @@ Z公司技术支持僵尸从天而降，随后扔出可以爆炸的电脑
 大招可以额外生成一堵全息墙
 
 [STORE_PRODUCT_AVATAR_CARROTLAUNCHER]
-大招可以发射一枚带有阻挡效果的大威力导弹
+Суперприём выпускает мощную ракету, которая задерживает зомби
 
 [STORE_PRODUCT_AVATAR_DANDELION]
-大招可以进行地毯式轰炸
+Суперприём — ковровая бомбардировка
 
 [STORE_PRODUCT_AVATAR_BROCCOLI]
-大招可以吸住一个僵尸并挥动它攻击周围
+Суперприём хватает зомби и бьёт им всех вокруг
 
 [STORE_PRODUCT_AVATAR_CHOMPER]
-大招可以抓住前方最多三只僵尸吃掉并将其余僵尸吹得后退。只吞下不高于植物自身阶数的僵尸
+Суперприём хватает и съедает до трёх зомби впереди, а остальных сдувает назад. Глотает только зомби не выше ранга самого растения
 
 [STORE_PRODUCT_AVATAR_MAGNIFYINGGRASS_TITLE]
 棱镜草装扮
@@ -15912,13 +15912,13 @@ Z公司技术支持僵尸从天而降，随后扔出可以爆炸的电脑
 大招可以发射威力更高的阳光射线
 
 [STORE_PRODUCT_AVATAR_FIREPEASHOOTER]
-大招时附带一个能量喷泉效果，造成额外的伤害
+Суперприём создаёт фонтан энергии с дополнительным уроном
 
 [STORE_PRODUCT_AVATAR_PEPPERPULT]
 大招额外多释放一棵辣椒
 
 [STORE_PRODUCT_AVATAR_CHARDGUARD]
-大招额外附带一定的伤害
+Суперприём наносит дополнительный урон
 
 [STORE_PRODUCT_AVATAR_STUNION]
 大招射程增加一格
@@ -16647,16 +16647,16 @@ Z公司技术支持僵尸从天而降，随后扔出可以爆炸的电脑
 更换未选中的卡片
 
 [STORE_CATEGORY_NAME_LUCKYLEAF_DESC]
-幸运宝藏
+Счастливый клад
 
 [STORE_CATEGORY_NAME_LUCKYLEAF_SHORT_DESC]
-射中靶子，抽取掉落的植物或者碎片奖励
+Попадите в мишень и получите выпавшее растение или фрагменты
 
 [STORE_CATEGORY_NAME_TREASURE_DESC]
 Сокровища Пенни
 
 [STORE_CATEGORY_NAME_TREASURE_SHORT_DESC]
-有可能获得所有植物
+Может выпасть любое растение
 
 
 [LEAF_NOT_ENOUGH_DIALOG_TITLE]
@@ -17711,10 +17711,10 @@ Lv.1 新手上路(0积分)                8钻石
 Очаровывает зомби очень высокого ранга и сразу заканчивает отдых.
 
 [STORE_PRODUCT_AVATAR_CAULIPOWER]
-大招可以多投掷一个僵尸
+Суперприём бросает на одного зомби больше
 
 [STORE_PRODUCT_AVATAR_CAULIPOWER_TITLE]
-超能花菜装扮
+Костюм Цветной капусты
 
 [CAULIPOWER_DESCRIPTION_HEADER]
 Очаровывает врагов лучом
@@ -17758,10 +17758,10 @@ Lv.1 新手上路(0积分)                8钻石
 Может оставить в зоне семена, которые опутывают лозой задевших их зомби.
 
 [STORE_PRODUCT_AVATAR_DUSKLOBBER]
-额外形成一个巨大的紫色炸弹花苞，造成范围伤害并且眩晕2秒
+Дополнительно создаёт огромный фиолетовый бутон-бомбу: урон по площади и оглушение на 2 секунды
 
 [STORE_PRODUCT_AVATAR_DUSKLOBBER_TITLE]
-幽暮装扮
+Сумеречный костюм
 
 [DUSKLOBBER_DESCRIPTION_HEADER]
 Бросает во врагов смертоносные лепестки
@@ -17809,10 +17809,10 @@ Lv.1 新手上路(0积分)                8钻石
 Усиливает «Безумную любовь» на 100%
 
 [STORE_PRODUCT_AVATAR_BLOOMINGHEARTS]
-形成巨大花心弹药，造成额外伤害
+Создаёт огромный снаряд-сердце с дополнительным уроном
 
 [STORE_PRODUCT_AVATAR_BLOOMINGHEARTS_TITLE]
-铃儿草装扮
+Костюм Цветущего сердца
 
 [BLOOMINGHEARTS_DESCRIPTION_HEADER]
 Метки-сердечки складывают урон
@@ -17948,10 +17948,10 @@ Lv.1 新手上路(0积分)                8钻石
 Когда здоровье Взрывного ореха падает до 0, он взлетает, падает на случайную клетку с зомби и взрывается.
 
 [STORE_PRODUCT_AVATAR_EXPLODEONUT]
-大招可以获得更加坚固的熔岩甲增加防御和爆炸伤害
+Суперприём даёт более прочную лавовую броню: больше защиты и урона от взрыва
 
 [STORE_PRODUCT_AVATAR_EXPLODEONUT_TITLE]
-爆炸坚果装扮
+Костюм Взрывного ореха
 
 [BOWLINGBULB]
 Боулинг-луковица
@@ -19693,60 +19693,60 @@ BOSS挑战活动未开放。
 尚未佩戴挂件
 
 [STORE_GIFT_LABORDAY_LASERBEAN_GIFT]
-激光豆礼包
+Набор «Лазерный боб»
 
 [STORE_GIFT_LABORDAY_LASERBEAN_GIFT_DESC]
-进阶激光豆与装扮
-^009900 (限时10.1-10.12)^oldclr
+Лазерный боб: повышенный ранг и костюм
+^009900 (только 01.10–12.10)^oldclr
 
 [STORE_GIFT_LABORDAY_DOUBLESAMARA_GIFT]
-枇杷礼包
+Набор «Вихревая мушмула»
 
 [STORE_GIFT_LABORDAY_DOUBLESAMARA_GIFT_DESC]
-进阶旋涡枇杷与装扮
-^009900 限时即日起至9.16^oldclr
+Вихревая мушмула: повышенный ранг и костюм
+^009900 Только до 16.09^oldclr
 
 [STORE_GIFT_LABORDAY_ASPARAGUS_GIFT]
-芦笋礼包
+Набор «Спаржа-истребитель»
 
 [STORE_GIFT_LABORDAY_ASPARAGUS_GIFT_DESC]
-进阶芦笋战机与装扮
-^009900 限时即日起至9.16^oldclr
+Спаржа-истребитель: повышенный ранг и костюм
+^009900 Только до 16.09^oldclr
 
 [STORE_GIFT_LABORDAY_ANTHURIUM_GIFT]
-红掌礼包
+Набор «Ионный антуриум»
 
 [STORE_GIFT_LABORDAY_ANTHURIUM_GIFT_DESC]
-进阶电离红掌与装扮
-^009900 限时即日起至9.16^oldclr
+Ионный антуриум: повышенный ранг и костюм
+^009900 Только до 16.09^oldclr
 
 [STORE_GIFT_LABORDAY_HOSERBEAN_GIFT]
-蚕豆礼包
+Набор «Бобовый спецназ»
 
 [STORE_GIFT_LABORDAY_HOSERBEAN_GIFT_DESC]
-进阶蚕豆突击队与装扮
-^009900 限时即日起至9.16^oldclr
+Бобовый спецназ: повышенный ранг и костюм
+^009900 Только до 16.09^oldclr
 
 [STORE_GIFT_LABORDAY_SAUCER_GIFT]
-飞碟瓜礼包
+Набор «НЛО-дыня»
 
 [STORE_GIFT_LABORDAY_SAUCER_GIFT_DESC]
-进阶飞碟瓜与装扮
-^009900 限时即日起至9.16^oldclr
+НЛО-дыня: повышенный ранг и костюм
+^009900 Только до 16.09^oldclr
 
 [STORE_GIFT_LABORDAY_GROUDCHERRY_GIFT]
-灯笼草礼包
+Набор «Физалис»
 
 [STORE_GIFT_LABORDAY_GROUDCHERRY_GIFT_DESC]
-进阶灯笼草与装扮
-^009900 限时即日起至9.16^oldclr
+Физалис: повышенный ранг и костюм
+^009900 Только до 16.09^oldclr
 
 [STORE_GIFT_LABORDAY_PINEAPPLE_GIFT]
-菠萝礼包
+Набор «Вертящийся ананас»
 
 [STORE_GIFT_LABORDAY_PINEAPPLE_GIFT_DESC]
-进阶旋转菠萝与装扮
-^009900 限时即日起至9.16^oldclr
+Вертящийся ананас: повышенный ранг и костюм
+^009900 Только до 16.09^oldclr
 
 [GEMRETURN_ONCEREWARD]
 一次性返钻
@@ -21714,7 +21714,7 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Внимание: впереди мощный всплеск энергии, проход не запускается. Портал времени не заработает, пока у вас нет растения {PLANT_LEVEL}-го ранга!
 
 [PURCHASE_PLANT_GIFT]
-购买植物礼包
+Купить набор растений
 
 [STOP_HERE]
 停止前进
@@ -21993,19 +21993,19 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 免费试一次
 
 [STORE_CATEGORY_NAME_ZONGZI]
-粽子
+Цзунцзы
 
 [STORE_CATEGORY_NAME_ZONGZI1_SHORT_DESC]
-粽子x1
+Цзунцзы ×1
 
 [STORE_CATEGORY_NAME_ZONGZI10_SHORT_DESC]
-粽子x10
+Цзунцзы ×10
 
 [STORE_CATEGORY_NAME_ZONGZI1_DESC]
-购买一个粽子
+Купить 1 цзунцзы
 
 [STORE_CATEGORY_NAME_ZONGZI10_DESC]
-购买十个粽子
+Купить 10 цзунцзы
 
 [CONSUMPTION_NOTIFY_1]
 活动时间：10月29日至11月07日
@@ -22206,10 +22206,10 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 无与伦比的优惠，快来享受这次机会！
 
 [RECHARGE_GIFT_ACTIVITY_DESC]
-活动期间^FF0000 参与4次^oldclr 保送^019d01 3阶{NAME}+装扮^oldclr ，每日限购一次
+Во время акции ^FF0000 4 участия^oldclr гарантируют ^019d01 {NAME} ранга 3 + костюм^oldclr, купить можно раз в день
 
 [RECHARGE_GIFT_DATA]
-活动日期
+Даты акции
 
 [RECONSTRUCTION_TAB_CANNON]
 主炮改造
@@ -22455,7 +22455,7 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Костюм Вихревой мушмулы
 
 [STORE_PRODUCT_AVATAR_DOUBLESAMARA_TITLE]
-旋涡枇杷装扮
+Костюм Вихревой мушмулы
 
 [DOUBLESAMARA_SKILL_LEVEL1]
 Ураган
@@ -22470,7 +22470,7 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 «Ураган» действует на зомби 2-го ранга.
 
 [STORE_PRODUCT_AVATAR_DOUBLESAMARA]
-大招将僵尸聚在一起后不再散开。
+Собранные суперприёмом зомби больше не разбегаются.
 
 [DOUBLESAMARA]
 Вихревая мушмула
@@ -22496,7 +22496,7 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Костюм Спаржи
 
 [STORE_PRODUCT_AVATAR_ASPARAGUS_TITLE]
-芦笋装扮
+Костюм Спаржи
 
 [ASPARAGUS_SKILL_LEVEL1]
 Бронебойный выстрел
@@ -22511,7 +22511,7 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Повышает вероятность «Бронебойного выстрела».
 
 [STORE_PRODUCT_AVATAR_ASPARAGUS]
-大招攻击时能击退目标。
+Суперприём отбрасывает цели.
 
 [ASPARAGUS]
 Спаржа-истребитель
@@ -22537,7 +22537,7 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Костюм Электроантуриума
 
 [STORE_PRODUCT_AVATAR_ANTHURIUM_TITLE]
-红掌装扮
+Костюм Электроантуриума
 
 [ANTHURIUM_SKILL_LEVEL1]
 Накопление
@@ -22552,7 +22552,7 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Вероятность «Накопления» выше на 100%
 
 [STORE_PRODUCT_AVATAR_ANTHURIUM]
-大招能弹射到附近的僵尸。
+Суперприём перескакивает на ближайших зомби.
 
 [ANTHURIUM]
 Электроантуриум
@@ -22776,7 +22776,7 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Костюм голубики
 
 [STORE_PRODUCT_AVATAR_ELECTRICBLUEBERRY_TITLE]
-蓝莓装扮
+Костюм голубики
 
 [ELECTRICBLUEBERRY_SKILL_LEVEL1]
 Дальнобойность
@@ -22791,7 +22791,7 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Электрическая голубика бьёт любых зомби на поле.
 
 [STORE_PRODUCT_AVATAR_ELECTRICBLUEBERRY]
-大招能缩小僵尸的体型并降低它们的能力一段时间。
+Суперприём на время уменьшает зомби и ослабляет их способности.
 
 [ELECTRICBLUEBERRY]
 Электрическая голубика
@@ -22862,7 +22862,7 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Костюм дуриана
 
 [STORE_PRODUCT_AVATAR_ENDURIAN_TITLE]
-榴莲装扮
+Костюм дуриана
 
 [ENDURIAN_SKILL_LEVEL1]
 Вонючая аура
@@ -22877,7 +22877,7 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Урон вонючей ауры больше на 50%.
 
 [STORE_PRODUCT_AVATAR_ENDURIAN]
-大招获得更结实的水晶护甲。
+Суперприём даёт более прочную хрустальную броню.
 
 [ENDURIAN]
 Терпящий дуриан
@@ -22902,7 +22902,7 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Костюм певицы
 
 [STORE_PRODUCT_AVATAR_BIRTHSUNFLOWER_TITLE]
-歌手装扮
+Костюм певицы
 
 [BIRTHSUNFLOWER_SKILL_LEVEL1]
 Страстное пение
@@ -22923,7 +22923,7 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Дав солнце, Подсолнух-певица пускает ноты, оглушающие зомби
 
 [STORE_PRODUCT_AVATAR_BIRTHSUNFLOWER]
-大招使向日葵歌手发动表演时场上其他的向日葵歌手都会产生阳光。
+Когда Подсолнух-певица выступает с суперприёмом, все остальные Подсолнухи-певицы на поле дают солнце.
 
 [BIRTHSUNFLOWER]
 Подсолнух-певица
@@ -22994,7 +22994,7 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Костюм хлопка
 
 [STORE_PRODUCT_AVATAR_COTTONYETI_TITLE]
-棉花装扮
+Костюм хлопка
 
 [COTTONYETI_SKILL_LEVEL1]
 Морозный удар
@@ -23015,7 +23015,7 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 При каждом приземлении снеговик выпускает в обе стороны ледяные сосульки, а дойдя до крайнего правого столбца, поднимает ледяную бурю. Если на месте приземления есть зомби, снеговик вбирает его в себя. Когда внутри наберётся 5 зомби, сосульки становятся сильнее.
 
 [STORE_PRODUCT_AVATAR_COTTONYETI]
-大招召唤的雪人可以进行连踩。
+Снеговик суперприёма топчет несколько раз подряд.
 
 [COTTONYETI]
 Хлопковый снежок
@@ -23041,10 +23041,10 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Костюм Агавы
 
 [STORE_PRODUCT_AVATAR_AGAVE]
-大招可以发出三道冲击波，攻击范围增大。
+Суперприём выпускает три ударные волны, площадь атаки больше.
 
 [STORE_PRODUCT_AVATAR_AGAVE_TITLE]
-龙舌兰装扮
+Костюм Агавы
 
 [AGAVE_SKILL_LEVEL1]
 Двойной дракон
@@ -23192,10 +23192,10 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Костюм Питайи
 
 [STORE_PRODUCT_AVATAR_DRAGONFRUIT]
-大招可以把吐出一颗大火球推向敌人，杀伤一行敌人。
+Суперприём выдыхает большой огненный шар, который катится и поражает целый ряд.
 
 [STORE_PRODUCT_AVATAR_DRAGONFRUIT_TITLE]
-火龙果装扮
+Костюм Питайи
 
 [DRAGONFRUIT_SKILL_LEVEL1]
 Синий гнев
@@ -23286,10 +23286,10 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Костюм Огненной королевы
 
 [STORE_PRODUCT_AVATAR_FLAMELADY]
-大招先发射多个火球攻击场上僵尸，再吐出3行贴地火焰。
+Суперприём сначала обстреливает зомби огненными шарами, затем выпускает стелющееся пламя по 3 рядам.
 
 [STORE_PRODUCT_AVATAR_FLAMELADY_TITLE]
-火焰花女王装扮
+Костюм Огненной королевы
 
 [FLAMELADY_SKILL_LEVEL1]
 Королевская аура
@@ -23379,10 +23379,10 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Костюм Горохомёта
 
 [STORE_PRODUCT_AVATAR_GATLINGPEA]
-大招拿出很多把机枪射击三行敌人，使用的弹药会随着机枪豌豆的等阶提升而不断升级变化
+Суперприём достаёт много пулемётов и бьёт по трём рядам; боеприпасы улучшаются с рангом Горохомёта
 
 [STORE_PRODUCT_AVATAR_GATLINGPEA_TITLE]
-机枪豌豆装扮
+Костюм Горохомёта
 
 [GATLINGPEA_SKILL_LEVEL1]
 Улучшение оружия
@@ -23867,10 +23867,10 @@ ca=了解敦煌知识|不去参观|破坏文物|什么都不做|
 Костюм А.К.И.
 
 [STORE_PRODUCT_AVATAR_AKEE]
-大招的子弹有概率变为爆炸子弹或冰冻子弹
+Снаряды суперприёма могут стать взрывными или ледяными
 
 [STORE_PRODUCT_AVATAR_AKEE_TITLE]
-阿.开.木.木.装扮
+Костюм А.К.И.
 
 [AKEE_SKILL_LEVEL1]
 Прыгучесть
@@ -26315,10 +26315,10 @@ x {SPEED}
 此订单无法完成补偿，请在下次登录游戏时重试。
 
 [PURCHASE_FULL_ERROR_HEADER]
-玩家充值已达上限
+Лимит пополнений достигнут
 
 [PURCHASE_FULL_ERROR_BODY]
-充值失败，当前玩家充值已达上限！
+Пополнение не удалось: достигнут лимит пополнений!
 
 [VALIDATE_FIRST_FAILED_TITLE]
 支付验证失败
@@ -27372,10 +27372,10 @@ BIG KAHUNKA
 Костюм Ледяного драконолиста
 
 [STORE_PRODUCT_AVATAR_COLDSNAPDRAGON]
-冰龙草对前方的9格呼出冰冻雾气，并冰冻全屏敌人一段时间。
+Ледяной драконолист выдыхает морозный туман на 9 клеток впереди и на время замораживает всех врагов на экране.
 
 [STORE_PRODUCT_AVATAR_COLDSNAPDRAGON_TITLE]
-冰龙草装扮
+Костюм Ледяного драконолиста
 
 [COLDSNAPDRAGON_SKILL_LEVEL1]
 Морозное дыхание
@@ -29123,7 +29123,7 @@ Complete each step in the Эпическое задание chain for an awesome
 Реклама просмотрена: получен 1 ключ Z
 
 [STORE_CATEGORY_NAME_ZTICKET]
-Z钥匙
+Ключи Z
 
 [PRODUCT_GEM_AD_DESC_IOS]
 Посмотрите рекламу
@@ -29204,29 +29204,29 @@ Z钥匙
 Бесплатное солнце
 
 [PRODUCT_Z_NUM_1_GEM_DESC]
-获得 ^FF0000 1 ^oldclr 次
-挑战机会(限购^FF0000 1 ^oldclr次)
+^FF0000 1 ^oldclr попытка
+испытания (не больше ^FF0000 1 ^oldclr раза)
 
 [PRODUCT_Z_NUM_1_DESC]
-获得 ^FF0000 1 ^oldclr 次
-挑战机会
+^FF0000 1 ^oldclr попытка
+испытания
 
 [PRODUCT_Z_NUM_1_SHORT_DESC]
-小串Z钥匙
+Малая связка ключей Z
 
 [PRODUCT_Z_NUM_10_DESC]
-获得 ^FF0000 10 ^oldclr 次
-挑战机会
+^FF0000 10 ^oldclr попыток
+испытания
 
 [PRODUCT_Z_NUM_10_SHORT_DESC]
-大串Z钥匙
+Большая связка ключей Z
 
 [PRODUCT_Z_AD_DESC]
 Посмотрите рекламу
 ^FF0000 и получите 1 ключ Z
 
 [PRODUCT_Z_AD_SHORT_DESC]
-免费Z钥匙
+Бесплатный ключ Z
 
 [GET_AD_BUTTON]
 观看广告
@@ -34623,10 +34623,10 @@ MC Зом-Би
 Костюм сельдерея
 
 [STORE_PRODUCT_AVATAR_CELERYSTALKER]
-大招时能额外产生一棵芹菜。
+Суперприём создаёт ещё один Сельдерей.
 
 [STORE_PRODUCT_AVATAR_CELERYSTALKER_TITLE]
-芹菜装扮
+Костюм сельдерея
 
 [CELERYSTALKER_SKILL_LEVEL1]
 Удар ладонью
@@ -34671,10 +34671,10 @@ MC Зом-Би
 Костюм Чеснока
 
 [STORE_PRODUCT_AVATAR_GARLIC]
-大招时能击退前方僵尸。
+Суперприём отбрасывает зомби впереди.
 
 [STORE_PRODUCT_AVATAR_GARLIC_TITLE]
-大蒜装扮
+Костюм Чеснока
 
 [GARLIC_SKILL_LEVEL1]
 Крепкое здоровье
@@ -34710,10 +34710,10 @@ MC Зом-Би
 Костюм Кактуса
 
 [STORE_PRODUCT_AVATAR_CACTUS]
-大招时会发射大量的尖刺。
+Суперприём выпускает много шипов.
 
 [STORE_PRODUCT_AVATAR_CACTUS_TITLE]
-仙人掌装扮
+Костюм Кактуса
 
 [CACTUS_SKILL_LEVEL1]
 Колючки под током
@@ -36510,13 +36510,13 @@ x500更改名字
 Из глубины джунглей доносится жуткий рёв
 
 [RECHARGEBUNDLE_TITLE]
-限时礼包
+Временные наборы
 
 [RECHARGEBUNDLE_VALUE]
-超值
+Выгодно
 
 [RECHARGEBUNDLE_BUY_TIMES]
-限购 ^FF0000 {NUMBER} ^oldclr 次
+Лимит: ^FF0000 {NUMBER} ^oldclr раз
 
 [RECHARGEBUNDLE_ORIGINAL_PRICE]
 Без скидки
@@ -36525,19 +36525,19 @@ x500更改名字
 Можно получить:
 
 [RECHARGEBUNDLE_FAMILY_TOTAL]
-植物碎片{NUMBER}个
+Фрагменты растений: {NUMBER}
 
 [RECHARGEBUNDLE_NUTRIENT_TOTAL]
-5阶培养液{NUMBER}个
+Питательный раствор (ранг 5): {NUMBER}
 
 [RECHARGEBUNDLE_REFRESH_BUNDLE]
-刷新礼包
+Обновить наборы
 
 [RECHARGEBUNDLE_WAITING_FOR_REFRESH]
-距离下一批礼包刷新还有{TIME}
+Новые наборы через {TIME}
 
 [RECHARGEBUNDLE_CLOSE_TO_REFRESH]
-请重新打开限时礼包界面来刷新
+Откройте окно временных наборов заново, чтобы обновить
 
 [DRAGONROAR]
 Драконий рёв
@@ -36647,16 +36647,16 @@ x500更改名字
 使用大招时，每颗子弹都附带毒爆效果。
 
 [STORE_PRODUCT_AVATAR_DRAGONROAR_TITLE]
-龙吼草装扮
+Костюм Драконьего рёва
 
 [STORE_PRODUCT_AVATAR_DRAGONROAR]
-发出怒吼时，震慑全场僵尸。
+Рык устрашает всех зомби на поле.
 
 [STORE_PRODUCT_AVATAR_DRAGONCANE_TITLE]
-蔗师父装扮
+Костюм Мастера Тростника
 
 [STORE_PRODUCT_AVATAR_DRAGONCANE]
-大招全程附带爆炸伤害。
+Суперприём всё время наносит урон взрывом.
 
 [PLANTING_NOT_ON_DINOEGG]
 Нельзя сажать на яйцо динозавра
@@ -36719,10 +36719,10 @@ x500更改名字
 上校炸鸡
 
 [STORE_PRODUCT_AVATAR_COBCANNON_TITLE]
-玉米加农炮装扮
+Костюм Кукурузной пушки
 
 [STORE_PRODUCT_AVATAR_COBCANNON]
-大招结束时玉米芯变为追踪导弹攻击僵尸。
+В конце суперприёма початки становятся самонаводящимися ракетами.
 
 [LOST_NETWORK_ACTIVE_BUBBLE_TITLE]
 超值
@@ -36792,10 +36792,10 @@ x500更改名字
 Огрызки превращаются в бомбы из золотых яблок, наносящие урон в клетке.
 
 [STORE_PRODUCT_AVATAR_APPLEMORTAR_TITLE]
-苹果迫击炮装扮
+Костюм Яблокомёта
 
 [STORE_PRODUCT_AVATAR_APPLEMORTAR]
-发射生化苹果爆弹，对僵尸造成中毒效果。
+Стреляет биояблочными бомбами, которые отравляют зомби.
 
 [FIRECRACKERFLOWER]
 Безумный петардоцвет
@@ -36832,10 +36832,10 @@ x500更改名字
 При атаке выталкивает ящик фейерверков: зомби в клетке цели 1,5 секунды оглушены и каждые 0,25 секунды получают 45 урона; зомби, вошедшие в эту клетку позже, тоже попадают под действие.
 
 [STORE_PRODUCT_AVATAR_FIRECRACKERFLOWER_TITLE]
-疯狂炮仗花装扮
+Костюм Безумного петардоцвета
 
 [STORE_PRODUCT_AVATAR_FIRECRACKERFLOWER]
-发射强化炮仗，对僵尸造成灼烧效果。
+Стреляет усиленными петардами, которые поджигают зомби.
 
 [FIRECRACKERFLOWER_NEW_SKILL_LEVEL1_DES]
 Когда на трёх соседних линиях появляются зомби, Безумный петардоцвет бросает в них связку петард: она трещит 1,5 секунды и каждые 0,25 секунды ранит зомби, а всё это время зомби получает ^848484^оглушение I^oldclr^.
@@ -36893,10 +36893,10 @@ x500更改名字
 Первое растение, поменявшееся местами с Побегом корня, само применяет суперприём.
 
 [STORE_PRODUCT_AVATAR_ESCAPEROOT_TITLE]
-逃脱树根装扮
+Костюм Побега корня
 
 [STORE_PRODUCT_AVATAR_ESCAPEROOT]
-在僵尸脚下再额外生成一个已激活的逃脱树根。
+Под ногами зомби появляется ещё один активированный Побег корня.
 
 [PLANTING_ESCAPEROOT_CANT_PLANT_HERE]
 Побег корня сюда сажать нельзя
@@ -36986,10 +36986,10 @@ x500更改名字
 Сама Электрическая смородина испускает дуги, ранящие зомби в области 3X3 вокруг.
 
 [STORE_PRODUCT_AVATAR_ELECTRICCURRANT_TITLE]
-电流醋栗装扮
+Костюм Электрической смородины
 
 [STORE_PRODUCT_AVATAR_ELECTRICCURRANT]
-僵尸受到大招电流伤害时有概率被麻痹1秒。
+Ток суперприёма может парализовать зомби на 1 секунду.
 
 [BOWLINGBULB_SKILL_LEVEL5]
 Страйк
@@ -37079,16 +37079,16 @@ x500更改名字
 
 
 [RECHARGEBUNDLE_DISCOUNT]
-超值{DISCOUNT}折
+Скидка: {DISCOUNT}/10 цены
 
 [RECHARGEBUNDLE_REAL_PRICE]
-现价
+Цена сейчас
 
 [RECHARGEBUNDLE_LIMIT_TIME]
-活动时间 7月6日12：00——7月14日 12：00
+Время акции: 6 июля 12:00 — 14 июля 12:00
 
 [RECHARGEBUNDLE_EVENT_TIPS]
-限时特惠 过期不候
+Временная акция — не упустите
 
 [TIMETRAVEL_WIN_HEADER_TITLE]
 时空穿梭挑战胜利
@@ -37766,10 +37766,10 @@ x500更改名字
 充值{NUM}元领取
 
 [STORE_PRODUCT_ACTIVITY_DES]
-活动内容：活动期间，玩家充值达到相应额度均可领取到对应奖励，充值达到{NUM}元还可以领取^ff0000^装扮奖励！^oldclr^
+Об акции: пока она идёт, за пополнение на нужную сумму можно забрать соответствующую награду, а за пополнение на {NUM} юаней — ещё и ^ff0000^костюм!^oldclr^
 
 [STORE_PRODUCT_ACTIVITY_ONLYONCE]
-只能领取一次
+Забрать можно только один раз
 
 [MINIGAME_RANK_NOTOPEN]
 排行帮暂未开启
@@ -37836,10 +37836,10 @@ x500更改名字
 Костюм Электрического горохострела
 
 [STORE_PRODUCT_AVATAR_ELECTRICPEASHOOTER]
-大招可以多释放2颗紫色电球
+Суперприём выпускает ещё 2 фиолетовых электрошара
 
 [STORE_PRODUCT_AVATAR_ELECTRICPEASHOOTER_TITLE]
-电能豌豆装扮
+Костюм Электрического горохострела
 
 [ELECTRICPEASHOOTER_SKILL_LEVEL1]
 Шаровая молния
@@ -37948,10 +37948,10 @@ x500更改名字
 Усиливает растения волшебными чарами
 
 [STORE_PRODUCT_AVATAR_APSARLOTUS]
-【祥云】获得强化，持续时间延长至15秒；且上方的植物免疫一切负面控制效果
+«Благое облако» усилено: длится 15 секунд, а растения на нём невосприимчивы к любому контролю
 
 [STORE_PRODUCT_AVATAR_APSARLOTUS_TITLE]
-祥云飞莲装扮
+Костюм Лотоса-апсары
 
 [APSARLOTUS_SKILL_LEVEL1]
 Радужные одежды
@@ -39474,10 +39474,10 @@ x500更改名字
 Рассеивает ядовитый туман Зомби-парфюмера и усиливает атаку растений вокруг
 
 [STORE_PRODUCT_AVATAR_ALOES]
-制造的水雾中包含冰晶，被冰晶笼罩的僵尸会被冻结
+Водяной туман содержит кристаллы льда: зомби в нём замерзают
 
 [STORE_PRODUCT_AVATAR_ALOES_TITLE]
-芦荟装扮
+Костюм Алоэ-лекаря
 
 [ALOES_SKILL_LEVEL1]
 Искристая капля
@@ -39548,10 +39548,10 @@ x500更改名字
 Вместе сдерживают сильный ветер.
 
 [STORE_PRODUCT_AVATAR_DENDROBIUMGUARD]
-现在联防的石斛也会恢复生命了。
+Теперь Дендробиумы в связке тоже восстанавливают здоровье.
 
 [STORE_PRODUCT_AVATAR_DENDROBIUMGUARD_TITLE]
-石斛防风网装扮
+Костюм Дендробиума-заслона
 
 [DENDROBIUMGUARD_SKILL_LEVEL1]
 Быстрое восстановление
@@ -39691,10 +39691,10 @@ x500更改名字
 Костюм «Тутовый взрыв»
 
 [STORE_PRODUCT_AVATAR_ELECTRICITEA_TITLE]
-桑葚爆破装扮
+Костюм Электрочая
 
 [STORE_PRODUCT_AVATAR_ELECTRICITEA]
-有概率丢出巨大手雷对目标造成3X3范围的巨额伤害。
+При попадании суперприём разбрызгивает дугу 3×3 с дополнительным уроном
 
 [HEIAN_HEADER]
 丢出手雷对一格内僵尸造成伤害
@@ -39836,10 +39836,10 @@ x500更改名字
 Оцепеняющая ромашка постепенно растёт, становясь всё сильнее и выпуская облачко оглушающего газа при каждом переходе на новую стадию
 
 [STORE_PRODUCT_AVATAR_DAZEYCHAIN]
-额外吹出强风，将本行僵尸击退。
+Дополнительно дует сильный ветер и отбрасывает зомби в ряду.
 
 [STORE_PRODUCT_AVATAR_DAZEYCHAIN_TITLE]
-眩晕雏菊装扮
+Костюм Оцепеняющей ромашки
 
 [DAZEYCHAIN_SKILL_LEVEL1]
 Разминка
@@ -39880,10 +39880,10 @@ x500更改名字
 Взрывной шароцвет создаёт взрывающиеся шариковые ловушки, которые можно разместить в любой части газона
 
 [STORE_PRODUCT_AVATAR_BOOMFLOWER]
-毁灭菇气球爆炸额外产生8周年特效，可以把僵尸向上击飞并眩晕。
+Взрыв шара Гриба судьбы даёт эффект к 8-летию: зомби подбрасывает и оглушает.
 
 [STORE_PRODUCT_AVATAR_BOOMFLOWER_TITLE]
-爆炸桔梗装扮
+Костюм Взрывного шароцвета
 
 [BOOMFLOWER_SKILL_LEVEL1]
 Улучшенный шар
@@ -40102,10 +40102,10 @@ x500更改名字
 От супа Повара-башмачка зомби сворачивают на другую линию.
 
 [STORE_PRODUCT_AVATAR_CYPRIPEDIUM]
-在大招发动后，范围内的僵尸还会被麻痹一段时间。
+После суперприёма зомби в зоне ещё и парализованы на время.
 
 [STORE_PRODUCT_AVATAR_CYPRIPEDIUM_TITLE]
-厨师杓兰装扮
+Костюм Повара-башмачка
 
 [CYPRIPEDIUM_SKILL_LEVEL1]
 Густой суп
@@ -40315,10 +40315,10 @@ x500更改名字
 Усиливает «Взрывной сюрикен» на 100%.
 
 [STORE_PRODUCT_AVATAR_EGGPLANTNINJA_TITLE]
-暗影忍者装扮
+Костюм теневого ниндзя
 
 [STORE_PRODUCT_AVATAR_EGGPLANTNINJA]
-大招对僵尸造成1秒麻痹效果。
+Суперприём парализует зомби на 1 секунду.
 
 [EGGPLANTNINJA_SKILL_LEVEL5]
 Вихревой сюрикен
@@ -40387,10 +40387,10 @@ x500更改名字
 Выпускает катящиеся ядра, которые бьют зомби на всей линии
 
 [STORE_PRODUCT_AVATAR_BEARBERRY]
-大招变为附带火焰的熊果炮弹，造成更高的伤害
+Суперприём стреляет горящими снарядами-толокнянками с большим уроном
 
 [STORE_PRODUCT_AVATAR_BEARBERRY_TITLE]
-熊果臼炮装扮
+Костюм Толокнянки-мортиры
 
 [BEARBERRY_SKILL_LEVEL1]
 Двойной клин
@@ -40437,10 +40437,10 @@ x500更改名字
 Повышает вероятность «Цепного тока»
 
 [STORE_PRODUCT_AVATAR_ELECTRICITEA_TITLE]
-电力绿茶装扮
+Костюм Электрочая
 
 [STORE_PRODUCT_AVATAR_ELECTRICITEA]
-大招击中僵尸时还会溅射出3X3范围的电弧造成额外伤害
+При попадании суперприём разбрызгивает дугу 3×3 с дополнительным уроном
 
 [ELECTRICITEA_SKILL_LEVEL5]
 Буря энергии
@@ -40567,10 +40567,10 @@ x500更改名字
 Бьёт ракетами, оглушая задетых зомби
 
 [STORE_PRODUCT_AVATAR_EGRETFLOWER]
-可以呼叫空中支援，对轰炸区造成伤害并眩晕
+Вызывает поддержку с воздуха: урон и оглушение в зоне бомбардировки
 
 [STORE_PRODUCT_AVATAR_EGRETFLOWER_TITLE]
-白鹭花战机装扮
+Костюм Орхидеи-цапли
 
 [EGRETFLOWER_SKILL_LEVEL1]
 Лётное звено
@@ -40818,10 +40818,10 @@ x500更改名字
 Актиния бездны утаскивает зомби под землю и поглощает их, заряжая разлом
 
 [STORE_PRODUCT_AVATAR_CTHULHUACTINIA]
-触手对未被抓取的僵尸造成伤害并击退
+Щупальца ранят и отбрасывают незахваченных зомби
 
 [STORE_PRODUCT_AVATAR_CTHULHUACTINIA_TITLE]
-深渊海葵装扮
+Костюм Актинии бездны
 
 [CTHULHUACTINIA_SKILL_LEVEL1]
 Быстрое поглощение
@@ -40863,10 +40863,10 @@ x500更改名字
 
 
 [STORE_PRODUCT_AVATAR_DEVILSFLOWER_TITLE]
-深渊魔爪花装扮
+Костюм Когтецвета бездны
 
 [STORE_PRODUCT_AVATAR_DEVILSFLOWER]
-大招召唤的使徒巨人僵尸进化为使徒首领巨人僵尸，攻击时有概率吐出酸液
+Призванный суперприёмом гигант-апостол становится вожаком апостолов и при атаке может плюнуть кислотой
 
 [DEVILSFLOWER_SKILL_LEVEL1]
 Разлом пустоты
@@ -41417,13 +41417,13 @@ x500更改名字
 攻击时有30%的概率将手中的剑与身后的飞剑融合成大剑，对前方一行的僵尸大量伤害，并且可以触发飞剑斩杀效果。
 
 [STORE_PRODUCT_AVATAR_DRACAENA_TITLE]
-剑叶龙血树装扮
+Костюм Драцены-мечницы
 
 [DRACAENA_AVATAR_NAME]
 剑叶龙血树装扮
 
 [STORE_PRODUCT_AVATAR_DRACAENA]
-大招的万剑归宗在上下15度位置额外各发射20把小飞剑
+«Тысяча мечей» суперприёма дополнительно выпускает по 20 мечей под углом 15° вверх и вниз
 
 [DRACAENA_NEW_SKILL_LEVEL1_DES]
 当僵尸出现在植物右侧时，植物每间隔3秒，挥出手中的剑发出剑气进行攻击，当剑气对僵尸造成伤害时，植物背后的飞剑飞出攻击目标僵尸造成伤害并返回植物背后。被飞剑斩击的僵尸若生命值低于总血量的40%，则直接被秒杀。
@@ -41878,13 +41878,13 @@ x500更改名字
 После огненного дыхания над драконом появляется его двойник — он живёт тем дольше, чем дольше длилось дыхание, и всё время выпускает самонаводящиеся огненные шары, которые поджигают зомби и наносят постоянный урон
 
 [STORE_PRODUCT_AVATAR_GLUTTONYDRAGON_TITLE]
-贪吃龙草装扮
+Костюм Дракона-обжоры
 
 [GLUTTONYDRAGON_AVATAR_NAME]
 Костюм Дракона-обжоры
 
 [STORE_PRODUCT_AVATAR_GLUTTONYDRAGON]
-吸收僵尸前会丢出很多零食，吸收时一同飞向嘴里，额外回复40%的能量
+Перед тем как втянуть зомби, разбрасывает кучу закусок; при втягивании они тоже летят ему в рот и восстанавливают ещё 40% энергии
 
 [GLUTTONYDRAGON_NEW_SKILL_LEVEL1_DES]
 Дракон-обжора сажается с половиной энергии. Когда энергия полна и в зоне 3×3 впереди есть зомби, он выдыхает пламя, нанося зомби в зоне большой постоянный урон. Огненное дыхание тратит энергию, пока она не кончится или зомби не погибнут. Пока Дракон-обжора дышит огнём, обычные зомби не выбирают его целью, но Гаргантюа может его раздавить.
@@ -42011,13 +42011,13 @@ x500更改名字
 При атаке может бросить молниеносного угря: он обвивает зомби и время от времени бьёт током — парализует обвитого, ранит всех в клетке и задевает зомби вокруг.
 
 [STORE_PRODUCT_AVATAR_ELECTRICPEEL_TITLE]
-电鳗香蕉装扮
+Костюм Электрической кожуры
 
 [ELECTRICPEEL_AVATAR_NAME]
 Костюм Электрической кожуры
 
 [STORE_PRODUCT_AVATAR_ELECTRICPEEL]
-大招召唤的超级电鳗造成更高的伤害。可秒杀僵尸的阶数不超过植物本身阶数的2倍。
+Суперугорь суперприёма наносит больше урона и мгновенно убивает зомби с рангом до двух рангов растения.
 
 [ELECTRICPEEL_NEW_SKILL_LEVEL1_DES]
 Когда в 4 клетках справа появляется зомби, выпускает своего угря: тот доползает до края зоны атаки и возвращается, раня всех встречных зомби. На воде атака угря выше, а над водой он оставляет молнию, ранящую зомби каждые 0,5 секунды; через 1 секунду после ухода угря молния гаснет.
@@ -42209,13 +42209,13 @@ x500更改名字
 1 из 2 синих бумерангов горит фиолетовым пламенем и наносит тройной урон, зона атаки расширяется до 5×5, за атаку бросается 6 бумерангов
 
 [STORE_PRODUCT_AVATAR_CHAINSAWBURMANNII_TITLE]
-锯齿锦地罗装扮
+Костюм Росянки-пилы
 
 [CHAINSAWBURMANNII_AVATAR_NAME]
 Костюм Росянки-пилы
 
 [STORE_PRODUCT_AVATAR_CHAINSAWBURMANNII]
-回旋镖发射时有概率变为更大的回旋镖，造成双倍的伤害
+Бумеранги при броске могут становиться больше и наносить двойной урон
 
 [CHAINSAWBURMANNII_NEW_SKILL_LEVEL1_DES]
 Когда в области 3×3 вокруг есть зомби, бросает 3 бумеранга, пронзающих всех зомби; каждый удар бумеранга наносит урон огнём. Бумеранги кружат вокруг растения и через некоторое время возвращаются, после чего растение отдыхает 5 секунд.
@@ -42342,13 +42342,13 @@ x500更改名字
 Каждые 20 с средняя голова Драконьего духа становится стихийной питайей; при атаке он бросает эту голову, а погибнув, стихийная голова взрывается.
 
 [STORE_PRODUCT_AVATAR_DRAGONBRUIT_TITLE]
-暴君火龙果装扮
+Костюм Драконьего духа
 
 [DRAGONBRUIT_AVATAR_NAME]
 Костюм Драконьего духа
 
 [STORE_PRODUCT_AVATAR_DRAGONBRUIT]
-非暗影状态下立即对场上所有的单位发动一次暗影状态下的抛射攻击；若当前已处于暗影状态下，则提高本次大招的伤害。
+Вне теневого режима сразу бьёт по всем целям навесной атакой теневого режима; если теневой режим уже включён — урон этого суперприёма выше.
 
 [DRAGONBRUIT_NEW_SKILL_LEVEL1_DES]
 Когда на своей или соседних линиях справа появляется зомби, Драконий дух забрасывает их снарядами. Погибнув, Драконий дух распадается и возрождается: на поле в случайных местах появляются 3 маленькие питайи. В теневой форме снаряды ещё и отравляют зомби
@@ -42476,13 +42476,13 @@ x500更改名字
 Атака может вызвать фиолетовую молнию, которая бьёт по кресту клеток
 
 [STORE_PRODUCT_AVATAR_EAGLECLAW_TITLE]
-电击鹰爪花装扮
+Костюм Электрокогтя
 
 [EAGLECLAW_AVATAR_NAME]
 Костюм Электрокогтя
 
 [STORE_PRODUCT_AVATAR_EAGLECLAW]
-大招劈下的雷电可以麻痹僵尸
+Молния суперприёма парализует зомби
 
 [EAGLECLAW_NEW_SKILL_LEVEL1_DES]
 Когда на линии растения появляется зомби, Электрокоготь собирает шар молний, который подлетает к нему сверху и бьёт его притягивающим лучом каждые 0,5 секунды; шар держится 7 секунд. Если зомби отойдёт от шара больше чем на клетку или погибнет, шар выбирает новую цель
@@ -42739,13 +42739,13 @@ x500更改名字
 Каждая шестая атака — водяной смерч: он ранит зомби, уносит одного мелкого или среднего зомби на 2 клетки вправо и движется дальше вправо.
 
 [STORE_PRODUCT_AVATAR_AQUAVINE_TITLE]
-水生藤蔓装扮
+Костюм Аква лозы
 
 [AQUAVINE_AVATAR_NAME]
 Костюм Аква лозы
 
 [STORE_PRODUCT_AVATAR_AQUAVINE]
-大招变为发射水龙卷，命中僵尸后会对僵尸造成3s的眩晕效果
+Суперприём выпускает водяной смерч, который оглушает попавших зомби на 3 с
 
 [AQUAVINE_NEW_SKILL_LEVEL1_DES]
 Аква лоза выбирает способ атаки по посаженному растению; при каждой атаке с вероятностью 15% выпускает водяной снаряд, отбрасывающий мелких и средних зомби.
@@ -42879,10 +42879,10 @@ x500更改名字
 Костюм Пузырькового коралла
 
 [STORE_PRODUCT_AVATAR_BUBBLECORAL]
-炸开生成更多的泡泡
+При взрыве появляется больше пузырей
 
 [STORE_PRODUCT_AVATAR_BUBBLECORAL_TITLE]
-泡泡姬珊瑚装扮
+Костюм Пузырькового коралла
 
 [BUBBLECORAL_NEW_SKILL_LEVEL1_DES]
 Пузырьковый коралл стреляет тремя видами пузырей, ранящих зомби. Нажмите на коралл, чтобы сменить режим атаки.
@@ -43207,10 +43207,10 @@ x500更改名字
 Костюм Космического гороха
 
 [STORE_PRODUCT_AVATAR_COSMICPEA]
-植物所属行列上的宇宙植物进行进化的植物数量上限增加至 5 颗
+До 5 космических растений на линии и в столбце растения могут эволюционировать
 
 [STORE_PRODUCT_AVATAR_COSMICPEA_TITLE]
-宇宙豌豆装扮
+Костюм Космического гороха
 
 [COSMICPEA_NEW_SKILL_LEVEL1_DES]
 Атака наносит космический урон и накладывает аннигиляцию, отменяющую посмертные эффекты некоторых особых зомби, а также ставит на зомби звёздные метки; на 5 метках происходит взрыв с уроном в процентах. Каждые 30 секунд создаёт пакет семян горохового растения
@@ -43272,10 +43272,10 @@ x500更改名字
 Костюм Космического гриба
 
 [STORE_PRODUCT_AVATAR_COSMICMUSHROOM]
-植物所属行列上的宇宙植物进行进化的植物数量上限增加至 5 颗
+До 5 космических растений на линии и в столбце растения могут эволюционировать
 
 [STORE_PRODUCT_AVATAR_COSMICMUSHROOM_TITLE]
-宇宙蘑菇装扮
+Костюм Космического гриба
 
 [COSMICMUSHROOM_NEW_SKILL_LEVEL1_DES]
 Атака наносит космический урон и накладывает аннигиляцию, отменяющую посмертные эффекты зомби, а также ставит на зомби звёздные метки; на 5 метках происходит взрыв с уроном в процентах. Каждые 30 секунд создаёт пакет семян гриба
@@ -43402,10 +43402,10 @@ x500更改名字
 Костюм Питайи тёмной материи
 
 [STORE_PRODUCT_AVATAR_DMDRAGONFRUIT]
-吐息次数增加至5次
+Число выдохов увеличено до 5
 
 [STORE_PRODUCT_AVATAR_DMDRAGONFRUIT_TITLE]
-暗物质火龙果装扮
+Костюм Питайи тёмной материи
 
 [DMDRAGONFRUIT_NEW_SKILL_LEVEL1_DES]
 Плюётся огненными шарами тёмной материи: наносит задетым зомби космический урон и вводит их в квантовое состояние.
@@ -43468,10 +43468,10 @@ x500更改名字
 Костюм Космического ореха
 
 [STORE_PRODUCT_AVATAR_COSMICNUT]
-植物所属行列上的宇宙植物进行进化的植物数量上限增加至 5 颗
+До 5 космических растений на линии и в столбце растения могут эволюционировать
 
 [STORE_PRODUCT_AVATAR_COSMICNUT_TITLE]
-宇宙坚果装扮
+Костюм Космического ореха
 
 [COSMICNUT_NEW_SKILL_LEVEL1_DES]
 Нажмите на Космический орех, чтобы переместить его. Каждые 30 секунд создаёт пакет семян ореха
@@ -43534,10 +43534,10 @@ x500更改名字
 Костюм Актиностеммы-салюта
 
 [STORE_PRODUCT_AVATAR_ACTINOSTEMMA]
-发射更多的礼盒
+Выпускает больше подарочных коробок
 
 [STORE_PRODUCT_AVATAR_ACTINOSTEMMA_TITLE]
-盒子草礼炮装扮
+Костюм Актиностеммы-салюта
 
 [ACTINOSTEMMA_NEW_SKILL_LEVEL1_DES]
 Актиностемма-салют выпускает в зомби на поле подарочные коробки. Коробки притягивают зомби и дают случайный эффект (взрывная, очаровывающая, пугающая или праздничная коробка).
@@ -43600,10 +43600,10 @@ x500更改名字
 Костюм Нюйвы-травы
 
 [STORE_PRODUCT_AVATAR_EYWA]
-额外出现一个拥有更大炸弹的小人
+Появляется ещё один человечек с бомбой побольше
 
 [STORE_PRODUCT_AVATAR_EYWA_TITLE]
-女娲蛇尾草装扮
+Костюм Нюйвы-травы
 
 [EYWA_NEW_SKILL_LEVEL1_DES]
 Лепит человечков-растений, которые сами находят и атакуют зомби; ударив зомби определённое число раз, человечек эволюционирует
@@ -43814,12 +43814,12 @@ x500更改名字
 Костюм Ореха-дрессировщика
 
 [STORE_PRODUCT_AVATAR_ANIMNUTS]
-霸果龙：恐龙兽潮可以击飞中小体型僵尸
-球水母：激光杀死的僵尸时会产生一格范围的爆炸
-幽林马：法阵内的僵尸会被眩晕持续至法阵结束后
+Ореховый ящер: волна динозавров подбрасывает малых и средних зомби
+Шаровая медуза: убитые лазером зомби взрываются на 1 клетку вокруг
+Лесной конь: зомби в магическом круге оглушены до его исчезновения
 
 [STORE_PRODUCT_AVATAR_ANIMNUTS_TITLE]
-球果训练家装扮
+Костюм Ореха-дрессировщика
 
 [ANIMNUTS_NEW_SKILL_LEVEL1_DES]
 Кнопка справа от ячейки растения переключает орехи-шары и призывает разных питомцев. Питомец сам атакует зомби на этой линии, а зомби его не трогают.
@@ -44254,7 +44254,7 @@ x500更改名字
 Каждый призыв может дать особого акулёнка (например, красного), который сразу съедает зомби
 
 [STORE_PRODUCT_AVATAR_AQUAWEED]
-海神草释放大招后额外再召唤3只小鲨鱼，有概率出红色小鲨鱼，在陆地上不生效
+После суперприёма Посидония призывает ещё 3 акулят (бывают и красные); на суше не действует
 
 [AQUAWEED_NEW_SKILL_LEVEL1_DES]
 Призывает акулёнка: он пожирает зомби с запасом здоровья ниже 40% и сытым возвращается к Посидонии, отдавая ей энергию. Когда акулёнок вернётся 3 раза, Посидония набирает полную энергию и суперприёмом призывает большую акулу, которая наносит разрушительный урон зомби на линии; на 1-м ранге убивает сразу мелких и средних зомби до 2-го ранга.
@@ -44272,7 +44272,7 @@ x500更改名字
 Каждый призыв может дать особого акулёнка (красного), который сразу съедает зомби; суперприём 5-го ранга сразу убивает мелких и средних зомби до 10-го ранга.
 
 [STORE_PRODUCT_AVATAR_AQUAWEED_TITLE]
-海神装扮
+Костюм Посейдона
 
 [AQUAWEED_AVATAR_NAME]
 Костюм Посейдона
@@ -44392,7 +44392,7 @@ x500更改名字
 При изгнании с вероятностью x% изгоняет зомби навсегда, сразу вызывая взрывную волну. Зомби, которых нельзя убить сразу, всё равно становятся изгнанными и получают урон, равный 10 атакам растения. Элитные зомби и боссы изгнанию не поддаются.
 
 [STORE_PRODUCT_AVATAR_AEONIUM]
-由大招炸开的虚化僵尸会让其他僵尸眩晕的时间增加2秒。
+Призрачные зомби, взорванные суперприёмом, оглушают других зомби на 2 секунды дольше.
 
 [AEONIUM_NEW_SKILL_LEVEL1_DES]
 Атака переводит зомби в призрачное состояние на 5 с и наносит урон всё это время. Призрачный зомби получает только магический урон, и каждый магический удар других растений добавляет ещё один урон от Эониума. Немагический снаряд, пролетая сквозь призрачного зомби, тоже наносит ему урон от Эониума.
@@ -44410,7 +44410,7 @@ x500更改名字
 При изгнании с вероятностью 30% изгоняет зомби навсегда, сразу вызывая взрывную волну. Зомби, которых нельзя убить сразу, всё равно становятся изгнанными и получают урон, равный 10 атакам растения. Элитные зомби и боссы изгнанию не поддаются.
 
 [STORE_PRODUCT_AVATAR_AEONIUM_TITLE]
-黑法师装扮
+Костюм Эониума-чернокнижника
 
 [AEONIUM_AVATAR_NAME]
 Костюм Эониума-чернокнижника
@@ -44584,7 +44584,7 @@ x500更改名字
 Гриб судьбы можно сажать на воронки; выжившие после его взрыва зомби получают облучение
 
 [STORE_PRODUCT_AVATAR_DOOMSHROOM]
-使用能量豆后，先使场上的毁灭菇立即成长一个阶段
+Удобрение сначала мгновенно переводит Грибы судьбы на поле на следующую стадию роста
 
 [DOOMSHROOM_NEW_SKILL_LEVEL1_DES]
 От атаки зомби взрывается, раня зомби вокруг, и оставляет воронку. Гриб судьбы может вырасти дважды: каждый рост усиливает взрыв, а после взрыва появляются маленькие Грибы судьбы.
@@ -44602,7 +44602,7 @@ x500更改名字
 Гриб судьбы можно сажать на воронки; выжившие после его взрыва зомби получают облучение
 
 [STORE_PRODUCT_AVATAR_DOOMSHROOM_TITLE]
-毁灭菇装扮
+Костюм Гриба судьбы
 
 [DOOMSHROOM_AVATAR_NAME]
 Костюм Гриба судьбы
@@ -44710,7 +44710,7 @@ x500更改名字
 Вокруг Ледникового гриба возникает постоянная ледяная область 3×3: зомби в ней всё время замедлены и каждую секунду получают урон в 50% атаки
 
 [STORE_PRODUCT_AVATAR_GLACIERSHROOM]
-大招生成的冰刺消失时将会碎裂，对范围内的所有僵尸再次造成1次伤害。同时向空中发射4个巨大的冰锥，瞄准草坪上血量最高的4只僵尸，造成伤害，并将其冻结3秒。
+Ледяные шипы суперприёма, исчезая, раскалываются и ещё раз ранят всех зомби вокруг. Кроме того, в воздух летят 4 огромные сосульки — в 4 зомби с наибольшим здоровьем на поле: урон и заморозка на 3 секунды.
 
 [GLACIERSHROOM_NEW_SKILL_LEVEL1_DES]
 Ледяные шипы наносят урон по площади и замедляют, а по нажатию замораживают всех зомби на поле
@@ -44728,7 +44728,7 @@ x500更改名字
 Вокруг Ледникового гриба возникает постоянная ледяная область 3×3: зомби в ней всё время замедлены и каждую секунду получают урон в 50% атаки
 
 [STORE_PRODUCT_AVATAR_GLACIERSHROOM_TITLE]
-冰川菇装扮
+Костюм Ледникового гриба
 
 [GLACIERSHROOM_AVATAR_NAME]
 Костюм Ледникового гриба
@@ -44849,7 +44849,7 @@ x500更改名字
 При атаке с вероятностью 20% выплёвывает особый желейный шар, который может вобрать внутрь Гаргантюа. Каждый такой шар вбирает только одного Гаргантюа, и тот занимает лишь одно место.
 
 [STORE_PRODUCT_AVATAR_DUCKPEAR]
-大招吐出的水球有概率是特殊果冻水球，且至少会有一个是特殊水球。
+Водяные шары суперприёма могут быть особыми желейными; хотя бы один будет особым.
 
 [DUCKPEAR_NEW_SKILL_LEVEL1_DES]
 Набрав силу, выплёвывает водяной шар, который катится вперёд; попав в зомби, он оставляет на соседних клетках 1–2 лужи. Прокатываясь по луже, шар впитывает воду и растёт — до двух раз. Шар наибольшего размера затягивает зомби внутрь и уносит за экран — до 4 зомби за раз, кроме Гаргантюа.
@@ -44867,7 +44867,7 @@ x500更改名字
 При атаке с вероятностью 20% выплёвывает особый желейный шар, который может вобрать внутрь Гаргантюа. Каждый такой шар вбирает только одного Гаргантюа, и тот занимает лишь одно место.
 
 [STORE_PRODUCT_AVATAR_DUCKPEAR_TITLE]
-鸭梨装扮
+Костюм Груши-утки
 
 [DUCKPEAR_AVATAR_NAME]
 Костюм Груши-утки
@@ -44985,7 +44985,7 @@ x500更改名字
 Золотая цикада являет свой божественный облик и на 6 секунд расширяет зону притяжения
 
 [STORE_PRODUCT_AVATAR_GOLDENCASSIA]
-金蝉花自身3X3范围内的植物还会获得免疫伤害的护盾
+Растения в зоне 3×3 вокруг Золотой цикады ещё и получают щит, защищающий от урона
 
 [GOLDENCASSIA_NEW_SKILL_LEVEL1_DES]
 Притягивает на свою линию зомби из зоны 2×3 впереди. Погибнув, Золотая цикада уходит в землю и через 15 секунд возрождается.
@@ -45003,7 +45003,7 @@ x500更改名字
 Золотая цикада непрерывно читает сутры и накладывает немоту на зомби-магов в зоне притяжения — они не могут колдовать
 
 [STORE_PRODUCT_AVATAR_GOLDENCASSIA_TITLE]
-金蝉花装扮
+Костюм Золотой цикады
 
 [GOLDENCASSIA_AVATAR_NAME]
 Костюм Золотой цикады
@@ -45163,10 +45163,10 @@ x500更改名字
 Каждая атака дополнительно пускает талисман в ближайшего зомби справа от растения
 
 [STORE_PRODUCT_AVATAR_EXORCISLILY_TITLE]
-钟馗石蒜装扮
+Костюм Ликориса-демоноборца
 
 [STORE_PRODUCT_AVATAR_EXORCISLILY]
-还会向全场所有处于被控制状态的友军植物扔出一道破妄符，解除其负面控制效果
+Ещё бросает во всех союзных растений под контролем талисман развеяния чар, снимающий отрицательный контроль
 
 [EXORCISLILY_AVATAR_NAME]
 Костюм Ликориса-демоноборца
@@ -45229,10 +45229,10 @@ x500更改名字
 Здоровье — 12000. Пока зомби не грызут бронзовый колокол, он затихает и копит силу. Если он копил больше 7 секунд, то, когда зомби в следующий раз начнёт его грызть, сразу выпускает сокрушительную волну, отбрасывая всех зомби в области 3X3 вокруг на 1 клетку
 
 [STORE_PRODUCT_AVATAR_DOOMBELL_TITLE]
-安息木编钟装扮
+Костюм Колокола упокоения
 
 [STORE_PRODUCT_AVATAR_DOOMBELL]
-获得一个拥有12000点生命值的白银外壳护盾
+Получает серебряный щит-оболочку со здоровьем 12000
 
 [DOOMBELL_AVATAR_NAME]
 Костюм Колокола упокоения
@@ -45244,10 +45244,10 @@ x500更改名字
 Получает серебряный щит-оболочку со здоровьем 12000
 
 [STORE_PRODUCT_AVATAR_GLOOMBARA_TITLE]
-幽潭婆罗装扮
+Костюм Сумрачной салы
 
 [STORE_PRODUCT_AVATAR_GLOOMBARA]
-无。
+Нет.
 
 [GLOOMBARA_AVATAR_NAME]
 Костюм Сумрачной салы
@@ -45590,10 +45590,10 @@ x500更改名字
 Приоритизирует опасных врагов
 
 [STORE_PRODUCT_AVATAR_DARTICHOKE]
-当场上有僵尸时，额外发射5枚雷电飞镖
+Если на поле есть зомби, выпускает ещё 5 громовых дротиков
 
 [STORE_PRODUCT_AVATAR_DARTICHOKE_TITLE]
-飞镖洋蓟装扮
+Костюм Дартишока
 
 [DARTICHOKE_SKILL_LEVEL1]
 Быстрый отдых
@@ -45763,10 +45763,10 @@ x500更改名字
 Цепной ананас бьёт зомби цепным клинком, нанося большой урон.
 
 [STORE_PRODUCT_AVATAR_BROMELBLADE]
-凤梨链刃的大招会延展到3X4的范围。
+Суперприём Цепного ананаса бьёт по площади 3×4.
 
 [STORE_PRODUCT_AVATAR_BROMELBLADE_TITLE]
-凤梨链刃装扮
+Костюм Цепного ананаса
 
 [BROMELBLADE_SKILL_LEVEL1]
 Молниеносная цепь
@@ -45806,10 +45806,10 @@ x500更改名字
 Ранят зомби столкновениями кёрлинговых камней и оставляют замедляющие ледяные дорожки
 
 [STORE_PRODUCT_AVATAR_ELEOCURLING]
-延长冰道的时间
+Ледяная дорожка держится дольше
 
 [STORE_PRODUCT_AVATAR_ELEOCURLING_TITLE]
-荸荠兄弟装扮
+Костюм Братьев-ситняг
 
 [ELEOCURLING_SKILL_LEVEL1]
 Скольжение по льду
@@ -45849,10 +45849,10 @@ x500更改名字
 По далёким зомби бьёт отскакивающими воланами, а вблизи сразу добивает ослабших
 
 [STORE_PRODUCT_AVATAR_ELAEOCARPUS]
-大招的小旋风可以移动一整行
+Вихрь суперприёма проходит целый ряд
 
 [STORE_PRODUCT_AVATAR_ELAEOCARPUS_TITLE]
-杜英投手装扮
+Костюм Элеокарпуса-бадминтониста
 
 [ELAEOCARPUS_SKILL1_LEVEL1]
 Тренировка дальности
@@ -45894,7 +45894,7 @@ x500更改名字
 Через некоторое время под ударами выплёскивает газировку и отбрасывает зомби впереди
 
 [STORE_PRODUCT_AVATAR_BEERCOCONUT]
-大招喷射的汽水中会带有冰晶，将僵尸击退后冰冻
+Газировка суперприёма содержит лёд: зомби отбрасывает и замораживает
 
 [BEERCOCONUT_SKILL_LEVEL1]
 Полно пузырьков
@@ -45915,10 +45915,10 @@ x500更改名字
 Может заморозить отброшенных зомби
 
 [STORE_PRODUCT_AVATAR_BEERCOCONUT_TITLE]
-庆典汽水椰装扮
+Костюм Кокоса-газировки
 
 [STORE_PRODUCT_AVATAR_BEERCOCONUT]
-大招喷射的汽水中会带有冰晶，将僵尸击退后冰冻
+Газировка суперприёма содержит лёд: зомби отбрасывает и замораживает
 
 [STICKYBOMBRICE]
 Взрывной рис-липучка
@@ -46002,13 +46002,13 @@ x500更改名字
 Когда схваченного зомби съедают другие зомби, она может ударить правым кулаком всех зомби в клетке впереди, отбросив их на 2 клетки, и сбросить отдых когтя.
 
 [STORE_PRODUCT_AVATAR_CLAWGLORIOSA_TITLE]
-钩爪嘉兰装扮
+Костюм Глориозы-когтя
 
 [CLAWGLORIOSA__AVATAR_NAME]
 Костюм Глориозы-когтя
 
 [STORE_PRODUCT_AVATAR_CLAWGLORIOSA]
-蓄力一拳的效果由击退改为击飞
+Заряженный удар не отбрасывает, а подбрасывает
 
 
 [TURKEYPULT]
@@ -46193,13 +46193,13 @@ x500更改名字
 Может бросить свою шляпу: 15 секунд она каждую секунду ранит зомби впереди и может лишить их руки; Пилопротее всё равно нужно время на отдых
 
 [STORE_PRODUCT_AVATAR_GARDENERGRASS_TITLE]
-地锯草装扮
+Костюм Пилопротеи
 
 [GARDENERGRASS__AVATAR_NAME]
 Костюм Пилопротеи
 
 [STORE_PRODUCT_AVATAR_GARDENERGRASS]
-受到电锯伤害的僵尸会被点燃，每秒受到伤害，持续5秒。
+Зомби, задетые пилой, загораются и получают урон каждую секунду 5 секунд.
 
 [HATMUSHROOM]
 Гриб-шляпник
@@ -46329,13 +46329,13 @@ x500更改名字
 Заряженный удар выпускает 3 кистеня и бьёт до 3 зомби поблизости
 
 [STORE_PRODUCT_AVATAR_BYTTNERIAMETEORHAMMER_TITLE]
-刺果流星锤装扮
+Костюм Биттнерии-кистеня
 
 [BYTTNERIAMETEORHAMMER_AVATAR_NAME]
 Костюм Биттнерии-кистеня
 
 [STORE_PRODUCT_AVATAR_BYTTNERIAMETEORHAMMER]
-大招砸下的流星锤会额外造成1次大范围的冲击波
+Упавший кистень суперприёма даёт ещё одну ударную волну по большой площади
 
 
 [BUTTERCUP]
@@ -46375,13 +46375,13 @@ x500更改名字
 С вероятностью 15% бросает ещё 3 куска «масла №9» в 3 крайних левых зомби в области 3x3 перед растением
 
 [STORE_PRODUCT_AVATAR_BUTTERCUP_TITLE]
-黄油毛茛装扮
+Костюм Маслютика
 
 [BUTTERCUP_AVATAR_NAME]
 Костюм Маслютика
 
 [STORE_PRODUCT_AVATAR_BUTTERCUP]
-地上的黄油对踩上它的下2个僵尸各造成1次伤害并糊上1次黄油后消失
+Масло на земле наносит урон двум следующим наступившим зомби и мажет их маслом, затем исчезает
 
 
 [CROWNFLOWER]
@@ -46421,13 +46421,13 @@ x500更改名字
 Синий лазер замедляет крайнего левого мелкого или среднего зомби; фиолетовый непрерывно отталкивает крайнего левого мелкого или среднего зомби, а Гаргантюа замедляет
 
 [STORE_PRODUCT_AVATAR_CROWNFLOWER_TITLE]
-激光皇冠花装扮
+Костюм Лазерной короны
 
 [CROWNFLOWER_AVATAR_NAME]
 Костюм Лазерной короны
 
 [STORE_PRODUCT_AVATAR_CROWNFLOWER]
-大招能释放出闪电链，攻击附近的僵尸
+Суперприём выпускает цепную молнию по ближайшим зомби
 
 [JEWELRABBIT]
 Кролики-близнецы
@@ -46515,13 +46515,13 @@ x500更改名字
 Удар может оказаться хоум-раном: горошина вылетает за поле, а затем метеоритом падает на зомби, ближайшего к дому, раня и оглушая всех в клетке.
 
 [STORE_PRODUCT_AVATAR_BURDOCKBATTER_TITLE]
-牛蒡击球手装扮
+Костюм Лопуха-бейсболиста
 
 [BURDOCKBATTER_AVATAR_NAME]
 Костюм Лопуха-бейсболиста
 
 [STORE_PRODUCT_AVATAR_BURDOCKBATTER]
-使击出的豌豆分裂为3个
+Отбитая горошина делится на 3
 
 
 [DEODARCEDAR]
@@ -46561,13 +46561,13 @@ x500更改名字
 Молния от кольца может стать грозовым столбом, который бьёт по клетке и наносит больше урона
 
 [STORE_PRODUCT_AVATAR_DEODARCEDAR_TITLE]
-蓄电雪松果装扮
+Костюм Кедра-аккумулятора
 
 [DEODARCEDAR_AVATAR_NAME]
 Костюм Кедра-аккумулятора
 
 [STORE_PRODUCT_AVATAR_DEODARCEDAR]
-大招的落雷击中僵尸后还会产生3×3范围的电弧，造成额外的伤害
+Молния суперприёма после попадания создаёт дугу 3×3 с дополнительным уроном
 
 [GERANIIFENCER]
 Герань-фехтовальщик
@@ -46606,13 +46606,13 @@ x500更改名字
 Время от времени выпад превращается в рубящий удар в прыжке: огромный урон и оглушение. При попадании в Гаргантюа мгновенно убивает Чертёнка у него на спине
 
 [STORE_PRODUCT_AVATAR_GERANIIFENCER_TITLE]
-鹳草击剑手装扮
+Костюм Герани-фехтовальщика
 
 [GERANIIFENCER_AVATAR_NAME]
 Костюм Герани-фехтовальщика
 
 [STORE_PRODUCT_AVATAR_GERANIIFENCER]
-使大招结束后还会额外造成一次伤害并将僵尸浮空。
+После суперприёма наносит ещё один удар и подбрасывает зомби в воздух.
 
 
 [VAMPORCINI]
@@ -46698,13 +46698,13 @@ x500更改名字
 Попав в зомби, горошина оставляет лужу ядовитого тумана: следующий зомби, вошедший в неё, тоже превращается
 
 [STORE_PRODUCT_AVATAR_BEANCHEMIST_TITLE]
-豌豆药剂师装扮
+Костюм Гороха-алхимика
 
 [BEANCHEMIST_AVATAR_NAME]
 Костюм Гороха-алхимика
 
 [STORE_PRODUCT_AVATAR_BEANCHEMIST]
-大招将僵尸变形为暗影豌豆
+Суперприём превращает зомби в Теневой горохострел
 
 [IMPATIENSSHOOTER]
 Бальзамин-стрелок
@@ -47020,10 +47020,10 @@ x500更改名字
 При атаке может выпустить мощный воздушный снаряд: он пробивает одного зомби, надолго останавливает первого, с очень высокой вероятностью сдувает мелких зомби, а на второго действует как обычный снаряд.
 
 [STORE_PRODUCT_AVATAR_DRAFTODIL_TITLE]
-气流水仙花装扮
+Костюм Сквозняцисса
 
 [STORE_PRODUCT_AVATAR_DRAFTODIL]
-大招额外增加2行散射的子弹
+Суперприём стреляет веером ещё в 2 ряда
 
 [HAMMERFLOWER]
 Орхидея-молот
@@ -47096,7 +47096,7 @@ x500更改名字
 Раненый, постоянно восстанавливает здоровье
 
 [STORE_PRODUCT_AVATAR_ENTS]
-大招中心范围会生成巨型地刺，对僵尸造成更长时间的眩晕
+В центре суперприёма вырастают огромные колючки, оглушающие зомби дольше
 
 [ENTS_SKILL_LEVEL1]
 Сила природы
@@ -47117,10 +47117,10 @@ x500更改名字
 Атака и здоровье выше; против 3 и более врагов восстанавливает 1500 здоровья в секунду, а ещё выдерживает два удара Гаргантюа
 
 [STORE_PRODUCT_AVATAR_ENTS_TITLE]
-树灵守卫装扮
+Костюм Древесного стража
 
 [STORE_PRODUCT_AVATAR_ENTS]
-大招中心范围会生成巨型地刺，对僵尸造成更长时间的眩晕
+В центре суперприёма вырастают огромные колючки, оглушающие зомби дольше
 
 [HEATHSEEKER]
 Теплоискатель
@@ -47219,10 +47219,10 @@ x500更改名字
 У этого растения нет суперприёма.
 
 [STORE_PRODUCT_AVATAR_BUDUHBOOM_TITLE]
-爆浆玉露装扮
+Костюм Бадабума
 
 [STORE_PRODUCT_AVATAR_BUDUHBOOM]
-降低种植冷却20%
+Перезарядка посадки −20%
 
 [FISHHOOKGRASS]
 Трава-крючок
@@ -47243,7 +47243,7 @@ x500更改名字
 Подтаскивает зомби крючком, а потом швыряет его
 
 [STORE_PRODUCT_AVATAR_FISHHOOKGRASS]
-大招会钓起僵尸，并附加中毒效果（钩子效果会被其他僵尸所阻挡）
+Суперприём выуживает зомби и отравляет их (крючок могут перекрыть другие зомби)
 
 [FISHHOOKGRASS_SKILL_LEVEL1]
 Быстрая подсечка
@@ -47264,7 +47264,7 @@ x500更改名字
 Поймав зомби, швыряет его: брошенный может сбить других зомби и отбросить их вместе с собой, а если не попадёт — улетает за поле
 
 [STORE_PRODUCT_AVATAR_FISHHOOKGRASS_TITLE]
-鱼钩草装扮
+Костюм Травы-крючка
 
 [FLOWERPOT]
 Цветочный горшок
@@ -47287,13 +47287,13 @@ x500更改名字
 Получите фрагменты: Цветочный горшок
 
 [STORE_PRODUCT_AVATAR_FLOWERPOT_TITLE]
-花盆装扮
+Костюм Цветочного горшка
 
 [FLOWERPOT_AVATAR_NAME]
 Костюм Цветочного горшка
 
 [STORE_PRODUCT_AVATAR_FLOWERPOT]
-大招可以在3x3范围内生成花盆。
+Суперприём создаёт горшки в зоне 3×3.
 
 [COSMOSS]
 Космический мох
@@ -47319,7 +47319,7 @@ x500更改名字
 Получите фрагменты: Космический мох
 
 [STORE_PRODUCT_AVATAR_COSMOSS_TITLE]
-宇宙苔藓装扮
+Костюм Космического мха
 
 [COSMOSS_AVATAR_NAME]
 Костюм Космического мха
@@ -47328,7 +47328,7 @@ x500更改名字
 Нет
 
 [STORE_PRODUCT_AVATAR_COSMOSS]
-无。
+Нет.
 
 [SPRING_FESTIVAL_DES]
 活动期间，玩家累计充值送稀有植物和装扮！
@@ -47358,10 +47358,10 @@ x500更改名字
 {TIME}
 
 [STORE_CATEGORY_NAME_AD_FREE_DESC]
-购买终身免广告权益
+Купить отключение рекламы навсегда
 
 [STORE_CATEGORY_NAME_AD_FREE_SHORT_DESC]
-终身免广告权益
+Без рекламы навсегда
 
 [AD_FREE_BUY_SUCCESS_TEXT]
 购买成功，已获得终身免广告权益
@@ -47379,82 +47379,82 @@ x500更改名字
 每种类型的礼包都有一定的限购次数
 
 [STORE_CATEGORY_NAME_ARTIFACT_PRESENT_DESC]
-购买神器礼包
+Купить набор артефакта
 
 [STORE_CATEGORY_NAME_ARTIFACT_PRESENT_SHORT_DESC]
 Набор артефактов
 
 [STORE_CATEGORY_NAME_ARTIFACT_PRESENT_SHORT_DESC_1]
-神风神器礼包
+Набор артефакта «Священный ветер»
 
 [STORE_CATEGORY_NAME_ARTIFACT_PRESENT_SHORT_DESC_2]
-闪电神器礼包
+Набор артефакта «Молния»
 
 [STORE_CATEGORY_NAME_ARTIFACT_PRESENT_SHORT_DESC_3]
-神器强化礼包1
+Набор усиления артефактов 1
 
 [STORE_CATEGORY_NAME_ARTIFACT_PRESENT_SHORT_DESC_4]
-神器强化礼包2
+Набор усиления артефактов 2
 
 [STORE_CATEGORY_NAME_ARTIFACT_PRESENT_SHORT_DESC_5]
-神器强化礼包3
+Набор усиления артефактов 3
 
 [STORE_CATEGORY_NAME_ARTIFACT_PRESENT_SHORT_DESC_6]
-章鱼神器礼包
+Набор артефакта «Осьминог»
 
 [STORE_CATEGORY_NAME_ARTIFACT_PRESENT_SHORT_DESC_8]
-时间神器礼包
+Набор артефакта «Время»
 
 [STORE_CATEGORY_NAME_ARTIFACT_PRESENT_SHORT_DESC_9]
-窜天猴神器礼包
+Набор артефакта «Ракета-шутиха»
 
 [STORE_CATEGORY_NAME_ARTIFACT_PRESENT_SHORT_DESC_10]
-飞碟神器礼包
+Набор артефакта «НЛО»
 
 [STORE_CATEGORY_NAME_ARTIFACT_PRESENT_SHORT_DESC_11]
-棱镜塔神器礼包
+Набор артефакта «Призменная башня»
 
 [STORE_CATEGORY_NAME_ARTIFACT_PRESENT_SHORT_DESC_12]
-号角神器礼包
+Набор артефакта «Рог»
 
 [STORE_CATEGORY_NAME_ARTIFACT_PRESENT_SHORT_DESC_13]
-黑洞神器礼包
+Набор артефакта «Чёрная дыра»
 
 [STORE_CATEGORY_NAME_ARTIFACT_PRESENT_SHORT_DESC_14]
-陨石神器礼包
+Набор артефакта «Метеорит»
 
 [STORE_CATEGORY_NAME_ARTIFACT_PRESENT_SHORT_DESC_15]
-魔法帽神器礼包
+Набор артефакта «Волшебная шляпа»
 
 [STORE_CATEGORY_NAME_ARTIFACT_PRESENT_SHORT_DESC_16]
-蜂巢神器礼包
+Набор артефакта «Улей»
 
 [STORE_CATEGORY_NAME_ARTIFACT_PRESENT_SHORT_DESC_17]
 Набор артефактов
 
 [STORE_CATEGORY_NAME_ARTIFACT_PRESENT_SHORT_DESC_18]
-酸液神器礼包
+Набор артефакта «Кислота»
 
 [STORE_CATEGORY_NAME_ARTIFACT_PRESENT_SHORT_DESC_19]
-造雪神器礼包
+Набор артефакта «Снегодел»
 
 [STORE_CATEGORY_NAME_ARTIFACT_PRESENT_SHORT_DESC_20]
-银之键神器礼包
+Набор артефакта «Серебряный ключ»
 
 [STORE_CATEGORY_NAME_ARTIFACT_PRESENT_SHORT_DESC_21]
-小型祝福礼包
+Малый набор благословения
 
 [STORE_CATEGORY_NAME_ARTIFACT_PRESENT_SHORT_DESC_22]
-中型祝福礼包
+Средний набор благословения
 
 [STORE_CATEGORY_NAME_ARTIFACT_PRESENT_SHORT_DESC_23]
-大型祝福礼包
+Большой набор благословения
 
 [STORE_CATEGORY_NAME_ARTIFACT_PRESENT_SHORT_DESC_24]
-海神三叉戟神器礼包
+Набор артефакта «Трезубец Посейдона»
 
 [STORE_CATEGORY_NAME_ARTIFACT_PRESENT_SHORT_DESC_25]
-醒狮令神器礼包
+Набор артефакта «Голограмма»
 
 [MAT_ULTIMATE_TREASURE]
 Высший сундук
@@ -47487,13 +47487,13 @@ x500更改名字
 海神的宝藏活动获得
 
 [STORE_CATEGORY_NAME_ARTIFACT_PRESENT_SHORT_DESC_25]
-全息神器礼包
+Набор артефакта «Голограмма»
 
 [STORE_CATEGORY_NAME_ARTIFACT_PRESENT_SHORT_DESC_26]
-保龄球神器礼包
+Набор артефакта «Боулинг»
 
 [STORE_CATEGORY_NAME_ARTIFACT_PRESENT_SHORT_DESC_27]
-醒狮令神器礼包
+Набор артефакта «Жетон танца льва»
 
 [NEWER_PRESENT_NEW_TITLE]
 新手礼包
@@ -47505,22 +47505,22 @@ x500更改名字
 Купить набор
 
 [STORE_CATEGORY_NAME_NEWER_PRESENT_SHORT_DESC_1]
-萌新快乐礼包
+Набор «Счастливый новичок»
 
 [STORE_CATEGORY_NAME_NEWER_PRESENT_SHORT_DESC_2]
-植物砖家礼包
+Набор «Знаток растений»
 
 [STORE_CATEGORY_NAME_NEWER_PRESENT_SHORT_DESC_3]
-僵尸猎人礼包
+Набор «Охотник на зомби»
 
 [STORE_CATEGORY_NAME_NEWER_PRESENT_SHORT_DESC_4]
-达人进阶礼包
+Набор «Мастер растёт»
 
 [STORE_CATEGORY_NAME_NEWER_PRESENT_SHORT_DESC_5]
-超能大师礼包
+Набор «Супермастер»
 
 [STORE_CATEGORY_NAME_NEWER_PRESENT_SHORT_DESC_6]
-王者归来礼包
+Набор «Возвращение короля»
 
 [PLANT_SPECIAL_PURCHASE_BTN_NORMAL_PRICE]
 Обычная цена 198 юаней
@@ -47532,19 +47532,19 @@ x500更改名字
 Купить набор
 
 [STORE_CATEGORY_NAME_SECRET_STORE_SHORT_DESC_1]
-初级狂欢礼包
+Начальный праздничный набор
 
 [STORE_CATEGORY_NAME_SECRET_STORE_SHORT_DESC_2]
-中级狂欢礼包
+Средний праздничный набор
 
 [STORE_CATEGORY_NAME_SECRET_STORE_SHORT_DESC_3]
-高级狂欢礼包
+Улучшенный набор праздника
 
 [STORE_CATEGORY_NAME_SECRET_STORE_SHORT_DESC_4]
-特级狂欢礼包
+Особый праздничный набор
 
 [STORE_CATEGORY_NAME_SECRET_STORE_SHORT_DESC_5]
-顶级狂欢礼包
+Лучший праздничный набор
 
 [SECRET_STORE_TITLE]
 神秘商店
@@ -47562,10 +47562,10 @@ x500更改名字
 商品刷新倒计时
 
 [SHOP_REFRESH_LABEL]
-刷新倒计时
+Обновление через
 
 [SHOP_REFRESH_COUNTDOWN_LABEL]
-商店重置倒计时
+Магазин обновится через
 
 [SECRET_MIDDLE_STR]
 可获得
@@ -47652,10 +47652,10 @@ x500更改名字
 Просмотр
 
 [STORE_CATEGORY_NAME_PLANT_SPECIAL_OFFER_DESC]
-购买植物套餐
+Купить комплект растений
 
 [STORE_CATEGORY_NAME_PLANT_SPECIAL_OFFER_SHORT_DESC]
-植物套餐
+Комплект растений
 
 
 [ENDLESS_CATEGORY_NAME_PLANT_SPECIAL_OFFER_DESC]
@@ -47762,16 +47762,16 @@ x500更改名字
 Извините, по законам Китая несовершеннолетние могут входить в игру только в пятницу, субботу, воскресенье и праздничные дни с 20:00 до 21:00. Распределяйте игровое время разумно.
 
 [STORE_CATEGORY_NAME_DUMPLING1_SHORT_DESC]
-粽子x1
+Цзунцзы ×1
 
 [STORE_CATEGORY_NAME_DUMPLING10_SHORT_DESC]
-小型祝福礼包
+Малый набор благословения
 
 [STORE_CATEGORY_NAME_DUMPLING1_DESC]
-购买一个粽子
+Купить 1 цзунцзы
 
 [STORE_CATEGORY_NAME_DUMPLING10_DESC]
-购买小型祝福礼包
+Купить малый набор благословения
 
 [DUMPLING_NUM_DESC]
 已收到粽子
@@ -48326,10 +48326,10 @@ x500更改名字
 Костюм ландыша
 
 [STORE_PRODUCT_AVATAR_CONVALLARIACHEMIST_TITLE]
-芦藜装扮
+Костюм ландыша
 
 [STORE_PRODUCT_AVATAR_CONVALLARIACHEMIST]
-有概率扔出毒性更强的药剂，对僵尸造成3层中毒效果
+Может бросить более ядовитое зелье: 3 слоя отравления
 
 [ZOMBIE_STEAM_WORKER]
 Зомби-рабочий
@@ -48661,16 +48661,16 @@ Z钥匙小店
 Медаль Арены
 
 [STORE_CATEGORY_NAME_BATTLEZ1_DESC]
-购买1次Z联赛挑战
+Купить 1 бой в Z-лиге
 
 [STORE_CATEGORY_NAME_BATTLEZ1_SHORT_DESC]
-Z联赛挑战x1
+Бой в Z-лиге ×1
 
 [STORE_CATEGORY_NAME_BATTLEZ6_DESC]
-购买10次Z联赛挑战
+Купить 10 боёв в Z-лиге
 
 [STORE_CATEGORY_NAME_BATTLEZ6_SHORT_DESC]
-Z联赛挑战x10
+Бой в Z-лиге ×10
 
 [THE_LIMIT_LOTTERY]
 限时夺宝
@@ -48722,22 +48722,22 @@ vivo游戏中心特权
 328元购买^ffff00 66 ^oldclr 次
 
 [STORE_CATEGORY_NAME_VIOLET_GOLD1_DESC]
-购买紫金币小礼包
+Купить малый набор пурпурных монет
 
 [STORE_CATEGORY_NAME_VIOLET_GOLD1_SHORT_DESC]
-金币X6000 紫金币X60
+Монеты ×6000, пурпурные монеты ×60
 
 [STORE_CATEGORY_NAME_VIOLET_GOLD2_DESC]
-购买紫金币大礼包
+Купить большой набор пурпурных монет
 
 [STORE_CATEGORY_NAME_VIOLET_GOLD2_SHORT_DESC]
-金币X30000 紫金币X300
+Монеты ×30000, пурпурные монеты ×300
 
 [STORE_CATEGORY_NAME_VIOLET_GOLD3_DESC]
-购买紫金币超大礼包
+Купить огромный набор пурпурных монет
 
 [STORE_CATEGORY_NAME_VIOLET_GOLD3_SHORT_DESC]
-金币X396000 紫金币X3960
+Монеты ×396000, пурпурные монеты ×3960
 
 [VIOLET_GOLD]
 紫金币
@@ -49722,28 +49722,28 @@ Your current streak:
 活动还剩：{TIME}
 
 [SHOP_BUY_ERROR]
-购买出错
+Ошибка покупки
 
 [SHOP_SOLD_OUT]
-没有限购次数
+Лимит покупок исчерпан
 
 [SHOP_NOT_ENOUGH_CURRENCY]
-没有足够的货币
+Не хватает валюты
 
 [SHOP_CLOSED]
-商店关闭
+Магазин закрыт
 
 [SHOP_UNKNOW_ERROR]
-交易未成功，请稍后再试
+Покупка не удалась, попробуйте позже
 
 [SHOP_BUY_TITLE]
-购买提示
+Покупка
 
 [SHOP_BUY_INFO]
-您将购买{ITEM}x{NUM}
+Вы покупаете: {ITEM} ×{NUM}
 
 [NOT_IN_OPEN_CONDITION]	
-不满足开启条件
+Условия открытия не выполнены
 
 [PIGGY_BANK_LOGIN_TEXT]
 累计登录{DAY}天可领取
@@ -49843,16 +49843,16 @@ Your current streak:
 Гриб-сигнализация ранит зомби и выводит из строя механических
 
 [STORE_PRODUCT_AVATAR_ALARMSAGITTIFOLIA]
-能量豆大招爆炸之后会留下一个3X3范围的电场
+После взрыва суперприёма с удобрением остаётся электрополе 3×3
 
 [STORE_PRODUCT_AVATAR_ALARMSAGITTIFOLIA_TITLE]
-警爆磁菇装扮
+Костюм Гриба-сигнализации
 
 [ALARMSAGITTIFOLIA_TOOLTIP]
 Два гриба натягивают сигнальную линию и бросаются на того, кто её задел, взрываясь.
 
 [STORE_CATEGORY_NAME_PIGGY_BANK_SHORT_DESC]
-存钱罐
+Копилка
 
 [PVZ_DANGERROOM_SKIP_NO_ENOUGH_GEMS]
 无法跳关，您的钻石不足
@@ -50053,10 +50053,10 @@ Your current streak:
 Не куплено
 
 [STORE_CATEGORY_NAME_SECRET_TREASURE]
-购买高级权益
+Купить премиум
 
 [STORE_CATEGORY_NAME_SECRET_TREASURE_SHORT_DESC_6]
-高级宝藏奖励权限和限定植物
+Доступ к улучшенным наградам клада и особое растение
 
 [MAT_LIMITLOTTERY_CRYSTAL]
 Пурпурная монета
@@ -50074,10 +50074,10 @@ Your current streak:
 Книга ранга
 
 [STORE_CATEGORY_NAME_PENNYSHANDBOOK]
-购买高级潘妮指南
+Купить улучшенный справочник Пенни
 
 [STORE_CATEGORY_NAME_PENNYSHANDBOOK_SHORT_DES]
-高级指南奖励权限
+Доступ к наградам улучшенного справочника
 
 [MAT_CARNIVAL_TICKET]
 Талон обмена
@@ -56313,16 +56313,16 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Выше шанс отбросить зомби снарядом
 
 [STORE_PRODUCT_AVATAR_GOLDBLOOM_TITLE]
-黄金蓓蕾装扮
+Костюм Золотого цветения
 
 [STORE_PRODUCT_AVATAR_GOLDBLOOM]
-降低种植CD20%
+Откат посадки −20%
 
 [STORE_PRODUCT_AVATAR_EMPEA_TITLE]
-脉冲黄桃装扮
+Костюм Электромагнитного персика
 
 [STORE_PRODUCT_AVATAR_EMPEA]
-降低种植CD20%
+Откат посадки −20%
 
 [STORE_PRODUCT_AVATAR_GOLDLEAF_TITLE]
 黄金叶装扮
@@ -57161,10 +57161,10 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Атака +15%
 
 [STORE_PRODUCT_AVATAR_BLOVER_TITLE]
-三叶草眼镜
+Очки Сдувера
 
 [STORE_PRODUCT_AVATAR_BLOVER]
-降低阳光消耗25
+Стоимость в солнце −25
 
 [STORE_PRODUCT_AVATAR_HURRIKALE_TITLE]
 飓风围巾
@@ -57636,37 +57636,37 @@ BOSS发现了你的踪迹，
 平
 
 [STORE_CATEGORY_NAME_RICHMAN_1]
-购买剧院小礼包
+Купить малый театральный набор
 
 [STORE_CATEGORY_NAME_RICHMAN_SHORT_DESC_1]
-剧院小礼包
+Малый театральный набор
 
 [STORE_CATEGORY_NAME_RICHMAN_12]
-购买剧院大礼包
+Купить большой театральный набор
 
 [STORE_CATEGORY_NAME_RICHMAN_SHORT_DESC_12]
-剧院大礼包
+Большой театральный набор
 
 [STORE_CATEGORY_NAME_RICHMAN_88]
-购买剧院超级礼包
+Купить театральный супернабор
 
 [STORE_CATEGORY_NAME_RICHMAN_SHORT_DESC_88]
-剧院超级礼包
+Театральный супернабор
 
 [STORE_CATEGORY_NAME_RICHMAN_168]
-购买剧院豪华礼包
+Купить роскошный театральный набор
 
 [STORE_CATEGORY_NAME_RICHMAN_SHORT_DESC_168]
-剧院豪华礼包
+Роскошный театральный набор
 
 [STORE_CATEGORY_NAME_RICHMAN_248]
-购买剧院豪华大礼包
+Купить большой роскошный театральный набор
 
 [STORE_CATEGORY_NAME_RICHMAN_SHORT_DESC_248]
-剧院豪华大礼包
+Большой роскошный театральный набор
 
 [STORE_CATEGORY_NAME_LUCKBAG_45]
-购买植物福袋
+Купить мешок удачи с растениями
 
 [STORE_CATEGORY_NAME_LUCKBAG_SHORT_DESC_45]
 Мешок растений
@@ -57794,7 +57794,7 @@ Boss技能
 选择组队模式
 
 [STORE_CATEGORY_NAME_SECRET_GACHA]
-秘宝
+Тайное сокровище
 
 [SECRET_GACHA_OVERVIEW_TITLE]
 秘宝说明
@@ -57833,35 +57833,34 @@ Boss技能
 黄瓜炸弹
 
 [RECHARGE_DAILYSIGN_ACTIVITY_DESC_PARAM]
-活动说明，{MONTH}月{START}日——{END}日，每日签到可得丰厚奖励，
-期间充值任意钻石还能同时获得高级奖励。
+Об акции: с {START} по {END} число ({MONTH}-й месяц) за ежедневную отметку — щедрые награды,
+а при любом пополнении алмазов в эти дни — ещё и улучшенные награды.
 
 [RECHARGE_DAILYSIGN_ACTIVITY_DESC]
-活动说明，6月1日——10日，每日签到可得丰厚奖励，
-期间充值任意钻石还能同时获得高级奖励。
+Об акции: с 1 по 10 июня за ежедневную отметку — щедрые награды,
+а при любом пополнении алмазов в эти дни — ещё и улучшенные награды.
 
 [RECHARGE_DAILYSIGN_ACTIVITY_TIME_COUNTDOWN]
 {TIME}
 
 [RECHARGE_DAILYSIGN_ACTIVITY_DAY_PARAM]
-第
+День
 {NUM}
-天
 
 [RECHARGE_DAILYSIGN_ACTIVITY_DAY_DESC]
-累计{NUM}天
+Всего дней: {NUM}
 
 [RECHARGE_DAILYSIGN_ACTIVITY_NO_RECHARGE]
-未充值
+Не пополнено
 
 [RECHARGE_DAILYSIGN_ACTIVITY_ALREADY_RECHARGE]
-已充值
+Пополнено
 
 [RECHARGE_DAILYSIGN_ACTIVITY_NORMAL_SIGN]
-普通签到
+Обычная отметка
 
 [RECHARGE_DAILYSIGN_ACTIVITY_ADVANCE_SIGN]
-豪华签到
+Роскошная отметка
 
 [RECHARGE_DAILYSIGN_ACTIVITY_GOT]
 Получено
@@ -62419,10 +62418,10 @@ QQ公众号 4008932088。
 Снаряд всегда пронзает других зомби на линии и поворачивает назад, только попав в последнего.
 
 [STORE_PRODUCT_AVATAR_BOOPHONEGEISHA_TITLE]
-艺伎花簪装扮
+Костюм Бупхоны-гейши
 
 [STORE_PRODUCT_AVATAR_BOOPHONEGEISHA]
-在大招击中第一个僵尸后，增加1个分开的花扇穿透该行的所有僵尸。
+Когда суперприём попадает в первого зомби, отделяется ещё 1 цветочный веер и пробивает всех зомби в ряду.
 
 [BOOPHONEGEISHA_SKILL_LEVEL5]
 Танец ласточки
@@ -77701,7 +77700,7 @@ FPS：{NUM}
 虚位以待
 
 [SHOP_NO_LIMIT_BUYTIME_TITLE]
-限购次数：不限
+Лимит покупок: нет
 
 [CORNUCOPIA_CRYSTAL_5000]
 幸运大奖
@@ -85052,7 +85051,7 @@ FPS：{NUM}
 Громовой драконолист: костюм к году Дракона
 
 [STORE_CATEGORY_NAME_AVATARTICKET]
-装扮券
+Купоны костюма
 
 [EXCHANGEAVATAR_PURCHASE]
 确认购买
@@ -93091,10 +93090,10 @@ NO.666号宇宙中出现的游戏光盘，看起来就很好玩。
 Костюм НЛО-дыни
 
 [STORE_PRODUCT_AVATAR_COSMICSAUCER_TITLE]
-宇宙飞碟瓜装扮
+Костюм НЛО-дыни
 
 [STORE_PRODUCT_AVATAR_COSMICSAUCER]
-大招可吸收的中小型僵尸数量上限由3个提升至6个。
+Суперприём затягивает до 6 малых и средних зомби вместо 3.
 
 [COSMICSAUCER_SKILL_LEVEL1]
 Ловец гравитации
