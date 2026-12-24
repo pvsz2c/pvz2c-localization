@@ -7396,7 +7396,7 @@ X型
 Победите йети и получите загадочный клад! Только чтобы его выманить, нужно немного монет…
 
 [PAY_YET_PLAY]
-开始
+ИГРАТЬ
 
 [BUY_GOLD_HEADER]
 购买金币
@@ -7988,10 +7988,10 @@ X型
 Выйти
 
 [PAY_CONFIRM_BUTTON]
-确认支付
+Оплатить
 
 [PAY_CONFIRM_DESC]
-购买 {NAME}（{NUMBER}个）
+Купить {NAME} ({NUMBER} шт.)
 
 [UNLOCK_GAME_HEADER]
 Открыть полную версию?
@@ -8123,419 +8123,419 @@ X型
 电池
 
 [PRODUCT_STAMINA_10_DESC]
-10点体力
+10 ед. энергии
 
 [PRODUCT_STAMINA_20_DESC]
-22点体力
-^FF0000 含赠送2个
+22 ед. энергии
+^FF0000 из них 2 в подарок
 
 [PRODUCT_STAMINA_50_DESC]
-55点体力
-^FF0000 含赠送5个
+55 ед. энергии
+^FF0000 из них 5 в подарок
 
 [PRODUCT_STAMINA_100_DESC]
-110点体力
-^FF0000 含赠送10个
+110 ед. энергии
+^FF0000 из них 10 в подарок
 
 
 [PRODUCT_COIN_10000_DESC]
-10000个金币
+10000 монет
 
 [PRODUCT_COIN_20000_DESC]
-50000个金币
-^FF0000 另送5000个
+50 000 монет
+^FF0000 и ещё 5000 в подарок
 
 [PRODUCT_COIN_40000_DESC]
-100000个金币
-^FF0000 另送30000个
+100 000 монет
+^FF0000 и ещё 30 000 в подарок
 
 [PRODUCT_COIN_10000_SHORT_DESC]
 Монеты
 
 [PRODUCT_COIN_20000_SHORT_DESC]
-小堆金币
+Малая горка монет
 
 [PRODUCT_COIN_40000_SHORT_DESC]
-大堆金币
+Большая горка монет
 
 [PRODUCT_PVP_COIN_1_DESC]
-500个星币
+500 звёздных монет
 
 [PRODUCT_PVP_COIN_2_DESC]
-1500个星币
-^FF0000 另送500个
+1500 звёздных монет
+^FF0000 и ещё 500 в подарок
 
 [PRODUCT_PVP_COIN_3_DESC]
-5000个星币
-^FF0000 另送2500个
+5000 звёздных монет
+^FF0000 и ещё 2500 в подарок
 
 [PRODUCT_PVP_COIN_4_DESC]
-20000个星币
-^FF0000 另送20000个
+20 000 звёздных монет
+^FF0000 и ещё 20 000 в подарок
 
 [PRODUCT_PVP_COIN_1_SHORT_DESC]
-星币
+Звёздные монеты
 
 [PRODUCT_PVP_COIN_2_SHORT_DESC]
-小堆星币
+Малая горка звёздных монет
 
 [PRODUCT_PVP_COIN_3_SHORT_DESC]
-中堆星币
+Средняя горка звёздных монет
 
 [PRODUCT_PVP_COIN_4_SHORT_DESC]
-大堆星币
+Большая горка звёздных монет
 
 [PRODUCT_NEW_PVP_COIN_1_DESC]
-5000个星币
+5000 звёздных монет
 
 [PRODUCT_NEW_PVP_COIN_2_DESC]
-15000个星币
-^FF0000 另送5000个
+15 000 звёздных монет
+^FF0000 и ещё 5000 в подарок
 
 [PRODUCT_NEW_PVP_COIN_3_DESC]
-50000个星币
-^FF0000 另送25000个
+50 000 звёздных монет
+^FF0000 и ещё 25 000 в подарок
 
 [PRODUCT_NEW_PVP_COIN_1_SHORT_DESC]
-小堆星币
+Малая горка звёздных монет
 
 [PRODUCT_NEW_PVP_COIN_2_SHORT_DESC]
-中堆星币
+Средняя горка звёздных монет
 
 [PRODUCT_NEW_PVP_COIN_3_SHORT_DESC]
-大堆星币
+Большая горка звёздных монет
 
 [PRODUCT_STAMINA_10_SHORT_DESC]
-体力x10
+Энергия ×10
 
 [PRODUCT_STAMINA_20_SHORT_DESC]
-体力x22
+Энергия ×22
 
 [PRODUCT_STAMINA_50_SHORT_DESC]
-体力x55
+Энергия ×55
 
 [PRODUCT_STAMINA_100_SHORT_DESC]
-体力x110
+Энергия ×110
 
 [PRODUCT_PLANTTRIAL_1_IOS]
-植物奇遇－1阶回旋镖射手
+Знакомство с растением — Цветущий бумеранг 1 ранга
 
 [PRODUCT_GEM_60_DESC_IOS]
-60颗钻石
+60 алмазов
 
 [PRODUCT_GEM_20_DESC_ANDROID]
-20颗钻石
+20 алмазов
 
 [PRODUCT_GEM_60_DESC_ANDROID]
-60颗钻石
-赠送 ^FF0000 3^oldclr^ 个
+60 алмазов
+в подарок ^FF0000 3^oldclr^
 
 [PRODUCT_GEM_100_DESC_ANDROID]
-100颗钻石
-赠送 ^FF0000 5^oldclr^ 个
+100 алмазов
+в подарок ^FF0000 5^oldclr^
 
 [PRODUCT_GEM_200_DESC_ANDROID]
-200颗钻石
-赠送 ^FF0000 15^oldclr^ 个
+200 алмазов
+в подарок ^FF0000 15^oldclr^
 
 [PRODUCT_GEM_300_DESC_ANDROID]
-300颗钻石
-赠送 ^FF0000 30^oldclr^ 个
+300 алмазов
+в подарок ^FF0000 30^oldclr^
 
 [PRODUCT_GEM_1000_DESC_ANDROID]
-1000颗钻石
-赠送 ^FF0000 150^oldclr^ 个
+1000 алмазов
+в подарок ^FF0000 150^oldclr^
 
 [PRODUCT_GEM_NEWER_PRESENT_ANDROID]
-20颗钻石
+20 алмазов
 
 [PRODUCT_GEM_ADVANCE_NEWER_PRESENT_ANDROID]
-105颗钻石
+105 алмазов
 
 [PRODUCT_GEM_PLAY_CARD_ANDROID]
-通关奖励
+Награда за прохождение
 
 [PRODUCT_GEM_330_DESC_ANDROID]
-100颗钻石
-^FF0000 另送5颗
+100 алмазов
+^FF0000 и ещё 5 в подарок
 
 [PRODUCT_GEM_780_DESC_ANDROID]
-200颗钻石
-^FF0000 另送15颗
+200 алмазов
+^FF0000 и ещё 15 в подарок
 
 [PRODUCT_GEM_1480_DESC_ANDROID]
-300颗钻石
-^FF0000 另送30颗
+300 алмазов
+^FF0000 и ещё 30 в подарок
 
 [PRODUCT_GEM_330_DESC_IOS]
-300颗钻石
-^FF0000 另送30颗
+300 алмазов
+^FF0000 и ещё 30 в подарок
 
 [PRODUCT_GEM_780_DESC_IOS]
-680颗钻石
-^FF0000 另送100颗
+680 алмазов
+^FF0000 и ещё 100 в подарок
 
 [PRODUCT_GEM_1480_DESC_IOS]
-1280颗钻石
-^FF0000 另送250颗
+1280 алмазов
+^FF0000 и ещё 250 в подарок
 
 [PRODUCT_GEM_4108_DESC_IOS]
-3280颗钻石
-^FF0000 另送828颗
+3280 алмазов
+^FF0000 и ещё 828 в подарок
 
 [PRODUCT_GEM_8468_DESC_IOS]
-6480颗钻石
-^FF0000 另送1988颗
+6480 алмазов
+^FF0000 и ещё 1988 в подарок
 
 [PRODUCT_GEM_60_DESC_QQ]
-20颗钻石
+20 алмазов
 
 [PRODUCT_GEM_330_DESC_QQ]
-60颗钻石
-^FF0000 另送6颗
+60 алмазов
+^FF0000 и ещё 6 в подарок
 
 [PRODUCT_GEM_60_DESC]
-60颗钻石
+60 алмазов
 
 [PRODUCT_GEM_330_DESC]
-300颗钻石
-^FF0000 另送30颗
+300 алмазов
+^FF0000 и ещё 30 в подарок
 
 [PRODUCT_GEM_780_DESC]
-680颗钻石
-^FF0000 另送100颗
+680 алмазов
+^FF0000 и ещё 100 в подарок
 
 [PRODUCT_GEM_1480_DESC]
-1280颗钻石
-^FF0000 另送250颗
+1280 алмазов
+^FF0000 и ещё 250 в подарок
 
 [PRODUCT_GEM_3080_DESC]
-2580颗钻石
-^FF0000 另送500颗
+2580 алмазов
+^FF0000 и ещё 500 в подарок
 
 [PRODUCT_GEM_3980_DESC]
-3280颗钻石
-^FF0000 另送700颗
+3280 алмазов
+^FF0000 и ещё 700 в подарок
 
 [PRODUCT_GEM_700_DESC_ANDROID]
-700颗钻石
-赠送 ^FF0000 100^oldclr^ 个
+700 алмазов
+в подарок ^FF0000 100^oldclr^
 
 [PRODUCT_GEM_1500_DESC_ANDROID]
-1500颗钻石
-赠送 ^FF0000 200^oldclr^ 个
+1500 алмазов
+в подарок ^FF0000 200^oldclr^
 
 [PRODUCT_GEM_3000_DESC_ANDROID]
-3000颗钻石
-赠送 ^FF0000 450^oldclr^ 个
+3000 алмазов
+в подарок ^FF0000 450^oldclr^
 
 [PRODUCT_GEM_6000_DESC_ANDROID]
-6000颗钻石
-赠送 ^FF0000 1000^oldclr^ 个
+6000 алмазов
+в подарок ^FF0000 1000^oldclr^
 
 [PRODUCT_GEM_7500_DESC_ANDROID]
-7500颗钻石
-赠送 ^FF0000 1600^oldclr^ 个
+7500 алмазов
+в подарок ^FF0000 1600^oldclr^
 
 [PRODUCT_GEM_700_SHORT_DESC]
-超大箱钻石
+Огромный ящик алмазов
 
 [PRODUCT_GEM_1500_SHORT_DESC]
-巨箱钻石
+Гигантский ящик алмазов
 
 [PRODUCT_GEM_NEWER_PRESENT_DESC]
 Высший набор
 
 [PRODUCT_GEM_ADVANCE_NEWER_PRESENT_DESC]
-至尊白金礼包
+Высший платиновый набор
 
 [PRODUCT_GEM_PLAY_CARD_DESC]
-通关奖励
+Награда за прохождение
 
 [PRODUCT_PLANTTRIAL_1_SHORT_DESC]
-1阶回旋镖射手
+Цветущий бумеранг 1 ранга
 
 [PRODUCT_GEM_20_SHORT_DESC]
-小袋钻石
+Малый мешочек алмазов
 
 [PRODUCT_GEM_60_SHORT_DESC]
-小袋钻石
+Малый мешочек алмазов
 
 [PRODUCT_GEM_100_SHORT_DESC]
-大袋钻石
+Большой мешочек алмазов
 
 [PRODUCT_GEM_330_SHORT_DESC]
-大袋钻石
+Большой мешочек алмазов
 
 [PRODUCT_GEM_780_SHORT_DESC]
-小箱钻石
+Малый ящик алмазов
 
 [PRODUCT_GEM_1480_SHORT_DESC]
-大箱钻石
+Большой ящик алмазов
 
 [PRODUCT_GEM_4108_SHORT_DESC]
-小车钻石
+Тележка алмазов
 
 [PRODUCT_GEM_8468_SHORT_DESC]
-大车钻石
+Телега алмазов
 
 [PRODUCT_GEM_3080_SHORT_DESC]
-小箱钻石
+Малый ящик алмазов
 
 [PRODUCT_GEM_3980_SHORT_DESC]
-大箱钻石
+Большой ящик алмазов
 
 [PRODUCT_GEM_200_SHORT_DESC]
-小箱钻石
+Малый ящик алмазов
 
 [PRODUCT_GEM_300_SHORT_DESC]
-大箱钻石
+Большой ящик алмазов
 
 [PRODUCT_GEM_1000_SHORT_DESC]
-超大箱钻石
+Огромный ящик алмазов
 
 [PRODUCT_GEM_3000_SHORT_DESC]
-小车钻石
+Тележка алмазов
 
 [PRODUCT_GEM_6000_SHORT_DESC]
-大车钻石
+Телега алмазов
 
 [PRODUCT_GEM_7500_SHORT_DESC]
-超大车钻石
+Огромная телега алмазов
 
 [PRODUCT_BUNDLE_10_SHORT_DESC]
 Выгодный набор
 
 [PRODUCT_BUNDLE_60_SHORT_DESC]
-经典礼包
+Классический набор
 
 [PRODUCT_BUNDLE_300_SHORT_DESC]
-畅玩礼包
+Игровой набор
 
 [PRODUCT_BUNDLE_680_SHORT_DESC]
-白金礼包
+Платиновый набор
 
 [PRODUCT_BUNDLE_1280_SHORT_DESC]
-豪华礼包
+Роскошный набор
 
 [PRODUCT_BUNDLE_3280_SHORT_DESC]
 Высший набор
 
 [PRODUCT_BUNDLE_6480_SHORT_DESC]
-荣耀礼包
+Набор славы
 
 [PRODUCT_BUNDLE_860_SHORT_DESC]
-超值蓝色礼包
+Выгодный синий набор
 
 [PRODUCT_BUNDLE_1980_SHORT_DESC]
-超值紫色礼包
+Выгодный фиолетовый набор
 
 [PRODUCT_BUNDLE_5280_SHORT_DESC]
-超值橙色礼包
+Выгодный оранжевый набор
 
 [PRODUCT_SUN_500_DESC]
-增加^FF0000 500 ^oldclr 阳光
++^FF0000 500 ^oldclr солнца
 
 [PRODUCT_SUN_1000_DESC]
-增加^FF0000 1000 ^oldclr 阳光
++^FF0000 1000 ^oldclr солнца
 
 [PRODUCT_SUN_2000_DESC]
-增加^FF0000 2000 ^oldclr 阳光
++^FF0000 2000 ^oldclr солнца
 
 [PRODUCT_SUN_3000_DESC]
-增加^FF0000 3000 ^oldclr 阳光
++^FF0000 3000 ^oldclr солнца
 
 [PRODUCT_SUN_5000_DESC]
-增加^FF0000 5000 ^oldclr 阳光
++^FF0000 5000 ^oldclr солнца
 
 [PRODUCT_SUN_500_SHORT_DESC]
 Солнце
 
 [PRODUCT_SUN_1000_SHORT_DESC]
-小堆阳光
+Малая горка солнца
 
 [PRODUCT_SUN_2000_SHORT_DESC]
-大堆阳光
+Большая горка солнца
 
 [PRODUCT_SUN_3000_SHORT_DESC]
-一坨阳光
+Куча солнца
 
 [PRODUCT_SUN_5000_SHORT_DESC]
-两坨阳光
+Две кучи солнца
 
 [PRODUCT_FUEL_15_DESC]
-^FF0000 15 ^oldclr 颗电池
+^FF0000 15 ^oldclr ед. топлива Пенни
 
 [PRODUCT_TIME_ENERGY_15_DESC]
-^FF0000 4 ^oldclr 颗时空稳定器
+^FF0000 4 ^oldclr стабилизатора времени
 
 [PRODUCT_FUEL_15_SHORT_DESC]
-中盒电池
+Средняя канистра топлива
 
 [PRODUCT_TIME_ENERGY_15_SHORT_DESC]
-中盒时空稳定器
+Средняя коробка стабилизаторов времени
 
 [PRODUCT_FUEL_FREE_DESC]
-^FF0000 5 ^oldclr 颗电池
+^FF0000 5 ^oldclr ед. топлива Пенни
 
 [PRODUCT_TIME_ENERGY_FREE_DESC]
-^FF0000 1 ^oldclr 颗时空稳定器
+^FF0000 1 ^oldclr стабилизатор времени
 
 [PRODUCT_FUEL_FREE_SHORT_DESC]
-月卡电池
+Топливо по месячной карте
 
 [PRODUCT_TIME_ENERGY_FREE_SHORT_DESC]
-月卡时空稳定器
+Стабилизатор времени по месячной карте
 
 [PRODUCT_FUEL_5_DESC]
-^FF0000 5 ^oldclr 颗电池
+^FF0000 5 ^oldclr ед. топлива Пенни
 
 [PRODUCT_TIME_ENERGY_5_DESC]
-^FF0000 1 ^oldclr 颗时空稳定器
+^FF0000 1 ^oldclr стабилизатор времени
 
 [PRODUCT_FUEL_5_SHORT_DESC]
-小盒电池
+Малая канистра топлива
 
 [PRODUCT_TIME_ENERGY_5_SHORT_DESC]
-小盒时空稳定器
+Малая коробка стабилизаторов времени
 
 [PRODUCT_FUEL_30_DESC]
-^FF0000 30 ^oldclr 颗电池
+^FF0000 30 ^oldclr ед. топлива Пенни
 
 [PRODUCT_TIME_ENERGY_30_DESC]
-^FF0000 8 ^oldclr 颗时空稳定器
+^FF0000 8 ^oldclr стабилизаторов времени
 
 [PRODUCT_FUEL_30_SHORT_DESC]
-大盒电池
+Большая канистра топлива
 
 [PRODUCT_TIME_ENERGY_30_SHORT_DESC]
-大盒时空稳定器
+Большая коробка стабилизаторов времени
 
 [PRODUCT_MYSTERY_CRYSTAL_FREE_DESC]
-^FF0000 1000 ^oldclr 颗水晶
+^FF0000 1000 ^oldclr кристаллов
 
 [PRODUCT_MYSTERY_CRYSTAL_FREE_SHORT_DESC]
-月卡水晶
+Кристаллы по месячной карте
 
 [PRODUCT_MYSTERY_CRYSTAL_1000_DESC]
-^FF0000 6000 ^oldclr 颗水晶
+^FF0000 6000 ^oldclr кристаллов
 
 [PRODUCT_MYSTERY_CRYSTAL_1000_SHORT_DESC]
-小份水晶
+Малая порция кристаллов
 
 [PRODUCT_MYSTERY_CRYSTAL_5000_DESC]
-^FF0000 30000 ^oldclr 颗水晶
-^FF0000 另送6000颗 ^oldclr
+^FF0000 30000 ^oldclr кристаллов
+^FF0000 и ещё 6000 в подарок ^oldclr
 
 [PRODUCT_MYSTERY_CRYSTAL_5000_SHORT_DESC]
-中份水晶
+Средняя порция кристаллов
 
 [PRODUCT_MYSTERY_CRYSTAL_10000_DESC]
-^FF0000 68000 ^oldclr 颗水晶
-^FF0000 另送16000颗 ^oldclr
+^FF0000 68000 ^oldclr кристаллов
+^FF0000 и ещё 16000 в подарок ^oldclr
 
 [PRODUCT_MYSTERY_CRYSTAL_10000_SHORT_DESC]
-大份水晶
+Большая порция кристаллов
 
 [MONTHLY_CARD_FREE_GET]
 Получено!
@@ -19770,127 +19770,127 @@ BOSS挑战活动未开放。
 可获得%d钻石
 
 [PRODUCT_DIAMONDS_GEMRETURN]
-60倍返钻
+Возврат алмазов ×60
 
 [PRODUCT_GEM_REWARD]
-1元付费返钻活动
+Акция «Алмазы за 1 юань»
 
 [PRODUCT_GEM_REWARD_SHORTDESC]
-钻石周卡
+Недельная карта алмазов
 
 [PRODUCT_IOS_CUKE_PACKAGE]
-1元黄瓜礼包
+Огуречный набор за 1 юань
 
 [PRODUCT_IOS_CUKE_PACKAGE_SHORTDESC]
-1元黄瓜礼包
+Огуречный набор за 1 юань
 
 [PRODUCT_MONTHLY_CARD]
-30元畅玩月卡
+Месячная карта за 30 юаней
 
 [PRODUCT_MONTHLY_CARD_SHORTDESC]
-30元畅玩月卡
+Месячная карта за 30 юаней
 
 [PRODUCT_MONTHLY_CARD_MAKE_UP]
-6元酷炫达人卡
+Карта модника за 6 юаней
 
 [PRODUCT_MONTHLY_CARD_MAKE_UP_SHORTDESC]
-6元酷炫达人卡
+Карта модника за 6 юаней
 
 [PRODUCT_MONTHLY_CARD_SUPER]
-50元超级特权卡
+Суперкарта привилегий за 50 юаней
 
 [PRODUCT_MONTHLY_CARD_CM]
-VIP月卡
+Месячная карта VIP
 
 [PRODUCT_MONTHLY_CARD_SUPER_SHORTDESC]
-50元超级特权卡
+Суперкарта привилегий за 50 юаней
 
 [PRODUCT_MONTHLY_CARD_CM_SHORTDESC]
-VIP月卡
+Месячная карта VIP
 
 [PRODUCT_DIAMONDS_REWARD_ACTIVE]
-...     立刻激活
+...     Включить
 
 [PRODUCT_DIAMONDS_REWARD_DES]
-即日起充值1元即可获得105返钻，分7日返还（需联网）
+Пополните счёт на 1 юань и получите 105 алмазов — они начисляются 7 дней (нужен интернет)
 
 [PRODUCT_DIAMONDS_REWARD]
-可获得{GEMS}颗钻石
+Вы получите алмазы: {GEMS}
 
 [PLANT_OBTAIN_CLOSED]
 Пока закрыто
 
 [PRODUCT_DIAMONDS_REWARD_CLOSED_TITLE]
-活动未开放
+Акция не началась
 
 [PRODUCT_DIAMONDS_REWARD_CLOSED]
-1元付费返钻活动尚未开放，请重试
+Акция «Алмазы за 1 юань» ещё не началась, попробуйте позже
 
 [PRODUCT_GEM_REWARD_GET_FAILED_TITLE]
 Не удалось получить
 
 [PRODUCT_GEM_REWARD_GET_FAILED]
-返钻领取失败，请检查网络或重新打开后重试。
+Не удалось получить алмазы. Проверьте интернет или перезапустите игру и попробуйте снова.
 
 [PRODUCT_BUY_MOWER_DES]
-召唤小推车
+Вызвать газонокосилку
 
 [PRODUCT_BUY_PRESENT_DES]
-闯关大礼包
+Большой набор прохождения
 
 [PRODUCT_PLANTTRIAL_1_DES]
-植物回旋镖射手
+Растение: Цветущий бумеранг
 
 [PRODUCT_PLANTTRIAL_2_DES]
-植物菜问
+Растение: Бокс-чой
 
 [PRODUCT_PLANTTRIAL_3_DES]
-一阶植物双胞胎向日葵
+Растение 1 ранга: Двойной подсолнух
 
 [PRODUCT_PLANTTRIAL_4_DES]
-一阶植物双重射手
+Растение 1 ранга: Повторитель
 
 [PRODUCT_PLANTTRIAL_5_DES]
-一阶植物火龙草
+Растение 1 ранга: Драконолист
 
 [PRODUCT_PLANTTRIAL_6_DES]
-一阶植物玉米投手
+Растение 1 ранга: Зернопульта
 
 [PRODUCT_PLANTTRIAL_7_DES]
-二阶植物钢地刺
+Растение 2 ранга: Каменные колючки
 
 [PRODUCT_PLANTTRIAL_8_DES]
-二阶植物闪电芦苇
+Растение 2 ранга: Тростник-молния
 
 [PRODUCT_PLANTTRIAL_9_DES]
-二阶植物火葫芦
+Растение 2 ранга: Огненная горлянка
 
 [PRODUCT_PLANTTRIAL_10_DES]
-二阶植物蒲公英
+Растение 2 ранга: Одуванчик
 
 [PRODUCT_PLANTTRIAL_11_DES]
-二阶植物星星果
+Растение 2 ранга: Звёздофрукт
 
 [PRODUCT_PLANTTRIAL_12_DES]
-二阶植物柚子
+Растение 2 ранга: Цитрон
 
 [PRODUCT_PLANTTRIAL_13_DES]
-二阶植物大喷菇
+Растение 2 ранга: Дымогриб
 
 [PRODUCT_PLANTTRIAL_14_DES]
-二阶植物烈焰菇
+Растение 2 ранга: Огнегриб
 
 [PRODUCT_PLANTTRIAL_15_DES]
-二阶植物莲小蓬
+Растение 2 ранга: Лотосовая лейка
 
 [PRODUCT_PLANTTRIAL_16_DES]
-二阶植物柠檬
+Растение 2 ранга: Лимон
 
 [PRODUCT_PLANTTRIAL_17_DES]
-二阶植物辣椒投手
+Растение 2 ранга: Перцопульта
 
 [PRODUCT_PLANTTRIAL_18_DES]
-二阶植物橡果
+Растение 2 ранга: Вихревой жёлудь
 
 [DAY1]
 第一天
@@ -29117,91 +29117,91 @@ Complete each step in the Эпическое задание chain for an awesome
 Награда получена
 
 [PRODUCT_GEM_AD_REWARD_DESC_FUEL]
-观看广告成功，获得了5个电池
+Реклама просмотрена: получено 5 ед. топлива
 
 [PRODUCT_GEM_AD_REWARD_DESC_ZTICKET]
-观看广告成功，获得了1个Z钥匙
+Реклама просмотрена: получен 1 ключ Z
 
 [STORE_CATEGORY_NAME_ZTICKET]
 Z钥匙
 
 [PRODUCT_GEM_AD_DESC_IOS]
-观看视频广告
-^FF0000 领取免费10钻石
+Посмотрите рекламу
+^FF0000 и получите 10 алмазов
 
 [PRODUCT_GEM_AD_SHORT_DESC]
-免费钻石
+Бесплатные алмазы
 
 [PRODUCT_COIN_AD_DESC]
-观看视频广告
-^FF0000 领取10000金币
+Посмотрите рекламу
+^FF0000 и получите 10 000 монет
 
 [PRODUCT_COIN_AD_SHORT_DESC]
-免费金币
+Бесплатные монеты
 
 [PRODUCT_AVATAR_TICKET_AD_DESC]
-观看视频广告
-^FF0000 领取装扮券
+Посмотрите рекламу
+^FF0000 и получите купоны костюма
 
 [PRODUCT_AVATAR_TICKET_AD_SHORT_DESC]
-免费装扮券
+Бесплатные купоны костюма
 
 [PRODUCT_AVATAR_TICKET_6_DESC]
-60张装扮券
+60 купонов костюма
 
 [PRODUCT_AVATAR_TICKET_6_SHORT_DESC]
-小份装扮券礼包
+Малая пачка купонов костюма
 
 [PRODUCT_AVATAR_TICKET_30_DESC]
-330张装扮券
+330 купонов костюма
 
 [PRODUCT_AVATAR_TICKET_30_SHORT_DESC]
-中份装扮券礼包
+Средняя пачка купонов костюма
 
 [PRODUCT_AVATAR_TICKET_68_DESC]
-780张装扮券
+780 купонов костюма
 
 [PRODUCT_AVATAR_TICKET_68_SHORT_DESC]
-大份装扮券礼包
+Большая пачка купонов костюма
 
 [PRODUCT_AVATAR_TICKET_128_DESC]
-1550张装扮券
+1550 купонов костюма
 
 [PRODUCT_AVATAR_TICKET_128_SHORT_DESC]
-小箱装扮券礼包
+Малый ящик купонов костюма
 
 [PRODUCT_AVATAR_TICKET_328_DESC]
-4100张装扮券
+4100 купонов костюма
 
 [PRODUCT_AVATAR_TICKET_328_SHORT_DESC]
-中箱装扮券礼包
+Средний ящик купонов костюма
 
 [PRODUCT_AVATAR_TICKET_648_DESC]
-8450张装扮券
+8450 купонов костюма
 
 [PRODUCT_AVATAR_TICKET_648_SHORT_DESC]
-大箱装扮券礼包
+Большой ящик купонов костюма
 
 [PRODUCT_MYSTERY_AD_DESC]
-观看视频广告
-^FF0000 领取1000水晶
+Посмотрите рекламу
+^FF0000 и получите 1000 кристаллов
 
 [PRODUCT_MYSTERY_AD_SHORT_DESC]
-免费水晶
+Бесплатные кристаллы
 
 [PRODUCT_FUEL_AD_DESC]
-观看视频广告
-^FF0000 领取免费5电池
+Посмотрите рекламу
+^FF0000 и получите 5 ед. топлива
 
 [PRODUCT_FUEL_AD_SHORT_DESC]
-免费电池
+Бесплатное топливо
 
 [PRODUCT_SUN_AD_DESC]
-观看视频广告
-^FF0000 领取500阳光
+Посмотрите рекламу
+^FF0000 и получите 500 солнца
 
 [PRODUCT_SUN_AD_SHORT_DESC]
-免费阳光
+Бесплатное солнце
 
 [PRODUCT_Z_NUM_1_GEM_DESC]
 获得 ^FF0000 1 ^oldclr 次
@@ -29222,8 +29222,8 @@ Z钥匙
 大串Z钥匙
 
 [PRODUCT_Z_AD_DESC]
-观看视频广告
-^FF0000 领取免费1Z钥匙
+Посмотрите рекламу
+^FF0000 и получите 1 ключ Z
 
 [PRODUCT_Z_AD_SHORT_DESC]
 免费Z钥匙
@@ -32295,10 +32295,10 @@ Z钥匙
 Сундук монет
 
 [PRODUCT_131_NAME]
-金币包 4500000
+Мешок монет 4 500 000
 
 [PRODUCT_131_SHORT_DESCRIPTION]
-金币包 4500000
+Мешок монет 4 500 000
 [PRODUCT_229_DESCRIPTION]
 Клад самоцветов
 
@@ -32334,7 +32334,7 @@ Z钥匙
 Набор самоцветов 20
 
 [PRODUCT_241Z_DESCRIPTION]
-触发额外割草机！
+Запускает дополнительную газонокосилку!
 
 [PRODUCT_241Z_NAME]
 Улучшение - Доп. активация косилки
@@ -32449,7 +32449,7 @@ Z钥匙
 Ледяной драконолист
 
 [PRODUCT_COSTUME_70SSHADES_DESC]
-对5月的蒙特卡洛来说非常合适。
+Самое то для Монте-Карло в мае.
 
 [PRODUCT_COSTUME_70SSHADES_NAME]
 Оттенки 70-х
@@ -32605,7 +32605,7 @@ Googly очки
 Набор Побег корня
 
 [PRODUCT_EXPLODEONUT_20000_BUNDLE_DESCRIPTION]
-炸掉那些僵尸的同时还能获得20000金币！
+Взрывайте зомби и получите ещё 20 000 монет!
 
 [PRODUCT_EXPLODEONUT_20000_BUNDLE_NAME]
 Набор - Взрывной орех
@@ -32614,7 +32614,7 @@ Googly очки
 Набор Взрывного ореха
 
 [PRODUCT_EXPLODEONUT_50000_BUNDLE_DESCRIPTION]
-强化爆炸坚果的同时还能获得50000金币！
+Усильте Взрывной орех и получите ещё 50 000 монет!
 
 [PRODUCT_EXPLODEONUT_50000_BUNDLE_NAME]
 Мощный набор Взрывного ореха
@@ -32734,7 +32734,7 @@ Googly очки
 Набор новичка
 
 [PRODUCT_PEANUT_DESCRIPTION]
-攻守兼备的植物！
+Растение, которое и атакует, и защищает!
 
 [PRODUCT_PEANUT_NAME]
 Растение - Арахис
@@ -32743,7 +32743,7 @@ Googly очки
 Арахис
 
 [PRODUCT_REFORESTATION_DESCRIPTION]
-用能够减速僵尸的树脂投手，10000金币以及5颗幼苗来种植一片森林吧！
+Вырастите целый лес: Смолопульта, которая замедляет зомби, 10 000 монет и 5 ростков!
 
 [PRODUCT_REFORESTATION_NAME]
 Лесовосстановительный набор Смолопульты
@@ -32815,7 +32815,7 @@ Googly очки
 Взрывника
 
 [PRODUCT_SUMMER_BUNDLE_DESCRIPTION]
-用模仿者制造双倍火力！还有50宝石和10000金币！
+Удвойте огневую мощь с Имитатором! А ещё 50 самоцветов и 10 000 монет!
 
 [PRODUCT_SUMMER_BUNDLE_NAME]
 Набор - Лето
@@ -32832,7 +32832,7 @@ Googly очки
 [PRODUCT_SWEETPOTATO_SHORT_DESCRIPTION]
 Батат
 [PRODUCT_WASABIWHIP_2000_BUNDLE_DESCRIPTION]
-用20000金币和火焰鞭子来抽打僵尸吧！
+Хлещите зомби огненным кнутом — и получите 20 000 монет!
 
 [PRODUCT_WASABIWHIP_2000_BUNDLE_NAME]
 Набор - Васаби кнут
@@ -32841,7 +32841,7 @@ Googly очки
 Набор Васаби кнута
 
 [PRODUCT_WASABIWHIP_5000_BUNDLE_DESCRIPTION]
-用炙热山葵和50000金币来武装自己吧！
+Вооружитесь Васаби кнутом и 50 000 монет!
 
 [PRODUCT_WASABIWHIP_5000_BUNDLE_NAME]
 Мощный набор Васаби кнута
@@ -36195,37 +36195,37 @@ x500更改名字
 Слияние
 
 [PRODUCT_GEM_60_DESC_IOS_EXTRA]
-60颗钻石
+60 алмазов
 
 [PRODUCT_GEM_330_DESC_IOS_EXTRA]
-300颗钻石
-^FF0000 ★限时活动★
-赠送60颗^oldclr^
-(原送30颗)
+300 алмазов
+^FF0000 ★Акция★
+в подарок 60^oldclr^
+(было 30)
 
 [PRODUCT_GEM_780_DESC_IOS_EXTRA]
-680颗钻石
-^FF0000 ★限时活动★
-赠送200颗^oldclr^
-(原送100颗)
+680 алмазов
+^FF0000 ★Акция★
+в подарок 200^oldclr^
+(было 100)
 
 [PRODUCT_GEM_1480_DESC_IOS_EXTRA]
-1280颗钻石
-^FF0000 ★限时活动★
-赠送500颗^oldclr^
-(原送250颗)
+1280 алмазов
+^FF0000 ★Акция★
+в подарок 500^oldclr^
+(было 250)
 
 [PRODUCT_GEM_4108_DESC_IOS_EXTRA]
-3280颗钻石
-^FF0000 ★限时活动★
-赠送1288颗^oldclr^
-(原送828颗)
+3280 алмазов
+^FF0000 ★Акция★
+в подарок 1288^oldclr^
+(было 828)
 
 [PRODUCT_GEM_8468_DESC_IOS_EXTRA]
-6480颗钻石
-^FF0000 ★限时活动★
-赠送2588颗^oldclr^
-(原送1988颗)
+6480 алмазов
+^FF0000 ★Акция★
+в подарок 2588^oldclr^
+(было 1988)
 
 [WINTER_BOSS_CHALLENGE]
 冬日挑战
@@ -36249,58 +36249,58 @@ x500更改名字
 {FLAVOR}Доктор Зомбосс никогда так просто не сдаётся. Пусть этот мех уже однажды был побеждён — доктор уверен: где упал, там и поднимайся. Месть! Месть!
 
 [PRODUCT_GEM_20_DESC_ANDROID_EXTRA]
-20颗钻石
+20 алмазов
 
 [PRODUCT_GEM_100_DESC_ANDROID_EXTRA]
-100颗钻石
-^FF0000 ★限时活动★
-赠送10颗^oldclr^
-(原送5颗)
+100 алмазов
+^FF0000 ★Акция★
+в подарок 10^oldclr^
+(было 5)
 
 [PRODUCT_GEM_200_DESC_ANDROID_EXTRA]
-200颗钻石
-^FF0000 ★限时活动★
-赠送30颗^oldclr^
-(原送15颗)
+200 алмазов
+^FF0000 ★Акция★
+в подарок 30^oldclr^
+(было 15)
 
 [PRODUCT_GEM_300_DESC_ANDROID_EXTRA]
-300颗钻石
-^FF0000 ★限时活动★
-赠送60颗^oldclr^
-(原送30颗)
+300 алмазов
+^FF0000 ★Акция★
+в подарок 60^oldclr^
+(было 30)
 
 [PRODUCT_GEM_700_DESC_ANDROID_EXTRA]
-700颗钻石
-^FF0000 ★限时活动★
-赠送250颗^oldclr^
-(原送100颗)
+700 алмазов
+^FF0000 ★Акция★
+в подарок 250^oldclr^
+(было 100)
 
 [PRODUCT_GEM_1000_DESC_ANDROID_EXTRA]
-1000颗钻石
+1000 алмазов
 
 [PRODUCT_GEM_1500_DESC_ANDROID_EXTRA]
-1500颗钻石
-^FF0000 ★限时活动★
-赠送400颗^oldclr^
-(原送200颗)
+1500 алмазов
+^FF0000 ★Акция★
+в подарок 400^oldclr^
+(было 200)
 
 [PRODUCT_GEM_3000_DESC_ANDROID_EXTRA]
-3000颗钻石
-^FF0000 ★限时活动★
-赠送1125颗^oldclr^
-(原送450颗)
+3000 алмазов
+^FF0000 ★Акция★
+в подарок 1125^oldclr^
+(было 450)
 
 [PRODUCT_GEM_6000_DESC_ANDROID_EXTRA]
-6000颗钻石
-^FF0000 ★限时活动★
-赠送2500颗^oldclr^
-(原送1000颗)
+6000 алмазов
+^FF0000 ★Акция★
+в подарок 2500^oldclr^
+(было 1000)
 
 [PRODUCT_GEM_7500_DESC_ANDROID_EXTRA]
-7500颗钻石
-^FF0000 ★限时活动★
-赠送4100颗^oldclr^
-(原送1600颗)
+7500 алмазов
+^FF0000 ★Акция★
+в подарок 4100^oldclr^
+(было 1600)
 
 [REMOVE_AD_HINT]
 任意充值即可去掉插屏广告哟
@@ -47665,28 +47665,28 @@ x500更改名字
 无尽礼包
 
 [PRODUCT_LION_DANCE_01]
-购买小号鞭炮礼包
+Купить малый набор хлопушек
 
 [PRODUCT_LION_DANCE_01_SHORTDESC]
-小号鞭炮礼包
+Малый набор хлопушек
 
 [PRODUCT_LION_DANCE_02]
-购买特惠鞭炮礼包
+Купить выгодный набор хлопушек
 
 [PRODUCT_LION_DANCE_02_SHORTDESC]
-特惠鞭炮礼包
+Выгодный набор хлопушек
 
 [PRODUCT_LION_DANCE_03]
-购买中号鞭炮礼包
+Купить средний набор хлопушек
 
 [PRODUCT_LION_DANCE_03_SHORTDESC]
-中号鞭炮礼包
+Средний набор хлопушек
 
 [PRODUCT_LION_DANCE_04]
-购买大号鞭炮礼包
+Купить большой набор хлопушек
 
 [PRODUCT_LION_DANCE_04_SHORTDESC]
-大号鞭炮礼包
+Большой набор хлопушек
 
 [PLANT_OFFER_LABEL_NAME]
 В подарок
@@ -48700,7 +48700,7 @@ Z联赛挑战x10
 vivo游戏中心特权
 
 [PACKETS_DETAILS]
-礼包详情
+Состав набора
 
 [LIMIT_LOTTERY_CONFIRM_TEXT_ONE]
 幸运转盘单抽券不足，确认花费{NUMBER}钻石兑换幸运转盘单抽券并抽奖吗？
@@ -49585,7 +49585,7 @@ Your current streak:
 大招额外释放一颗鬼影球。
 
 [PAY_CHECK_DIALOG_TITLE]
-支付提示
+Оплата
 
 [PAY_CHECK_DIALOG_CONTENT]
 Сумма ваших пополнений достигла 1000 юаней — нужно подтвердить личность!
@@ -50341,19 +50341,19 @@ Your current streak:
 龙族宝库道具过期结算
 
 [PRODUCT_DRAGON_TREASURE_45_SHORTDESC]
-限时龙晶礼包一
+Временный набор кристаллов дракона 1
 
 [PRODUCT_DRAGON_TREASURE_68_SHORTDESC]
-限时龙晶礼包二
+Временный набор кристаллов дракона 2
 
 [PRODUCT_DRAGON_TREASURE_30_SHORTDESC]
-初级龙晶礼包
+Начальный набор кристаллов дракона
 
 [PRODUCT_DRAGON_TREASURE_60_SHORTDESC]
-中级龙晶礼包
+Средний набор кристаллов дракона
 
 [PRODUCT_DRAGON_TREASURE_128_SHORTDESC]
-高级龙晶礼包
+Улучшенный набор кристаллов дракона
 
 
 [TREASURE_PAVILION]
@@ -50448,19 +50448,19 @@ Your current streak:
 Покупка в магазине облачных талонов
 
 [PRODUCT_TREASURE_PAVILION]
-祥云券礼包
+Набор облачных талонов
 
 [PRODUCT_TREASURE_PAVILION_30_SHORTDESC]
-小型祥云券礼包
+Малый набор облачных талонов
 
 [PRODUCT_TREASURE_PAVILION_98_SHORTDESC]
-中型祥云券礼包
+Средний набор облачных талонов
 
 [PRODUCT_TREASURE_PAVILION_328_SHORTDESC]
-大型祥云券礼包
+Большой набор облачных талонов
 
 [PRODUCT_TREASURE_PAVILION_648_SHORTDESC]
-特大祥云券礼包
+Огромный набор облачных талонов
 
 [PENNY_GUIDE]
 潘妮的追击指南
@@ -51685,22 +51685,22 @@ X{NUM}刷新
 3、礼包共有6个档位，每个档位包含的内容不同。
 
 [PRODUCT_NEWYEARGOODS_6_SHORTDESC]
-超级自选小号礼包
+Супернабор на выбор: малый
 
 [PRODUCT_NEWYEARGOODS_30_SHORTDESC]
-超级自选中号礼包
+Супернабор на выбор: средний
 
 [PRODUCT_NEWYEARGOODS_68_SHORTDESC]
-超级自选大号礼包
+Супернабор на выбор: большой
 
 [PRODUCT_NEWYEARGOODS_128_SHORTDESC]
-超级自选特大礼包
+Супернабор на выбор: очень большой
 
 [PRODUCT_NEWYEARGOODS_328_SHORTDESC]
-超级自选巨大礼包
+Супернабор на выбор: огромный
 
 [PRODUCT_NEWYEARGOODS_648_SHORTDESC]
-超级自选超大礼包
+Супернабор на выбор: гигантский
 
 [NEWYEAR_GOODS]
 超级自选
@@ -51895,7 +51895,7 @@ X{NUM}刷新
 ^FF0000^В подарок — 2 генного сырья^oldclr^
 
 [PRODUCT_GENEFACTOR_6_SHORTDESC]
-小份基因礼包
+Малый генный набор
 
 [GENE_FACTOR_BUNDLE2]
 Большой генный набор
@@ -51905,7 +51905,7 @@ X{NUM}刷新
 ^FF0000^В подарок — 10 генного сырья^oldclr^
 
 [PRODUCT_GENEFACTOR_30_SHORTDESC]
-大份基因礼包
+Большой генный набор
 
 [GENE_FACTOR_BUNDLE3]
 Малый ящик генов
@@ -51915,7 +51915,7 @@ X{NUM}刷新
 ^FF0000^В подарок — 25 генного сырья^oldclr^
 
 [PRODUCT_GENEFACTOR_68_SHORTDESC]
-小箱基因礼包
+Малый ящик генов
 
 [GENE_FACTOR_BUNDLE4]
 Большой ящик генов
@@ -51925,7 +51925,7 @@ X{NUM}刷新
 ^FF0000^В подарок — 50 генного сырья^oldclr^
 
 [PRODUCT_GENEFACTOR_128_SHORTDESC]
-大箱基因礼包
+Большой ящик генов
 
 [GENE_SEQUENCE_SHOP]
 Магазин генных последовательностей
@@ -53442,16 +53442,16 @@ X{NUM}刷新
 Монета желаний
 
 [PRODUCT_WISHINGPOOL_6_SHORTDESC]
-初级许愿礼包
+Начальный набор желаний
 
 [PRODUCT_WISHINGPOOL_68_SHORTDESC]
-中级许愿礼包
+Средний набор желаний
 
 [PRODUCT_WISHINGPOOL_328_SHORTDESC]
-高级许愿礼包
+Улучшенный набор желаний
 
 [PRODUCT_WISHINGPOOL_648_SHORTDESC]
-特级许愿礼包
+Особый набор желаний
 
 [WISHING_POOL_DUBBLE]
 气泡奖励
@@ -53623,40 +53623,40 @@ X{NUM}刷新
 
 
 [PRODUCT_GIFT_FOR_RETURN1_SHORTDESC]
-回归礼包1
+Набор возвращения 1
 
 [PRODUCT_GIFT_FOR_RETURN2_SHORTDESC]
-回归礼包2
+Набор возвращения 2
 
 [PRODUCT_GIFT_FOR_RETURN3_SHORTDESC]
-回归礼包3
+Набор возвращения 3
 
 [PRODUCT_GIFT_FOR_RETURN4_SHORTDESC]
-回归礼包4
+Набор возвращения 4
 
 [PRODUCT_GIFT_FOR_RETURN5_SHORTDESC]
-回归礼包5
+Набор возвращения 5
 
 [PRODUCT_GIFT_FOR_RETURN6_SHORTDESC]
-回归礼包6
+Набор возвращения 6
 
 [PRODUCT_GIFT_FOR_RETURN7_SHORTDESC]
-寒霜白毛丹礼包
+Набор «Морозный рамбутан»
 
 [PRODUCT_GIFT_FOR_RETURN8_SHORTDESC]
-女娲蛇尾草礼包
+Набор «Нюйва-трава»
 
 [PRODUCT_GIFT_FOR_RETURN9_SHORTDESC]
-刺果流星锤礼包
+Набор «Биттнерия-кистень»
 
 [PRODUCT_GIFT_FOR_RETURN10_SHORTDESC]
-爆炸桔梗礼包
+Набор «Взрывной шароцвет»
 
 [PRODUCT_GIFT_FOR_RETURN11_SHORTDESC]
-恐龙号角特惠礼包
+Выгодный набор «Рог динозавра»
 
 [PRODUCT_GIFT_FOR_RETURN12_SHORTDESC]
-陨石特惠礼包
+Выгодный набор «Метеорит»
 
 [GIFT_FOR_RETURN_TASK_NAME_1]
 Пройдите 1 уровень любого мира
@@ -53791,7 +53791,7 @@ X{NUM}刷新
 Задания выращивания
 
 [PRODUCT_PLANT_CULTIVATE_20_SHORTDESC]
-植物培育限时礼包
+Ограниченный набор выращивания растений
 
 [TASK_TIME_COUNTDOWN]
 До конца задания
@@ -53924,25 +53924,25 @@ X{NUM}刷新
 限时召唤
 
 [PRODUCT_LIMITED_SUMMON_6_SHORTDESC]
-初级召唤礼包
+Начальный набор призыва
 
 [PRODUCT_LIMITED_SUMMON_30_SHORTDESC]
-中级召唤礼包
+Средний набор призыва
 
 [PRODUCT_LIMITED_SUMMON_98_SHORTDESC]
-高级召唤礼包
+Улучшенный набор призыва
 
 [PRODUCT_LIMITED_SUMMON_328_SHORTDESC]
-超级召唤礼包
+Супернабор призыва
 
 [PRODUCT_LIMITED_SUMMON_VIP_SHORTDESC]
-VIP特权
+Привилегии VIP
 
 [PRODUCT_UNCHARTED_FESTIVAL_REWARD_ACTIVATE_SHORTDESC]
-秘境奖励激活
+Включение наград тайного испытания
 
 [PRODUCT_NEW_PLAYER_SPECIAL_GIFT_ACTIVATE_SHORTDESC]
-特惠好礼激活
+Включение выгодных подарков
 
 [TIME_SUMMON_HEAD_ID_25373]
 限时召唤金奖
@@ -54217,40 +54217,40 @@ VIP剩余时间
 可能获得以下一种奖励
 
 [PRODUCT_CARNIVAL_6]
-购买小包兑换券
+Купить малую пачку талонов
 
 [PRODUCT_CARNIVAL_6_SHORTDESC]
-小包兑换券
+Малая пачка талонов
 
 [PRODUCT_CARNIVAL_30]
-购买中包兑换券
+Купить среднюю пачку талонов
 
 [PRODUCT_CARNIVAL_30_SHORTDESC]
-中包兑换券
+Средняя пачка талонов
 
 [PRODUCT_CARNIVAL_68]
-购买大包兑换券
+Купить большую пачку талонов
 
 [PRODUCT_CARNIVAL_68_SHORTDESC]
-大包兑换券
+Большая пачка талонов
 
 [PRODUCT_CARNIVAL_128]
-购买小袋兑换券
+Купить малый мешок талонов
 
 [PRODUCT_CARNIVAL_128_SHORTDESC]
-小袋兑换券
+Малый мешок талонов
 
 [PRODUCT_CARNIVAL_328]
-购买中袋兑换券
+Купить средний мешок талонов
 
 [PRODUCT_CARNIVAL_328_SHORTDESC]
-中袋兑换券
+Средний мешок талонов
 
 [PRODUCT_CARNIVAL_648]
-购买大袋兑换券
+Купить большой мешок талонов
 
 [PRODUCT_CARNIVAL_648_SHORTDESC]
-大袋兑换券
+Большой мешок талонов
 
 [PVP_ERROR_75021]
 礼包库存不足
@@ -54411,7 +54411,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 个人累计进度
 
 [PACKET_BUY_TIMES]
-购买礼包次数：
+Куплено наборов:
 
 [CARNIVAL_MARQUEE_TEMPLATE]
 恭喜玩家{NAME}在“狂欢嘉年华”中触发了惊喜礼包，额外获得{INFO}
@@ -55497,10 +55497,10 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Эффект костюма выключен
 
 [NEW_AVATAR_WEAR]
-穿戴
+Надеть
 
 [NEW_AVATAR_TAKE_OFF]
-脱下
+Снять
 
 [NEW_AVATAR_EXCHANGE]
 Собрать
@@ -55578,19 +55578,19 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Атака растения +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SARRACENIA_1]
-蛇妖瓶子草成长装扮
+Саррацения-горгона: костюм роста
 
 [NEW_AVATAR_DESCRIPTION_SARRACENIA_1]
 Атака растения +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PRIMALPEASHOOTER_3]
-原始豌豆河姆渡装扮
+Первобытный горохострел: костюм Хэмуду
 
 [NEW_AVATAR_DESCRIPTION_PRIMALPEASHOOTER_3]
 Откат посадки −15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PRIMALSUNFLOWER_2]
-原葵河姆渡装扮
+Первобытный подсолнух: костюм Хэмуду
 
 [NEW_AVATAR_DESCRIPTION_PRIMALSUNFLOWER_2]
 Откат посадки −15%
@@ -55614,7 +55614,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Атака растения +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SUNFLOWER_5]
-向日葵联动装扮
+Подсолнух: костюм коллаборации
 
 [NEW_AVATAR_DESCRIPTION_SUNFLOWER_5]
 Интервал выработки солнца −4 секунды
@@ -55638,13 +55638,13 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Интервал атаки −1 с
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PRIMALPEASHOOTER_4]
-原始豌豆锦衣卫装扮
+Первобытный горохострел: костюм императорского гвардейца
 
 [NEW_AVATAR_DESCRIPTION_PRIMALPEASHOOTER_4]
 Стоимость в солнце −20
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PAPHIOPEDILUM_1]
-百宝兜兰国风装扮
+Волшебная туфелька: костюм в китайском стиле
 
 [NEW_AVATAR_DESCRIPTION_PAPHIOPEDILUM_1]
 Атака +20%
@@ -55656,7 +55656,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Время отдыха −1 с
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WINTERSWEET_1]
-梅小美国风装扮
+Зимоцвет: костюм в китайском стиле
 
 [NEW_AVATAR_DESCRIPTION_WINTERSWEET_1]
 Атака +10%
@@ -55668,19 +55668,19 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Оглушение дольше на 1 с
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SUNSHROOM_1]
-阳光菇国风装扮
+Солнечный гриб: костюм в китайском стиле
 
 [NEW_AVATAR_DESCRIPTION_SUNSHROOM_1]
 Выработка солнца +25
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WIREGELSEMIUM_2]
-电击钩吻成长装扮
+Гельсемий-электрик: костюм роста
 
 [NEW_AVATAR_DESCRIPTION_WIREGELSEMIUM_2]
 Интервал атаки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PEASHOOTER_1]
-豌豆春节装扮
+Горохострел: костюм к Новому году по лунному календарю
 
 [NEW_AVATAR_DESCRIPTION_PEASHOOTER_1]
 Скорость атаки +20%
@@ -55710,25 +55710,25 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Откат посадки −40%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PRIMALPEASHOOTER_5]
-原始豌豆远洋统帅
+Первобытный горохострел: адмирал дальних морей
 
 [NEW_AVATAR_DESCRIPTION_PRIMALPEASHOOTER_5]
 Атака +30%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PRIMALPEASHOOTER_6]
-原始豌豆远洋统帅-银河
+Первобытный горохострел: адмирал дальних морей — галактика
 
 [NEW_AVATAR_DESCRIPTION_PRIMALPEASHOOTER_6]
 Нет
 
 [NEW_AVATAR_SHORT_DESCRIPTION_TIGERSTOOL_3]
-虎头菇虎头虎尾装扮
+Тигровый гриб: костюм «Голова и хвост тигра»
 
 [NEW_AVATAR_DESCRIPTION_TIGERSTOOL_3]
 Оглушение дольше на 50%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SLINGPEA_3]
-豌豆迫击炮摇篮装扮
+Горохопульта: колыбель
 
 [NEW_AVATAR_DESCRIPTION_SLINGPEA_3]
 Скорость атаки +15%
@@ -55776,13 +55776,13 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Откат посадки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SEASHROOM_1]
-海蘑菇草帽装扮
+Морской гриб: соломенная шляпа
 
 [NEW_AVATAR_SHORT_DESCRIPTION_OXYGENALGAE_1]
 Кислородная водоросль: костюм ангела
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SNAPPEA_2]
-食人花豌豆围巾装扮
+Гороховая хватка: шарф
 
 [NEW_AVATAR_DESCRIPTION_SNAPPEA_2]
 Стоимость в солнце −20
@@ -55824,7 +55824,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Лазерный боб: юбилейный костюм
 
 [NEW_AVATAR_SHORT_DESCRIPTION_POWERLILY_1]
-能量花周年装扮
+Силовая лилия: юбилейный костюм
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CHAINSAWBURMANNII_1]
 Росянка-пила: костюм из набора
@@ -55887,13 +55887,13 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Атака +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_TUPISTRASTALKER_1]
-潜行开口箭新春装扮
+Тупистра-невидимка: новогодний костюм
 
 [NEW_AVATAR_DESCRIPTION_TUPISTRASTALKER_1]
 Откат посадки −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SARRACENIA_2]
-蛇妖瓶子草墨镜装扮
+Саррацения-горгона: тёмные очки
 
 [NEW_AVATAR_DESCRIPTION_SARRACENIA_2]
 Скорость атаки +20%
@@ -55905,7 +55905,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Скорость атаки +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WIREGELSEMIUM_1]
-电击钩吻派对助力装扮
+Гельсемий-электрик: костюм «Поддержка вечеринки»
 
 [NEW_AVATAR_DESCRIPTION_WIREGELSEMIUM_1]
 Атака +10%
@@ -55917,7 +55917,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Скорость атаки +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_RHUBARBARIAN_1]
-蛮族大黄成长礼包装扮
+Варвень: костюм роста
 
 [NEW_AVATAR_DESCRIPTION_RHUBARBARIAN_1]
 Атака +10%
@@ -55953,13 +55953,13 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Откат посадки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PRIMALWALLNUT_1]
-坚果墙泳装
+Стена-орех: купальник
 
 [NEW_AVATAR_DESCRIPTION_PRIMALWALLNUT_1]
 Здоровье растения +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WINTERRAMBUTAN_1]
-寒霜白毛丹成长装扮
+Морозный рамбутан: костюм роста
 
 [NEW_AVATAR_DESCRIPTION_WINTERRAMBUTAN_1]
 Интервал атаки −20%
@@ -55977,7 +55977,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Меняет движения растения, скорость атаки +10% (внимание: с этим костюмом пропадает электрический тип)
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PRIMALWALLNUT_2]
-原始坚果cos装扮
+Первобытный стена-орех: косплей
 
 [NEW_AVATAR_DESCRIPTION_PRIMALWALLNUT_2]
 Стоимость в солнце −10
@@ -55995,13 +55995,13 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Интервал атаки −15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PUMPKIN_1]
-南瓜头埃及装扮
+Тыква: египетский костюм
 
 [NEW_AVATAR_DESCRIPTION_PUMPKIN_1]
 Здоровье +30%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PINKSTARFRUIT_2]
-天使星星果怪盗装扮
+Звёздофрукт-ангел: костюм вора-призрака
 
 [NEW_AVATAR_DESCRIPTION_PINKSTARFRUIT_2]
 Атака +20%
@@ -56013,16 +56013,16 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Стоимость в солнце −35
 
 [NEW_AVATAR_SHORT_DESCRIPTION_TWINSUNFLOWER_1]
-双胞胎礼帽
+Двойной подсолнух: шляпы
 
 [NEW_AVATAR_DESCRIPTION_TWINSUNFLOWER_1]
 Выработка солнца +25
 
 [NEW_AVATAR_SOURCE_ACTIVITY]
-活动产出
+Награда события
 
 [NEW_AVATAR_SOURCE_GROUTHBAG]
-活动产出
+Награда события
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BLOOMERANG_2]
 Цветущий бумеранг: шляпа-яйцо
@@ -56037,7 +56037,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Скорость атаки +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SNAPDRAGON_3]
-火龙草礼帽
+Драконолист: шляпа
 
 [NEW_AVATAR_DESCRIPTION_SNAPDRAGON_3]
 Скорость атаки +30%
@@ -56049,7 +56049,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Здоровье растения +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_XSHOT_1]
-芜菁望远镜头带
+Вертобрюква: повязка с подзорной трубой
 
 [NEW_AVATAR_DESCRIPTION_XSHOT_1]
 Атака растения +10%
@@ -56073,7 +56073,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Стоимость в солнце −20
 
 [NEW_AVATAR_SHORT_DESCRIPTION_TORCHWOOD_1]
-树桩蓝色泳镜
+Пень: синие очки для плавания
 
 [NEW_AVATAR_DESCRIPTION_TORCHWOOD_1]
 Здоровье +20%
@@ -56085,7 +56085,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Атака +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_STUNION_1]
-洋葱飞行套装
+Лук: лётный костюм
 
 [NEW_AVATAR_DESCRIPTION_STUNION_1]
 Откат посадки −20%
@@ -56097,7 +56097,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Урон от взрыва +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_TOADSTOOL_1]
-金蟾菇爆炸头
+Поганка: причёска «взрыв»
 
 [NEW_AVATAR_DESCRIPTION_TOADSTOOL_1]
 Здоровье +20%
@@ -56133,7 +56133,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Стоимость в солнце −20
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PARSNIP_1]
-防风草蟹壳帽
+Пастернак: шапка-панцирь краба
 
 [NEW_AVATAR_DESCRIPTION_PARSNIP_1]
 Атака +30%
@@ -56145,19 +56145,19 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Стоимость в солнце −30
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PRIMALPEASHOOTER_1]
-原豌浴帽
+Первобытный горохострел: шапочка для душа
 
 [NEW_AVATAR_DESCRIPTION_PRIMALPEASHOOTER_1]
 Атака +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PRIMALSUNFLOWER_1]
-原葵恐龙帽
+Первобытный подсолнух: шапка-динозавр
 
 [NEW_AVATAR_DESCRIPTION_PRIMALSUNFLOWER_1]
 Стоимость в солнце −25
 
 [NEW_AVATAR_SOURCE_ACTIVITY_EXCLUSIVE]
-活动专属装扮
+Костюм только из события
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ICEBURG_1]
 Морозный салат: наушники-горошины
@@ -56166,28 +56166,28 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Откат посадки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_POTATOMINE_1]
-土豆海绵眼镜
+Мина: поролоновые очки
 
 [NEW_AVATAR_SHORT_DESCRIPTION_STARFRUIT_1]
-星星果假发
+Звёздофрукт: парик
 
 [NEW_AVATAR_DESCRIPTION_STARFRUIT_1]
 Скорость атаки +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_REDSTINGER_1]
-红针花探险帽
+Красное жало: шляпа исследователя
 
 [NEW_AVATAR_DESCRIPTION_REDSTINGER_1]
 Скорость атаки +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_STALLIA_1]
-大丽菊面具
+Георгина: маска
 
 [NEW_AVATAR_DESCRIPTION_STALLIA_1]
 Откат посадки −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PRIMALPOTATOMINE_1]
-原始土豆虎纹装扮
+Первобытная мина: тигровый окрас
 
 [NEW_AVATAR_DESCRIPTION_PRIMALPOTATOMINE1]
 Урон от взрыва +15%
@@ -56205,13 +56205,13 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Здоровье +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SNAPDRAGON_1]
-火龙草兔耳帽
+Драконолист: шапка с заячьими ушками
 
 [NEW_AVATAR_DESCRIPTION_SNAPDRAGON]
 Атака +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WINTERMELON_1]
-冰西瓜夹子风扇
+Зимний арбуз: вентилятор на прищепке
 
 [NEW_AVATAR_DESCRIPTION_WINTERMELON]
 Шанс заморозки (2-е умение) +7% (только со 2-го ранга)
@@ -56229,7 +56229,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Шанс 2-го умения +10% (только со 2-го ранга)
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WITCHHAZEL_1]
-金缕梅女巫睡帽
+Ведьма-орешник: ночной колпак
 
 [NEW_AVATAR_DESCRIPTION_WITCHHAZEL]
 Ведьма-орешник готовит заклинание на 3 секунды быстрее
@@ -56247,25 +56247,25 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Урон молнией +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_REPEATER_1]
-双重射手棉帽
+Повторитель: ватная шапка
 
 [NEW_AVATAR_DESCRIPTION_REPEATER]
 Скорость атаки +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SPIKEROCK_1]
-钢地刺护目镜
+Каменные колючки: защитные очки
 
 [NEW_AVATAR_DESCRIPTION_SPIKEROCK]
 Атака растения +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SNOWPEA_1]
-寒冰射手棉帽
+Ледяной горох: ватная шапка
 
 [NEW_AVATAR_DESCRIPTION_SNOWPEA]
 Урон холодом +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SQUASH_1]
-窝瓜头带
+Кабачок: повязка на голову
 
 [NEW_AVATAR_DESCRIPTION_SQUASH]
 Стоимость в солнце −10
@@ -56277,7 +56277,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Откат посадки −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WINTERMELON_2]
-冰瓜绒帽
+Зимний арбуз: плюшевая шапка
 
 [NEW_AVATAR_DESCRIPTION_WINTERMELON_2]
 Урон холодом +15%
@@ -56307,7 +56307,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Здоровье +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PRIMALPEASHOOTER_2]
-原豌春节装扮
+Первобытный горохострел: костюм к Новому году по лунному календарю
 
 [NEW_AVATAR_DESCRIPTION_PRIMALPEASHOOTER_2]
 Выше шанс отбросить зомби снарядом
@@ -56355,19 +56355,19 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Атака +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SPRINGBEAN_1]
-弹簧豆草裙
+Пружинистый боб: юбка из травы
 
 [NEW_AVATAR_DESCRIPTION_SPRINGBEAN_1]
 Откат посадки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_THREEPEATER_1]
-三重射手铁锅
+Тристрел: сковорода
 
 [NEW_AVATAR_DESCRIPTION_THREEPEATER_1]
 Скорость атаки +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_THREEPEATER_2]
-三重射手六一装扮
+Тристрел: костюм ко Дню защиты детей
 
 [NEW_AVATAR_DESCRIPTION_THREEPEATER_2]
 Атака +15%
@@ -56379,7 +56379,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Здоровье +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SPLITPEA_1]
-双向射手圣与魔头饰
+Двойной горох: убор «Ангел и демон»
 
 [NEW_AVATAR_DESCRIPTION_SPLITPEA_1]
 Скорость атаки +10%
@@ -56397,7 +56397,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Скорость атаки +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_REPEATER_2]
-双重射手维京帽
+Повторитель: шлем викинга
 
 [NEW_AVATAR_DESCRIPTION_REPEATER_2]
 Скорость атаки +15%
@@ -56421,7 +56421,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Урон от взрыва +35%.
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SNAPDRAGON_2]
-火龙草铁盔
+Драконолист: железный шлем
 
 [NEW_AVATAR_DESCRIPTION_SNAPDRAGON_2]
 Урон огнём +45%.
@@ -56439,13 +56439,13 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Стоимость в солнце −10
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SPIKEROCK_2]
-钢地刺单片镜
+Каменные колючки: монокль
 
 [NEW_AVATAR_DESCRIPTION_SPIKEROCK_2]
 Атака растения +20%.
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SPORESHROOM_1]
-蓝色折纸帽
+Голубая шапка-оригами
 
 [NEW_AVATAR_DESCRIPTION_SPORESHROOM_1]
 Скорость атаки +10%
@@ -56463,7 +56463,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Шанс серии бросков (2-е умение) +10% (только со 2-го ранга)
 
 [NEW_AVATAR_SHORT_DESCRIPTION_VANILLA_1]
-儿童高筒帽
+Детский высокий цилиндр
 
 [NEW_AVATAR_DESCRIPTION_VANILLA_1]
 Шанс воздушной пушки (2-е умение) +10% (только со 2-го ранга)
@@ -56487,19 +56487,19 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Атака растения +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SNOWPEA_2]
-绿色绒线帽
+Зелёная вязаная шапка
 
 [NEW_AVATAR_DESCRIPTION_SNOWPEA_2]
 Скорость атаки +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_TALLNUT_1]
-高坚果学者装
+Высокий орех: костюм учёного
 
 [NEW_AVATAR_DESCRIPTION_TALLNUT_1]
 Здоровье растения +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SHADOWPEASHOOTER_1]
-暗影豌豆女巫帽
+Теневой горохострел: шляпа ведьмы
 
 [NEW_AVATAR_DESCRIPTION_SHADOWPEASHOOTER_1]
 Скорость атаки +10%, в теневом режиме утаскивает зомби ещё 1 раз
@@ -56511,25 +56511,25 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Шанс электрических игл +10% (только со 2-го ранга)
 
 [NEW_AVATAR_SHORT_DESCRIPTION_POKRA_1]
-尖刺秋葵娃娃假发
+Тыкающая окра: кукольный парик
 
 [NEW_AVATAR_DESCRIPTION_POKRA_1]
 Шанс быстрой серии уколов при атаке +10% (только со 2-го ранга)
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SUNFLOWER_1]
-向日葵海盗船长帽
+Подсолнух: шляпа пиратского капитана
 
 [NEW_AVATAR_DESCRIPTION_SUNFLOWER_1]
 Интервал выработки солнца −4 секунды
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PINKSTARFRUIT_1]
-天使星星果眼镜
+Звёздофрукт-ангел: очки
 
 [NEW_AVATAR_DESCRIPTION_PINKSTARFRUIT_1]
 При обычной атаке шанс красной звезды +5%, синей звезды +5% (только со 2-го ранга)
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PEASHOOTER_2]
-豌豆圣诞装扮
+Горохострел: рождественский костюм
 
 [NEW_AVATAR_DESCRIPTION_PEASHOOTER_2]
 При обычной атаке с шансом 10% стреляет дважды
@@ -56541,7 +56541,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Контроль дольше на 1 секунду
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WALLNUT_1]
-坚果圣诞装扮
+Стена-орех: рождественский костюм
 
 [NEW_AVATAR_DESCRIPTION_WALLNUT_1]
 Откат посадки −10%
@@ -56565,7 +56565,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Атака растения +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_POTATOMINE_2]
-土豆地雷虎年装扮
+Картофельная мина: костюм к году Тигра
 
 [NEW_AVATAR_DESCRIPTION_POTATOMINE_2]
 Урон от взрыва +10%
@@ -56631,19 +56631,19 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Стоимость в солнце −50
 
 [NEW_AVATAR_SHORT_DESCRIPTION_TALLNUT_2]
-高坚果六一装扮
+Высокий орех: костюм ко Дню защиты детей
 
 [NEW_AVATAR_DESCRIPTION_TALLNUT_2]
 Урон умения +100
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SUNFLOWER_2]
-向日葵六一装扮
+Подсолнух: костюм ко Дню защиты детей
 
 [NEW_AVATAR_DESCRIPTION_SUNFLOWER_2]
 Семечки после гибели Подсолнуха лежат на 5 секунд дольше
 
 [NEW_AVATAR_SHORT_DESCRIPTION_TIGERSTOOL_1]
-虎头菇成长装扮
+Тигровый гриб: костюм роста
 
 [NEW_AVATAR_DESCRIPTION_TIGERSTOOL_1]
 Время отдыха −10%
@@ -56655,7 +56655,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Атака +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SNAPPEA_1]
-食人花成长装扮
+Гороховая хватка: костюм роста
 
 [NEW_AVATAR_DESCRIPTION_SNAPPEA_1]
 Откат посадки −10%
@@ -56685,7 +56685,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Атака +40%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SUNFLOWER_6]
-向日葵萌映心梦
+Подсолнух: костюм «Милые грёзы»
 
 [NEW_AVATAR_DESCRIPTION_SUNFLOWER_6]
 Скорость выработки солнца +30%
@@ -56697,13 +56697,13 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Бонус к атаке +30%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SCAREDYSHROOM_2]
-胆小菇星夜伴眠装扮
+Трусо-гриб: костюм «Сон под звёздами»
 
 [NEW_AVATAR_DESCRIPTION_SCAREDYSHROOM_2]
 Атака +25%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SCAREDYSHROOM_3]
-胆小菇星夜伴眠-幻梦装扮
+Сон под звёздами: волшебный костюм
 
 [NEW_AVATAR_DESCRIPTION_SCAREDYSHROOM_3]
 Нет
@@ -56739,19 +56739,19 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Стоимость в солнце −20
 
 [NEW_AVATAR_SHORT_DESCRIPTION_UMBRELLALEAF_1]
-叶子保护伞装扮
+Зонтичный лист: костюм-зонтики
 
 [NEW_AVATAR_DESCRIPTION_UMBRELLALEAF_1]
 Здоровье +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_STARFRUIT_2]
-星星果装扮
+Звёздофрукт: костюм «Будто ангел»
 
 [NEW_AVATAR_DESCRIPTION_STARFRUIT_2]
 Атака +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_TWINSUNFLOWER_4]
-双胞向日葵装扮
+Двойной подсолнух: нож и вилка
 
 [NEW_AVATAR_DESCRIPTION_TWINSUNFLOWER_4]
 Стоимость в солнце −20
@@ -56769,7 +56769,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Откат посадки −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_RIFLEBAMBOO_1]
-突击竹兵
+Бамбук-автоматчик: костюм с конусом
 
 [NEW_AVATAR_DESCRIPTION_RIFLEBAMBOO_1]
 Атака +15%
@@ -56781,7 +56781,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Атака +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SLINGPEA_1]
-豌豆迫击炮周年庆装扮
+Горохопульта: юбилейный костюм
 
 [NEW_AVATAR_DESCRIPTION_SLINGPEA_1]
 Атака +10%
@@ -56793,7 +56793,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Скорость выработки солнца +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PUFFSHROOM_1]
-小喷菇周年庆装扮
+Пыхтящий гриб: юбилейный костюм
 
 [NEW_AVATAR_DESCRIPTION_PUFFSHROOM_1]
 Атака +15%
@@ -56841,7 +56841,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Атака +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SUNFLOWER_3]
-向日葵万圣节装扮
+Подсолнух: костюм на Хеллоуин
 
 [NEW_AVATAR_DESCRIPTION_SUNFLOWER_3]
 Откат посадки −20%
@@ -56853,13 +56853,13 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Скорость атаки +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SUNFLOWER_4]
-向日葵圣诞节装扮
+Подсолнух: рождественский костюм
 
 [NEW_AVATAR_DESCRIPTION_SUNFLOWER_4]
 Интервал выработки солнца −4 секунды
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WALLNUT_2]
-坚果万圣节装扮
+Стена-орех: костюм на Хеллоуин
 
 [NEW_AVATAR_DESCRIPTION_WALLNUT_2]
 Откат посадки −10%
@@ -56871,19 +56871,19 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Атака растения +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_TURKEYPULT_1]
-火鸡投手圣诞节装扮
+Индейкопульта: рождественский костюм
 
 [NEW_AVATAR_DESCRIPTION_TURKEYPULT_1]
 Скорость атаки +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_TURKEYPULT_2]
-火鸡投手奶嘴装扮
+Индейкопульта: соска
 
 [NEW_AVATAR_DESCRIPTION_TURKEYPULT_2]
 Откат посадки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SHADOWPEASHOOTER_2]
-暗影豌豆草帽装扮
+Теневой горохострел: соломенная шляпа
 
 [NEW_AVATAR_DESCRIPTION_SHADOWPEASHOOTER_2]
 Атака растения +20%
@@ -56913,13 +56913,13 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Стоимость в солнце −50
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PHATBEET_1]
-DJ甜菜兔年装扮
+СвеклоБит: костюм к году Кролика
 
 [NEW_AVATAR_DESCRIPTION_PHATBEET_1]
 Атака растения +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_THUNDERSNAPDRAGON_1]
-雷龙草兔年装扮
+Громовой драконолист: костюм к году Кролика
 
 [NEW_AVATAR_DESCRIPTION_THUNDERSNAPDRAGON_1]
 Атака растения +10%
@@ -56931,7 +56931,7 @@ DJ甜菜兔年装扮
 Откат посадки −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PINECONE_1]
-双枪松果兔年装扮
+Шишка-ковбой: костюм к году Кролика
 
 [NEW_AVATAR_DESCRIPTION_PINECONE_1]
 Скорость атаки +10%
@@ -56979,13 +56979,13 @@ DJ甜菜兔年装扮
 Время отдыха −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WIREGELSEMIUM_3]
-电击钩吻风车装扮
+Гельсемий-электрик: костюм-ветряк
 
 [NEW_AVATAR_DESCRIPTION_WIREGELSEMIUM_3]
 Урон молнией +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WIREGELSEMIUM_4]
-风车-北极星装扮
+Ветряк: Полярная звезда
 
 [NEW_AVATAR_DESCRIPTION_WIREGELSEMIUM_4]
 Нет
@@ -56997,7 +56997,7 @@ DJ甜菜兔年装扮
 Атака +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PUMPKINWITCH_2]
-南瓜巫师姜饼人装扮
+Тыквенная ведьма: костюм пряничного человечка
 
 [NEW_AVATAR_DESCRIPTION_PUMPKINWITCH_2]
 Время отдыха −1 секунда
@@ -57021,7 +57021,7 @@ DJ甜菜兔年装扮
 Здоровье +30%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SNAPDRAGON_5]
-火龙草海盗帽装扮
+Драконолист: пиратская шляпа
 
 [NEW_AVATAR_DESCRIPTION_SNAPDRAGON_5]
 Стоимость в солнце −25
@@ -57039,7 +57039,7 @@ DJ甜菜兔年装扮
 Эффект ауры +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_TWINSUNFLOWER_3]
-鬼火-紫星装扮
+Блуждающий огонь: фиолетовая звезда
 
 [NEW_AVATAR_DESCRIPTION_TWINSUNFLOWER_3]
 Нет
@@ -57057,7 +57057,7 @@ DJ甜菜兔年装扮
 Нет
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SUNSHROOM_2]
-阳光菇兔耳装扮
+Солнечный гриб: заячьи ушки
 
 [NEW_AVATAR_DESCRIPTION_SUNSHROOM_2]
 Перезарядка выработки солнца −20%
@@ -57075,19 +57075,19 @@ DJ甜菜兔年装扮
 Заморозка дольше на 1 секунду
 
 [NEW_AVATAR_SHORT_DESCRIPTION_REPEATER_3]
-双重射手马头帽装扮
+Повторитель: шапка-лошадка
 
 [NEW_AVATAR_DESCRIPTION_REPEATER_3]
 Атака и скорость атаки +5%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PEONYCHI_1]
-太极木槿战装装扮
+Гибискус тайцзи: боевой костюм
 
 [NEW_AVATAR_DESCRIPTION_PEONYCHI_1]
 Здоровье +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WINTERSWEET_2]
-梅小美面纱装扮
+Зимоцвет: вуаль
 
 [NEW_AVATAR_DESCRIPTION_WINTERSWEET_2]
 Атака +20%
@@ -57099,7 +57099,7 @@ DJ甜菜兔年装扮
 Скорость атаки +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_POKRA_2]
-尖刺秋葵大冬被装扮
+Тыкающая окра: костюм-одеяло
 
 [NEW_AVATAR_DESCRIPTION_POKRA_2]
 Урон сильным ядом +25%
@@ -57131,7 +57131,7 @@ DJ甜菜兔年装扮
 Лесной конь: отдых на 1,5 секунды короче
 
 [NEW_AVATAR_SHORT_DESCRIPTION_POISONPEASHOOTER_2]
-毒液豌豆潮流小帽装扮
+Слизистый горохострел: модная шапочка
 
 [NEW_AVATAR_DESCRIPTION_POISONPEASHOOTER_2]
 Стоимость в солнце −25
@@ -57194,7 +57194,7 @@ DJ甜菜兔年装扮
 После каждого выстрела с шансом 50% сразу стреляет ещё раз
 
 [NEW_AVATAR_SHORT_DESCRIPTION_REPEATER_4]
-双重射手赤子童心装扮
+Повторитель: костюм «Детская душа»
 
 [NEW_AVATAR_SHORT_DESCRIPTION_GOLDENCASSIA_2]
 Золотая цикада: костюм с вертушкой
@@ -57209,7 +57209,7 @@ DJ甜菜兔年装扮
 Стоимость в солнце −15
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PUFFSHROOM_2]
-小喷菇混的菇装扮
+Пыхтящий гриб: костюм «Тусовщик»
 
 [NEW_AVATAR_DESCRIPTION_PUFFSHROOM_2]
 Откат посадки −20%
@@ -57218,7 +57218,7 @@ DJ甜菜兔年装扮
 Горох-алхимик: костюм с красными очками
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WHITEMELON_1]
-白瓜相扑手小书包装扮
+Белая дыня-сумоист: школьный рюкзачок
 
 [NEW_AVATAR_DESCRIPTION_WHITEMELON_1]
 Откат посадки −10%
@@ -57239,7 +57239,7 @@ DJ甜菜兔年装扮
 Атака +40%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SUNFLOWER_6]
-向日葵萌映心梦装扮
+Подсолнух: костюм «Милые грёзы»
 
 [NEW_AVATAR_DESCRIPTION_SUNFLOWER_6]
 Скорость выработки солнца +30%
@@ -57251,13 +57251,13 @@ DJ甜菜兔年装扮
 Бонус к атаке +30%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SCAREDYSHROOM_2]
-胆小菇星夜伴眠装扮
+Трусо-гриб: костюм «Сон под звёздами»
 
 [NEW_AVATAR_DESCRIPTION_SCAREDYSHROOM_2]
 Атака +25%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SCAREDYSHROOM_3]
-星夜伴眠-幻梦装扮
+Сон под звёздами: волшебный костюм
 
 [NEW_AVATAR_DESCRIPTION_SCAREDYSHROOM_3]
 Нет
@@ -57293,19 +57293,19 @@ DJ甜菜兔年装扮
 Стоимость в солнце −20
 
 [NEW_AVATAR_SHORT_DESCRIPTION_UMBRELLALEAF_1]
-叶子保护伞伞伞装扮
+Зонтичный лист: костюм-зонтики
 
 [NEW_AVATAR_DESCRIPTION_UMBRELLALEAF_1]
 Здоровье +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_STARFRUIT_2]
-星星果假装天使装扮
+Звёздофрукт: костюм «Будто ангел»
 
 [NEW_AVATAR_DESCRIPTION_STARFRUIT_2]
 Атака +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_TWINSUNFLOWER_4]
-双胞向日葵刀叉装扮
+Двойной подсолнух: нож и вилка
 
 [NEW_AVATAR_DESCRIPTION_TWINSUNFLOWER_4]
 Стоимость в солнце −20
@@ -57323,7 +57323,7 @@ DJ甜菜兔年装扮
 Откат посадки −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_RIFLEBAMBOO_1]
-突击竹兵路障装扮
+Бамбук-автоматчик: костюм с конусом
 
 [NEW_AVATAR_DESCRIPTION_RIFLEBAMBOo_1]
 Атака +15%
@@ -61806,28 +61806,28 @@ QQ公众号 4008932088。
 ^FF0000^ ——— ^oldclr^
 
 [PRODUCT_MONTHLY_CARD_SPECIAL_01]
-购买7天体验权
+Купить пробный доступ на 7 дней
 
 [PRODUCT_MONTHLY_CARD_SPECIAL_01_SHORTDESC]
-7天体验权
+Пробный доступ на 7 дней
 
 [PRODUCT_MONTHLY_CARD_SPECIAL_02]
-购买30天体验权
+Купить пробный доступ на 30 дней
 
 [PRODUCT_MONTHLY_CARD_SPECIAL_02_SHORTDESC]
-30天体验权
+Пробный доступ на 30 дней
 
 [PRODUCT_MONTHLY_CARD_SPECIAL_03]
-购买90天体验权
+Купить пробный доступ на 90 дней
 
 [PRODUCT_MONTHLY_CARD_SPECIAL_03_SHORTDESC]
-90天体验权
+Пробный доступ на 90 дней
 
 [PRODUCT_LIMITED_SUMMON_VIP]
-购买VIP福利
+Купить бонусы VIP
 
 [PRODUCT_LIMITED_SUMMON_VIP_SHORTDEC]
-VIP福利
+Бонусы VIP
 
 [OFFLINE_BOARD_TITLE_0]
 公告标题1
@@ -62060,7 +62060,7 @@ VIP福利
 时空秘境-童话世界
 
 [NEW_AVATAR_SOURCE_ACTIVITY_AND_TIMESPACESECRET]
-活动产出、时空秘境
+Награда события, Тайны времени
 
 [TIMESPACESECRET]
 时空秘境
@@ -62222,166 +62222,166 @@ VIP福利
 Событие «Призыв желаний»
 
 [PRODUCT_CALLOFWISH_LIMIT_30]
-购买初级特惠礼包
+Купить начальный выгодный набор
 
 [PRODUCT_CALLOFWISH_LIMIT_30_SHORTDESC]
-初级特惠礼包
+Начальный выгодный набор
 
 [PRODUCT_CALLOFWISH_LIMIT_68]
-购买中级特惠礼包
+Купить средний выгодный набор
 
 [PRODUCT_CALLOFWISH_LIMIT_68_SHORTDESC]
-中级特惠礼包
+Средний выгодный набор
 
 [PRODUCT_CALLOFWISH_LIMIT_128]
-购买高级特惠礼包
+Купить улучшенный выгодный набор
 
 [PRODUCT_CALLOFWISH_LIMIT_128_SHORTDESC]
-高级特惠礼包
+Улучшенный выгодный набор
 
 [PRODUCT_CALLOFWISH_DAILY_6]
-购买每日基础礼包
+Купить ежедневный базовый набор
 
 [PRODUCT_CALLOFWISH_DAILY_6_SHORTDESC]
-每日基础礼包
+Ежедневный базовый набор
 
 [PRODUCT_CALLOFWISH_DAILY_12]
-购买每日尽享礼包
+Купить ежедневный полный набор
 
 [PRODUCT_CALLOFWISH_DAILY_12_SHORTDESC]
-每日尽享礼包
+Ежедневный полный набор
 
 [PRODUCT_CALLOFWISH_DAILY_30]
-购买每日尊贵礼包
+Купить ежедневный знатный набор
 
 [PRODUCT_CALLOFWISH_DAILY_30_SHORTDESC]
-每日尊贵礼包
+Ежедневный знатный набор
 
 [PRODUCT_EASTER_EGG_01]
-购买特惠雕像礼包
+Купить выгодный набор статуй
 
 [PRODUCT_EASTER_EGG_01_SHORTDESC]
-特惠雕像礼包
+Выгодный набор статуй
 
 [PRODUCT_EASTER_EGG_02]
-购买小份雕像礼包
+Купить малый набор статуй
 
 [PRODUCT_EASTER_EGG_02_SHORTDESC]
-小份雕像礼包
+Малый набор статуй
 
 [PRODUCT_EASTER_EGG_03]
-购买中份雕像礼包
+Купить средний набор статуй
 
 [PRODUCT_EASTER_EGG_03_SHORTDESC]
-中份雕像礼包
+Средний набор статуй
 
 [PRODUCT_EASTER_EGG_04]
-购买大份雕像礼包
+Купить большой набор статуй
 
 [PRODUCT_EASTER_EGG_04_SHORTDESC]
-大份雕像礼包
+Большой набор статуй
 
 [PRODUCT_SMASHGOLDENEGGS_6]
-购买特惠锤子礼包
+Купить выгодный набор молотков
 
 [PRODUCT_SMASHGOLDENEGGS_6_SHORTDESC]
-特惠锤子礼包
+Выгодный набор молотков
 
 [PRODUCT_SMASHGOLDENEGGS_30]
-购买小号锤子礼包
+Купить малый набор молотков
 
 [PRODUCT_SMASHGOLDENEGGS_30_SHORTDESC]
-小号锤子礼包
+Малый набор молотков
 
 [PRODUCT_SMASHGOLDENEGGS_68]
-购买中号锤子礼包
+Купить средний набор молотков
 
 [PRODUCT_SMASHGOLDENEGGS_68_SHORTDESC]
-中号锤子礼包
+Средний набор молотков
 
 [PRODUCT_SMASHGOLDENEGGS_128]
-购买大号锤子礼包
+Купить большой набор молотков
 
 [PRODUCT_SMASHGOLDENEGGS_128_SHORTDESC]
-大号锤子礼包
+Большой набор молотков
 
 [PRODUCT_ARBORDAYKETTLE_1]
-购买特惠水壶礼包
+Купить выгодный набор леек
 
 [PRODUCT_ARBORDAYKETTLE_1_SHORTDESC]
-特惠水壶礼包
+Выгодный набор леек
 
 [PRODUCT_ARBORDAYKETTLE_6]
-购买小号水壶礼包
+Купить малый набор леек
 
 [PRODUCT_ARBORDAYKETTLE_6_SHORTDESC]
-小号水壶礼包
+Малый набор леек
 
 [PRODUCT_ARBORDAYKETTLE_30]
-购买中号水壶礼包
+Купить средний набор леек
 
 [PRODUCT_ARBORDAYKETTLE_30_SHORTDESC]
-中号水壶礼包
+Средний набор леек
 
 [PRODUCT_ARBORDAYKETTLE_68]
-购买大号水壶礼包
+Купить большой набор леек
 
 [PRODUCT_ARBORDAYKETTLE_68_SHORTDESC]
-大号水壶礼包
+Большой набор леек
 
 [PRODUCT_GROWTHPACKAGE_1]
-购买特惠成长礼包
+Купить выгодный набор роста
 
 [PRODUCT_GROWTHPACKAGE_1_SHORTDESC]
-特惠成长礼包
+Выгодный набор роста
 
 [PRODUCT_GROWTHPACKAGE_6]
-购买超值成长礼包
+Купить сверхвыгодный набор роста
 
 [PRODUCT_GROWTHPACKAGE_6_SHORTDESC]
-超值成长礼包
+Сверхвыгодный набор роста
 
 [PRODUCT_GROWTHPACKAGE_30]
-购买高级成长礼包
+Купить улучшенный набор роста
 
 [PRODUCT_GROWTHPACKAGE_30_SHORTDESC]
-高级成长礼包
+Улучшенный набор роста
 
 [PRODUCT_BATTLE_ORDER_6]
-购买经验礼包
+Купить набор опыта
 
 [PRODUCT_BATTLE_ORDER_6_SHORTDESC]
-经验礼包
+Набор опыта
 
 [PRODUCT_BATTLE_ORDER_8]
-购买初级等级礼包
+Купить начальный набор уровней
 
 [PRODUCT_BATTLE_ORDER_8_SHORTDESC]
-初级等级礼包
+Начальный набор уровней
 
 [PRODUCT_BATTLE_ORDER_18]
-购买中级等级礼包
+Купить средний набор уровней
 
 [PRODUCT_BATTLE_ORDER_18_SHORTDESC]
-中级等级礼包
+Средний набор уровней
 
 [PRODUCT_BATTLE_ORDER_45]
-购买高级等级礼包
+Купить улучшенный набор уровней
 
 [PRODUCT_BATTLE_ORDER_45_SHORTDESC]
-高级等级礼包
+Улучшенный набор уровней
 
 [PRODUCT_BATTLE_ORDER_78]
-购买超级等级礼包
+Купить супернабор уровней
 
 [PRODUCT_BATTLE_ORDER_78_SHORTDESC]
-超级等级礼包
+Супернабор уровней
 
 [PRODUCT_BATTLE_ORDER_68]
-激活高级权益
+Включить премиум
 
 [PRODUCT_BATTLE_ORDER_68_SHORTDESC]
-高级权益
+Премиум
 
 [GROWTH_PACKAGE_DESCRIPTION]
 1. 每日0点刷新礼包，每日刷新3种礼包。
@@ -76733,40 +76733,40 @@ MC Зом-Би
 
 
 [PRODUCT_NEW_PVP_BATTLE_PASS_6]
-购买经验礼包
+Купить набор опыта
 
 [PRODUCT_NEW_PVP_BATTLE_PASS_6_SHORTDESC]
-经验礼包
+Набор опыта
 
 [PRODUCT_NEW_PVP_BATTLE_PASS_8]
-购买初级等级礼包
+Купить начальный набор уровней
 
 [PRODUCT_NEW_PVP_BATTLE_PASS_8_SHORTDESC]
-初级等级礼包
+Начальный набор уровней
 
 [PRODUCT_NEW_PVP_BATTLE_PASS_18]
-购买中级等级礼包
+Купить средний набор уровней
 
 [PRODUCT_NEW_PVP_BATTLE_PASS_18_SHORTDESC]
-中级等级礼包
+Средний набор уровней
 
 [PRODUCT_NEW_PVP_BATTLE_PASS_45]
-购买高级等级礼包
+Купить улучшенный набор уровней
 
 [PRODUCT_NEW_PVP_BATTLE_PASS_45_SHORTDESC]
-高级等级礼包
+Улучшенный набор уровней
 
 [PRODUCT_NEW_PVP_BATTLE_PASS_78]
-购买超级等级礼包
+Купить супернабор уровней
 
 [PRODUCT_NEW_PVP_BATTLE_PASS_78_SHORTDESC]
-超级等级礼包
+Супернабор уровней
 
 [PRODUCT_NEW_PVP_BATTLE_PASS_68]
-激活高级权益
+Включить премиум
 
 [PRODUCT_NEW_PVP_BATTLE_PASS_68_SHORTDESC]
-高级权益
+Премиум
 
 [NEW_PVP_BATTLE_PASS_SELECT_TITLE]
 奖励组合多选一
@@ -76854,28 +76854,28 @@ MC Зом-Би
 Сундуки в дуэлях вдвоём
 
 [PRODUCT_NEW_PVP_CHEST_3]
-赛季普通宝箱
+Обычный сундук сезона
 
 [PRODUCT_NEW_PVP_CHEST_3_SHORTDESC]
-赛季普通宝箱
+Обычный сундук сезона
 
 [PRODUCT_NEW_PVP_CHEST_4]
-赛季传说宝箱
+Легендарный сундук сезона
 
 [PRODUCT_NEW_PVP_CHEST_4_SHORTDESC]
-赛季传说宝箱
+Легендарный сундук сезона
 
 [PRODUCT_NEW_PVP_CHEST_5]
-常规传说宝箱
+Постоянный легендарный сундук
 
 [PRODUCT_NEW_PVP_CHEST_5_SHORTDESC]
-常规传说宝箱
+Постоянный легендарный сундук
 
 [PRODUCT_NEW_PVP_CHEST_6]
-常规自选传说宝箱
+Постоянный легендарный сундук на выбор
 
 [PRODUCT_NEW_PVP_CHEST_6_SHORTDESC]
-常规自选传说宝箱
+Постоянный легендарный сундук на выбор
 
 [NEW_PVP_ZOMBIE_CARD]
 卡片
@@ -77449,13 +77449,13 @@ FPS：{NUM}
 60 юаней
 
 [PRODUCT_WORLD_LEVEL_PACKAGE_0_SHORTDESC]
-小号等级礼包
+Малый набор уровня
 
 [PRODUCT_WORLD_LEVEL_PACKAGE_1_SHORTDESC]
-中号等级礼包
+Средний набор уровня
 
 [PRODUCT_WORLD_LEVEL_PACKAGE_2_SHORTDESC]
-大号等级礼包
+Большой набор уровня
 
 [CORNUCOPIA_TITLE]
 聚宝盆
@@ -77644,19 +77644,19 @@ FPS：{NUM}
 Алмазы
 
 [PRODUCT_CORNUCOPIA_TREASURE_BOWL]
-聚宝盆礼包
+Набор «Рог изобилия»
 
 [PRODUCT_CORNUCOPIA_TREASURE_BOWL_6_SHORTDESC]
-初级幸运礼包
+Начальный счастливый набор
 
 [PRODUCT_CORNUCOPIA_TREASURE_BOWL_30_SHORTDESC]
-中级幸运礼包
+Средний счастливый набор
 
 [PRODUCT_CORNUCOPIA_TREASURE_BOWL_68_SHORTDESC]
-高级幸运礼包
+Улучшенный счастливый набор
 
 [PRODUCT_CORNUCOPIA_TREASURE_BOWL_128_SHORTDESC]
-超级幸运礼包
+Суперсчастливый набор
 
 [CORNUCOPIA_GIFT_REWARD_STRIP_1]
 第1-50名：钻石×{NUM}
@@ -84389,7 +84389,7 @@ FPS：{NUM}
 [TENYEAR_RECORD_INDEX4_3]
                             ————爱你的戴夫
 [PRODUCT_PLANT_CULTIVATE_20_SHORTDESC]
-植物培育限购礼包
+Ограниченный набор выращивания растений
 
 [INVITATION_MAIN_TIPS_INFO]
 1.本期活动持续时间为2026年7月2日-2026年8月25日
@@ -84799,28 +84799,28 @@ FPS：{NUM}
 携带该神器时第一次种植无冷却
 
 [PRODUCT_PARTYASSIST_TREASURE_BOWL]
-派对助力礼包
+Набор «Поддержка вечеринки»
 
 [PRODUCT_PARTYASSIST_TREASURE_BOWL_6_SHORTDESC]
-初始助力礼包
+Начальный набор поддержки
 
 [PRODUCT_PARTYASSIST_TREASURE_BOWL_30_SHORTDESC]
-中级助力礼包
+Средний набор поддержки
 
 [PRODUCT_PARTYASSIST_TREASURE_BOWL_68_SHORTDESC]
-高级助力礼包
+Улучшенный набор поддержки
 
 [PRODUCT_PARTYASSIST_TREASURE_BOWL_128_SHORTDESC]
-超级助力礼包
+Супернабор поддержки
 
 [PRODUCT_DAVE_KITCHEN]
-戴夫厨房礼包
+Набор «Кухня Дэйва»
 
 [PRODUCT_DAVE_KITCHEN_6_SHORTDESC]
-小份肉礼包
+Малый мясной набор
 
 [PRODUCT_DAVE_KITCHEN_68_SHORTDESC]
-大份肉礼包
+Большой мясной набор
 
 [ACTIVITY_COLLECTION_CUSTOM_VOTING_DESCRIPTION]
 票选心仪植物，团购植物由你决定
@@ -85004,7 +85004,7 @@ FPS：{NUM}
 Герань-фехтовальщик: костюм к году Дракона
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SPARTANBAMBOO_1]
-斯巴达竹成长礼包装扮
+Спартанский бамбук: костюм роста
 
 [NEW_AVATAR_DESCRIPTION_1]
 Откат посадки −10%
@@ -85043,13 +85043,13 @@ FPS：{NUM}
 Скорость атаки +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SNAPDRAGON_4]
-火龙草龙年装扮
+Драконолист: костюм к году Дракона
 
 [NEW_AVATAR_SHORT_DESCRIPTION_COLDSNAPDRAGON_2]
 Ледяной драконолист: костюм к году Дракона
 
 [NEW_AVATAR_SHORT_DESCRIPTION_THUNDERSNAPDRAGON_2]
-雷龙草龙年装扮
+Громовой драконолист: костюм к году Дракона
 
 [STORE_CATEGORY_NAME_AVATARTICKET]
 装扮券
@@ -85076,16 +85076,16 @@ FPS：{NUM}
 Купите костюм растения за купон костюма
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PEACH_1]
-仙桃永劫无间装扮
+Волшебный персик: костюм Naraka
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SNOWPEA_3]
-寒冰射手永劫无间装扮
+Ледяной горох: костюм Naraka
 
 [NEW_AVATAR_SHORT_DESCRIPTION_DRACAENA_2]
 Драцена-мечница: костюм Naraka
 
 [NEW_AVATAR_SHORT_DESCRIPTION_TIGERSTOOL_2]
-虎头菇永劫无间装扮
+Тигровый гриб: костюм Naraka
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ELAEOCARPUS_3]
 Элеокарпус: костюм Naraka
@@ -85103,10 +85103,10 @@ FPS：{NUM}
 Бобовый спецназ: костюм гонщика
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SQUASH_2]
-窝瓜飞车装扮
+Кабачок: костюм гонщика
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PEASHOOTER_3]
-豌豆射手飞车装扮
+Горохострел: костюм гонщика
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ELECTRICPEEL_1]
 Электрическая кожура: костюм «Поддержка вечеринки»
@@ -85230,7 +85230,7 @@ FPS：{NUM}
 Стоимость в солнце −40
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ROSESWORDMAN_1]
-玫瑰剑客头盔装扮
+Роза-фехтовальщица: шлем
 
 [NEW_AVATAR_DESCRIPTION_ROSESWORDMAN_1]
 Стоимость в солнце −25
@@ -85242,7 +85242,7 @@ FPS：{NUM}
 Интервал атаки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_POISONPEASHOOTER_1]
-毒液豌豆鸟嘴面具装扮
+Слизистый горохострел: маска чумного доктора
 
 [NEW_AVATAR_DESCRIPTION_POISONPEASHOOTER_1]
 Урон ядом +10%
@@ -85254,13 +85254,13 @@ FPS：{NUM}
 Здоровье +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SEADERRIS_1]
-噗噗鱼藤水母帽装扮
+Пыхтящая лоза: шапка-медуза
 
 [NEW_AVATAR_DESCRIPTION_SEADERRIS_1]
 Стоимость в солнце −10
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SEASHOOTER_1]
-海豌豆兔耳装扮
+Морестрел: заячьи ушки
 
 [NEW_AVATAR_DESCRIPTION_SEASHOOTER_1]
 Атака +10%
@@ -85278,13 +85278,13 @@ FPS：{NUM}
 Стоимость в солнце −50
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WALLNUT_3]
-坚果螃蟹腿装扮
+Стена-орех: крабьи лапки
 
 [NEW_AVATAR_DESCRIPTION_WALLNUT_3]
 Здоровье +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_RHEUMNOBILE_2]
-伏僵塔黄星空之主装扮
+Ревень-усмиритель: костюм «Владыка звёздного неба»
 
 [NEW_AVATAR_DESCRIPTION_RHEUMNOBILE_2]
 Можно поглотить на 2 зомби больше
@@ -85320,31 +85320,31 @@ FPS：{NUM}
 Здоровье +150
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SEADERRIS_2]
-噗噗鱼藤耳机装扮
+Пыхтящая лоза: наушники
 
 [NEW_AVATAR_DESCRIPTION_SEADERRIS_2]
 Зомби, вышедшие из зоны ротенона, идут назад на 1 с дольше
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PAPHIOPEDILUM_2]
-百宝兜兰八字胡装扮
+Волшебная туфелька: костюм с усами
 
 [NEW_AVATAR_DESCRIPTION_PAPHIOPEDILUM_2]
 Скорость атаки +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SEASHOOTER_2]
-海豌豆鸭嘴兽装扮
+Морестрел: костюм утконоса
 
 [NEW_AVATAR_DESCRIPTION_SEASHOOTER_2]
 Бонус к атаке от луж +50%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SCAREDYSHROOM_1]
-胆小菇青帽子装扮
+Трусо-гриб: голубая шапка
 
 [NEW_AVATAR_DESCRIPTION_SCAREDYSHROOM_1]
 Атака +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PEAPOD_2]
-豌豆荚毛绒帽装扮
+Стручок гороха: плюшевая шапка
 
 [NEW_AVATAR_DESCRIPTION_PEAPOD_2]
 Стоимость в солнце −25
@@ -85368,13 +85368,13 @@ FPS：{NUM}
 Откат посадки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WINTERMELON_4]
-冰西瓜泳池焦点装扮
+Зимний арбуз: звезда бассейна
 
 [NEW_AVATAR_DESCRIPTION_WINTERMELON_4]
 Скорость атаки +25%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WINTERMELON_5]
-冰西瓜泳池焦点-彩棱
+Зимний арбуз: звезда бассейна — радуга
 
 [NEW_AVATAR_DESCRIPTION_WINTERMELON_5]
 Нет
@@ -85404,7 +85404,7 @@ FPS：{NUM}
 Откат посадки −15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SHADOWPEASHOOTER_3]
-暗影豌豆井盖装扮
+Теневой горохострел: люк
 
 [NEW_AVATAR_DESCRIPTION_SHADOWPEASHOOTER_3]
 Атака +20%
@@ -85428,7 +85428,7 @@ FPS：{NUM}
 Скорость атаки +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PEAVINE_1]
-豌豆藤蔓缠云青龙装扮
+Гороховая лоза: костюм Лазурного дракона в облаках
 
 [NEW_AVATAR_DESCRIPTION_PEAVINE_1]
 Бонус к атаке гороховых растений ещё +20%
@@ -85446,7 +85446,7 @@ FPS：{NUM}
 Нет
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SNAPPEA_3]
-食人花豌豆大狗嚼嚼
+Гороховая хватка: «Большой пёс-жевун»
 
 [NEW_AVATAR_DESCRIPTION_SNAPPEA_3]
 Переваривание на 35% быстрее
@@ -85476,7 +85476,7 @@ FPS：{NUM}
 Атака +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PHOENIXFLOAT_1]
-凤凰木花车棒棒糖装扮
+Делоникс-карнавал: костюм-леденец
 
 [NEW_AVATAR_DESCRIPTION_PHOENIXFLOAT_1]
 Откат посадки −15%
@@ -85494,7 +85494,7 @@ FPS：{NUM}
 Атака +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PUFFSHROOM_3]
-小喷菇炫目节拍装扮
+Пыхтящий гриб: костюм «Ослепительный бит»
 
 [NEW_AVATAR_DESCRIPTION_PUFFSHROOM_3]
 Шанс суперудара при посадке (4-й ранг) +10%
@@ -85506,19 +85506,19 @@ FPS：{NUM}
 С шансом 30% выпускает ещё один снаряд
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PINECLONE_1]
-复制松果异星梭影装扮
+Шишка-копировщик: костюм «Инопланетный челнок»
 
 [NEW_AVATAR_DESCRIPTION_PINECLONE_1]
 Откат посадки −30%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_STICKYBOMBRICE_1]
-黏弹糯米僵尸克星装扮
+Взрывной рис-липучка: костюм «Гроза зомби»
 
 [NEW_AVATAR_DESCRIPTION_STICKYBOMBRICE_1]
 Атака +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SOLARSAGE_1]
-阳光鼠尾草大金表装扮
+Просвещённый шалфей: большие золотые часы
 
 [NEW_AVATAR_DESCRIPTION_SOLARSAGE_1]
 Откат посадки −10%
@@ -85530,25 +85530,25 @@ FPS：{NUM}
 Атака +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_POWERLILY_2]
-能量花红眼镜装扮
+Силовая лилия: красные очки
 
 [NEW_AVATAR_DESCRIPTION_POWERLILY_2]
 Стоимость в солнце −25
 
 [NEW_AVATAR_SHORT_DESCRIPTION_STREETLAMP_1]
-路灯花牛仔帽装扮
+Фонарный цветок: ковбойская шляпа
 
 [NEW_AVATAR_DESCRIPTION_STREETLAMP_1]
 Откат посадки −15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WIZARDTHORNS_2]
-荆棘巫师贤者装扮
+Колючий колдун: костюм мудреца
 
 [NEW_AVATAR_DESCRIPTION_WIZARDTHORNS_2]
 Время отдыха −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_RHUBARBARIAN_2]
-蛮族大黄兜帽装扮
+Варвень: капюшон
 
 [NEW_AVATAR_DESCRIPTION_RHUBARBARIAN_2]
 Оглушение дольше на 15%
@@ -85608,7 +85608,7 @@ FPS：{NUM}
 При первом удобрении в режиме «Сжатие земли» шипов в первой волне вдвое больше
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SPLITPEA_2]
-双向豌豆小红帽装扮
+Двойной горох: костюм Красной Шапочки
 
 [NEW_AVATAR_DESCRIPTION_SPLITPEA_2]
 Атака +10%
@@ -85674,13 +85674,13 @@ FPS：{NUM}
 Скорость атаки +30%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PEONYCHI_2]
-太极木槿女仆装装扮
+Гибискус тайцзи: костюм горничной
 
 [NEW_AVATAR_DESCRIPTION_PEONYCHI_2]
 Откат посадки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PEONYCHI_3]
-女仆装-闪耀装扮
+Горничная: сияющий костюм
 
 [NEW_AVATAR_DESCRIPTION_PEONYCHI_3]
 Нет
@@ -85710,19 +85710,19 @@ FPS：{NUM}
 Время отдыха −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PEANUT_1]
-花生射手三位一体装扮
+Арахис: костюм «Три в одном»
 
 [NEW_AVATAR_DESCRIPTION_PEANUT_1]
 Здоровье +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PINKSTARFRUIT_3]
-天使星星果煌莲映斗
+Звёздофрукт-ангел: «Сияние лотоса»
 
 [NEW_AVATAR_DESCRIPTION_PINKSTARFRUIT_3]
 Урон красных, синих и пробивающих звёзд +40%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PRIMALSUNFLOWER_3]
-原始向日葵敦煌装扮
+Первобытный подсолнух: костюм Дуньхуана
 
 [NEW_AVATAR_DESCRIPTION_PRIMALSUNFLOWER_3]
 Откат посадки −15%
@@ -85764,25 +85764,25 @@ FPS：{NUM}
 Откат посадки −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WINTERRAMBUTAN_2]
-寒霜白毛丹大肥龙装扮
+Морозный рамбутан: костюм толстого дракона
 
 [NEW_AVATAR_DESCRIPTION_WINTERRAMBUTAN_2]
 Шанс оледенения +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_TWINSHONEYSUCKLE_2]
-日月金银花吃饭家伙
+Жимолость солнца и луны: «Столовые приборы»
 
 [NEW_AVATAR_DESCRIPTION_TWINSHONEYSUCKLE_2]
 Атака +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_OXYGENALGAE_2]
-氧气海藻氧气面罩装扮
+Кислородная водоросль: кислородная маска
 
 [NEW_AVATAR_DESCRIPTION_OXYGENALGAE_2]
 Выработка солнца +10
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WITCHHAZEL_2]
-金缕梅女巫美人鱼装扮
+Ведьма-орешник: костюм русалки
 
 [NEW_AVATAR_DESCRIPTION_WITCHHAZEL_2]
 Атака +15%
@@ -85794,7 +85794,7 @@ FPS：{NUM}
 Стоимость в солнце −25
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PRIMALPOTATOMINE_2]
-原始土豆地雷雷区牌装扮
+Первобытная картофельная мина: табличка «Минное поле»
 
 [NEW_AVATAR_DESCRIPTION_PRIMALPOTATOMINE_2]
 Откат посадки −15%
@@ -85812,7 +85812,7 @@ FPS：{NUM}
 Стоимость в солнце −15
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PUFFSHROOM_2]
-小喷菇混的菇装扮
+Пыхтящий гриб: костюм «Тусовщик»
 
 [NEW_AVATAR_DESCRIPTION_PUFFSHROOM_2]
 Откат посадки −20%
@@ -85824,7 +85824,7 @@ FPS：{NUM}
 Время отдыха −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WHITEMELON _1]
-白瓜相扑手小书包装扮
+Белая дыня-сумоист: школьный рюкзачок
 
 [NEW_AVATAR_DESCRIPTION_WHITEMELON_1]
 Откат посадки −10%
@@ -85901,19 +85901,19 @@ FPS：{NUM}
 9、各种类中额外产出的概率如下：①强化材料类——33.33%   ②植物及植物装扮类——10.00%。
 
 [PRODUCT_PENNYGIFTBOX_30_SHORTDESC]
-入门礼包盒
+Стартовая подарочная коробка
 
 [PRODUCT_PENNYGIFTBOX_68_SHORTDESC]
-初级礼包盒
+Начальная подарочная коробка
 
 [PRODUCT_PENNYGIFTBOX_198_SHORTDESC]
-中级礼包盒
+Средняя подарочная коробка
 
 [PRODUCT_PENNYGIFTBOX_328_SHORTDESC]
-高级礼包盒
+Улучшенная подарочная коробка
 
 [PRODUCT_PENNYGIFTBOX_648_SHORTDESC]
-超级礼包盒
+Суперподарочная коробка
 
 [MAT_PENNY_GIFT_TOKEN]
 Монета Пенни
@@ -86119,7 +86119,7 @@ FPS：{NUM}
 {NPC_EXIT:crazydave}
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WIZARDTHORNS_1]
-荆棘巫师成长礼包装扮
+Колючий колдун: костюм роста
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BIRTHSUNFLOWER_3]
 Подсолнух-певица: олимпийский костюм
@@ -86310,7 +86310,7 @@ FPS：{NUM}
 Скорость атаки +30%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_RHEUMNOBILE_1]
-塔黄圣诞树装扮
+Ревень: костюм ёлки
 
 [NEW_AVATAR_DESCRIPTION_RHEUMNOBILE_1]
 Стоимость в солнце −50
@@ -86322,7 +86322,7 @@ FPS：{NUM}
 Скорость атаки +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SLINGPEA_2]
-豌豆迫击炮金秋装扮
+Горохопульта: осенний костюм
 
 [NEW_AVATAR_DESCRIPTION_SLINGPEA_2]
 Откат посадки −15%
@@ -86334,7 +86334,7 @@ FPS：{NUM}
 Атака растения +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PUMPKINWITCH_1]
-南瓜巫师万圣节装扮
+Тыквенная ведьма: костюм на Хеллоуин
 
 [NEW_AVATAR_DESCRIPTION_PUMPKINWITCH_1]
 Откат посадки −15%
@@ -86352,19 +86352,19 @@ FPS：{NUM}
 Скорость атаки +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_TRISTERIXAPHYLLUS_1]
-寄生仙钗眼镜装扮
+Омела-шпилька: очки
 
 [NEW_AVATAR_DESCRIPTION_TRISTERIXAPHYLLUS_1]
 Стоимость в солнце −20
 
 [NEW_AVATAR_SHORT_DESCRIPTION_TWINSUNFLOWER_2]
-黑暗双胞葵超级装扮
+Тёмный двойной подсолнух: суперкостюм
 
 [NEW_AVATAR_DESCRIPTION_TWINSUNFLOWER_2]
 При каждой выработке солнца с шансом 15% даёт 100 монет
 
 [NEW_AVATAR_SHORT_DESCRIPTION_POWERPLANT_1]
-瓷砖萝卜超级装扮
+Плитко-репа: суперкостюм
 
 [NEW_AVATAR_DESCRIPTION_POWERPLANT_1]
 Откат посадки −20%
@@ -86568,31 +86568,31 @@ FPS：{NUM}
 Уровень 5 — вторая половина
 
 [PRODUCT_LUCKYCHEST_SHORTDESC]
-每周特惠礼包
+Выгодный набор недели
 
 [PRODUCT_01LUCKBOX_68_SHORTDESC]
-每周特惠礼包（一）
+Выгодный набор недели (1)
 
 [PRODUCT_02LUCKBOX_68_SHORTDESC]
-每周特惠礼包（二）
+Выгодный набор недели (2)
 
 [PRODUCT_03LUCKBOX_68_SHORTDESC]
-每周特惠礼包（三）
+Выгодный набор недели (3)
 
 [PRODUCT_04LUCKBOX_68_SHORTDESC]
-每周特惠礼包（四）
+Выгодный набор недели (4)
 
 [PRODUCT_05LUCKBOX_68_SHORTDESC]
-每周特惠礼包（五）
+Выгодный набор недели (5)
 
 [PRODUCT_06LUCKBOX_68_SHORTDESC]
-每周特惠礼包（六）
+Выгодный набор недели (6)
 
 [PRODUCT_07LUCKBOX_68_SHORTDESC]
-每周特惠礼包（七）
+Выгодный набор недели (7)
 
 [PRODUCT_08LUCKBOX_68_SHORTDESC]
-每周特惠礼包（八）
+Выгодный набор недели (8)
 
 [PLANTWARS_MODE_HOW_TO_PLAY_1]
 Время акции
@@ -86796,19 +86796,19 @@ FPS：{NUM}
 中奖名单
 
 [PRODUCT_AUTUMN_HARVEST_6_SHORTDESC]
-农场大作战初级礼包
+«Битва на ферме»: начальный набор
 
 [PRODUCT_AUTUMN_HARVEST_30_SHORTDESC]
-农场大作战中级礼包
+«Битва на ферме»: средний набор
 
 [PRODUCT_AUTUMN_HARVEST_98_SHORTDESC]
-农场大作战高级礼包
+«Битва на ферме»: улучшенный набор
 
 [PRODUCT_AUTUMN_HARVEST_45_SHORTDESC]
-农场大作战限购礼包A
+«Битва на ферме»: ограниченный набор A
 
 [PRODUCT_AUTUMN_HARVEST_68_SHORTDESC]
-农场大作战限购礼包B
+«Битва на ферме»: ограниченный набор B
 
 [AUTUMN_HARVEST_BONUS_PROBABILITY_DESC]
 奖励概率公示：
@@ -87010,25 +87010,25 @@ FPS：{NUM}
 ^FFFF00 {NAME} ^oldclr 抽取了 ^0000FF {ITEM} ^oldclr
 
 [PRODUCT_NIGHTTHETOY_SHORTDESC]
-青龙鸣境
+Зов Лазурного дракона
 
 [TOYNIGHT_TITLE]
 青龙鸣境
 
 [PRODUCT_TOY_NIGHT_6_SHORTDESC]
-初级青鳞礼包
+Начальный набор лазурных чешуек
 
 [PRODUCT_TOY_NIGHT_30_SHORTDESC]
-中级青鳞礼包
+Средний набор лазурных чешуек
 
 [PRODUCT_TOY_NIGHT_98_SHORTDESC]
-高级青鳞礼包
+Улучшенный набор лазурных чешуек
 
 [PRODUCT_TOY_NIGHT_45_SHORTDESC]
-初级限购礼包
+Начальный ограниченный набор
 
 [PRODUCT_TOY_NIGHT_198_SHORTDESC]
-高级限购礼包
+Улучшенный ограниченный набор
 
 [TOYNIGHT_TASK_1]
 首次进入活动
@@ -87214,10 +87214,10 @@ FPS：{NUM}
 Остролистовый барьер: костюм с иероглифом «Счастье»
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SHADOWPEASHOOTER_2]
-暗影豌豆草帽装扮
+Теневой горохострел: соломенная шляпа
 
 [NEW_AVATAR_SHORT_DESCRIPTION_TURKEYPULT_2]
-火鸡投手奶嘴装扮
+Индейкопульта: соска
 
 [NEW_AVATAR_SHORT_DESCRIPTION_INFERNO_1]
 Инферно: очки
@@ -87525,16 +87525,16 @@ FPS：{NUM}
 {PLAYER}的滑冰响叮当之旅
 
 [NEW_AVATAR_SHORT_DESCRIPTION_TWINSHONEYSUCKLE_1]
-日月金银花冬日装扮
+Жимолость солнца и луны: зимний костюм
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WATERRABBIT_1]
-兔极企鹅装扮
+Водяной кролик: костюм пингвина
 
 [NEW_AVATAR_SHORT_DESCRIPTION_DAZEYCHAIN_1]
 Оцепеняющая ромашка: костюм с чудными очками
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PEAPOD_1]
-豌豆荚3D眼镜装扮
+Стручок гороха: 3D-очки
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MANGOSTEEN_3]
 Мангостин-накопитель: полный костюм
@@ -87935,13 +87935,13 @@ FPS：{NUM}
 高级装扮宝箱可选装扮：尖刺秋葵大冬被装扮、蛇妖瓶子草墨镜装扮、大喷菇麋鹿装扮、向日葵歌手奥运装扮、火焰花女王芭蕉扇装扮、毒液豌豆射手潮流小帽装扮、黑法师魔法书装扮、暗夜菇背包装扮
 
 [PRODUCT_NEW_YEAR_PACK_2_SHORTDESC]
-2元福利礼盒
+Подарочная коробка за 2 юаня
 
 [PRODUCT_NEW_YEAR_PACK_3_SHORTDESC]
-3元福利礼盒
+Подарочная коробка за 3 юаня
 
 [PRODUCT_NEW_YEAR_PACK_6_SHORTDESC]
-6元福利礼盒
+Подарочная коробка за 6 юаней
 
 [MAT_NEW_YEAR_CHESTS_SMALL]
 Малый сундук костюмов
@@ -88258,7 +88258,7 @@ FPS：{NUM}
 免费获取抽奖券
 
 [PRODUCT_NEWYEARREDPACKETE_TITLE]
-节日红包
+Праздничный красный конверт
 
 [UINEWYEARREDPACKET_DES_REWARD_DESCRIPTION]
 Призы:
@@ -89174,16 +89174,16 @@ DJ芦荟
 Покупка наборов в событии «Сокровища Посейдона»
 
 [PRODUCT_POSEIDONTREASURE_6_SHORTDESC]
-海神初级礼包
+Начальный набор Посейдона
 
 [PRODUCT_POSEIDONTREASURE_30_SHORTDESC]
-海神中级礼包
+Средний набор Посейдона
 
 [PRODUCT_POSEIDONTREASURE_98_SHORTDESC]
-海神高级礼包
+Улучшенный набор Посейдона
 
 [PRODUCT_POSEIDONTREASURE_328_SHORTDESC]
-海神尊贵礼包
+Знатный набор Посейдона
 
 [POSEIDONTREASURE_EXPIRED]
 海神的宝藏活动过期奖励
@@ -89642,13 +89642,13 @@ DJ芦荟
 5.注意：商店中可兑换的全身装扮自选礼盒仅能获得拥有幻彩配色的全身装扮
 
 [PRODUCT_COLOR_CUSTOMIZATION]
-幻彩定制礼包
+Набор радужной раскраски
 
 [PRODUCT_01COLOR_CUSTOMIZATION_68_SHORTDESC]
-幻彩植物碎片礼包
+Набор радужных фрагментов растений
 
 [PRODUCT_02COLOR_CUSTOMIZATION_68_SHORTDESC]
-幻彩装扮碎片礼包
+Набор радужных фрагментов костюмов
 
 [MAT_COLOR_CUSTOMIZATION_EXCHANGE_B]
 Шкатулка: полный костюм на выбор
@@ -96662,7 +96662,7 @@ x{NUM}
 造雪机僵尸受到的植物伤害降低25%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PEASHOOTER_4]
-豌豆射手百变果糖装扮
+Горохострел: костюм «Фруктовые конфеты»
 
 [NEW_AVATAR_DESCRIPTION_PEASHOOTER_4]
 Атака +25%.
@@ -96730,40 +96730,40 @@ x{NUM}
 {NPC_EXIT:crazydave}
 
 [PRODUCT_NEW_LIMITEDSUMMON_648_NAME]
-至尊召唤礼包
+Высший набор призыва
 
 [PRODUCT_NEW_LIMITEDSUMMON_648_DESC]
-购买至尊召唤礼包
+Купить высший набор призыва
 
 [PRODUCT_NEW_WONDERFULNIGHT_328_NAME]
-超级青麟礼包
+Лазурный супернабор
 
 [PRODUCT_NEW_WONDERFULNIGHT_328_DESC]
-购买超级青麟礼包
+Купить лазурный супернабор
 
 [PRODUCT_NEW_WONDERFULNIGHT_648_NAME]
-至尊青麟礼包
+Лазурный высший набор
 
 [PRODUCT_NEW_WONDERFULNIGHT_648_DESC]
-购买至尊青麟礼包
+Купить лазурный высший набор
 
 [PRODUCT_NEW_HARVESTBATTLE_328_NAME]
-超级礼包
+Супернабор
 
 [PRODUCT_NEW_HARVESTBATTLE_328_DESC]
-购买超级礼包
+Купить супернабор
 
 [PRODUCT_NEW_HARVESTBATTLE_648_NAME]
 Высший набор
 
 [PRODUCT_NEW_HARVESTBATTLE_648_DESC]
-购买至尊礼包
+Купить высший набор
 
 [PRODUCT_NEW_LOTTERY_648_NAME]
 Высший набор
 
 [PRODUCT_NEW_LOTTERY_648_DESC]
-购买至尊礼包
+Купить высший набор
 
 [LIMIT_LOTTERY_PACKETS_SUPREME]
 648元购买
