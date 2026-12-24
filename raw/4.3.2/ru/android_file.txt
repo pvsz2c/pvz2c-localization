@@ -66970,1438 +66970,1438 @@ x{NUM} Начать
 Снежная буря 2
 
 [S14_MEMORY_LEVEL_NAME_019]
-冰雪风暴3
+Снежная буря 3
 
 [S14_MEMORY_LEVEL_NAME_020]
-坚果保龄球
+Боулинг орехами
 
 [S14_MEMORY_LEVEL_NAME_021]
-强力弹簧1
+Мощная пружина 1
 
 [S14_MEMORY_LEVEL_NAME_022]
-强力弹簧2
+Мощная пружина 2
 
 [S14_MEMORY_LEVEL_NAME_023]
-强力弹簧3
+Мощная пружина 3
 
 [S14_MEMORY_LEVEL_NAME_024]
 Элитные зомби наступают
 
 [S14_MEMORY_LEVEL_NAME_025]
-子子孙孙1
+Из поколения в поколение 1
 
 [S14_MEMORY_LEVEL_NAME_026]
-子子孙孙2
+Из поколения в поколение 2
 
 [S14_MEMORY_LEVEL_NAME_027]
-子子孙孙3
+Из поколения в поколение 3
 
 [S14_MEMORY_LEVEL_NAME_028]
-坚果保龄球
+Боулинг орехами
 
 [S14_MEMORY_LEVEL_NAME_029]
-天公不作美1
+Погода не благоволит 1
 
 [S14_MEMORY_LEVEL_NAME_030]
-天公不作美2
+Погода не благоволит 2
 
 [S14_MEMORY_LEVEL_NAME_031]
-天公不作美3
+Погода не благоволит 3
 
 [S14_MEMORY_LEVEL_NAME_032]
 Элитные зомби наступают
 
 [S14_MEMORY_LEVEL_NAME_033]
-滚滚向前1
+Катимся вперёд 1
 
 [S14_MEMORY_LEVEL_NAME_034]
-滚滚向前2
+Катимся вперёд 2
 
 [S14_MEMORY_LEVEL_NAME_035]
-滚滚向前3
+Катимся вперёд 3
 
 [S14_MEMORY_LEVEL_NAME_036]
-坚果保龄球
+Боулинг орехами
 
 [S14_MEMORY_LEVEL_NAME_037]
-沙暴冲刺1
+Рывок сквозь бурю 1
 
 [S14_MEMORY_LEVEL_NAME_038]
-沙暴冲刺2
+Рывок сквозь бурю 2
 
 [S14_MEMORY_LEVEL_NAME_039]
-沙暴冲刺3
+Рывок сквозь бурю 3
 
 [S14_MEMORY_LEVEL_NAME_040]
 Элитные зомби наступают
 
 [S14_MEMORY_LEVEL_NAME_041]
-未来科技1
+Технологии будущего 1
 
 [S14_MEMORY_LEVEL_NAME_042]
-未来科技2
+Технологии будущего 2
 
 [S14_MEMORY_LEVEL_NAME_043]
-未来科技3
+Технологии будущего 3
 
 [S14_MEMORY_LEVEL_NAME_044]
-坚果保龄球
+Боулинг орехами
 
 [S14_MEMORY_LEVEL_NAME_045]
-力大砖飞1
+Сила есть — ума не надо 1
 
 [S14_MEMORY_LEVEL_NAME_046]
-力大砖飞2
+Сила есть — ума не надо 2
 
 [S14_MEMORY_LEVEL_NAME_047]
-力大砖飞3
+Сила есть — ума не надо 3
 
 [S14_MEMORY_LEVEL_NAME_048]
 Элитные зомби наступают
 
 [S14_MEMORY_LEVEL_NAME_049]
-烟雾尘天1
+Дым до небес 1
 
 [S14_MEMORY_LEVEL_NAME_050]
-烟雾尘天2
+Дым до небес 2
 
 [S14_MEMORY_LEVEL_NAME_051]
-烟雾尘天3
+Дым до небес 3
 
 [S14_MEMORY_LEVEL_NAME_052]
-坚果保龄球
+Боулинг орехами
 
 [S14_MEMORY_LEVEL_NAME_053]
-彼岸来客1
+Гость с того берега 1
 
 [S14_MEMORY_LEVEL_NAME_054]
-彼岸来客2
+Гость с того берега 2
 
 [S14_MEMORY_LEVEL_NAME_055]
-彼岸来客3
+Гость с того берега 3
 
 [S14_MEMORY_LEVEL_NAME_056]
 Элитные зомби наступают
 
 [S14_MEMORY_LEVEL_NAME_057]
-防腐药剂1
+Бальзамирующий состав 1
 
 [S14_MEMORY_LEVEL_NAME_058]
-防腐药剂2
+Бальзамирующий состав 2
 
 [S14_MEMORY_LEVEL_NAME_059]
-防腐药剂3
+Бальзамирующий состав 3
 
 [S14_MEMORY_LEVEL_NAME_060]
-坚果保龄球
+Боулинг орехами
 
 [S14_MEMORY_LEVEL_NAME_061]
-霜华满天1
+Иней повсюду 1
 
 [S14_MEMORY_LEVEL_NAME_062]
-霜华满天2
+Иней повсюду 2
 
 [S14_MEMORY_LEVEL_NAME_063]
-霜华满天3
+Иней повсюду 3
 
 [S14_MEMORY_LEVEL_NAME_064]
 Элитные зомби наступают
 
 [S15_MEMORY_LEVEL_NAME_001]
-人如僵尸1
+Человек как зомби 1
 
 [S15_MEMORY_LEVEL_NAME_002]
-人如僵尸2
+Человек как зомби 2
 
 [S15_MEMORY_LEVEL_NAME_003]
-人如僵尸3
+Человек как зомби 3
 
 [S15_MEMORY_LEVEL_NAME_004]
-坚果保龄球
+Боулинг орехами
 
 [S15_MEMORY_LEVEL_NAME_005]
-分秒必争1
+Каждая секунда на счету 1
 
 [S15_MEMORY_LEVEL_NAME_006]
-分秒必争2
+Каждая секунда на счету 2
 
 [S15_MEMORY_LEVEL_NAME_007]
-分秒必争3
+Каждая секунда на счету 3
 
 [S15_MEMORY_LEVEL_NAME_008]
 Элитные зомби наступают
 
 [S15_MEMORY_LEVEL_NAME_009]
-桶狭间之战1
+Битва при Окэхадзаме 1
 
 [S15_MEMORY_LEVEL_NAME_010]
-桶狭间之战2
+Битва при Окэхадзаме 2
 
 [S15_MEMORY_LEVEL_NAME_011]
-桶狭间之战3
+Битва при Окэхадзаме 3
 
 [S15_MEMORY_LEVEL_NAME_012]
-看南瓜
+Смотри на тыкву
 
 [S15_MEMORY_LEVEL_NAME_013]
-人生五十年1
+Жизнь человека — пятьдесят лет 1
 
 [S15_MEMORY_LEVEL_NAME_014]
-人生五十年2
+Жизнь человека — пятьдесят лет 2
 
 [S15_MEMORY_LEVEL_NAME_015]
-人生五十年3
+Жизнь человека — пятьдесят лет 3
 
 [S15_MEMORY_LEVEL_NAME_016]
 Элитные зомби наступают
 
 [S15_MEMORY_LEVEL_NAME_017]
-如梦亦如幻1
+Как сон, как мираж 1
 
 [S15_MEMORY_LEVEL_NAME_018]
-如梦亦如幻2
+Как сон, как мираж 2
 
 [S15_MEMORY_LEVEL_NAME_019]
-如梦亦如幻3
+Как сон, как мираж 3
 
 [S15_MEMORY_LEVEL_NAME_020]
-坚果保龄球
+Боулинг орехами
 
 [S15_MEMORY_LEVEL_NAME_021]
-无常之风1
+Ветер перемен 1
 
 [S15_MEMORY_LEVEL_NAME_022]
-无常之风2
+Ветер перемен 2
 
 [S15_MEMORY_LEVEL_NAME_023]
-无常之风3
+Ветер перемен 3
 
 [S15_MEMORY_LEVEL_NAME_024]
 Элитные зомби наступают
 
 [S15_MEMORY_LEVEL_NAME_025]
-死里逃生1
+На волосок от смерти 1
 
 [S15_MEMORY_LEVEL_NAME_026]
-死里逃生2
+На волосок от смерти 2
 
 [S15_MEMORY_LEVEL_NAME_027]
-死里逃生3
+На волосок от смерти 3
 
 [S15_MEMORY_LEVEL_NAME_028]
-看星星
+Смотрим на звёзды
 
 [S15_MEMORY_LEVEL_NAME_029]
-生死有命1
+Жизнь и смерть — судьба 1
 
 [S15_MEMORY_LEVEL_NAME_030]
-生死有命2
+Жизнь и смерть — судьба 2
 
 [S15_MEMORY_LEVEL_NAME_031]
-生死有命3
+Жизнь и смерть — судьба 3
 
 [S15_MEMORY_LEVEL_NAME_032]
 Элитные зомби наступают
 
 [S15_MEMORY_LEVEL_NAME_033]
-滚滚红尘1
+Мирская суета 1
 
 [S15_MEMORY_LEVEL_NAME_034]
-滚滚红尘2
+Мирская суета 2
 
 [S15_MEMORY_LEVEL_NAME_035]
-滚滚红尘3
+Мирская суета 3
 
 [S15_MEMORY_LEVEL_NAME_036]
-坚果保龄球
+Боулинг орехами
 
 [S15_MEMORY_LEVEL_NAME_037]
-皆为黄土1
+Всё обратится в прах 1
 
 [S15_MEMORY_LEVEL_NAME_038]
-皆为黄土2
+Всё обратится в прах 2
 
 [S15_MEMORY_LEVEL_NAME_039]
-皆为黄土3
+Всё обратится в прах 3
 
 [S15_MEMORY_LEVEL_NAME_040]
 Элитные зомби наступают
 
 [S15_MEMORY_LEVEL_NAME_041]
-避雷针1
+Громоотвод 1
 
 [S15_MEMORY_LEVEL_NAME_042]
-避雷针2
+Громоотвод 2
 
 [S15_MEMORY_LEVEL_NAME_043]
-避雷针3
+Громоотвод 3
 
 [S15_MEMORY_LEVEL_NAME_044]
-看星星
+Смотрим на звёзды
 
 [S15_MEMORY_LEVEL_NAME_045]
-下雨打雷收衣服1
+Гроза — снимай бельё 1
 
 [S15_MEMORY_LEVEL_NAME_046]
-下雨打雷收衣服2
+Гроза — снимай бельё 2
 
 [S15_MEMORY_LEVEL_NAME_047]
-下雨打雷收衣服3
+Гроза — снимай бельё 3
 
 [S15_MEMORY_LEVEL_NAME_048]
 Элитные зомби наступают
 
 [S15_MEMORY_LEVEL_NAME_049]
-时空传送1
+Перенос во времени 1
 
 [S15_MEMORY_LEVEL_NAME_050]
-时空传送2
+Перенос во времени 2
 
 [S15_MEMORY_LEVEL_NAME_051]
-时空传送3
+Перенос во времени 3
 
 [S15_MEMORY_LEVEL_NAME_052]
-坚果保龄球
+Боулинг орехами
 
 [S15_MEMORY_LEVEL_NAME_053]
-该死的跳跳乐1
+Проклятые прыгуны 1
 
 [S15_MEMORY_LEVEL_NAME_054]
-该死的跳跳乐2
+Проклятые прыгуны 2
 
 [S15_MEMORY_LEVEL_NAME_055]
-该死的跳跳乐3
+Проклятые прыгуны 3
 
 [S15_MEMORY_LEVEL_NAME_056]
 Элитные зомби наступают
 
 [S15_MEMORY_LEVEL_NAME_057]
-颠倒世界1
+Мир вверх дном 1
 
 [S15_MEMORY_LEVEL_NAME_058]
-颠倒世界2
+Мир вверх дном 2
 
 [S15_MEMORY_LEVEL_NAME_059]
-颠倒世界3
+Мир вверх дном 3
 
 [S15_MEMORY_LEVEL_NAME_060]
-看星星
+Смотрим на звёзды
 
 [S15_MEMORY_LEVEL_NAME_061]
-冰雪交加1
+Снег с ледяным дождём 1
 
 [S15_MEMORY_LEVEL_NAME_062]
-冰雪交加2
+Снег с ледяным дождём 2
 
 [S15_MEMORY_LEVEL_NAME_063]
-冰雪交加3
+Снег с ледяным дождём 3
 
 [S15_MEMORY_LEVEL_NAME_064]
 Элитные зомби наступают
 
 [S23_MEMORY_LEVEL_NAME_01]
-复仇者联盟
+Мстители
 
 [S23_MEMORY_LEVEL_NAME_02]
-后院豪劫
+Большое ограбление на заднем дворе
 
 [S23_MEMORY_LEVEL_NAME_03]
-植物大战动物
+Растения против животных
 
 [S23_MEMORY_LEVEL_NAME_05]
-小鬼当家
+Один дома
 
 [S23_MEMORY_LEVEL_NAME_06]
-火力优势学
+Наука огневого превосходства
 
 [S23_MEMORY_LEVEL_NAME_07]
-1号宇宙
+Вселенная № 1
 
 [S23_MEMORY_LEVEL_NAME_08]
-起飞！但是逆风
+Взлёт! Но против ветра
 
 [S23_MEMORY_LEVEL_NAME_09]
-不讲武德
+Не по правилам
 
 [S23_MEMORY_LEVEL_NAME_10]
-车轮滚滚
+Колёса катятся
 
 [S23_MEMORY_LEVEL_NAME_11]
-闪电战
+Блицкриг
 
 [S23_MEMORY_LEVEL_NAME_13]
-PVZ：英雄无归
+PvZ: Нет пути домой
 
 [S23_MEMORY_LEVEL_NAME_14]
-劳动僵尸最光荣
+Труд зомби в почёте
 
 [S23_MEMORY_LEVEL_NAME_15]
-不止骆驼牌可以拼手速
+Не только верблюды — на скорость
 
 [S23_MEMORY_LEVEL_NAME_16]
-碰瓷夫妇
+Пара симулянтов
 
 [S24_MEMORY_LEVEL_NAME_1]
-工业污染
+Промышленное загрязнение
 
 [S24_MEMORY_LEVEL_NAME_2]
-攻城车套娃
+Матрёшка из осадных машин
 
 [S24_MEMORY_LEVEL_NAME_3]
-我不吃牛肉
+Я не ем говядину
 
 [S24_MEMORY_LEVEL_NAME_4]
-单枪匹马
+В одиночку
 
 [S24_MEMORY_LEVEL_NAME_5]
-闪爆战
+Взрывной блиц
 
 [S24_MEMORY_LEVEL_NAME_6]
 Дуэль вдвоём
 
 [S24_MEMORY_LEVEL_NAME_7]
-小鬼车轮
+Колёса бесов
 
 [S24_MEMORY_LEVEL_NAME_8]
 Элитные зомби наступают
 
 [S24_MEMORY_LEVEL_NAME_9]
-回忆之旅（困难）第九天
+Путешествие в прошлое (сложно) — день 9
 
 [S24_MEMORY_LEVEL_NAME_10]
-回忆之旅（困难）第十天
+Путешествие в прошлое (сложно) — день 10
 
 [S24_MEMORY_LEVEL_NAME_11]
-回忆之旅（困难）第十一天
+Путешествие в прошлое (сложно) — день 11
 
 [S24_MEMORY_LEVEL_NAME_12]
-回忆之旅（困难）第十二天
+Путешествие в прошлое (сложно) — день 12
 
 [S24_MEMORY_LEVEL_NAME_13]
-终止交易
+Сделка отменяется
 
 [S24_MEMORY_LEVEL_NAME_14]
-恐怖史莱姆
+Ужасная слизь
 
 [S24_MEMORY_LEVEL_NAME_15]
-看星星
+Смотрим на звёзды
 
 [S24_MEMORY_LEVEL_NAME_16]
 Элитные зомби наступают
 
 [S25_MEMORY_LEVEL_NAME_1]
-虚无之体
+Бесплотное тело
 
 [S25_MEMORY_LEVEL_NAME_2]
-元素之核
+Ядро стихий
 
 [S25_MEMORY_LEVEL_NAME_3]
-能量之源
+Источник энергии
 
 [S25_MEMORY_LEVEL_NAME_4]
-智慧之灵
+Дух мудрости
 
 [S25_MEMORY_LEVEL_NAME_5]
-生命之息
+Дыхание жизни
 
 [S25_MEMORY_LEVEL_NAME_6]
-轮回之镜
+Зеркало перерождений
 
 [S25_MEMORY_LEVEL_NAME_7]
-永恒之碑
+Вечная стела
 
 [S25_MEMORY_LEVEL_NAME_8]
-圣洁之光
+Священный свет
 
 [S25_MEMORY_LEVEL_NAME_9]
-young式摇滚
+Молодёжный рок
 
 [S25_MEMORY_LEVEL_NAME_10]
-挽歌幻象
+Призраки элегии
 
 [S25_MEMORY_LEVEL_NAME_11]
-大败而归
+Разгромное отступление
 
 [S25_MEMORY_LEVEL_NAME_12]
-熊熊燃烧
+Яростное пламя
 
 [S25_MEMORY_LEVEL_NAME_13]
-暖雪纷飞暮色中
+Тёплый снег в сумерках
 
 [S25_MEMORY_LEVEL_NAME_14]
-夜阑卧听风吹雨
+Ночью слушаю ветер и дождь
 
 [S25_MEMORY_LEVEL_NAME_15]
-每天都睡不够
+Каждый день не высыпаюсь
 
 [PLAYERS_TRIP_TO_MEMORY_S25_15]
 欢迎来到困难15关，本关植物留声曼陀罗有妙用
 
 [S25_MEMORY_LEVEL_NAME_16]
-我也想成为神
+Я тоже хочу стать богом
 
 [PLAYERS_TRIP_TO_MEMORY_S25_16]
 欢迎来到困难16关，本关街机有妙用，注意保护
 
 [S25_MEMORY_LEVEL_NAME_001]
-腹背受敌
+Враги с двух сторон
 
 [S25_MEMORY_LEVEL_NAME_002]
-人小鬼大
+Мал, да удал
 
 [S25_MEMORY_LEVEL_NAME_003]
-移民计划
+План переселения
 
 [S25_MEMORY_LEVEL_NAME_004]
-机甲迁徙
+Переселение мехов
 
 [S25_MEMORY_LEVEL_NAME_005]
-强制打断
+Принудительное прерывание
 
 [S25_MEMORY_LEVEL_NAME_006]
-雪中送炭
+Помощь в беде
 
 [S25_MEMORY_LEVEL_NAME_007]
-罗马入侵
+Римское вторжение
 
 [S25_MEMORY_LEVEL_NAME_008]
-缩水草坪
+Сжавшийся газон
 
 [S25_MEMORY_LEVEL_NAME_009]
-前线作战
+Бой на передовой
 
 [S25_MEMORY_LEVEL_NAME_010]
-奇数格点
+Нечётные клетки
 
 [S25_MEMORY_LEVEL_NAME_011]
-千里冰封
+Скованные льдом просторы
 
 [S25_MEMORY_LEVEL_NAME_012]
-滑块迷踪
+Загадка скользящих плиток
 
 [S25_MEMORY_LEVEL_NAME_013]
-动物世界
+Мир животных
 
 [S25_MEMORY_LEVEL_NAME_014]
-资源争夺
+Битва за ресурсы
 
 [S25_MEMORY_LEVEL_NAME_015]
-童心未泯
+Вечное детство
 
 [S25_MEMORY_LEVEL_NAME_016]
-夏夜奇观
+Чудеса летней ночи
 
 [S25_MEMORY_LEVEL_NAME_017]
-清凉夏日
+Прохладное лето
 
 [S25_MEMORY_LEVEL_NAME_018]
-海盗来袭
+Пираты нападают
 
 [S25_MEMORY_LEVEL_NAME_019]
-水上作战
+Бой на воде
 
 [S25_MEMORY_LEVEL_NAME_020]
-小僵尸大麻烦
+Маленькие зомби — большие проблемы
 
 [S25_MEMORY_LEVEL_NAME_021]
-夏夜开始
+Начало летней ночи
 
 [S25_MEMORY_LEVEL_NAME_022]
-开心摇滚
+Весёлый рок
 
 [S25_MEMORY_LEVEL_NAME_023]
-激情澎湃
+Бурлящая страсть
 
 [S25_MEMORY_LEVEL_NAME_024]
-飞驰巨兽来袭
+Мчащиеся монстры нападают
 
 [S25_MEMORY_LEVEL_NAME_025]
-左摇右摆
+Влево-вправо
 
 [S25_MEMORY_LEVEL_NAME_026]
-看窝瓜
+Смотри на кабачок
 
 [S25_MEMORY_LEVEL_NAME_027]
-摧枯拉朽
+Сокрушительная сила
 
 [S25_MEMORY_LEVEL_NAME_028]
-碎碎平安
+Бей посуду — к счастью
 
 [S25_MEMORY_LEVEL_NAME_029]
-暴力摇滚
+Жёсткий рок
 
 [S25_MEMORY_LEVEL_NAME_030]
-植物迷阵
+Растительный лабиринт
 
 [S25_MEMORY_LEVEL_NAME_031]
-精准对空
+Точно по воздуху
 
 [S25_MEMORY_LEVEL_NAME_032]
-狂锤
+Бешеный молот
 
 [S25_MEMORY_LEVEL_NAME_033]
-潜形匿迹
+Скрытность
 
 [S25_MEMORY_LEVEL_NAME_034]
-坚甲利盾
+Крепкая броня и щит
 
 [S25_MEMORY_LEVEL_NAME_035]
-势不可挡
+Неудержимые
 
 [S25_MEMORY_LEVEL_NAME_036]
-鸡兔同笼
+Куры и кролики в одной клетке
 
 [S25_MEMORY_LEVEL_NAME_037]
-酷夏飞雪
+Снег в знойное лето
 
 [S25_MEMORY_LEVEL_NAME_038]
-冰河再临
+Возвращение ледника
 
 [S25_MEMORY_LEVEL_NAME_039]
-北风萧瑟
+Холодный северный ветер
 
 [S25_MEMORY_LEVEL_NAME_040]
-铁马冰河
+Стальные кони на льду
 
 [S25_MEMORY_LEVEL_NAME_041]
-真假读报僵尸
+Настоящий и фальшивый газетчик
 
 [S25_MEMORY_LEVEL_NAME_042]
-魔法师的测验
+Испытание мага
 
 [S25_MEMORY_LEVEL_NAME_043]
-绅士与钢琴师
+Джентльмен и пианист
 
 [S25_MEMORY_LEVEL_NAME_044]
-骷髅头的照明
+Свет черепа
 
 [S25_MEMORY_LEVEL_NAME_045]
-骑士荣耀
+Слава рыцаря
 
 [S25_MEMORY_LEVEL_NAME_046]
-解除束缚
+Освобождение
 
 [S25_MEMORY_LEVEL_NAME_047]
-音乐与科技
+Музыка и техника
 
 [S25_MEMORY_LEVEL_NAME_048]
-处决时刻
+Время казни
 
 [S25_MEMORY_LEVEL_NAME_049]
-电光
+Вспышка
 
 [S25_MEMORY_LEVEL_NAME_050]
-雷霆
+Гром
 
 [S25_MEMORY_LEVEL_NAME_051]
-闪击
+Молниеносный удар
 
 [S25_MEMORY_LEVEL_NAME_052]
-列缺
+Разряд молнии
 
 [S25_MEMORY_LEVEL_NAME_053]
-创世神之力
+Сила творца
 
 [S25_MEMORY_LEVEL_NAME_054]
-磕头的艺术
+Искусство поклона
 
 [S25_MEMORY_LEVEL_NAME_055]
-爆粒奶香浓
+Попкорн со сливками
 
 [S25_MEMORY_LEVEL_NAME_056]
-众神归位
+Боги на местах
 
 [S25_MEMORY_LEVEL_NAME_057]
-原始内战
+Первобытная междоусобица
 
 [S25_MEMORY_LEVEL_NAME_058]
-豌豆雨
+Гороховый дождь
 
 [S25_MEMORY_LEVEL_NAME_059]
-传送门
+Портал
 
 [S25_MEMORY_LEVEL_NAME_060]
-双人再临
+Снова вдвоём
 
 [S25_MEMORY_LEVEL_NAME_061]
-嫁接的艺术
+Искусство прививки
 
 [S25_MEMORY_LEVEL_NAME_062]
-滑雪区
+Лыжная зона
 
 [S25_MEMORY_LEVEL_NAME_063]
-奔逸绝尘
+Только пыль столбом
 
 [S25_MEMORY_LEVEL_NAME_064]
-雪虐风饕
+Снежная буря
 
 [S26_MEMORY_LEVEL_NAME_001]
-初踏绿茵
+Первый выход на газон
 
 [S26_MEMORY_LEVEL_NAME_002]
-夜幕星辰
+Звёзды ночи
 
 [S26_MEMORY_LEVEL_NAME_003]
-碧波荡漾
+Лазурные волны
 
 [S26_MEMORY_LEVEL_NAME_004]
-水陆协防
+Оборона на воде и суше
 
 [S26_MEMORY_LEVEL_NAME_005]
-雾锁重楼
+Башни в тумане
 
 [S26_MEMORY_LEVEL_NAME_006]
-暴风骤雨
+Буря и ливень
 
 [S26_MEMORY_LEVEL_NAME_007]
-屋脊高悬
+Высоко на крыше
 
 [S26_MEMORY_LEVEL_NAME_008]
-决战之巅
+Вершина битвы
 
 [S26_MEMORY_LEVEL_NAME_009]
-万烟千沙掩雾渚 
+Дым и песок скрыли туманные отмели
 
 [S26_MEMORY_LEVEL_NAME_010]
-浮财生金若一梦
+Богатство как сон
 
 [S26_MEMORY_LEVEL_NAME_011]
-酒痕茶迹思花语
+Следы вина и чая, язык цветов
 
 [S26_MEMORY_LEVEL_NAME_012]
-宝藏隐逸之古林
+Древний лес, где скрыт клад
 
 [S26_MEMORY_LEVEL_NAME_013]
-一剑光寒泯恩仇 
+Один удар меча — конец вражде
 
 [S26_MEMORY_LEVEL_NAME_014]
-滔滔海浪不绝望
+Бурные волны не теряют надежды
 
 [S26_MEMORY_LEVEL_NAME_015]
-光耀文艺奏号角
+Сияющий горн искусства
 
 [S26_MEMORY_LEVEL_NAME_016]
-孤胆速车现神迹
+Чудо одинокого гонщика
 
 [S26_MEMORY_LEVEL_NAME_017]
-海蘑菇的梦想 
+Мечта морского гриба
 
 [S26_MEMORY_LEVEL_NAME_018]
-潜水比赛
+Соревнование ныряльщиков
 
 [S26_MEMORY_LEVEL_NAME_019]
-冲浪派对
+Сёрф-вечеринка
 
 [S26_MEMORY_LEVEL_NAME_020]
-沙滩保龄
+Пляжный боулинг
 
 [S26_MEMORY_LEVEL_NAME_021]
-深海迷踪
+Тайна глубин
 
 [S26_MEMORY_LEVEL_NAME_022]
-海鸟归巢
+Морские птицы возвращаются
 
 [S26_MEMORY_LEVEL_NAME_023]
-章鱼大军
+Армия осьминогов
 
 [S26_MEMORY_LEVEL_NAME_024]
-海豌豆的假期
+Каникулы морского гороха
 
 [S26_MEMORY_LEVEL_NAME_025]
-冷若冰霜 
+Холоднее льда
 
 [S26_MEMORY_LEVEL_NAME_026]
-炽热如焚
+Порхающий снег
 
 [S26_MEMORY_LEVEL_NAME_027]
-层见叠出 
+Одно за другим
 
 [S26_MEMORY_LEVEL_NAME_028]
-千幻万化  
+Тысяча превращений
 
 [S26_MEMORY_LEVEL_NAME_029]
-毒雾弥漫 
+Ядовитый туман
 
 [S26_MEMORY_LEVEL_NAME_030]
-雷霆万钧
+Громовая мощь
 
 [S26_MEMORY_LEVEL_NAME_031]
-森罗万象
+Всё сущее
 
 [S26_MEMORY_LEVEL_NAME_032]
-电光火石
+В мгновение ока
 
 [S26_MEMORY_LEVEL_NAME_033]
-乐团狂欢
+Праздник оркестра
 
 [S26_MEMORY_LEVEL_NAME_034]
-庆典气球
+Праздничный шар
 
 [S26_MEMORY_LEVEL_NAME_035]
-黄油飞溅
+Брызги масла
 
 [S26_MEMORY_LEVEL_NAME_036]
-天使之星
+Звезда ангела
 
 [S26_MEMORY_LEVEL_NAME_037]
-狂热应援
+Бешеная поддержка
 
 [S26_MEMORY_LEVEL_NAME_038]
-炮仗霹雳
+Треск хлопушек
 
 [S26_MEMORY_LEVEL_NAME_039]
-训宠大师
+Мастер дрессировки
 
 [S26_MEMORY_LEVEL_NAME_040]
-蛋糕盛宴
+Пир тортов
 
 [S26_MEMORY_LEVEL_NAME_041]
-毛蛋出击
+Пушистые яйца в атаку
 
 [S26_MEMORY_LEVEL_NAME_042]
-火焰滚滚
+Катящийся огонь
 
 [S26_MEMORY_LEVEL_NAME_043]
-绿色战线
+Зелёный фронт
 
 [S26_MEMORY_LEVEL_NAME_044]
-火鸡大餐
+Индейка на ужин
 
 [S26_MEMORY_LEVEL_NAME_045]
-时代更迭
+Смена эпох
 
 [S26_MEMORY_LEVEL_NAME_046]
-激光对冲
+Лазерная дуэль
 
 [S26_MEMORY_LEVEL_NAME_047]
-暗夜侠客
+Ночной рыцарь
 
 [S26_MEMORY_LEVEL_NAME_048]
-天雷轰轰
+Грохот небесного грома
 
 [S26_MEMORY_LEVEL_NAME_049]
-迅猛突击
+Стремительный штурм
 
 [S26_MEMORY_LEVEL_NAME_050]
-翱翔潜伏
+Парить и таиться
 
 [S26_MEMORY_LEVEL_NAME_051]
-化敌为友
+Из врага в друга
 
 [S26_MEMORY_LEVEL_NAME_052]
-霸王怒号
+Рёв тирана
 
 [S26_MEMORY_LEVEL_NAME_053]
-纵身一跃
+Прыжок
 
 [S26_MEMORY_LEVEL_NAME_054]
-庞然大物
+Громадина
 
 [S26_MEMORY_LEVEL_NAME_055]
-巨龙巢穴
+Логово дракона
 
 [S26_MEMORY_LEVEL_NAME_056]
-恐龙纪元
+Эра динозавров
 
 [S26_MEMORY_LEVEL_NAME_057]
-投手盛宴
+Пир катапульт
 
 [S26_MEMORY_LEVEL_NAME_058]
-黏液危机
+Слизистый кризис
 
 [S26_MEMORY_LEVEL_NAME_059]
-地裂山崩
+Земля трескается, горы рушатся
 
 [S26_MEMORY_LEVEL_NAME_060]
-排山倒海
+Сокрушительная мощь
 
 [S26_MEMORY_LEVEL_NAME_061]
-屋顶舞会
+Бал на крыше
 
 [S26_MEMORY_LEVEL_NAME_062]
-植物僵尸
+Зомби-растения
 
 [S26_MEMORY_LEVEL_NAME_063]
-秘境入侵
+Вторжение тайных испытаний
 
 [S26_MEMORY_LEVEL_NAME_064]
-时空裂痕
+Трещина времени
 
 [S26_MEMORY_LEVEL_NAME_BOSS_1]
-狮身终结者
+Сфинкс-терминатор
 
 [S26_MEMORY_LEVEL_NAME_BOSS_2]
-甲板漫步者
+Бродяга по палубе
 
 [S26_MEMORY_LEVEL_NAME_BOSS_3]
-狂鲨潜袭者
+Акула-налётчик
 
 [S26_MEMORY_LEVEL_NAME_BOSS_4]
-乱舞灭碎者
+Сокрушитель в пляске
 
 [S26_MEMORY_LEVEL_NAME_BOSS_5]
-牛车格斗者 
+Боец на бычьей повозке
 
 [S26_MEMORY_LEVEL_NAME_BOSS_6]
-明日破译者 
+Дешифровщик будущего
 
 [S26_MEMORY_LEVEL_NAME_BOSS_7]
-金刚咆哮者
+Ревущий громила
 
 [S26_MEMORY_LEVEL_NAME_BOSS_8]
-魔咒吟唱者
+Заклинатель
 
 [S26_MEMORY_LEVEL_NAME_1]
-红色风暴
+Красная буря
 
 [S26_MEMORY_LEVEL_NAME_2]
-深渊守御
+Оборона бездны
 
 [S26_MEMORY_LEVEL_NAME_3]
-海洋卫士
+Страж океана
 
 [S26_MEMORY_LEVEL_NAME_4]
-芳华绚烂
+Цветущая юность
 
 [S26_MEMORY_LEVEL_NAME_5]
-狂野突袭
+Дикий набег
 
 [S26_MEMORY_LEVEL_NAME_6]
-齿轮堡垒
+Крепость шестерёнок
 
 [S26_MEMORY_LEVEL_NAME_7]
-冰消冻释
+Лёд тает
 
 [S26_MEMORY_LEVEL_NAME_8]
-风雷激荡
+Ветер и гром
 
 [S26_MEMORY_LEVEL_NAME_9]
-吞噬法则
+Закон поглощения
 
 [S26_MEMORY_LEVEL_NAME_10]
-爆炸艺术
+Взрывное искусство
 
 [S26_MEMORY_LEVEL_NAME_11]
-单兵作战1
+Одиночный бой 1
 
 [S26_MEMORY_LEVEL_NAME_12]
-枯木逢春
+Засохшее дерево зацвело
 
 [S26_MEMORY_LEVEL_NAME_13]
-元气满满
+Бодрость
 
 [S26_MEMORY_LEVEL_NAME_14]
-十面埋伏
+Засада со всех сторон
 
 [S26_MEMORY_LEVEL_NAME_15]
-单兵作战2
+Одиночный бой 2
 
 [S26_MEMORY_LEVEL_NAME_16]
-愈战愈勇
+Чем дольше бой, тем смелее
 
 [S27_MEMORY_LEVEL_NAME_1]
-精打细算
+Строгий расчёт
 
 [S27_MEMORY_LEVEL_NAME_2]
-火力全开
+Зомбосс любит троицу
 
 [S27_MEMORY_LEVEL_NAME_3]
-全力反击
+Изо всех сил в контратаку
 
 [S27_MEMORY_LEVEL_NAME_4]
-机械洪流
+Механический поток
 
 [S27_MEMORY_LEVEL_NAME_5]
-云顶之袭
+Удар с небес
 
 [S27_MEMORY_LEVEL_NAME_6]
-疏散演习
+Учебная эвакуация
 
 [S27_MEMORY_LEVEL_NAME_7]
-备用能源
+Запасная энергия
 
 [S27_MEMORY_LEVEL_NAME_8]
-适者生存
+Выживает сильнейший
 
 [S27_MEMORY_LEVEL_NAME_9]
-地球往事
+Воспоминания о Земле
 
 [S27_MEMORY_LEVEL_NAME_10]
-移形幻影
+Призрачные перемещения
 
 [S27_MEMORY_LEVEL_NAME_11]
-黑暗森林
+Тёмный лес
 
 [S27_MEMORY_LEVEL_NAME_12]
-物竞天择
+Естественный отбор
 
 [S27_MEMORY_LEVEL_NAME_13]
-死神永生
+Бессмертие смерти
 
 [S27_MEMORY_LEVEL_NAME_14]
-疾风迅雷
+Быстрее ветра и грома
 
 [S27_MEMORY_LEVEL_NAME_15]
-雪影随行
+Снежная тень следом
 
 [S27_MEMORY_LEVEL_NAME_16]
-惊魂之夜
+Ночь ужаса
 
 [S27_MEMORY_LEVEL_NAME_001]
-坚果保龄球
+Боулинг орехами
 
 [S27_MEMORY_LEVEL_NAME_002]
-绿茵攻防战
+Битва на газоне
 
 [S27_MEMORY_LEVEL_NAME_003]
-墓地敲击战
+Стук на кладбище
 
 [S27_MEMORY_LEVEL_NAME_004]
-午夜流水线
+Полуночный конвейер
 
 [S27_MEMORY_LEVEL_NAME_005]
-砸罐大乱斗
+Свалка у ваз
 
 [S27_MEMORY_LEVEL_NAME_006]
-蹦极闪电战
+Банджи-блиц
 
 [S27_MEMORY_LEVEL_NAME_007]
-植脑入侵记
+Вторжение растений в мозг
 
 [S27_MEMORY_LEVEL_NAME_008]
-瓦片冲锋号
+Горн плиток
 
 [S27_MEMORY_LEVEL_NAME_009]
-飞跃巅峰
+Прыжок к вершине
 
 [S27_MEMORY_LEVEL_NAME_010]
-跳跳舞会
+Прыгучий бал
 
 [S27_MEMORY_LEVEL_NAME_011]
-夜黑风高
+Тёмная ветреная ночь
 
 [S27_MEMORY_LEVEL_NAME_012]
-狂风暴雨
+Шторм
 
 [S27_MEMORY_LEVEL_NAME_013]
-丰收时节
+Пора урожая
 
 [S27_MEMORY_LEVEL_NAME_014]
-危险秋游
+Опасная осенняя прогулка
 
 [S27_MEMORY_LEVEL_NAME_015]
-女巫派对
+Вечеринка ведьм
 
 [S27_MEMORY_LEVEL_NAME_016]
-化妆大会
+Маскарад
 
 [S27_MEMORY_LEVEL_NAME_017]
-蒙昧愚者
+Невежественный глупец
 
 [S27_MEMORY_LEVEL_NAME_018]
-僵湖魔术
+Фокусы зомби-мира
 
 [S27_MEMORY_LEVEL_NAME_019]
-神秘祭司
+Таинственный жрец
 
 [S27_MEMORY_LEVEL_NAME_020]
-缩头乌龟
+Трусливая черепаха
 
 [S27_MEMORY_LEVEL_NAME_021]
-绝对力量
+Абсолютная сила
 
 [S27_MEMORY_LEVEL_NAME_022]
-上古战车
+Древняя колесница
 
 [S27_MEMORY_LEVEL_NAME_023]
-日月星辰
+Солнце, луна и звёзды
 
 [S27_MEMORY_LEVEL_NAME_024]
-至尊皇帝
+Верховный император
 
 [S27_MEMORY_LEVEL_NAME_025]
-胆小如菇
+Труслив, как гриб
 
 [S26_MEMORY_LEVEL_NAME_026]
-翩然飞雪
+Порхающий снег
 
 [S27_MEMORY_LEVEL_NAME_027]
-陆战海神
+Морской бог на суше
 
 [S27_MEMORY_LEVEL_NAME_028]
-大帝神威
+Мощь императора
 
 [S27_MEMORY_LEVEL_NAME_029]
-寒冰刺骨
+Пронизывающий холод
 
 [S27_MEMORY_LEVEL_NAME_030]
-侠影剑光
+Тень героя, блеск меча
 
 [S27_MEMORY_LEVEL_NAME_031]
-牛气冲天
+Бычья сила до небес
 
 [S27_MEMORY_LEVEL_NAME_032]
-激情脉冲
+Импульс страсти
 
 [S27_MEMORY_LEVEL_NAME_033]
-豌豆共生
+Гороховый симбиоз
 
 [S27_MEMORY_LEVEL_NAME_034]
-光芒万丈
+Ослепительное сияние
 
 [S27_MEMORY_LEVEL_NAME_035]
-冲天地焰
+Пламя до небес
 
 [S27_MEMORY_LEVEL_NAME_036]
-电击疗法
+Электрошок
 
 [S27_MEMORY_LEVEL_NAME_037]
-忧郁暗影
+Унылая тень
 
 [S27_MEMORY_LEVEL_NAME_038]
-移动泳池
+Подвижный бассейн
 
 [S27_MEMORY_LEVEL_NAME_039]
-致命剧毒
+Смертельный яд
 
 [S27_MEMORY_LEVEL_NAME_040]
-坚如磐石
+Твёрд как скала
 
 [S27_MEMORY_LEVEL_NAME_041]
-公司来袭
+Корпорация нападает
 
 [S27_MEMORY_LEVEL_NAME_042]
-外交达人
+Мастер дипломатии
 
 [S27_MEMORY_LEVEL_NAME_043]
-保安部门
+Служба охраны
 
 [S27_MEMORY_LEVEL_NAME_044]
-机甲来袭
+Мехи нападают
 
 [S27_MEMORY_LEVEL_NAME_045]
-团建活动
+Тимбилдинг
 
 [S27_MEMORY_LEVEL_NAME_046]
-大头小头
+Большие головы и маленькие
 
 [S27_MEMORY_LEVEL_NAME_047]
-Z的造物
+Творения Z
 
 [S27_MEMORY_LEVEL_NAME_048]
-赛车之梦
+Мечта гонщика
 
 [S27_MEMORY_LEVEL_NAME_049]
-反方向的种子雨
+Дождь семян наоборот
 
 [S27_MEMORY_LEVEL_NAME_050]
-一物降一物
+На каждую силу найдётся сила
 
 [S27_MEMORY_LEVEL_NAME_051]
-西部大镖客
+Великий стрелок Запада
 
 [S27_MEMORY_LEVEL_NAME_052]
-相生相克
+Взаимное притяжение и подавление
 
 [S27_MEMORY_LEVEL_NAME_053]
-流星雨
+Метеоритный дождь
 
 [S27_MEMORY_LEVEL_NAME_054]
-雾里看花
+Цветы в тумане
 
 [S27_MEMORY_LEVEL_NAME_055]
-海滩激战
+Битва на пляже
 
 [S27_MEMORY_LEVEL_NAME_056]
-天降奇兵
+Десант с неба
 
 [S27_MEMORY_LEVEL_NAME_057]
-寒冰突刺
+Ледяной выпад
 
 [S27_MEMORY_LEVEL_NAME_058]
-冷藏西瓜
+Охлаждённый арбуз
 
 [S27_MEMORY_LEVEL_NAME_059]
-寒霜重击
+Морозный удар
 
 [S27_MEMORY_LEVEL_NAME_060]
-碎碎平安
+Бей посуду — к счастью
 
 [S27_MEMORY_LEVEL_NAME_061]
-寒冰导弹
+Ледяная ракета
 
 [S27_MEMORY_LEVEL_NAME_062]
-冰霜蘑菇
+Морозный гриб
 
 [S27_MEMORY_LEVEL_NAME_063]
-冰冻龙息
+Ледяное дыхание дракона
 
 [S27_MEMORY_LEVEL_NAME_064]
-圣诞前夜
+Сочельник
 
 [S27_MEMORY_LEVEL_NAME_BOSS_1]
-狮身终结者
+Сфинкс-терминатор
 
 [S27_MEMORY_LEVEL_NAME_BOSS_2]
-甲板漫步者
+Бродяга по палубе
 
 [S27_MEMORY_LEVEL_NAME_BOSS_3]
-牛车格斗者 
+Боец на бычьей повозке
 
 [S27_MEMORY_LEVEL_NAME_BOSS_4]
-明日破译者
+Дешифровщик будущего
 
 [S27_MEMORY_LEVEL_NAME_BOSS_5]
-巨龙驾驭者 
+Укротитель драконов
 
 [S27_MEMORY_LEVEL_NAME_BOSS_6]
-狂鲨潜袭者 
+Акула-налётчик
 
 [S27_MEMORY_LEVEL_NAME_BOSS_7]
-獠牙征服者
+Зомбот-бивнемастер 10000 г. до н.э.
 
 [S27_MEMORY_LEVEL_NAME_BOSS_8]
-金刚咆哮者
+Ревущий громила
 
 [S28_MEMORY_LEVEL_NAME_001]
-黄沙漫漫
+Бескрайние пески
 
 [S28_MEMORY_LEVEL_NAME_002]
-登船战役
+Абордаж
 
 [S28_MEMORY_LEVEL_NAME_003]
-夺命矿车
+Смертельная вагонетка
 
 [S28_MEMORY_LEVEL_NAME_004]
-我是植物
+Я растение
 
 [S28_MEMORY_LEVEL_NAME_005]
-钢铁洪流
+Стальной поток
 
 [S28_MEMORY_LEVEL_NAME_006]
-真菌森林
+Грибной лес
 
 [S28_MEMORY_LEVEL_NAME_007]
-古城迷踪
+Тайна древнего города
 
 [S28_MEMORY_LEVEL_NAME_008]
-日夜更替
+Смена дня и ночи
 
 [S28_MEMORY_LEVEL_NAME_009]
-健康冬泳
+Полезное зимнее плавание
 
 [S28_MEMORY_LEVEL_NAME_010]
-青蓝冰水
+Синяя ледяная вода
 
 [S28_MEMORY_LEVEL_NAME_011]
-海涛呼啸
+Рёв волн
 
 [S28_MEMORY_LEVEL_NAME_012]
-冬日派对
+Зимняя вечеринка
 
 [S28_MEMORY_LEVEL_NAME_013]
-霜冻飞雪
+Мороз и снег
 
 [S28_MEMORY_LEVEL_NAME_014]
-骨肉相连
+Кровные узы
 
 [S28_MEMORY_LEVEL_NAME_015]
-再战冰河
+Снова на леднике
 
 [S28_MEMORY_LEVEL_NAME_016]
-冰封梵音
+Застывшие напевы
 
 [S28_MEMORY_LEVEL_NAME_017]
-菇海珊梦
+Всё обновляется
 
 [S28_MEMORY_LEVEL_NAME_018]
-孤战豌豆
+Корпорация обновляется
 
 [S28_MEMORY_LEVEL_NAME_019]
-海无二神
+Проводы старого, встреча нового
 
 [S28_MEMORY_LEVEL_NAME_020]
-遗迹洪流
+Деньги рекой
 
 [S28_MEMORY_LEVEL_NAME_021]
-孤胆鲸魂
+Полная свинья-копилка
 
 [S28_MEMORY_LEVEL_NAME_022]
-贝壳舞会
+Битва слитков
 
 [S28_MEMORY_LEVEL_NAME_023]
-深海底捞
+Весной — за боевые искусства
 
 [S28_MEMORY_LEVEL_NAME_024]
-兽场斗蟹
+Пришёл бог богатства
 
 [S28_MEMORY_LEVEL_NAME_025]
-百步穿僵
+Без промаха
 
 [S28_MEMORY_LEVEL_NAME_026]
-小心脚下
+Смотри под ноги
 
 [S28_MEMORY_LEVEL_NAME_027]
-人多力量大
+Сила в числе
 
 [S28_MEMORY_LEVEL_NAME_028]
-火力压制
+Огневое подавление
 
 [S28_MEMORY_LEVEL_NAME_029]
-雷霆万钧
+Громовая мощь
 
 [S28_MEMORY_LEVEL_NAME_030]
-地爆天星
+Взрыв земли и звёзд
 
 [S28_MEMORY_LEVEL_NAME_031]
-冰力四射
+Ледяной шквал
 
 [S28_MEMORY_LEVEL_NAME_032]
-摧枯拉朽
+Сокрушительная сила
 
 [S28_MEMORY_LEVEL_NAME_033]
-尘封的记忆1
+Запылённые воспоминания 1
 
 [S28_MEMORY_LEVEL_NAME_034]
-尘封的记忆2
+Запылённые воспоминания 2
 
 [S28_MEMORY_LEVEL_NAME_035]
-尘封的记忆3
+Запылённые воспоминания 3
 
 [S28_MEMORY_LEVEL_NAME_036]
-尘封的记忆4
+Запылённые воспоминания 4
 
 [S28_MEMORY_LEVEL_NAME_037]
-尘封的记忆5
+Запылённые воспоминания 5
 
 [S28_MEMORY_LEVEL_NAME_038]
-尘封的记忆6
+Запылённые воспоминания 6
 
 [S28_MEMORY_LEVEL_NAME_039]
-尘封的记忆7
+Запылённые воспоминания 7
 
 [S28_MEMORY_LEVEL_NAME_040]
-尘封的记忆8
+Запылённые воспоминания 8
 
 [S28_MEMORY_LEVEL_NAME_041]
-排山倒海
+Сокрушительная мощь
 
 [S28_MEMORY_LEVEL_NAME_042]
-蹦极闪电战
+Банджи-блиц
 
 [S28_MEMORY_LEVEL_NAME_043]
-雪橇区
+Санная зона
 
 [S28_MEMORY_LEVEL_NAME_044]
-僵尸水族馆
+Зомби-аквариум
 
 [S28_MEMORY_LEVEL_NAME_045]
-木乃伊记忆
+Память мумии
 
 [S28_MEMORY_LEVEL_NAME_046]
-加农炮之战
+Битва пушек
 
 [S28_MEMORY_LEVEL_NAME_047]
-围栏之战
+Битва у загона
 
 [S28_MEMORY_LEVEL_NAME_048]
-冰河连连看
+Ледниковые пары
 
 [S28_MEMORY_LEVEL_NAME_049]
-单枪匹马
+В одиночку
 
 [S28_MEMORY_LEVEL_NAME_050]
-箭箭爆头
+Каждая стрела — в голову
 
 [S28_MEMORY_LEVEL_NAME_051]
-以牙还牙
+Око за око
 
 [S28_MEMORY_LEVEL_NAME_052]
-渡渡鸟历险记
+Приключения додо
 
 [S28_MEMORY_LEVEL_NAME_053]
-贪吃鳄梨
+Прожорливый Гуакодил
 
 [S28_MEMORY_LEVEL_NAME_054]
-一炮当关
+Один выстрел
 
 [S28_MEMORY_LEVEL_NAME_055]
-壮植凌云
+Растения в небесах
 
 [S28_MEMORY_LEVEL_NAME_056]
-冰雪盲盒
+Снежная коробка-сюрприз
 
 [S28_MEMORY_LEVEL_NAME_057]
-天地风霜尽
+Ушли с земли и неба ветер и иней
 
 [S28_MEMORY_LEVEL_NAME_058]
-乾坤气象和
+Мир в гармонии
 
 [S28_MEMORY_LEVEL_NAME_059]
-历添新岁月
+Календарь прибавил год
 
 [S28_MEMORY_LEVEL_NAME_060]
-春满旧山河
+Весна в старых краях
 
 [S28_MEMORY_LEVEL_NAME_061]
-梅柳芳容稚
+Сливы и ивы юны и свежи
 
 [S28_MEMORY_LEVEL_NAME_062]
-松篁老态多
+Сосны и бамбук стары
 
 [S28_MEMORY_LEVEL_NAME_063]
-屠苏成醉饮
+Пьём праздничное вино
 
 [S28_MEMORY_LEVEL_NAME_064]
-欢笑白云窝
+Смех среди облаков
 
 [S28_MEMORY_LEVEL_NAME_1]
-重核裂变
+Деление тяжёлых ядер
 
 [S28_MEMORY_LEVEL_NAME_2]
-天体风暴
+Космическая буря
 
 [S28_MEMORY_LEVEL_NAME_3]
-流星毁灭
+Метеоритная катастрофа
 
 [S28_MEMORY_LEVEL_NAME_4]
-华丽收场
+Эффектный финал
 
 [S28_MEMORY_LEVEL_NAME_5]
-末日裁决
+Судный день
 
 [S28_MEMORY_LEVEL_NAME_6]
-全面冰封
+Всё во льду
 
 [S28_MEMORY_LEVEL_NAME_7]
-聚光灯下
+В свете прожекторов
 
 [S28_MEMORY_LEVEL_NAME_8]
-万有引力
+Всемирное тяготение
 
 [S28_MEMORY_LEVEL_NAME_9]
-不进则退
+Не вперёд — значит назад
 
 [S28_MEMORY_LEVEL_NAME_10]
-眼花缭乱
+Рябит в глазах
 
 [S28_MEMORY_LEVEL_NAME_11]
-混乱时空
+Хаос времени
 
 [S28_MEMORY_LEVEL_NAME_12]
-背水一战
+Спиной к стене
 
 [S28_MEMORY_LEVEL_NAME_13]
-炙热之心
+Пылающее сердце
 
 [S28_MEMORY_LEVEL_NAME_14]
-防不胜防
+Не уследишь
 
 [S28_MEMORY_LEVEL_NAME_15]
-碧海狂潮
+Бушующее лазурное море
 
 [S28_MEMORY_LEVEL_NAME_16]
-履霜坚冰
+Иней — предвестник льда
 
 [NARRATIVE_PVZ1_S28_1_H_INTRO_1]
 {NPC_ENTER:CRAZYDAVE}{NPC_ENTER:WINNIE}{SAY:CRAZYDAVE}На газоне тихонько появились тяжеловесы
@@ -68719,55 +68719,55 @@ Z的造物
 {SAY:CRAZYDAVE}Но я не умею летать
 
 [S28_MEMORY_LEVEL_NAME_017]
-万象更新
+Всё обновляется
 
 [S28_MEMORY_LEVEL_NAME_018]
-公司换新
+Корпорация обновляется
 
 [S28_MEMORY_LEVEL_NAME_019]
-除旧迎新
+Проводы старого, встреча нового
 
 [S28_MEMORY_LEVEL_NAME_020]
-财源滚滚
+Деньги рекой
 
 [S28_MEMORY_LEVEL_NAME_021]
-猪罐满琅
+Полная свинья-копилка
 
 [S28_MEMORY_LEVEL_NAME_022]
-元宝作战
+Битва слитков
 
 [S28_MEMORY_LEVEL_NAME_023]
-习武春来
+Весной — за боевые искусства
 
 [S28_MEMORY_LEVEL_NAME_024]
-财神驾到
+Пришёл бог богатства
 
 [S29_MEMORY_LEVEL_NAME_041]
-飞龙在天
+Дракон в небе
 
 [S29_MEMORY_LEVEL_NAME_042]
-刺刺不休
+Колючки без конца
 
 [S29_MEMORY_LEVEL_NAME_043]
-星星之火
+Искра
 
 [S29_MEMORY_LEVEL_NAME_044]
-排山倒海
+Сокрушительная мощь
 
 [S29_MEMORY_LEVEL_NAME_045]
-人多势众
+Сила в числе
 
 [S29_MEMORY_LEVEL_NAME_046]
-炮火连天
+Канонада
 
 [S29_MEMORY_LEVEL_NAME_047]
-急如雷电
+Быстрее молнии
 
 [S29_MEMORY_LEVEL_NAME_048]
-步履蹒跚
+Шатающейся походкой
 
 [S29_MEMORY_LEVEL_NAME_17]
-气吞山河
+Поглотить горы и реки
 
 [DEFEAT_X_ENDLESSWEALTH]
 Убейте {NUMBER} Зомби — богов богатства
@@ -68785,124 +68785,124 @@ Z的造物
 原始大王花粘液减速
 
 [S29_MEMORY_LEVEL_NAME_001]
-炸个痛快
+Взрывай от души
 
 [S29_MEMORY_LEVEL_NAME_002]
-魔法大师
+Мастера магии
 
 [S29_MEMORY_LEVEL_NAME_003]
-忍者小队
+Отряд ниндзя
 
 [S29_MEMORY_LEVEL_NAME_004]
-头有点晕
+Голова кружится
 
 [S29_MEMORY_LEVEL_NAME_005]
-环保卫士
+Защитники природы
 
 [S29_MEMORY_LEVEL_NAME_006]
-文艺青年
+Богема
 
 [S29_MEMORY_LEVEL_NAME_007]
-能量武器
+Энергетическое оружие
 
 [S29_MEMORY_LEVEL_NAME_008]
-军火库
+Арсенал
 
 [S29_MEMORY_LEVEL_NAME_009]
-复活时刻
+Час воскрешения
 
 [S29_MEMORY_LEVEL_NAME_010]
-童心未泯
+Вечное детство
 
 [S29_MEMORY_LEVEL_NAME_011]
-勇闯西游
+Смело на Запад
 
 [S29_MEMORY_LEVEL_NAME_012]
-时空错乱
+Путаница во времени
 
 [S29_MEMORY_LEVEL_NAME_013]
-冰河世界
+Ледниковые пещеры
 
 [S29_MEMORY_LEVEL_NAME_014]
-载歌载舞
+С песнями и плясками
 
 [S29_MEMORY_LEVEL_NAME_015]
-天空之城
+Небесный город
 
 [S29_MEMORY_LEVEL_NAME_016]
-飞驰巨兽
+Мчащийся монстр
 
 [S29_MEMORY_LEVEL_NAME_017]
-未来科技
+Технологии будущего
 
 [S29_MEMORY_LEVEL_NAME_018]
-十万伏特
+Сто тысяч вольт
 
 [S29_MEMORY_LEVEL_NAME_019]
-三分王
+Король трёхочковых
 
 [S29_MEMORY_LEVEL_NAME_020]
-精英豌豆
+Элитный горох
 
 [S29_MEMORY_LEVEL_NAME_021]
-踩僵尸的蘑菇
+Грибы, топчущие зомби
 
 [S29_MEMORY_LEVEL_NAME_022]
-火力全开
+Зомбосс любит троицу
 
 [S29_MEMORY_LEVEL_NAME_023]
-我要打十个
+Один против десятерых
 
 [S29_MEMORY_LEVEL_NAME_024]
-惊声尖叫
+Крик
 
 [S29_MEMORY_LEVEL_NAME_025]
-海盗进击
+Пиратский натиск
 
 [S29_MEMORY_LEVEL_NAME_026]
-迷雾森林
+Лес в тумане
 
 [S29_MEMORY_LEVEL_NAME_027]
-公司危机
+Кризис корпорации
 
 [S29_MEMORY_LEVEL_NAME_028]
-沙滩派对
+Пляжная вечеринка
 
 [S29_MEMORY_LEVEL_NAME_029]
-万圣派对
+Вечеринка на Хэллоуин
 
 [S29_MEMORY_LEVEL_NAME_030]
-黑洞吞噬
+Поглощение чёрной дырой
 
 [S29_MEMORY_LEVEL_NAME_031]
-罗马入侵
+Римское вторжение
 
 [S29_MEMORY_LEVEL_NAME_032]
-重返家园
+Возвращение домой
 
 [S29_MEMORY_LEVEL_NAME_BOSS_1]
-气功教主
+Патриарх цигун
 
 [S29_MEMORY_LEVEL_NAME_BOSS_2]
-火药魔头1
+Пороховой демон 1
 
 [S29_MEMORY_LEVEL_NAME_BOSS_3]
-火药魔头2
+Пороховой демон 2
 
 [S29_MEMORY_LEVEL_NAME_BOSS_4]
-持刀大侠
+Мастер клинка
 
 [S29_MEMORY_LEVEL_NAME_BOSS_5]
-秃鹫战机
+Истребитель-гриф
 
 [S29_MEMORY_LEVEL_NAME_BOSS_6]
-失落飞艇
+Затерянный дирижабль
 
 [S29_MEMORY_LEVEL_NAME_BOSS_7]
-平行宇宙无畏者
+Бесстрашный параллельной вселенной
 
 [S29_MEMORY_LEVEL_NAME_BOSS_8]
-罗马无畏者
+Римский бесстрашный
 
 [STARCHALLENGE_DESTROY_X_ARMRACKS]
 Разрушьте стойки с оружием: {GRID_ITEMS}
@@ -68929,568 +68929,568 @@ Z的造物
 Уничтожьте Лавой Гуавой зомби: {NUMBER}
 
 [S29_MEMORY_LEVEL_NAME_033]
-秦兵来袭
+Воины Цинь нападают
 
 [S29_MEMORY_LEVEL_NAME_034]
-两军对垒
+Две армии лицом к лицу
 
 [S29_MEMORY_LEVEL_NAME_035]
-真假奇兵
+Настоящие и фальшивые бойцы
 
 [S29_MEMORY_LEVEL_NAME_036]
-借尸还魂
+Вселение в чужое тело
 
 [S29_MEMORY_LEVEL_NAME_037]
-荆轲献礼
+Цзин Кэ подносит дар
 
 [S29_MEMORY_LEVEL_NAME_038]
-疯狂动物
+Безумные звери
 
 [S29_MEMORY_LEVEL_NAME_039]
-将军来袭
+Генерал нападает
 
 [S29_MEMORY_LEVEL_NAME_040]
-帝王出征
+Император идёт в поход
 
 [S29_MEMORY_LEVEL_NAME_049]
-阳光危机
+Солнечный кризис
 
 [S29_MEMORY_LEVEL_NAME_050]
-智械阳流
+Поток солнца машин
 
 [S29_MEMORY_LEVEL_NAME_051]
-矿车战争
+Война вагонеток
 
 [S29_MEMORY_LEVEL_NAME_052]
-砸蛋开帽
+Разбей яйцо — сними шляпу
 
 [S29_MEMORY_LEVEL_NAME_053]
-陷阱智斗
+Схватка умов с ловушками
 
 [S29_MEMORY_LEVEL_NAME_054]
-冰疆野马
+Дикие кони ледяных земель
 
 [S29_MEMORY_LEVEL_NAME_055]
-潜沙袭岸
+Из песка на берег
 
 [S29_MEMORY_LEVEL_NAME_056]
-血战甲板
+Кровавый бой на палубе
 
 [S29_MEMORY_LEVEL_NAME_057]
-初见绿茵
+Первая встреча с газоном
 
 [S29_MEMORY_LEVEL_NAME_058]
-土豆保险
+Картофельная страховка
 
 [S29_MEMORY_LEVEL_NAME_059]
-大嘴快餐
+Фастфуд для большого рта
 
 [S29_MEMORY_LEVEL_NAME_060]
-魂归冰河
+Души возвращаются на ледник
 
 [S29_MEMORY_LEVEL_NAME_061]
-喂我僵尸
+Накорми меня зомби
 
 [S29_MEMORY_LEVEL_NAME_062]
-前线作战
+Бой на передовой
 
 [S29_MEMORY_LEVEL_NAME_063]
-反向进攻
+Обратное наступление
 
 [S29_MEMORY_LEVEL_NAME_064]
-镖宗罐影
+Дротики и тени ваз
 
 [S29_MEMORY_LEVEL_NAME_1]
-恶狼前进
+Злые волки наступают
 
 [S29_MEMORY_LEVEL_NAME_2]
-小行星带
+Пояс астероидов
 
 [S29_MEMORY_LEVEL_NAME_3]
-乌鸦坐飞机
+Ворона на самолёте
 
 [S29_MEMORY_LEVEL_NAME_4]
-龙卷风摧毁停车场
+Торнадо сносит стоянку
 
 [S29_MEMORY_LEVEL_NAME_5]
-抛体运动
+Движение брошенного тела
 
 [S29_MEMORY_LEVEL_NAME_6]
-界碑新拓
+Новые пограничные столбы
 
 [S29_MEMORY_LEVEL_NAME_7]
-拒敌千里
+Держать врага вдали
 
 [S29_MEMORY_LEVEL_NAME_8]
-诸相同辉
+Все сияют вместе
 
 [S29_MEMORY_LEVEL_NAME_9]
-绝岸防线
+Оборона у обрыва
 
 [S29_MEMORY_LEVEL_NAME_10]
-束手束脚
+Связанные по рукам и ногам
 
 [S29_MEMORY_LEVEL_NAME_11]
-龙脊震野
+Хребет дракона сотрясает земли
 
 [S29_MEMORY_LEVEL_NAME_12]
-定时炸弹
+Бомба с часовым механизмом
 
 [S29_MEMORY_LEVEL_NAME_13]
-百宝奇兵
+Чудо-воины с сокровищами
 
 [S29_MEMORY_LEVEL_NAME_14]
-防微杜渐
+Пресечь в зародыше
 
 [S29_MEMORY_LEVEL_NAME_15]
-有的放矢
+Бить точно в цель
 
 [S29_MEMORY_LEVEL_NAME_16]
-君王将相
+Правители и полководцы
 
 [S30_MEMORY_LEVEL_NAME_001]
-联合入侵
+Совместное вторжение
 
 [S30_MEMORY_LEVEL_NAME_002]
-医疗顾问
+Медицинский консультант
 
 [S30_MEMORY_LEVEL_NAME_003]
-胆怯服务
+Трусливый сервис
 
 [S30_MEMORY_LEVEL_NAME_004]
-无冕之皇
+Некоронованный король
 
 [S30_MEMORY_LEVEL_NAME_005]
-石化危机
+Угроза окаменения
 
 [S30_MEMORY_LEVEL_NAME_006]
-曲线攻城
+Осада по дуге
 
 [S30_MEMORY_LEVEL_NAME_007]
-粘性锤击
+Липкий удар молота
 
 [S30_MEMORY_LEVEL_NAME_008]
-机械斗兽
+Механические гладиаторы
 
 [S30_MEMORY_LEVEL_NAME_009]
-礼盒蛋糕
+Торт в подарочной коробке
 
 [S30_MEMORY_LEVEL_NAME_010]
-毒雾漫天
+Ядовитый туман до небес
 
 [S30_MEMORY_LEVEL_NAME_011]
-盲盒水道
+Водный путь с сюрпризами
 
 [S30_MEMORY_LEVEL_NAME_012]
-解压神器
+Антистресс
 
 [S30_MEMORY_LEVEL_NAME_013]
-节假街机
+Праздничные автоматы
 
 [S30_MEMORY_LEVEL_NAME_014]
-合金弹头
+Металлический снаряд
 
 [S30_MEMORY_LEVEL_NAME_015]
-燃游沸腾
+Кипящая игра
 
 [S30_MEMORY_LEVEL_NAME_016]
-跑酷盛宴
+Паркур-пир
 
 [S30_MEMORY_LEVEL_NAME_017]
-再入绿茵
+Снова на газоне
 
 [S30_MEMORY_LEVEL_NAME_018]
-墓间舞会
+Бал среди могил
 
 [S30_MEMORY_LEVEL_NAME_019]
-僵小事大
+Зомби мал — дело большое
 
 [S30_MEMORY_LEVEL_NAME_020]
-池边霜道
+Морозная тропа у бассейна
 
 [S30_MEMORY_LEVEL_NAME_021]
-雾中寻迹
+Следы в тумане
 
 [S30_MEMORY_LEVEL_NAME_022]
-天上地下
+На небе и под землёй
 
 [S30_MEMORY_LEVEL_NAME_023]
-登高远眺
+Взгляд с высоты
 
 [S30_MEMORY_LEVEL_NAME_024]
-顶上派对
+Вечеринка на крыше
 
 [S30_MEMORY_LEVEL_NAME_025]
-再游新春
+Снова по весеннему празднику
 
 [S30_MEMORY_LEVEL_NAME_026]
-蛋中窥僵
+Зомби в яйце
 
 [S30_MEMORY_LEVEL_NAME_027]
-神奇糖果
+Волшебные конфеты
 
 [S30_MEMORY_LEVEL_NAME_028]
-烟花大会
+Фестиваль фейерверков
 
 [S30_MEMORY_LEVEL_NAME_029]
-周年焕发
+Годовщина в новом блеске
 
 [S30_MEMORY_LEVEL_NAME_030]
-谷丰吉意
+Богатый урожай
 
 [S30_MEMORY_LEVEL_NAME_031]
-豆荚会战
+Битва стручков
 
 [S30_MEMORY_LEVEL_NAME_032]
-圣诞颂歌
+Рождественская песнь
 
 [S30_MEMORY_LEVEL_NAME_033]
-化静为动
+Из покоя — в движение
 
 [S30_MEMORY_LEVEL_NAME_034]
-力大无穷
+Безграничная сила
 
 [S30_MEMORY_LEVEL_NAME_035]
-阴阳调衡
+Равновесие инь и ян
 
 [S30_MEMORY_LEVEL_NAME_036]
-千变万化
+Тысяча перемен
 
 [S30_MEMORY_LEVEL_NAME_037]
-恶龙爆破
+Взрыв злого дракона
 
 [S30_MEMORY_LEVEL_NAME_038]
-匿影藏形
+Прячась в тенях
 
 [S30_MEMORY_LEVEL_NAME_039]
-盾牌不重要
+Щит не важен
 
 [S30_MEMORY_LEVEL_NAME_040]
-妖魔鬼怪快离开
+Демоны и призраки, прочь
 
 [S30_MEMORY_LEVEL_NAME_041]
-爱丽丝梦游仙境
+Алиса в Стране чудес
 
 [S30_MEMORY_LEVEL_NAME_042]
-三只小猪与大灰狼
+Три поросёнка и серый волк
 
 [S30_MEMORY_LEVEL_NAME_043]
-胡桃夹子和老鼠王
+Щелкунчик и Мышиный король
 
 [S30_MEMORY_LEVEL_NAME_044]
-白雪公主和七个小矮人
+Белоснежка и семь гномов
 
 [S30_MEMORY_LEVEL_NAME_045]
-天使降临我身边
+Ангел спустился ко мне
 
 [S30_MEMORY_LEVEL_NAME_046]
-童子军集结
+Сбор скаутов
 
 [S30_MEMORY_LEVEL_NAME_047]
-幼年的礼物
+Подарок из детства
 
 [S30_MEMORY_LEVEL_NAME_048]
-魔童的盛宴
+Пир чудо-ребёнка
 
 [S30_MEMORY_LEVEL_NAME_049]
-欢度六一
+Весёлый День защиты детей
 
 [S30_MEMORY_LEVEL_NAME_050]
-小鬼当家
+Один дома
 
 [S30_MEMORY_LEVEL_NAME_051]
-糖果世界
+Конфетный мир
 
 [S30_MEMORY_LEVEL_NAME_052]
-欢声笑语
+Смех и веселье
 
 [S30_MEMORY_LEVEL_NAME_053]
-童心未泯
+Вечное детство
 
 [S30_MEMORY_LEVEL_NAME_054]
-童话泡泡
+Сказочные пузыри
 
 [S30_MEMORY_LEVEL_NAME_055]
-冰凉甜蜜
+Холодная сладость
 
 [S30_MEMORY_LEVEL_NAME_056]
-漂移过弯
+Дрифт в повороте
 
 [S30_MEMORY_LEVEL_NAME_057]
-蛙泳蝶游泳
+Брасс и баттерфляй
 
 [S30_MEMORY_LEVEL_NAME_058]
-小豌豌的假期
+Каникулы горошинки
 
 [S30_MEMORY_LEVEL_NAME_059]
-冰上竞速
+Гонки на льду
 
 [S30_MEMORY_LEVEL_NAME_060]
-拦球先锋
+Авангард перехвата
 
 [S30_MEMORY_LEVEL_NAME_061]
-奥运生活不灭
+Олимпийский дух вечен
 
 [S30_MEMORY_LEVEL_NAME_062]
-玩偶盛宴
+Пир кукол
 
 [S30_MEMORY_LEVEL_NAME_063]
-路障锦标赛
+Чемпионат конусоголовых
 
 [S30_MEMORY_LEVEL_NAME_064]
-激情绿茵
+Страсти на газоне
 
 [S30_MEMORY_LEVEL_NAME_BOSS_7]
-童年漫步者2
+Бродяга детства 2
 
 [S30_MEMORY_LEVEL_NAME_BOSS_8]
-体育征服者
+Покоритель спорта
 
 [S30_MEMORY_LEVEL_NAME_BOSS_5]
-火山航行者
+Мореход вулкана
 
 [S30_MEMORY_LEVEL_NAME_BOSS_6]
-童年漫步者
+Бродяга детства
 
 [S31_MEMORY_LEVEL_NAME_BOSS_1]
-秃鹫裂空者
+Гриф, рассекающий небо
 
 [S31_MEMORY_LEVEL_NAME_001]
-吃软不吃硬
+Лаской, а не силой
 
 [S31_MEMORY_LEVEL_NAME_002]
-无风不起浪
+Нет дыма без огня
 
 [S31_MEMORY_LEVEL_NAME_003]
-不走回头路
+Без пути назад
 
 [S31_MEMORY_LEVEL_NAME_004]
-植物（？）大战僵尸
+Растения (?) против зомби
 
 [S31_MEMORY_LEVEL_NAME_005]
-新瓶装旧酒
+Старое вино в новых мехах
 
 [S31_MEMORY_LEVEL_NAME_006]
-行行出状元
+В любом деле есть мастера
 
 [S31_MEMORY_LEVEL_NAME_007]
-更上一层楼
+Ещё на этаж выше
 
 [S31_MEMORY_LEVEL_NAME_008]
-小巫见大巫
+Мелочь по сравнению
 
 [S31_MEMORY_LEVEL_NAME_009]
-小豌豌的工作日
+Рабочий день горошинки
 
 [S31_MEMORY_LEVEL_NAME_010]
-不灭迪斯科
+Вечное диско
 
 [S31_MEMORY_LEVEL_NAME_011]
-无间道
+Двойная игра
 
 [S31_MEMORY_LEVEL_NAME_012]
-罐子王牌
+Козырь из вазы
 
 [S31_MEMORY_LEVEL_NAME_013]
-我能笑到最后
+Смеётся тот, кто смеётся последним
 
 [S31_MEMORY_LEVEL_NAME_014]
-非同寻常的重力
+Необычная гравитация
 
 [S31_MEMORY_LEVEL_NAME_015]
-全日无休
+Без выходных
 
 [S31_MEMORY_LEVEL_NAME_016]
-爆米花派对
+Попкорн-вечеринка
 
 [S31_MEMORY_LEVEL_NAME_1]
-黄金之城
+Золотой город
 
 [S31_MEMORY_LEVEL_NAME_2]
-第一乐章
+Первая часть
 
 [S31_MEMORY_LEVEL_NAME_3]
-众矢之的
+Мишень для всех
 
 [S31_MEMORY_LEVEL_NAME_4]
-瞻前顾后
+Оглядываясь по сторонам
 
 [S31_MEMORY_LEVEL_NAME_5]
-冰冻三尺
+Лютый мороз
 
 [S31_MEMORY_LEVEL_NAME_6]
-净化之火
+Очищающий огонь
 
 [S31_MEMORY_LEVEL_NAME_7]
-改造计划
+План переделки
 
 [S31_MEMORY_LEVEL_NAME_8]
-运动盛宴
+Спортивный праздник
 
 [S31_MEMORY_LEVEL_NAME_9]
-化敌为友
+Из врага в друга
 
 [S31_MEMORY_LEVEL_NAME_10]
-寒冰守卫
+Ледяной страж
 
 [S31_MEMORY_LEVEL_NAME_11]
-终焉之行
+Последний путь
 
 [S31_MEMORY_LEVEL_NAME_12]
-冥府之门
+Врата преисподней
 
 [S31_MEMORY_LEVEL_NAME_13]
-明暗交锋
+Схватка света и тьмы
 
 [S31_MEMORY_LEVEL_NAME_14]
-无菇之夜
+Ночь без грибов
 
 [S31_MEMORY_LEVEL_NAME_15]
-羊入虎口
+Овца в пасти тигра
 
 [S31_MEMORY_LEVEL_NAME_16]
-双管齐下
+Двумя путями сразу
 
 [S31_MEMORY_LEVEL_NAME_017]
-夏日炎炎
+Летний зной
 
 [S31_MEMORY_LEVEL_NAME_018]
-水边霸主
+Владыка побережья
 
 [S31_MEMORY_LEVEL_NAME_019]
-鸭子遨游
+Утиное плавание
 
 [S31_MEMORY_LEVEL_NAME_020]
-贪吃鳄梨
+Прожорливый Гуакодил
 
 [S31_MEMORY_LEVEL_NAME_021]
-海边度假
+Отдых у моря
 
 [S31_MEMORY_LEVEL_NAME_022]
-钓鱼时间
+Время рыбалки
 
 [S31_MEMORY_LEVEL_NAME_023]
-搁浅海滩
+Выброшенные на берег
 
 [S31_MEMORY_LEVEL_NAME_024]
-海底入侵
+Подводное вторжение
 
 [S31_MEMORY_LEVEL_NAME_025]
-厄运金字塔
+Пирамида рока
 
 [S31_MEMORY_LEVEL_NAME_026]
-亡灵的秘宝
+Сокровища мертвецов
 
 [S31_MEMORY_LEVEL_NAME_027]
-荒芜大矿山
+Заброшенный рудник
 
 [S31_MEMORY_LEVEL_NAME_028]
-武僧集结号
+Сбор монахов
 
 [S31_MEMORY_LEVEL_NAME_029]
-明日的恐惧
+Страх будущего
 
 [S31_MEMORY_LEVEL_NAME_030]
-遗迹探险家
+Исследователь руин
 
 [S31_MEMORY_LEVEL_NAME_031]
-冰封古战场
+Замёрзшее древнее поле боя
 
 [S31_MEMORY_LEVEL_NAME_032]
-危房高速路
+Шоссе аварийных домов
 
 [S31_MEMORY_LEVEL_NAME_033]
-运动健将
+Спортсмены
 
 [S31_MEMORY_LEVEL_NAME_034]
-打飞他们
+Отправь их в полёт
 
 [S31_MEMORY_LEVEL_NAME_035]
-控场大师
+Мастера контроля
 
 [S31_MEMORY_LEVEL_NAME_036]
-十二生肖
+Двенадцать знаков зодиака
 
 [S31_MEMORY_LEVEL_NAME_037]
-不如跳舞
+Давай танцевать
 
 [S31_MEMORY_LEVEL_NAME_038]
-繁花似锦
+Цветущий сад
 
 [S31_MEMORY_LEVEL_NAME_039]
-光暗交织
+Свет и тьма
 
 [S31_MEMORY_LEVEL_NAME_040]
-动物世界
+Мир животных
 
 [S31_MEMORY_LEVEL_NAME_041]
-pH值大危机-第1天
+Кризис pH — день 1
 
 [S31_MEMORY_LEVEL_NAME_042]
-pH值大危机-第2天
+Кризис pH — день 2
 
 [S31_MEMORY_LEVEL_NAME_049]
-pH值大危机-第3天
+Стратегия в шатре — день 1
 
 [S31_MEMORY_LEVEL_NAME_044]
-pH值大危机-第4天
+Кризис pH — день 4
 
 [S31_MEMORY_LEVEL_NAME_045]
-pH值大危机-第5天
+Кризис pH — день 5
 
 [S31_MEMORY_LEVEL_NAME_046]
-pH值大危机-第6天
+Кризис pH — день 6
 
 [S31_MEMORY_LEVEL_NAME_047]
-pH值大危机-第7天
+Кризис pH — день 7
 
 [S31_MEMORY_LEVEL_NAME_048]
-pH值大危机-第8天
+Кризис pH — день 8
 
 [S31_MEMORY_LEVEL_NAME_049]
-运筹帷幄-第1天
+Стратегия в шатре — день 1
 
 [S31_MEMORY_LEVEL_NAME_050]
-运筹帷幄-第2天
+Стратегия в шатре — день 2
 
 [S31_MEMORY_LEVEL_NAME_051]
-运筹帷幄-第3天
+Стратегия в шатре — день 3
 
 [S31_MEMORY_LEVEL_NAME_052]
-运筹帷幄-第4天
+Стратегия в шатре — день 4
 
 [S31_MEMORY_LEVEL_NAME_053]
-运筹帷幄-第5天
+Стратегия в шатре — день 5
 
 [S31_MEMORY_LEVEL_NAME_054]
-运筹帷幄-第6天
+Стратегия в шатре — день 6
 
 [S31_MEMORY_LEVEL_NAME_055]
-运筹帷幄-第7天
+Стратегия в шатре — день 7
 
 [S31_MEMORY_LEVEL_NAME_056]
-运筹帷幄-第8天
+Стратегия в шатре — день 8
 
 [S31_MEMORY_LEVEL_NAME_BOSS_6]
-暴雨吟唱者
+Певец ливня
 
 [S31_MEMORY_LEVEL_NAME_BOSS_7]
-运筹帷幄者
+Стратег
 
 [S31_MEMORY_LEVEL_NAME_BOSS_2]
-记忆篡改者
+Похититель воспоминаний
 
 [S31_MEMORY_LEVEL_NAME_BOSS_3]
-巨浪漫步者
+Бродяга по волнам
 
 [S31_MEMORY_LEVEL_NAME_BOSS_4]
-噩梦降临者
+Приносящий кошмары
 
 [S31_MEMORY_LEVEL_NAME_BOSS_5]
-月夜袭击者
+Налётчик лунной ночи
 
 [S31_MEMORY_LEVEL_NAME_BOSS_9]
-罗马僵王战
+Битва с королём зомби Рима
 
 [NARRATIVE_PVZ1_S31_1_H_INTRO_1]
 {NPC_ENTER:CRAZYDAVE}{NPC_ENTER:WINNIE}{SAY:WINNIE}Ты когда-нибудь думал, что будет, если все зомби станут Гаргантюа?
@@ -69631,298 +69631,298 @@ pH值大危机-第8天
 {SAY:WINNIE}Может, он и правда разрабатывает что-то страшное, надо быть осторожнее
 
 [S31_MEMORY_LEVEL_NAME_057]
-再战罗马-第1天
+Снова в Риме — день 1
 
 [S31_MEMORY_LEVEL_NAME_058]
-再战罗马-第2天
+Снова в Риме — день 2
 
 [S31_MEMORY_LEVEL_NAME_059]
-再战罗马-第3天
+Снова в Риме — день 3
 
 [S31_MEMORY_LEVEL_NAME_060]
-再战罗马-第4天
+Снова в Риме — день 4
 
 [S31_MEMORY_LEVEL_NAME_061]
-再战罗马-第5天
+Снова в Риме — день 5
 
 [S31_MEMORY_LEVEL_NAME_062]
-再战罗马-第6天
+Снова в Риме — день 6
 
 [S31_MEMORY_LEVEL_NAME_063]
-再战罗马-第7天
+Снова в Риме — день 7
 
 [S31_MEMORY_LEVEL_NAME_064]
-再战罗马-第8天
+Снова в Риме — день 8
 
 [S31_MEMORY_LEVEL_NAME_BOSS_8]
-罗马终结者
+Римский терминатор
 
 [S32_MEMORY_LEVEL_NAME_001]
-共生藤蔓
+Лоза-симбионт
 
 [S32_MEMORY_LEVEL_NAME_002]
-荆棘丛生
+Заросли терновника
 
 [S32_MEMORY_LEVEL_NAME_003]
-融入暗影
+Слиться с тенью
 
 [S32_MEMORY_LEVEL_NAME_004]
-魔术对决
+Дуэль фокусников
 
 [S32_MEMORY_LEVEL_NAME_005]
-帝王之征
+Поход императора
 
 [S32_MEMORY_LEVEL_NAME_006]
-电闪雷鸣
+Гром и молнии
 
 [S32_MEMORY_LEVEL_NAME_007]
-寸步难行
+Ни шагу
 
 [S32_MEMORY_LEVEL_NAME_008]
-全日无休
+Без выходных
 
 [S32_MEMORY_LEVEL_NAME_009]
-重返侏罗-第1天
+Возвращение в юрский период — день 1
 
 [S32_MEMORY_LEVEL_NAME_010]
-重返侏罗-第2天
+Возвращение в юрский период — день 2
 
 [S32_MEMORY_LEVEL_NAME_011]
-重返侏罗-第3天
+Возвращение в юрский период — день 3
 
 [S32_MEMORY_LEVEL_NAME_012]
-重返侏罗-第4天
+Возвращение в юрский период — день 4
 
 [S32_MEMORY_LEVEL_NAME_013]
-重返侏罗-第5天
+Возвращение в юрский период — день 5
 
 [S32_MEMORY_LEVEL_NAME_014]
-重返侏罗-第6天
+Возвращение в юрский период — день 6
 
 [S32_MEMORY_LEVEL_NAME_015]
-重返侏罗-第7天
+Возвращение в юрский период — день 7
 
 [S32_MEMORY_LEVEL_NAME_016]
-重返侏罗-第8天
+Возвращение в юрский период — день 8
 
 [S32_MEMORY_LEVEL_NAME_017]
-2026年8月27日-午后1
+27 августа 2026 — после полудня 1
 
 [S32_MEMORY_LEVEL_NAME_018]
-2026年8月27日-午夜1
+27 августа 2026 — полночь 1
 
 [S32_MEMORY_LEVEL_NAME_019]
-2026年8月27日-午后2
+27 августа 2026 — после полудня 2
 
 [S32_MEMORY_LEVEL_NAME_020]
-2026年8月27日-午夜2
+27 августа 2026 — полночь 2
 
 [S32_MEMORY_LEVEL_NAME_021]
-丙午年七月十五-未时
+Год Бин-у, 15-й день 7-й луны — после полудня
 
 [S32_MEMORY_LEVEL_NAME_022]
-丙午年七月十五-子时
+Год Бин-у, 15-й день 7-й луны — полночь
 
 [S32_MEMORY_LEVEL_NAME_023]
-丙午年七月十五-梦魇
+Год Бин-у, 15-й день 7-й луны — кошмар
 
 [S32_MEMORY_LEVEL_NAME_024]
-中元节镇魂
+Упокоение духов в праздник Чжунъюань
 
 [S32_MEMORY_LEVEL_NAME_025]
-加勒比的回忆-第1天
+Воспоминания о Карибах — день 1
 
 [S32_MEMORY_LEVEL_NAME_026]
-加勒比的回忆-第2天
+Воспоминания о Карибах — день 2
 
 [S32_MEMORY_LEVEL_NAME_027]
-加勒比的回忆-第3天
+Воспоминания о Карибах — день 3
 
 [S32_MEMORY_LEVEL_NAME_028]
-加勒比的回忆-第4天
+Воспоминания о Карибах — день 4
 
 [S32_MEMORY_LEVEL_NAME_029]
-加勒比的回忆-第5天
+Воспоминания о Карибах — день 5
 
 [S32_MEMORY_LEVEL_NAME_030]
-加勒比的回忆-第6天
+Воспоминания о Карибах — день 6
 
 [S32_MEMORY_LEVEL_NAME_031]
-加勒比的回忆-第7天
+Воспоминания о Карибах — день 7
 
 [S32_MEMORY_LEVEL_NAME_032]
-加勒比的回忆-第8天
+Воспоминания о Карибах — день 8
 
 [S32_MEMORY_LEVEL_NAME_033]
-枫落秋原-第1天
+Клёны на осенней равнине — день 1
 
 [S32_MEMORY_LEVEL_NAME_034]
-枫落秋原-第2天
+Клёны на осенней равнине — день 2
 
 [S32_MEMORY_LEVEL_NAME_035]
-枫落秋原-第3天
+Клёны на осенней равнине — день 3
 
 [S32_MEMORY_LEVEL_NAME_036]
-枫落秋原-第4天
+Клёны на осенней равнине — день 4
 
 [S32_MEMORY_LEVEL_NAME_037]
-枫落秋原-第5天
+Клёны на осенней равнине — день 5
 
 [S32_MEMORY_LEVEL_NAME_038]
-枫落秋原-第6天
+Клёны на осенней равнине — день 6
 
 [S32_MEMORY_LEVEL_NAME_039]
-枫落秋原-第7天
+Клёны на осенней равнине — день 7
 
 [S32_MEMORY_LEVEL_NAME_040]
-枫落秋原-第8天
+Клёны на осенней равнине — день 8
 
 [S32_MEMORY_LEVEL_NAME_041]
-戴夫的荒地大开拓-第1天
+Дэйв осваивает пустошь — день 1
 
 [S32_MEMORY_LEVEL_NAME_042]
-戴夫的荒地大开拓-第2天
+Дэйв осваивает пустошь — день 2
 
 [S32_MEMORY_LEVEL_NAME_043]
-戴夫的荒地大开拓-第3天
+Дэйв осваивает пустошь — день 3
 
 [S32_MEMORY_LEVEL_NAME_044]
-戴夫的荒地大开拓-第4天
+Дэйв осваивает пустошь — день 4
 
 [S32_MEMORY_LEVEL_NAME_045]
-戴夫的荒地大开拓-第5天
+Дэйв осваивает пустошь — день 5
 
 [S32_MEMORY_LEVEL_NAME_046]
-戴夫的荒地大开拓-第6天
+Дэйв осваивает пустошь — день 6
 
 [S32_MEMORY_LEVEL_NAME_047]
-戴夫的荒地大开拓-第7天
+Дэйв осваивает пустошь — день 7
 
 [S32_MEMORY_LEVEL_NAME_048]
-戴夫的荒地大开拓-第8天
+Дэйв осваивает пустошь — день 8
 
 [S32_MEMORY_LEVEL_NAME_049]
-秋高气爽-第1天
+Ясная осень — день 1
 
 [S32_MEMORY_LEVEL_NAME_050]
-秋高气爽-第2天
+Ясная осень — день 2
 
 [S32_MEMORY_LEVEL_NAME_051]
-秋高气爽-第3天
+Ясная осень — день 3
 
 [S32_MEMORY_LEVEL_NAME_052]
-秋高气爽-第4天
+Ясная осень — день 4
 
 [S32_MEMORY_LEVEL_NAME_053]
-秋高气爽-第5天
+Ясная осень — день 5
 
 [S32_MEMORY_LEVEL_NAME_054]
-秋高气爽-第6天
+Ясная осень — день 6
 
 [S32_MEMORY_LEVEL_NAME_055]
-秋高气爽-第7天
+Ясная осень — день 7
 
 [S32_MEMORY_LEVEL_NAME_056]
-秋高气爽-第8天
+Ясная осень — день 8
 
 [S32_MEMORY_LEVEL_NAME_057]
-探月之行-第1天
+Полёт на Луну — день 1
 
 [S32_MEMORY_LEVEL_NAME_058]
-探月之行-第2天
+Полёт на Луну — день 2
 
 [S32_MEMORY_LEVEL_NAME_059]
-探月之行-第3天
+Полёт на Луну — день 3
 
 [S32_MEMORY_LEVEL_NAME_060]
-探月之行-第4天
+Полёт на Луну — день 4
 
 [S32_MEMORY_LEVEL_NAME_061]
-探月之行-第5天
+Полёт на Луну — день 5
 
 [S32_MEMORY_LEVEL_NAME_062]
-探月之行-第6天
+Полёт на Луну — день 6
 
 [S32_MEMORY_LEVEL_NAME_063]
-探月之行-第7天
+Полёт на Луну — день 7
 
 [S32_MEMORY_LEVEL_NAME_064]
-探月之行-第8天
+Полёт на Луну — день 8
 
 [S32_MEMORY_LEVEL_NAME_BOSS_6]
-荒原飞掠者
+Летун над пустошью
 
 [S32_MEMORY_LEVEL_NAME_BOSS_7]
-秃鹫裂空者
+Гриф, рассекающий небо
 
 [S32_MEMORY_LEVEL_NAME_BOSS_8]
-探月旅行者
+Лунный путешественник
 
 [S32_MEMORY_LEVEL_NAME_1]
-猛虎下山
+Тигр спускается с гор
 
 [S32_MEMORY_LEVEL_NAME_2]
-冷若冰霜
+Холоднее льда
 
 [S32_MEMORY_LEVEL_NAME_3]
-寒风焰影
+Холодный ветер и тени пламени
 
 [S32_MEMORY_LEVEL_NAME_4]
-高能预警
+Внимание: высокая энергия
 
 [S32_MEMORY_LEVEL_NAME_5]
-倍增计划
+План удвоения
 
 [S32_MEMORY_LEVEL_NAME_6]
-因敌取资
+Брать ресурсы у врага
 
 [S32_MEMORY_LEVEL_NAME_7]
-完美搭档
+Идеальные напарники
 
 [S32_MEMORY_LEVEL_NAME_8]
-落子无悔
+Ход назад не берут
 
 [S32_MEMORY_LEVEL_NAME_9]
-一汐之间
+За один прилив
 
 [S32_MEMORY_LEVEL_NAME_10]
-牛仔很忙
+Ковбой занят
 
 [S32_MEMORY_LEVEL_NAME_11]
-兵临城下
+Враг у ворот
 
 [S32_MEMORY_LEVEL_NAME_12]
-侧身避锋
+Уклониться от удара
 
 [S32_MEMORY_LEVEL_NAME_13]
-浮空城市
+Парящий город
 
 [S32_MEMORY_LEVEL_NAME_14]
-命悬一线
+На волоске
 
 [S32_MEMORY_LEVEL_NAME_15]
-祸从天降
+Беда с неба
 
 [S32_MEMORY_LEVEL_NAME_16]
-同归于尽
+Погибнуть вместе
 
 [S32_MEMORY_LEVEL_NAME_BOSS_9]
-天籁之音
+Небесная музыка
 
 [S32_MEMORY_LEVEL_NAME_BOSS_1]
-剧团操纵者
+Кукловод труппы
 
 [S32_MEMORY_LEVEL_NAME_BOSS_2]
-金刚咆哮者
+Ревущий громила
 
 [S32_MEMORY_LEVEL_NAME_BOSS_3]
-循环演唱者
+Певец по кругу
 
 [S32_MEMORY_LEVEL_NAME_BOSS_4]
-骸骨沉船者
+Хозяин затонувшего корабля
 
 [S32_MEMORY_LEVEL_NAME_BOSS_5]
-枫原航行者
+Мореход кленовой равнины
 
 [NARRATIVE_PVZ1_S32_2_H_INTRO_1]
 {NPC_ENTER:CRAZYDAVE}{NPC_ENTER:WINNIE}{SAY:WINNIE}Обнаружены аномальные колебания пространства-времени, передний двор ходит ходуном
@@ -70087,55 +70087,55 @@ pH值大危机-第8天
 Уничтожьте {GRID_ITEMS} фургонов с мороженым
 
 [S30_MEMORY_LEVEL_NAME_1]
-电磁感应
+Электромагнитная индукция
 
 [S30_MEMORY_LEVEL_NAME_2]
-冰火交融
+Лёд и пламя
 
 [S30_MEMORY_LEVEL_NAME_3]
-推进运动
+Продвижение
 
 [S30_MEMORY_LEVEL_NAME_4]
-蚂蚁吞象
+Муравей глотает слона
 
 [S30_MEMORY_LEVEL_NAME_5]
-驱虎吞狼
+Натравить тигра на волка
 
 [S30_MEMORY_LEVEL_NAME_6]
-引僵入阵
+Заманить зомби в строй
 
 [S30_MEMORY_LEVEL_NAME_7]
-孤注一掷
+Ва-банк
 
 [S30_MEMORY_LEVEL_NAME_8]
-以僵制僵
+Зомби против зомби
 
 [S30_MEMORY_LEVEL_NAME_9]
-雾都奇案
+Загадка туманного города
 
 [S30_MEMORY_LEVEL_NAME_10]
-以爆制暴
+Взрыв против насилия
 
 [S30_MEMORY_LEVEL_NAME_11]
-斗破苍穹
+Пронзить небеса
 
 [S30_MEMORY_LEVEL_NAME_12]
-泰坦之躯
+Тело титана
 
 [S30_MEMORY_LEVEL_NAME_13]
-旁敲侧击
+Намёками
 
 [S30_MEMORY_LEVEL_NAME_14]
-不足回旋
+Негде развернуться
 
 [S30_MEMORY_LEVEL_NAME_15]
-弹弹不休
+Прыгают без конца
 
 [S30_MEMORY_LEVEL_NAME_16]
-怒风狂澜
+Яростный ветер и волны
 
 [S30_MEMORY_LEVEL_NAME_17]
-重返现代
+Возвращение в современность
 
 [NARRATIVE_PVZ1_S30_1_H_INTRO_1]
 {NPC_ENTER:CRAZYDAVE}{NPC_ENTER:WINNIE}{SAY:CRAZYDAVE}Гриб-магнит притягивает железо, Электрический горохострел бьёт наповал — это электромагнитная индукция?
@@ -70330,16 +70330,16 @@ pH值大危机-第8天
 Уничтожьте {GRID_ITEMS} тыквенных домиков
 
 [S30_MEMORY_LEVEL_NAME_BOSS_1]
-追击终结者
+Терминатор Погони
 
 [S30_MEMORY_LEVEL_NAME_BOSS_2]
-蒸汽格斗者
+Паровой боец
 
 [S30_MEMORY_LEVEL_NAME_BOSS_3]
-周年破译者
+Дешифровщик годовщины
 
 [S30_MEMORY_LEVEL_NAME_BOSS_4]
-节日灭碎者
+Праздничный сокрушитель
 
 [CHALLENGE_DESTROY_SPEAKER]
 Уничтожьте {GRID_ITEMS} колонок
@@ -71267,52 +71267,52 @@ pH值大危机-第8天
 Дэн-дэн-дон
 
 [S15_MEMORY_LEVEL_NAME_001_H]
-疯狂炸鸡
+Безумная жареная курица
 
 [S15_MEMORY_LEVEL_NAME_002_H]
-钢铁洪流
+Стальной поток
 
 [S15_MEMORY_LEVEL_NAME_003_H]
-步坦协同
+Пехота и танки
 
 [S15_MEMORY_LEVEL_NAME_004_H]
-看星星
+Смотрим на звёзды
 
 [S15_MEMORY_LEVEL_NAME_005_H]
-冷冰冰
+Ледяной холод
 
 [S15_MEMORY_LEVEL_NAME_006_H]
-工业革命
+Промышленная революция
 
 [S15_MEMORY_LEVEL_NAME_007_H]
-贵族气质
+Аристократизм
 
 [S15_MEMORY_LEVEL_NAME_008_H]
-开拓精神
+Дух первопроходцев
 
 [S15_MEMORY_LEVEL_NAME_009_H]
-迷雾骑兵
+Кавалерия в тумане
 
 [S15_MEMORY_LEVEL_NAME_010_H]
-印第安纳僵斯
+Индиана Зомбс
 
 [S15_MEMORY_LEVEL_NAME_011_H]
-原始神秘僵尸王
+Первобытный таинственный король зомби
 
 [S15_MEMORY_LEVEL_NAME_012_H]
-坚果保龄球
+Боулинг орехами
 
 [S15_MEMORY_LEVEL_NAME_013_H]
-摇滚说唱新世代
+Новое поколение рока и рэпа
 
 [S15_MEMORY_LEVEL_NAME_014_H]
-海王游戏
+Игры морского царя
 
 [S15_MEMORY_LEVEL_NAME_015_H]
-僵权力
+Власть зомби
 
 [S15_MEMORY_LEVEL_NAME_016_H]
-黎明前的闪电
+Молния перед рассветом
 
 [S8_MEMORY_LEVEL_NAME_NORMALBOSS]
 Нападение Зомбосса
@@ -93311,364 +93311,364 @@ x{NUM}
 领奖期结束后，所有未领取的奖励会在登陆时进行补发。
 
 [S34_MEMORY_LEVEL_NAME_009]
-鸡不可失
+Курицу не упусти
 
 [S34_MEMORY_LEVEL_NAME_010]
-数一数二
+Один из лучших
 
 [S34_MEMORY_LEVEL_NAME_011]
-切他中路
+Режь по центру
 
 [S34_MEMORY_LEVEL_NAME_012]
-开罐有喜
+Открой вазу — будет радость
 
 [S34_MEMORY_LEVEL_NAME_013]
-那我问你
+Тогда я спрошу
 
 [S34_MEMORY_LEVEL_NAME_014]
-献上礼炮
+Салют в вашу честь
 
 [S34_MEMORY_LEVEL_NAME_015]
-坟头蹦迪
+Дискотека на могиле
 
 [S34_MEMORY_LEVEL_NAME_016]
-我这样的小人物
+Такой маленький человек, как я
 
 [S34_MEMORY_LEVEL_NAME_BOSS_2]
-牛仔很忙
+Ковбой занят
 
 [S34_MEMORY_W2_DESC_1]
-鸡不可失
+Курицу не упусти
 
 [S34_MEMORY_W2_DESC_2]
-数一数二
+Один из лучших
 
 [S34_MEMORY_W2_DESC_3]
-切他中路
+Режь по центру
 
 [S34_MEMORY_W2_DESC_4]
-开罐有喜
+Открой вазу — будет радость
 
 [S34_MEMORY_W2_DESC_5]
-那我问你
+Тогда я спрошу
 
 [S34_MEMORY_W2_DESC_6]
-献上礼炮
+Салют в вашу честь
 
 [S34_MEMORY_W2_DESC_7]
-坟头蹦迪
+Дискотека на могиле
 
 [S34_MEMORY_W2_DESC_8]
-我这样的小人物
+Такой маленький человек, как я
 
 [S34_MEMORY_W2_DESC_9]
-牛仔很忙
+Ковбой занят
 
 [S34_MEMORY_W2_L1_GOAL_1]
-用地刺击败12只僵尸
+Победите Колючкой 12 зомби
 
 [S34_MEMORY_W2_L3_GOAL_1]
-用菜问击败16只僵尸
+Победите Капустой-боксёром 16 зомби
 
 [S34_MEMORY_W2_L4_GOAL_1]
-用菜问击败4只僵尸
+Победите Капустой-боксёром 4 зомби
 
 [S34_MEMORY_W2_L7_GOAL_1]
-摧毁10个墓碑
+Уничтожьте 10 надгробий
 
 [S34_MEMORY_LEVEL_NAME_017]
-地雷战
+Минная война
 
 [S34_MEMORY_LEVEL_NAME_018]
-拒绝推销
+Нет навязанным покупкам
 
 [S34_MEMORY_LEVEL_NAME_019]
-舞力全开
+Танцуем на всю
 
 [S34_MEMORY_LEVEL_NAME_020]
-愤怒的坚果
+Злые орехи
 
 [S34_MEMORY_LEVEL_NAME_021]
-莓完莓了
+Ягоды без конца
 
 [S34_MEMORY_LEVEL_NAME_022]
-冰雪奇缘
+Холодное сердце
 
 [S34_MEMORY_LEVEL_NAME_023]
-王从天降愤怒狰狞
+Король с неба, яростный и грозный
 
 [S34_MEMORY_LEVEL_NAME_024]
-赋能、重构、演进、跃迁
+Усиление, перестройка, развитие, скачок
 
 [S34_MEMORY_LEVEL_NAME_BOSS_3]
-木乃伊归来
+Возвращение мумии
 
 [S34_MEMORY_W3_DESC_1]
-地雷战
+Минная война
 
 [S34_MEMORY_W3_DESC_2]
-拒绝推销
+Нет навязанным покупкам
 
 [S34_MEMORY_W3_DESC_3]
-舞力全开
+Танцуем на всю
 
 [S34_MEMORY_W3_DESC_4]
-愤怒的坚果
+Злые орехи
 
 [S34_MEMORY_W3_DESC_5]
-莓完莓了
+Ягоды без конца
 
 [S34_MEMORY_W3_DESC_6]
-冰雪奇缘
+Холодное сердце
 
 [S34_MEMORY_W3_DESC_7]
-王从天降愤怒狰狞
+Король с неба, яростный и грозный
 
 [S34_MEMORY_W3_DESC_8]
-赋能、重构、演进、跃迁
+Усиление, перестройка, развитие, скачок
 
 [S34_MEMORY_W3_DESC_9]
-木乃伊归来
+Возвращение мумии
 
 [S34_MEMORY_W3_L1_GOAL_1]
-用土豆地雷击败8只僵尸
+Победите Картофельной миной 8 зомби
 
 [S34_MEMORY_W3_L6_GOAL_1]
-用火爆辣椒击败12只僵尸
+Победите Халапеньо 12 зомби
 
 [S34_MEMORY_W3_L9_GOAL_1]
-用卷心菜投手击败12只僵尸
+Победите Капустопультой 12 зомби
 
 [S34_MEMORY_HARD_NAME_013]
-请勿开盒
+Не открывать коробку
 
 [S34_MEMORY_HARD_DESC_013]
-请勿开盒
+Не открывать коробку
 
 [S34_MEMORY_HARD_MODE_013]
-跳板拆弹
+Трамплины и разминирование
 
 [S34_MEMORY_HARD_MODE_DESC_013]
-跳板会把可弹起的僵尸送入后方阵地。
+Трамплины забрасывают подходящих зомби в ваш тыл.
 
 [S34_MEMORY_HARD_NAME_017]
-挪一挪再开火
+Подвинь — и огонь
 
 [S34_MEMORY_HARD_DESC_017]
-挪一挪再开火
+Подвинь — и огонь
 
 [S34_MEMORY_LEVEL_NAME_025]
-又是电磁盾
+Опять электрощит
 
 [S34_MEMORY_LEVEL_NAME_026]
-保护小葵刻不容缓
+Защитить подсолнушек — немедленно
 
 [S34_MEMORY_LEVEL_NAME_027]
-想你了
+Скучаю по тебе
 
 [S34_MEMORY_LEVEL_NAME_028]
-开心消消僵
+Весёлое уничтожение зомби
 
 [S34_MEMORY_LEVEL_NAME_029]
-变装舞会
+Маскарад
 
 [S34_MEMORY_LEVEL_NAME_030]
-狂奔到腐烂就好
+Бежать, пока не сгниёшь
 
 [S34_MEMORY_LEVEL_NAME_031]
-鸦口脱险
+Из клюва вороны
 
 [S34_MEMORY_LEVEL_NAME_032]
-吃饱啦
+Наелся
 
 [S34_MEMORY_LEVEL_NAME_BOSS_4]
-轻松一刻
+Минутка отдыха
 
 [S34_MEMORY_W4_DESC_1]
-又是电磁盾
+Опять электрощит
 
 [S34_MEMORY_W4_DESC_2]
-保护小葵刻不容缓
+Защитить подсолнушек — немедленно
 
 [S34_MEMORY_W4_DESC_3]
-想你了
+Скучаю по тебе
 
 [S34_MEMORY_W4_DESC_4]
-开心消消僵
+Весёлое уничтожение зомби
 
 [S34_MEMORY_W4_DESC_5]
-变装舞会
+Маскарад
 
 [S34_MEMORY_W4_DESC_6]
-狂奔到腐烂就好
+Бежать, пока не сгниёшь
 
 [S34_MEMORY_W4_DESC_7]
-鸦口脱险
+Из клюва вороны
 
 [S34_MEMORY_W4_DESC_8]
-吃饱啦
+Наелся
 
 [S34_MEMORY_W4_DESC_9]
-轻松一刻
+Минутка отдыха
 
 [S34_MEMORY_W4_L2_GOAL_1]
-不损失小推车
+Не потеряйте газонокосилки
 
 [S34_MEMORY_W4_L4_GOAL_2]
-用大喷菇击败8只僵尸
+Победите Дымогрибом 8 зомби
 
 [S34_MEMORY_W4_L5_GOAL_1]
-用玉米加农炮击败18只僵尸
+Победите Кукурузной пушкой 18 зомби
 
 [S34_MEMORY_W4_AIRDROP_WARNING]
-小鬼即将空降！
+Сейчас высадятся бесы!
 
 [S34_MEMORY_W4_L9_GOAL_1]
-用樱桃炸弹击败8只僵尸
+Победите Вишнёвой бомбой 8 зомби
 
 [S34_MEMORY_LEVEL_NAME_BOSS_1]
-加勒比僵尸
+Карибские зомби
 
 [S34_MEMORY_W1_DESC_9]
-加勒比僵尸
+Карибские зомби
 
 [S34_MEMORY_LEVEL_NAME_001]
-隐藏关卡0xFF
+Скрытый уровень 0xFF
 
 [S34_MEMORY_LEVEL_NAME_002]
-拆弹专家
+Сапёр
 
 [S34_MEMORY_LEVEL_NAME_003]
-僵尸穿镜过
+Зомби сквозь зеркало
 
 [S34_MEMORY_LEVEL_NAME_004]
-今夜星光灿烂
+Сегодня звёзды сияют
 
 [S34_MEMORY_LEVEL_NAME_005]
-桶里有惊喜
+В бочке сюрприз
 
 [S34_MEMORY_LEVEL_NAME_006]
-这池子长地了
+В бассейне выросла земля
 
 [S34_MEMORY_LEVEL_NAME_007]
-后门也来客
+И с чёрного хода гости
 
 [S34_MEMORY_LEVEL_NAME_008]
-火鸡快跑
+Беги, индейка
 
 [S34_MEMORY_W1_DESC_1]
-回忆之旅第256天
+Путешествие в прошлое — день 256
 
 [S34_MEMORY_W1_DESC_2]
-拆弹专家
+Сапёр
 
 [S34_MEMORY_W1_DESC_3]
-僵尸穿镜过
+Зомби сквозь зеркало
 
 [S34_MEMORY_W1_DESC_4]
-今夜星光灿烂
+Сегодня звёзды сияют
 
 [S34_MEMORY_W1_DESC_5]
-桶里有惊喜
+В бочке сюрприз
 
 [S34_MEMORY_W1_DESC_6]
-这池子长地了
+В бассейне выросла земля
 
 [S34_MEMORY_W1_DESC_7]
-后门也来客
+И с чёрного хода гости
 
 [S34_MEMORY_W1_DESC_8]
-火鸡快跑
+Беги, индейка
 
 [S34_MEMORY_W1_PROTECT_ALL]
-保护全部3只火鸡
+Сберегите всех 3 индеек
 
 [S34_MEMORY_W3_PROTECTOR_NOTICE]
-电磁盾发生器来袭！脉冲黄桃种在侧边可使发生器暂时停机。
+Генераторы электрощита нападают! Импульсный персик сбоку ненадолго отключает генератор.
 
 [S34_MEMORY_W3_REWORK_BUS_WARNING]
-校车即将进场。
+Сейчас въедет школьный автобус.
 
 [S34_MEMORY_W3_L5_STRAWBERRY_GOAL]
-用{NAME}击败{NUMBER}只僵尸
+Победите растением «{NAME}» {NUMBER} зомби
 
 [S34_MEMORY_W3_L5_STRAWBERRY_INTRO]
-点击草莓发射，果实越大威力越强。
+Нажмите на Клубнику, чтобы выстрелить: чем крупнее ягода, тем сильнее.
 
 [S34_MEMORY_W3_L5_MECH_INTRO]
-机甲来袭！脉冲黄桃可使其暂时停机。
+Мехи нападают! Импульсный персик ненадолго их отключает.
 
 [S34_MEMORY_W3_L5_FAST_WARNING]
-沙尘暴来袭！大丽菊可减缓落地僵尸。
+Песчаная буря! Георгин замедляет приземлившихся зомби.
 
 [S34_MEMORY_W3_L5_GRAVE_WARNING]
-墓碑即将出兵，清碑可减少增援。
+Из надгробий сейчас выйдут зомби — уничтожьте надгробия, чтобы подкреплений было меньше.
 
 [S34_MEMORY_W3_L6_GOLD_NOTICE]
-植物占领黄金地砖可持续产出阳光。
+Растение на золотой плитке постоянно даёт солнце.
 
 [S34_MEMORY_W3_L6_TIRE_NOTICE]
-地刺和钢地刺可扎破冰车轮胎。
+Колючка и Каменная колючка прокалывают шины ледяной машины.
 
 [S34_MEMORY_W3_REWORK_ROOF_WARNING]
-沙尘暴即将来袭！
+Надвигается песчаная буря!
 
 [S34_MEMORY_W3_L7_JUMP_NOTICE]
-叶子保护伞可弹走跳板抛来的僵尸。
+Лист-зонтик отбрасывает зомби с трамплинов.
 
 [S34_MEMORY_W3_L7_BUNGEE_NOTICE]
-蹦极来袭！用叶子保护伞保护植物。
+Зомби на банджи! Защитите растения Листом-зонтиком.
 
 [S34_MEMORY_W3_REWORK_RAIL_WARNING]
-重型僵尸即将来袭！
+Сейчас придут тяжёлые зомби!
 
 [S34_MEMORY_W3_L8_EVOLUTION_NOTICE]
-能量豆可让宇宙植物进化。
+Удобрение заставляет космические растения эволюционировать.
 
 [S34_MEMORY_W3_L8_BLADE_NOTICE]
-宇宙坚果传送就绪时可逃脱剑客处决。
+Когда телепорт Космического ореха готов, он уходит от казни фехтовальщика.
 
 [S34_MEMORY_W3_L8_SUPERNOVA_NOTICE]
-双子超新星来袭！小心同化、吸走同类和后场小鬼。
+Сверхновая-близнецы нападает! Берегитесь уподобления, похищения растений одного вида и бесов в тылу.
 
 [S34_MEMORY_W4_N2_STONE_HUNTER]
-遗迹猎人即将荡入场地！
+Сейчас на поле залетит охотник за реликвиями!
 
 [S34_MEMORY_W4_L3_GOAL_1]
-用旋转芜菁击败20只僵尸
+Победите Вращающейся репой 20 зомби
 
 [S34_MEMORY_W4_L3_NOTICE_EMP]
-上路即将出现电磁盾僵尸！
+В верхнем ряду сейчас появятся зомби с электрощитом!
 
 [S34_MEMORY_W4_L3_NOTICE_EMP_BOTTOM]
-下路即将出现电磁盾僵尸！
+В нижнем ряду сейчас появятся зомби с электрощитом!
 
 [S34_MEMORY_W4_L5_PIANO]
-钢琴僵尸即将进场！
+Сейчас появится зомби-пианист!
 
 [S34_MEMORY_W4_L5_PARROT]
-鹦鹉会抓走植物，可用三叶草吹走。
+Попугаи уносят растения — сдувайте их Сдувером.
 
 [S34_MEMORY_W4_L6_NOTICE_9]
-使用火焰子弹消灭雪球！
+Растапливайте снежки огненными снарядами!
 
 [S34_MEMORY_W4_L7_RISE2]
-8秒后，未清除的墓碑将冒出僵尸！
+Через 8 секунд из оставшихся надгробий выйдут зомби!
 
 [S34_MEMORY_W4_L7_CROW6]
-小心乌鸦叼走你的植物！注意使用三叶草！
+Осторожно, вороны уносят растения! Не забывайте про Сдувер!
 
 [S34_MEMORY_W4_L7_RISE7]
-8秒后，未清除的墓碑将冒出僵尸！
+Через 8 секунд из оставшихся надгробий выйдут зомби!
 
 [S34_MEMORY_W4_L7_CROW9]
-小心乌鸦叼走你的植物！注意使用三叶草！
+Осторожно, вороны уносят растения! Не забывайте про Сдувер!
 
 [S34_MEMORY_W4_L7_RISE11]
-8秒后，未清除的墓碑将冒出僵尸！
+Через 8 секунд из оставшихся надгробий выйдут зомби!
 
 [S34_MEMORY_W4_L7_GRAVE]
-墓碑即将再次生长！
+Надгробия сейчас вырастут снова!
 
 
 [MANGOFIER]
@@ -93950,505 +93950,505 @@ x{NUM}
 Утаскивает растения цепями и мешком из волшебного инея. Если во время поимки разрушить мешок огненной атакой, он навсегда теряет эту способность.
 
 [S34_MEMORY_HARD_NAME_001]
-危险乘客
+Опасный пассажир
 
 [S34_MEMORY_HARD_DESC_001]
-危险乘客
+Опасный пассажир
 
 [S34_MEMORY_HARD_MODE_001]
-矿车调度
+Управление вагонетками
 
 [S34_MEMORY_HARD_MODE_DESC_001]
-移动矿车可以调整植物的攻击路线。
+Двигая вагонетки, можно менять линию атаки растений.
 
 [S34_MEMORY_HARD_NAME_002]
-这个僵尸有点冷
+Этот зомби холодноват
 
 [S34_MEMORY_HARD_DESC_002]
-这个僵尸有点冷
+Этот зомби холодноват
 
 [S34_MEMORY_HARD_MODE_002]
-炮击救援
+Огневая поддержка
 
 [S34_MEMORY_HARD_MODE_DESC_002]
-攻击可以解冻被冰封的植物和僵尸。
+Атаки размораживают замороженные растения и зомби.
 
 [S34_MEMORY_HARD_NAME_003]
-拆迁专家
+Мастер сноса
 
 [S34_MEMORY_HARD_DESC_003]
-拆迁专家
+Мастер сноса
 
 [S34_MEMORY_HARD_MODE_003]
-拆营截援
+Снести лагерь, перехватить подкрепления
 
 [S34_MEMORY_HARD_MODE_DESC_003]
-远处的帐篷会不断派出增援。
+Дальние палатки постоянно высылают подкрепления.
 
 [S34_MEMORY_HARD_NAME_004]
-我勒个豆
+Вот это горох
 
 [S34_MEMORY_HARD_DESC_004]
-我勒个豆
+Вот это горох
 
 [S34_MEMORY_HARD_MODE_004]
-瓷砖联动
+Связь плиток
 
 [S34_MEMORY_HARD_MODE_DESC_004]
-喂豆可让同色瓷砖上的植物一同发动大招。
+Удобрение заставляет растения на плитках одного цвета применить суперудар вместе.
 
 [S34_MEMORY_HARD_BANANA_KILLS]
-用香蕉火箭炮消灭{NUMBER}只僵尸
+Уничтожьте Банановой ракетницей {NUMBER} зомби
 
 [S34_MEMORY_HARD_REPEATER_KILLS]
-用双发射手消灭{NUMBER}个僵尸
+Уничтожьте Двойным горохострелом {NUMBER} зомби
 
 [S34_MEMORY_HARD_DESTROY_RACKS]
-亲手摧毁{GRID_ITEMS}个武器架；被僵尸取走的不计入
+Сами уничтожьте {GRID_ITEMS} стоек с оружием; взятые зомби не в счёт
 
 [S34_MEMORY_HARD_HAMMER_KILLS]
-消灭{NUMBER}个持锤僵尸；须留架让僵尸取锤
+Уничтожьте {NUMBER} зомби с молотом; оставьте стойки, чтобы зомби брали молоты
 
 [S34_MEMORY_HARD_DESTROY_GRAVES]
-清除{GRID_ITEMS}座墓碑
+Уничтожьте {GRID_ITEMS} надгробий
 
 [S34_MEMORY_HARD_STORM_KILLS]
-消灭{NUMBER}个沙尘暴送来的僵尸
+Уничтожьте {NUMBER} зомби, принесённых песчаной бурей
 
 [S34_MEMORY_HARD_KILL_THREEPEATER]
-用三线射手消灭{NUMBER}个僵尸
+Уничтожьте Тристрелом {NUMBER} зомби
 
 [S34_MEMORY_HARD_KILL_STARFRUIT]
-用杨桃消灭{NUMBER}个僵尸
+Уничтожьте Звёздным фруктом {NUMBER} зомби
 
 [S34_MEMORY_HARD_KILL_COBCANNON]
-用玉米加农炮消灭{NUMBER}个僵尸
+Уничтожьте Кукурузной пушкой {NUMBER} зомби
 
 [S34_MEMORY_HARD_NAME_005]
-菇菇嘎嘎
+Гриб-гриб-га-га
 
 [S34_MEMORY_HARD_DESC_005]
-菇菇嘎嘎
+Гриб-гриб-га-га
 
 [S34_MEMORY_HARD_MODE_005]
-阳光菇保卫战
+Оборона Солнечных грибов
 
 [S34_MEMORY_HARD_MODE_DESC_005]
-阳光类植物不可选带且墓碑会反复出土并出怪。
+Солнечные растения брать нельзя, а надгробия раз за разом появляются и выпускают зомби.
 
 [S34_MEMORY_HARD_NAME_006]
-火中做自己
+Быть собой в огне
 
 [S34_MEMORY_HARD_DESC_006]
-火中做自己
+Быть собой в огне
 
 [S34_MEMORY_HARD_MODE_006]
-机甲与火道
+Мехи и огненные дорожки
 
 [S34_MEMORY_HARD_MODE_DESC_006]
-火砖会灼烧整行植物且机甲能推动植物。
+Огненные плитки обжигают растения во всём ряду, а мехи толкают растения.
 
 [S34_MEMORY_HARD_NAME_007]
-最好的六个人
+Лучшая шестёрка
 
 [S34_MEMORY_HARD_DESC_007]
-最好的六个人
+Лучшая шестёрка
 
 [S34_MEMORY_HARD_MODE_007]
-矿车
+Вагонетки
 
 [S34_MEMORY_HARD_MODE_DESC_007]
-上下拖动矿车可让同排植物一起换行。
+Двигая вагонетку вверх-вниз, можно сменить ряд всем растениям на ней.
 
 [S34_MEMORY_HARD_NAME_008]
-保卫向日葵（原版）
+Защити Подсолнух (оригинал)
 
 [S34_MEMORY_HARD_DESC_008]
-保卫向日葵（原版）
+Защити Подсолнух (оригинал)
 
 [S34_MEMORY_HARD_MODE_008]
-向日葵保卫战
+Оборона Подсолнухов
 
 [S34_MEMORY_HARD_MODE_DESC_008]
-阳光植物不可选带且魔镜可传送僵尸与子弹。
+Солнечные растения брать нельзя, а волшебные зеркала переносят зомби и снаряды.
 
 [S34_MEMORY_HARD_NAME_009]
-雾里看花
+Цветы в тумане
 
 [S34_MEMORY_HARD_DESC_009]
-雾里看花
+Цветы в тумане
 
 [S34_MEMORY_HARD_MODE_009]
-迷雾守线
+Оборона в тумане
 
 [S34_MEMORY_HARD_MODE_DESC_009]
-盗贼会隐身且前线植物会受到巫师和剑客干扰。
+Воры становятся невидимыми, а растения на передовой мешают колдуны и фехтовальщики.
 
 [S34_MEMORY_HARD_NAME_010]
-无间道
+Двойная игра
 
 [S34_MEMORY_HARD_DESC_010]
-无间道
+Двойная игра
 
 [S34_MEMORY_HARD_MODE_010]
-借敌挡敌
+Врагом против врага
 
 [S34_MEMORY_HARD_MODE_DESC_010]
-僵尸吃掉魅惑菇后会转为友军。
+Зомби, съевший Гипногриб, переходит на вашу сторону.
 
 [S34_MEMORY_HARD_SPIKE_KILLS_010]
-使用地刺击杀{NUMBER}只僵尸。
+Уничтожьте Колючкой {NUMBER} зомби.
 
 [S34_MEMORY_HARD_WARNING_START_010]
-阳光菇仅预置两株。
+Заранее посажены только два Солнечных гриба.
 
 [S34_MEMORY_HARD_WARNING_W5_010]
-上方与中路寒风即将来袭！
+Вверху и в центре сейчас подует холодный ветер!
 
 [S34_MEMORY_HARD_WARNING_W7_010]
-全场寒风和护盾僵尸即将来袭！
+Сейчас по всему полю подует холодный ветер и придут зомби со щитами!
 
 [S34_MEMORY_HARD_LASER_KILLS_010]
-使用激光豆击杀{NUMBER}只僵尸。
+Уничтожьте Лазерным бобом {NUMBER} зомби.
 
 [S34_MEMORY_HARD_NAME_011]
-冲刺！冲刺！
+Рывок! Рывок!
 
 [S34_MEMORY_HARD_DESC_011]
-冲刺！冲刺！
+Рывок! Рывок!
 
 [S34_MEMORY_HARD_MODE_011]
-滚桶危机
+Угроза бочек
 
 [S34_MEMORY_HARD_MODE_DESC_011]
-滚桶会碾毁植物而地刺能将它截停。
+Бочки давят растения, а Колючка может их остановить.
 
 [S34_MEMORY_HARD_NAME_012]
-请勿唤醒展品
+Не будите экспонаты
 
 [S34_MEMORY_HARD_DESC_012]
-请勿唤醒展品
+Не будите экспонаты
 
 [S34_MEMORY_HARD_WARNING_W3_012]
-雕像即将苏醒！
+Статуи сейчас оживут!
 
 [S34_MEMORY_HARD_WARNING_W6_012]
-雕像即将苏醒！
+Статуи сейчас оживут!
 
 [S34_MEMORY_HARD_WARNING_W9_012]
-雕像即将苏醒！
+Статуи сейчас оживут!
 
 [S34_MEMORY_HARD_MODE_012]
-雕像苏醒
+Пробуждение статуй
 
 [S34_MEMORY_HARD_MODE_DESC_012]
-雕像从右向左苏醒且大法师会催眠植物。
+Статуи оживают справа налево, а верховный маг гипнотизирует растения.
 
 [S34_MEMORY_HARD_NAME_013]
-请勿开盒
+Не открывать коробку
 
 [S34_MEMORY_HARD_DESC_013]
-请勿开盒
+Не открывать коробку
 
 [S34_MEMORY_HARD_WARNING_W1_013]
-小心僵尸跳进阵型！
+Осторожно: зомби запрыгивают в оборону!
 
 [S34_MEMORY_HARD_MODE_013]
-跳板拆弹
+Трамплины и разминирование
 
 [S34_MEMORY_HARD_MODE_DESC_013]
-跳板会把可弹起的僵尸送入后方阵地。
+Трамплины забрасывают подходящих зомби в ваш тыл.
 
 [S34_MEMORY_HARD_TOY_KILLS_013]
-击杀{NUMBER}只玩偶匣僵尸（自爆不计）
+Уничтожьте {NUMBER} зомби с коробкой-сюрпризом (взрыв не в счёт)
 
 [S34_MEMORY_HARD_NAME_014]
-旷野之星
+Звезда пустоши
 
 [S34_MEMORY_HARD_DESC_014]
-旷野之星
+Звезда пустоши
 
 [S34_MEMORY_HARD_WARNING_W4_014]
-小心僵尸破坏星阵！
+Осторожно: зомби ломают звёздный узор!
 
 [S34_MEMORY_HARD_MODE_014]
-瓷砖观星
+Плитки и звёзды
 
 [S34_MEMORY_HARD_MODE_DESC_014]
-种满杨桃轮廓后进入结算且喂豆可触发同色瓷砖联动。
+Когда все контуры заполнены Звёздными фруктами, уровень завершается; удобрение запускает связь плиток одного цвета.
 
 [S34_MEMORY_HARD_STAR_PATTERN_GOAL_014]
-使用杨桃击杀{NUMBER}只僵尸
+Уничтожьте Звёздным фруктом {NUMBER} зомби
 
 [S34_MEMORY_HARD_NAME_015]
-植物价值评估
+Оценка стоимости растений
 
 [S34_MEMORY_HARD_DESC_015]
-植物价值评估
+Оценка стоимости растений
 
 [S34_MEMORY_HARD_MODE_015]
-流动资产评估
+Оценка оборотных активов
 
 [S34_MEMORY_HARD_MODE_DESC_015]
-给机关箱喂豆可按附近植物的价值产生阳光。
+Удобрение в механический ящик даёт солнце по стоимости растений рядом.
 
 [S34_MEMORY_HARD_NAME_016]
-开炮！
+Огонь!
 
 [S34_MEMORY_HARD_DESC_016]
-开炮！
+Огонь!
 
 [S34_MEMORY_HARD_DROP_W3_016]
-小鬼开始分批空降！
+Бесы начинают высаживаться группами!
 
 [S34_MEMORY_HARD_DROP_W6_016]
-小鬼开始分批空降！
+Бесы начинают высаживаться группами!
 
 [S34_MEMORY_HARD_DROP_W9_016]
-小鬼空降了！
+Бесы высадились!
 
 [S34_MEMORY_HARD_WARNING_W2_016]
-小鬼即将空降！
+Сейчас высадятся бесы!
 
 [S34_MEMORY_HARD_WARNING_W5_016]
-小鬼即将空降！
+Сейчас высадятся бесы!
 
 [S34_MEMORY_HARD_WARNING_W8_016]
-小鬼即将空降！
+Сейчас высадятся бесы!
 
 [S34_MEMORY_HARD_MODE_016]
-双炮与加速通道
+Две пушки и ускоряющий путь
 
 [S34_MEMORY_HARD_MODE_DESC_016]
-加速瓷砖会短暂强化僵尸且无法种植。
+Ускоряющие плитки ненадолго усиливают зомби, на них сажать нельзя.
 
 [S34_MEMORY_HARD_NAME_017]
-挪一挪再开火
+Подвинь — и огонь
 
 [S34_MEMORY_HARD_DESC_017]
-挪一挪再开火
+Подвинь — и огонь
 
 [S34_MEMORY_HARD_WARNING_W2_013]
-沙尘暴即将来袭！
+Надвигается песчаная буря!
 
 [S34_MEMORY_HARD_WARNING_W5_013]
-沙尘暴即将来袭！
+Надвигается песчаная буря!
 
 [S34_MEMORY_HARD_WARNING_W8_013]
-沙尘暴即将来袭！
+Надвигается песчаная буря!
 
 [S34_MEMORY_HARD_AUDIT_H3_TENTS]
-拆除{GRID_ITEMS}座僵尸帐篷
+Снесите {GRID_ITEMS} палаток зомби
 
 [S34_MEMORY_HARD_AUDIT_H3_WARNING_2]
-僵尸即将扎营！
+Зомби разбивают лагерь!
 
 [S34_MEMORY_HARD_AUDIT_H3_WARNING_4]
-篮球车营地即将出现！
+Сейчас появится лагерь баскетбольных машин!
 
 [S34_MEMORY_HARD_AUDIT_H3_WARNING_6]
-新的僵尸营地即将出现！
+Сейчас появится новый лагерь зомби!
 
 [S34_MEMORY_MODE_001]
-击杀产光
+Солнце за победы
 
 [S34_MEMORY_MODE_DESC_001]
-击败僵尸可获得额外阳光。
+За побеждённых зомби даётся дополнительное солнце.
 
 [S34_MEMORY_MODE_002]
-爆竹连阵
+Цепь хлопушек
 
 [S34_MEMORY_MODE_DESC_002]
-爆竹爆炸会伤及植物和僵尸。
+Взрыв хлопушки ранит и растения, и зомби.
 
 [S34_MEMORY_MODE_003]
-魔镜传送
+Перенос зеркалами
 
 [S34_MEMORY_MODE_DESC_003]
-魔镜可传送僵尸与子弹。
+Волшебные зеркала переносят зомби и снаряды.
 
 [S34_MEMORY_MODE_004]
-观星布阵
+Строй по звёздам
 
 [S34_MEMORY_MODE_DESC_004]
-在指定位置种满杨桃。
+Засадите Звёздными фруктами все отмеченные клетки.
 
 [S34_MEMORY_MODE_005]
-滚桶危机
+Угроза бочек
 
 [S34_MEMORY_MODE_DESC_005]
-打破滚桶会放出小鬼。
+Из разбитой бочки выскакивают бесы.
 
 [S34_MEMORY_MODE_006]
-泳池升地
+Бассейн поднимается
 
 [S34_MEMORY_MODE_DESC_006]
-池底升起后可以种植植物。
+Когда дно бассейна поднимется, на нём можно сажать растения.
 
 [S34_MEMORY_MODE_007]
-沙尘突袭
+Песчаный набег
 
 [S34_MEMORY_MODE_DESC_007]
-沙尘暴将僵尸送入场内。
+Песчаная буря заносит зомби на поле.
 
 [S34_MEMORY_MODE_008]
-火鸡保卫战
+Оборона индеек
 
 [S34_MEMORY_MODE_DESC_008]
-勾选保护目标后守住火鸡。
+Отметив цель защиты, сберегите индеек.
 
 [S34_MEMORY_MODE_009]
-鸡群突围
+Прорыв кур
 
 [S34_MEMORY_MODE_DESC_009]
-铁网门僵尸掩护鸡贼放出小鸡。
+Зомби с сетчатой дверью прикрывает ловца кур, а тот выпускает цыплят.
 
 [S34_MEMORY_MODE_010]
-前哨补给
+Снабжение заставы
 
 [S34_MEMORY_MODE_DESC_010]
-仅前四列可种植，勾选保护目标后须守住全部火鸡。
+Сажать можно только в первых четырёх столбцах; отметив цель защиты, сберегите всех индеек.
 
 [S34_MEMORY_MODE_011]
-矿车借调
+Вагонетки взаймы
 
 [S34_MEMORY_MODE_DESC_011]
-拖动矿车可沿轨道移动其上的植物。
+Перетаскивая вагонетку, можно двигать растение на ней по рельсам.
 
 [S34_MEMORY_MODE_012]
-砸罐子
+Разбей вазу
 
 [S34_MEMORY_MODE_DESC_012]
-砸开罐子后用里面的植物消灭僵尸。
+Разбивайте вазы и уничтожайте зомби растениями из них.
 
 [S34_MEMORY_MODE_013]
-邪恶药水
+Злое зелье
 
 [S34_MEMORY_MODE_DESC_013]
-药水会强化经过的僵尸。
+Зелья усиливают проходящих зомби.
 
 [S34_MEMORY_MODE_014]
-聚怪炮击
+Собрать и накрыть
 
 [S34_MEMORY_MODE_DESC_014]
-菌毯不可种植，旋涡枇杷聚怪后会送回存活僵尸。
+На грибнице сажать нельзя; Вихревая мушмула собирает зомби, а выживших отправляет обратно.
 
 [S34_MEMORY_MODE_015]
-墓碑增援
+Подкрепления из надгробий
 
 [S34_MEMORY_MODE_DESC_015]
-存活的黑暗墓碑会分批召来僵尸。
+Уцелевшие тёмные надгробия призывают зомби группами.
 
 [S34_MEMORY_MODE_016]
-转化与守护
+Обращение и защита
 
 [S34_MEMORY_MODE_DESC_016]
-必须保护全部四株金缕梅女巫。
+Нужно защитить все четыре Ведьмы-орешника.
 
 [S34_MEMORY_MODE_017]
-换行地砖
+Плитки смены ряда
 
 [S34_MEMORY_MODE_DESC_017]
-换行地砖会把僵尸送到相邻行。
+Плитка смены ряда переводит зомби в соседний ряд.
 
 [S34_MEMORY_MODE_018]
-电磁护盾
+Электромагнитный щит
 
 [S34_MEMORY_MODE_DESC_018]
-发生器会释放推动植物的盾波；脉冲黄桃可使附近发生器暂时停机，并关闭其当前护盾。
+Генераторы испускают волны щита, толкающие растения; Импульсный персик ненадолго отключает генераторы рядом и снимает их текущий щит.
 
 [S34_MEMORY_MODE_019]
-保护植物
+Защита растений
 
 [S34_MEMORY_MODE_DESC_019]
-保护两株叶子保护伞，任意一株损失即失败。
+Защитите два Листа-зонтика: потеря любого — поражение.
 
 [S34_MEMORY_MODE_020]
-坚果保龄球
+Боулинг орехами
 
 [S34_MEMORY_MODE_DESC_020]
-发射滚动坚果击倒僵尸。
+Запускайте катящиеся орехи, чтобы сбивать зомби.
 
 [S34_MEMORY_MODE_021]
-护葵蓄果
+Защити подсолнух, копи плоды
 
 [S34_MEMORY_MODE_DESC_021]
-点击草莓发射果实，大果威力更强。
+Нажимайте на Клубнику, чтобы стрелять ягодами; крупные ягоды сильнее.
 
 [S34_MEMORY_MODE_022]
-驻守地砖
+Удержание плиток
 
 [S34_MEMORY_MODE_DESC_022]
-地砖首次占领及持续驻守可产出阳光。地刺和钢地刺可扎破冰车轮胎，帮助它快速刹车。
+Плитки дают солнце за первый захват и за удержание. Колючка и Каменная колючка прокалывают шины ледяной машины и помогают её быстро остановить.
 
 [S34_MEMORY_MODE_023]
-跳板与后场偷袭
+Трамплины и удар в тыл
 
 [S34_MEMORY_MODE_DESC_023]
-跳板可将小型僵尸弹向后场。叶子保护伞可拦截周围3×3内的跳板抛送僵尸、蹦极僵尸和飞行小鬼。
+Трамплины забрасывают маленьких зомби в тыл. Лист-зонтик перехватывает в квадрате 3×3 зомби с трамплинов, зомби на банджи и летящих бесов.
 
 [S34_MEMORY_MODE_024]
-宇宙植物进化
+Эволюция космических растений
 
 [S34_MEMORY_MODE_DESC_024]
-给宇宙植物使用能量豆，可带动同行或同列最近的宇宙植物进化，最多共3株。满形态后再用能量豆释放大招。
+Удобрение для космического растения заставляет эволюционировать ближайшие космические растения в его ряду или столбце, всего до 3. В полной форме удобрение запускает суперудар.
 
 [S34_MEMORY_MODE_025]
-电磁盾波
+Волны электрощита
 
 [S34_MEMORY_MODE_DESC_025]
-盾波会推动植物，暂停发生器以稳住阵地。
+Волны щита толкают растения — отключайте генераторы, чтобы удержать позиции.
 
 [S34_MEMORY_MODE_026]
-落石陷阱
+Ловушка камнепада
 
 [S34_MEMORY_MODE_DESC_026]
-阻止僵尸触发落石，保护向日葵。
+Не дайте зомби вызвать камнепад, защитите Подсолнухи.
 
 [S34_MEMORY_MODE_027]
-大蒜换行
+Чеснок меняет ряд
 
 [S34_MEMORY_MODE_DESC_027]
-用大蒜引导僵尸换行，集中火力拦截。
+Переводите зомби в другие ряды Чесноком и встречайте их сосредоточенным огнём.
 
 [S34_MEMORY_MODE_029]
-南瓜巫师
+Тыквенная ведьма
 
 [S34_MEMORY_MODE_DESC_029]
-将僵尸转为友军，守住花坛。
+Переманивайте зомби на свою сторону и удержите клумбу.
 
 [S34_MEMORY_MODE_030]
-矿车与雪球
+Вагонетки и снежки
 
 [S34_MEMORY_MODE_DESC_030]
-移动矿车对齐火力，融化来袭雪球。
+Двигайте вагонетки, наводя огонь, и растапливайте летящие снежки.
 
 [S34_MEMORY_MODE_031]
-墓碑与乌鸦
+Надгробия и вороны
 
 [S34_MEMORY_MODE_DESC_031]
-清除不断生长的墓碑，抵御稻草人放出的乌鸦。
+Уничтожайте вырастающие надгробия и отбивайтесь от ворон, которых выпускает пугало.
 
 [S34_MEMORY_MODE_032]
-缩小紫罗兰
+Уменьшающая фиалка
 
 [S34_MEMORY_MODE_DESC_032]
-用缩小紫罗兰压制鸡贼，清除鸡群与小鬼。
+Сдерживайте ловцов кур Уменьшающей фиалкой и уничтожайте кур и бесов.
 
 [S34_MEMORY_MODE_BOSS_3]
-埃及僵王
+Король зомби Египта
 
 [S34_MEMORY_MODE_DESC_BOSS_3]
-僵博来袭，保护好你的脑子！
+Зомбосс нападает — берегите мозги!
 
 [S34_MEMORY_MODE_BOSS_4]
-未来僵王
+Король зомби Будущего
 
 [S34_MEMORY_MODE_DESC_BOSS_4]
-僵博来袭，保护好你的脑子！
+Зомбосс нападает — берегите мозги!
 
 [S34_MEMORY_HARD_GRAVE_RETURN_005]
-新的墓碑正在出土！
+Появляются новые надгробия!
 
 [CHALLENGE_APPLY_ZOMBIE_CONDITIONS_OF_TYPE_NAME]
 Наложите эффект на зомби
@@ -94475,43 +94475,43 @@ x{NUM}
 用双向射手击败10只僵尸
 
 [S34_MEMORY_HARD_MELON_KILLS_015]
-使用{NAME}击败至少{NUMBER}只僵尸。
+Победите растением «{NAME}» не менее {NUMBER} зомби.
 
 [S34_MEMORY_HARD_DROP_W8_016]
-小鬼开始分批空降！
+Бесы начинают высаживаться группами!
 
 [S34_MEMORY_HARD_WARNING_W7_016]
-小鬼即将空降！
+Сейчас высадятся бесы!
 
 [S34_MEMORY_HARD_SELF_CONSUME_RULE_007]
-飓风甘蓝自耗也计入植物损失。
+Израсходованная Ураганная капуста тоже считается потерей растения.
 
 [S34_MEMORY_HARD_SELF_CONSUME_RULE_013]
-樱桃炸弹自耗也计入植物损失。
+Израсходованная Вишнёвая бомба тоже считается потерей растения.
 
 [S34_MEMORY_HARD_SELF_CONSUME_RULE_014]
-樱桃炸弹自耗也计入植物损失。
+Израсходованная Вишнёвая бомба тоже считается потерей растения.
 
 [S34_MEMORY_HARD_SUN_SPENT_RULE_015]
-棱镜草射击也计入阳光花费。
+Выстрелы Призменной травы тоже входят в расход солнца.
 
 [S34_MEMORY_HARD_COB_PLANTING_RULE_016]
-玉米加农炮需种在同排相邻的两株玉米投手上。
+Кукурузную пушку нужно сажать на две соседние Кукурузопульты в одном ряду.
 
 [S34_MEMORY_W2_L8_GOAL_2]
-用小喷菇击败10只僵尸
+Победите Пуф-грибом 10 зомби
 
 [S34_MEMORY_W2_PROTECT_SUPPLIES]
-保护全部2只火鸡
+Сберегите обеих индеек
 
 [S34_MEMORY_W2_L3_OPENING_HINT]
-金蟾菇大招可吞食多个僵尸并产生阳光
+Суперудар Поганки проглатывает нескольких зомби и даёт солнце
 
 [S34_MEMORY_W2_L6_CANNON_GOAL]
-用椰子加农炮击败15只僵尸
+Победите Кокосовой пушкой 15 зомби
 
 [S34_MEMORY_W2_L6_GATHER_1]
-旋涡枇杷聚怪后会送回存活僵尸。
+Вихревая мушмула собирает зомби, а выживших отправляет обратно.
 
 [HEATHERBOT]
 Вереск-пылесос
@@ -96859,10 +96859,10 @@ x{NUM}
 Уберите указанные препятствия
 
 [S34_MEMORY_LEVEL_NAME_038]
-你好毒
+Какой ты ядовитый
 
 [S34_MEMORY_LEVEL_DESC_038]
-你好毒
+Какой ты ядовитый
 
 [S34_W5_L6_MODE_NAME]
 接触传毒
@@ -96871,10 +96871,10 @@ x{NUM}
 吃下月光花强化毒影菇的僵尸可通过接触传毒。
 
 [S34_MEMORY_LEVEL_NAME_034]
-精准炮击
+Точный обстрел
 
 [S34_MEMORY_LEVEL_DESC_034]
-精准炮击
+Точный обстрел
 
 [S34_W5_L2_MODE_NAME]
 手动炮击
@@ -96883,10 +96883,10 @@ x{NUM}
 椰子加农炮需手动开火，发射后需要重新装填。
 
 [S34_MEMORY_LEVEL_NAME_039]
-你看看你后面呢
+Посмотри-ка назад
 
 [S34_MEMORY_LEVEL_DESC_039]
-你看看你后面呢
+Посмотри-ка назад
 
 [S34_W5_L7_MODE_NAME]
 潜伏背击
@@ -96895,10 +96895,10 @@ x{NUM}
 潜伏芹菜会从经过的僵尸背后发动攻击。
 
 [S34_MEMORY_LEVEL_NAME_036]
-有内鬼终止交易
+Среди нас крыса, сделка отменяется
 
 [S34_MEMORY_LEVEL_DESC_036]
-有内鬼终止交易
+Среди нас крыса, сделка отменяется
 
 [S34_W5_L4_MODE_NAME]
 僵尸大战
@@ -96907,10 +96907,10 @@ x{NUM}
 派出友军僵尸向右作战。
 
 [S34_MEMORY_LEVEL_NAME_040]
-给我电！
+Дай мне ток!
 
 [S34_MEMORY_LEVEL_DESC_040]
-给我电！
+Дай мне ток!
 
 [S34_W5_L8_MODE_NAME]
 电流连线
@@ -96919,10 +96919,10 @@ x{NUM}
 同行或同列的电流醋栗相连形成电墙。
 
 [S34_MEMORY_LEVEL_NAME_033]
-新鞋别搞
+Не трогай новые ботинки
 
 [S34_MEMORY_LEVEL_DESC_033]
-新鞋别搞
+Не трогай новые ботинки
 
 [S34_W5_L1_MODE_NAME]
 毒雾
@@ -96931,10 +96931,10 @@ x{NUM}
 井盖毒雾会伤害植物，可用三叶草清除。
 
 [S34_MEMORY_LEVEL_NAME_035]
-大狗到底叫不叫
+Залает собака или нет
 
 [S34_MEMORY_LEVEL_DESC_035]
-大狗到底叫不叫
+Залает собака или нет
 
 [S34_W5_L3_MODE_NAME]
 矿车换行
@@ -96943,10 +96943,10 @@ x{NUM}
 拖动矿车，让充能柚子换行攻击。
 
 [S34_MEMORY_LEVEL_NAME_037]
-艺术就是爆炸
+Искусство — это взрыв
 
 [S34_MEMORY_LEVEL_DESC_037]
-艺术就是爆炸
+Искусство — это взрыв
 
 [S34_W5_L5_MODE_NAME]
 毁灭菇连爆
@@ -96955,10 +96955,10 @@ x{NUM}
 给毁灭菇使用能量豆，可引发连锁爆炸。
 
 [S34_MEMORY_LEVEL_NAME_BOSS_5]
-放松一下
+Расслабься
 
 [S34_MEMORY_LEVEL_DESC_BOSS_5]
-放松一下
+Расслабься
 
 [S34_W5_L8_KILL]
 用电流醋栗击败至少{NUMBER}只僵尸
@@ -96985,10 +96985,10 @@ x{NUM}
 使用原始土豆地雷击杀至少{NUMBER}只僵尸
 
 [S34_MEMORY_LEVEL_NAME_041]
-又香又臭
+И вкусно, и вонюче
 
 [S34_MEMORY_LEVEL_DESC_041]
-又香又臭
+И вкусно, и вонюче
 
 [S34_W6_L1_MODE_NAME]
 限时输出
@@ -97000,10 +97000,10 @@ x{NUM}
 幽灵辣椒开始攻击后会很快消失，记得接续防线！
 
 [S34_MEMORY_LEVEL_NAME_042]
-成为井井有条的大人之前
+Пока не станешь аккуратным взрослым
 
 [S34_MEMORY_LEVEL_DESC_042]
-成为井井有条的大人之前
+Пока не станешь аккуратным взрослым
 
 [S34_W6_L2_MODE_NAME]
 成长与护甲
@@ -97018,10 +97018,10 @@ x{NUM}
 使用野兽猕猴桃击杀15只僵尸
 
 [S34_MEMORY_LEVEL_NAME_043]
-你怎么睡得着的？
+Как ты вообще спишь?
 
 [S34_MEMORY_LEVEL_DESC_043]
-你怎么睡得着的？
+Как ты вообще спишь?
 
 [S34_W6_L3_MODE_NAME]
 兵器架
@@ -97033,10 +97033,10 @@ x{NUM}
 使用油橄榄让芭蕾舞僵尸滑倒！
 
 [S34_MEMORY_LEVEL_NAME_044]
-战斗爽
+Драться — в кайф
 
 [S34_MEMORY_LEVEL_DESC_044]
-战斗爽
+Драться — в кайф
 
 [S34_W6_L4_MODE_NAME]
 排山倒海
@@ -97048,10 +97048,10 @@ x{NUM}
 整列种植会保留原有植物！
 
 [S34_MEMORY_LEVEL_NAME_045]
-告白气球
+Воздушный шар признания
 
 [S34_MEMORY_LEVEL_DESC_045]
-告白气球
+Воздушный шар признания
 
 [S34_W6_L5_MODE_NAME]
 僵尸药水
@@ -97063,10 +97063,10 @@ x{NUM}
 按住爆炸桔梗拖动瞄准，同格最多叠3发气球！
 
 [S34_MEMORY_LEVEL_NAME_046]
-传送门3
+Портал 3
 
 [S34_MEMORY_LEVEL_DESC_046]
-传送门3
+Портал 3
 
 [S34_W6_L6_MODE_NAME]
 连续镜路
@@ -97076,13 +97076,13 @@ x{NUM}
 
 
 [S34_MEMORY_LEVEL_NAME_047]
-公主与骑士
+Принцесса и рыцарь
 
 [S34_MEMORY_LEVEL_DESC_047]
-公主与骑士
+Принцесса и рыцарь
 
 [S34_W6_L7_MODE_NAME]
-阳光豆
+Солнечный боб
 
 [S34_W6_L7_MODE_DESC]
 僵尸吃下阳光豆后受到的伤害可以转化为阳光。
@@ -97091,10 +97091,10 @@ x{NUM}
 用冰仙子支援花坛前的险情！
 
 [S34_MEMORY_LEVEL_NAME_048]
-神秘地雷男
+Таинственный минёр
 
 [S34_MEMORY_LEVEL_DESC_048]
-神秘地雷男
+Таинственный минёр
 
 [S34_W6_L8_MODE_NAME]
 原始雷复制
@@ -97106,10 +97106,10 @@ x{NUM}
 守住花坛！每30秒掉落能量豆，给原始雷用豆；枇杷放在花坛右侧聚怪。
 
 [S34_MEMORY_LEVEL_NAME_BOSS_6]
-你是龙，也好
+Ты дракон — ну и ладно
 
 [S34_MEMORY_LEVEL_DESC_BOSS_6]
-你是龙，也好
+Ты дракон — ну и ладно
 
 [S34_W6_L1_THAW_HINT]
 用烤马铃薯解冻甜薯以恢复聚怪！
@@ -97146,172 +97146,172 @@ x{NUM}
 使用爆炸桔梗击杀40只僵尸
 
 [S34_MEMORY_050_DRAGONROAR_NAME]
-嘿，你终于醒了
+Эй, ты наконец проснулся
 
 [S34_MEMORY_050_DRAGONROAR_DESC]
-嘿，你终于醒了
+Эй, ты наконец проснулся
 
 [S34_MEMORY_050_DRAGONROAR_MODE]
-按需解冻
+Размораживать по необходимости
 
 [S34_MEMORY_050_DRAGONROAR_MODE_DESC]
-使用烤马铃薯解冻预植植物后再发挥它们的能力。
+Разморозьте заранее посаженные растения Горячей картошкой, чтобы они заработали.
 
 [S34_MEMORY_051_REVIEW2_NAME]
-出发之后不回头
+Ушёл — не оглядывайся
 
 [S34_MEMORY_051_REVIEW2_DESC]
-出发之后不回头
+Ушёл — не оглядывайся
 
 [S34_MEMORY_051_REVIEW2_MODE]
-鳄梨冲阵
+Гуакодил на прорыв
 
 [S34_MEMORY_051_REVIEW2_MODE_DESC]
-小丑能接住鳄梨的果核但不能接住它接敌后形成的冲撞。
+Клоун может поймать косточку Гуакодила, но не его таран после столкновения с врагом.
 
 [S34_MEMORY_052_REVIEW2_NAME]
-我要验牌
+Проверим карты
 
 [S34_MEMORY_052_REVIEW2_DESC]
-我要验牌
+Проверим карты
 
 [S34_MEMORY_052_REVIEW2_MODE]
-神秘魔术帽
+Таинственная волшебная шляпа
 
 [S34_MEMORY_052_REVIEW2_MODE_DESC]
-魔术帽在种植位置随机变出对应类别的植物。
+Волшебная шляпа создаёт на месте посадки случайное растение нужного класса.
 
 [S34_MEMORY_053_REVIEW2_NAME]
-犹豫就会败北
+Колебания ведут к поражению
 
 [S34_MEMORY_053_REVIEW2_DESC]
-犹豫就会败北
+Колебания ведут к поражению
 
 [S34_MEMORY_053_REVIEW2_MODE]
-太极护阵
+Строй тайцзи
 
 [S34_MEMORY_053_REVIEW2_MODE_DESC]
-保护15株太极木槿；禁用产阳植物，后期第9列变为加速砖并移除同格植物。
+Защитите 15 Тайцзи-гибискусов; солнечные растения запрещены, позже 9-й столбец становится ускоряющими плитками, растения на них убираются.
 
 [S34_MEMORY_054_REVIEW2_NAME]
-冰封草坪
+Замёрзший газон
 
 [S34_MEMORY_054_REVIEW2_DESC]
-冰封草坪
+Замёрзший газон
 
 [S34_MEMORY_054_REVIEW2_MODE]
-冰封矿区
+Замёрзший рудник
 
 [S34_MEMORY_054_REVIEW2_MODE_DESC]
-金砖首次占领后持续产阳且失占后不能靠补种重启产阳。
+Золотая плитка после первого захвата постоянно даёт солнце, а если её потерять, новая посадка выработку не вернёт.
 
 [S34_MEMORY_055_REVIEW2_NAME]
-植物不朽
+Растения бессмертны
 
 [S34_MEMORY_055_REVIEW2_DESC]
-植物不朽
+Растения бессмертны
 
 [S34_MEMORY_055_REVIEW2_MODE]
-前线换班
+Смена на передовой
 
 [S34_MEMORY_055_REVIEW2_MODE_DESC]
-逃脱树根可与植物交换位置但不会恢复被交换植物的生命。
+Корень-беглец меняется местами с растением, но не восстанавливает ему здоровье.
 
 [S34_MEMORY_056_REVIEW2_NAME]
-请先解除占用
+Сначала освободите место
 
 [S34_MEMORY_056_REVIEW2_DESC]
-请先解除占用
+Сначала освободите место
 
 [S34_MEMORY_056_REVIEW2_MODE]
-瓷砖联动与解封
+Связь плиток и освобождение
 
 [S34_MEMORY_056_REVIEW2_MODE_DESC]
-被章鱼封锁的植物不能接收瓷砖联动且杀死投手不会解除覆盖。
+Растения, опутанные осьминогом, не получают связь плиток, а победа над метателем осьминога не снимает его.
 
 [S34_MEMORY_LEVEL_NAME_049]
-这下不无敌了吧
+Теперь-то не неуязвим?
 
 [S34_MEMORY_LEVEL_DESC_049]
-这下不无敌了吧
+Теперь-то не неуязвим?
 
 [S34_MEMORY_MODE_049]
-随行免伤
+Защита в пути
 
 [S34_MEMORY_MODE_DESC_049]
-同排且处于同格或身后三格内的其他僵尸会保护闪动僵尸；轨迹内没有其他僵尸后会在短暂延迟后解除无敌。
+Мерцающего зомби защищают другие зомби в его ряду — в той же клетке или до трёх клеток позади; когда на пути никого не останется, он вскоре теряет неуязвимость.
 
 [S34_MEMORY_054_GOLD_ONLY_MODE_DESC]
-本关禁用产阳植物且没有天降阳光，金砖失占后补种不会恢复持续产阳。
+На уровне запрещены солнечные растения и нет солнца с неба; если золотая плитка потеряна, новая посадка не вернёт выработку солнца.
 
 [S34_MEMORY_050_TWO_DRAGONROAR_MODE_DESC]
-使用烤马铃薯解冻预植植物后再发挥它们的能力。
+Разморозьте заранее посаженные растения Горячей картошкой, чтобы они заработали.
 
 [S34_MEMORY_052_RADIATION_MODE_DESC]
-魔术帽随机变出植物，中央辐射晶矿会周期性影响周围植物与僵尸。
+Волшебная шляпа создаёт случайные растения, а радиоактивный кристалл в центре время от времени действует на растения и зомби вокруг.
 
 [S34_MEMORY_051_BRONZE_BOMB_NAME]
-先拆桩，还是先灭火？
+Сначала столбы или сначала огонь?
 
 [S34_MEMORY_051_BRONZE_BOMB_MODE]
-铜人阵与引线炸弹
+Строй бронзовых воинов и бомбы с фитилём
 
 [S34_MEMORY_051_BRONZE_BOMB_RULES]
-清除全部木桩和铜人即可获胜。木桩破壳后，先前造成的部分伤害不会保留。引线扑灭后不会恢复长度；爆炸会清除左侧前三列附近的植物。
+Для победы уничтожьте все деревянные столбы и бронзовых воинов. Когда оболочка столба разбита, часть прежнего урона теряется. Потушенный фитиль не отрастает; взрыв уничтожает растения рядом в трёх левых столбцах.
 
 [S34_MEMORY_056_ONMYOJI_NAME]
-面对疾风吧
+Встречай ураган
 
 [S34_MEMORY_056_ONMYOJI_MODE]
-精英风场
+Элитное поле ветров
 
 [S34_MEMORY_056_ONMYOJI_RULES]
-精英阴阳师单次受伤上限1000；驻场施法时会推动普通僵尸，在随机一路召出龙卷。龙卷遇植物后吹走周围3×3内可被吹走的植物并消失；驻场阶段结束后向前推进。
+Элитный оммёдзи получает не более 1000 урона за удар; колдуя на месте, он толкает обычных зомби и вызывает смерч в случайном ряду. Смерч, встретив растение, сдувает растения в квадрате 3×3 и исчезает; после фазы колдовства оммёдзи идёт вперёд.
 
 [S34_MEMORY_LEVEL_NAME_BOSS_7]
-僵尸猎人：庭院
+Охотник на зомби: двор
 
 [S34_MEMORY_LEVEL_DESC_BOSS_7]
-僵尸猎人：庭院
+Охотник на зомби: двор
 
 [S34_W7_L9_CHERRY_KILL]
 用樱桃炸弹击败至少{NUMBER}只僵尸
 
 [S34_MEMORY_GLITTER_WARNING_049]
-轨迹内没有其他僵尸后，闪动僵尸会在短暂延迟后解除无敌。
+Когда на пути не останется других зомби, мерцающий зомби вскоре теряет неуязвимость.
 
 [S34_MEMORY_050_SUPPORT_WARNING]
-冰仙子解冻后需要手动瞄准才能发动攻击。
+После разморозки Ледяную фею нужно наводить вручную, чтобы она атаковала.
 
 [S34_MEMORY_052_CHERRY_KILL]
-用樱桃炸弹击败至少{NUMBER}只僵尸
+Победите Вишнёвой бомбой не менее {NUMBER} зомби
 
 [S34_MEMORY_051_TERRACOTTA_NAME]
-全员邪修
+Все — тёмные культиваторы
 
 [S34_MEMORY_051_TERRACOTTA_DESC]
-全员邪修
+Все — тёмные культиваторы
 
 [S34_MEMORY_051_TERRACOTTA_MODE]
-方士传道
+Проповедь алхимиков
 
 [S34_MEMORY_051_TERRACOTTA_RULES]
-首批强化方士能把地宫普通僵尸转化为普通方士；新生方士沿用原版能力。
+Первые усиленные алхимики превращают обычных зомби подземного дворца в обычных алхимиков; новые алхимики сохраняют исходные способности.
 
 [S34_MEMORY_053_SHROOM_KILL]
-用胆小菇击败至少{NUMBER}只僵尸
+Победите Грибом-трусишкой не менее {NUMBER} зомби
 
 [S34_MEMORY_053_COUNTER_NOTICE]
-后抛不换行；冻结、缠绕会阻止抛投。拖动矿车调遣三株原始豌豆。
+Бросок назад не меняет ряд; заморозка и опутывание мешают броску. Перетаскивайте вагонетки, чтобы перемещать три Первобытных гороха.
 
 [S34_MEMORY_054_FROZEN_MODE_DESC]
-阳光仅靠金砖提供，附近冰壳受攻击会破裂并释放僵尸。
+Солнце дают только золотые плитки; ледяные оболочки рядом раскалываются от атак и выпускают зомби.
 
 [S34_MEMORY_054_FROZEN_NOTICE]
-冰封僵尸也必须清除；金砖失占后补种不会恢复产阳。
+Замороженных зомби тоже нужно уничтожить; если золотая плитка потеряна, новая посадка не вернёт солнце.
 
 [S34_MEMORY_054_MIRROR_NOTICE]
-第2、4行的第4、9列是魔镜位；魔镜会抛走原植物并传送僵尸。
+В рядах 2 и 4, столбцах 4 и 9 стоят волшебные зеркала; зеркало сбрасывает стоявшее там растение и переносит зомби.
 
 [NEW_PVP_MATCH_CONFIRMING]
 Проверяем состояние матча, подождите
@@ -97329,16 +97329,16 @@ x{NUM}
 Не удалось дождаться начала боя. Выйдите и начните поиск снова.
 
 [S34_MEMORY_LEVEL_NAME_060]
-前面的区域，先挪开吧
+Впереди — сначала подвинься
 
 [S34_MEMORY_LEVEL_DESC_060]
-前面的区域，先挪开吧
+Впереди — сначала подвинься
 
 [S34_060_MODE_NAME]
-汽车华容道
+Пятнашки с машинами
 
 [S34_060_MODE_DESC]
-汽车能推动轮胎。清出中间通道让戴夫通过。
+Машины толкают шины. Расчистите средний проход, чтобы Дэйв проехал.
 
 [NARRATIVE_S34_060_KLOTSKI_HINT_1]
 {NPC_ENTER:crazydave}{SAY:crazydave}Двигай машины на поле, чтобы толкать шины.
@@ -97347,145 +97347,145 @@ x{NUM}
 {NPC_EXIT:crazydave}
 
 [S34_MEMORY_LEVEL_NAME_BOSS_8]
-这冰箱会咬人
+Этот холодильник кусается
 
 [S34_MEMORY_LEVEL_DESC_BOSS_8]
-这冰箱会咬人
+Этот холодильник кусается
 
 [S34_MEMORY_058_ARMOR_NAME]
-斩尽芜杂
+Вырубить всё лишнее
 
 [S34_MEMORY_058_ARMOR_MODE]
-古堡铠甲
+Доспехи замка
 
 [S34_MEMORY_058_ARMOR_RULES]
-古堡铠甲会攻击前方的植物和僵尸，挥剑后转身；用诱饵引导朝向，用甜薯汇聚敌人。左侧四列不可新种植物。普通敌人会从前场钻出，芭蕾舞队从右侧入场；领舞带领三名舞伴，舞队会尝试换行，请留意位置变化。
+Доспехи замка атакуют растения и зомби перед собой и после удара разворачиваются; направляйте их приманкой, а врагов собирайте Бататом. В четырёх левых столбцах новые растения сажать нельзя. Обычные враги вылезают из земли впереди, балетная труппа выходит справа: прима ведёт трёх партнёров, и труппа пытается сменить ряд — следите за их положением.
 
 [S34_MEMORY_059_HAMSTER_NAME]
-连滚带爬
+Кубарем
 
 [S34_MEMORY_059_HAMSTER_DESC]
-连滚带爬
+Кубарем
 
 [S34_MEMORY_059_HAMSTER_MODE]
-仓鼠球、滚桶与加速地砖
+Шары хомяков, бочки и ускоряющие плитки
 
 [S34_MEMORY_059_HAMSTER_MODE_DESC]
-第4波第9列、第8波第8列生成加速地砖并清走植物，地砖上不能种植。地刺可拆球而不释放内部僵尸，装怪桶破裂仍会放怪。火药桶会误伤植物。加速地砖不加速仓鼠球和滚桶。
+На 4-й волне в 9-м столбце и на 8-й волне в 8-м столбце появляются ускоряющие плитки и убирают растения; на плитках сажать нельзя. Колючка разбивает шар, не выпуская зомби изнутри, а разбитая бочка с зомби всё равно его выпускает. Пороховая бочка ранит и растения. Ускоряющие плитки не ускоряют шары хомяков и бочки.
 
 [S34_MEMORY_059_HAMSTER_NOTICE]
-最右侧两列将分波变成加速地砖并清走植物，请提前留空！地刺能安全拆球，装怪桶破裂仍会放怪。
+Два правых столбца по волнам станут ускоряющими плитками и растения с них уберутся — оставьте их пустыми! Колючка безопасно разбивает шары, а разбитая бочка с зомби всё равно его выпускает.
 
 [S34_MEMORY_061_MANGO_NAME]
-万芒归一
+Все лучи в одну точку
 
 [S34_MEMORY_061_MANGO_MODE]
-轨道聚焦
+Фокус на рельсах
 
 [S34_MEMORY_061_MANGO_MODE_DESC]
-拖动轨道上的聚焦芒果对准敌人。普通光线的焦点在自身右方第四格，焦点持续照射可使符合条件的僵尸融化；保护三株芒果，并节省有限阳光。
+Двигайте фокусирующие Манго по рельсам, наводя их на врагов. Обычный луч фокусируется в четвёртой клетке справа, и долгое облучение в фокусе расплавляет подходящих зомби; защитите три Манго и берегите ограниченное солнце.
 
 [S34_MEMORY_061_MANGO_FOCUS_NOTICE]
-芒果的普通焦点在自身右方第四格；拖动矿车对准敌人，借坚果和控制延长照射。
+Обычный фокус Манго — в четвёртой клетке справа от него; двигайте вагонетку, наводя его на врагов, и продлевайте облучение орехами и контролем.
 
 [S34_MEMORY_061_MANGO_BUDGET_NOTICE]
-本关没有后续阳光供给；保护三株芒果，为补种和应急植物留好阳光。
+На уровне больше не будет солнца; защитите три Манго и оставьте солнце на замену и экстренные растения.
 
 [S34_MEMORY_063_PLUSHIE_NAME]
-僵尸当铺:真的是偷的
+Зомби-ломбард: и правда краденое
 
 [S34_MEMORY_063_PLUSHIE_MODE]
-拆玩偶，解卡槽
+Разбей куклу — освободи ячейку
 
 [S34_MEMORY_063_PLUSHIE_RULES]
-点击香蕉炮选择落点，击碎玩偶获得200阳光。卡槽被封后，点击该卡并花50阳光在可用空格放下玩偶即可解锁；留出落点和周转阳光。
+Нажмите на Банановую ракетницу и выберите точку удара; разбитая кукла даёт 200 солнца. Если ячейка заблокирована, нажмите на эту карту и за 50 солнца поставьте куклу на свободную клетку — ячейка откроется; оставляйте место и запас солнца.
 
 [S34_MEMORY_063_PLUSHIE_GOAL]
-击碎至少{GRID_ITEMS}个向日葵玩偶
+Разбейте не менее {GRID_ITEMS} кукол-подсолнухов
 
 [S34_MEMORY_064_ROMAN_NAME]
-是时候决斗了
+Время дуэли
 
 [S34_MEMORY_064_ROMAN_DESC]
-是时候决斗了
+Время дуэли
 
 [S34_MEMORY_064_ROMAN_MODE]
-角斗与攻城车
+Гладиаторы и осадная машина
 
 [S34_MEMORY_064_ROMAN_RULES]
-角斗开启后只能操作场内区域，注意守住奖杯；角斗失败会招来额外僵尸。精英罗马攻城车会投送僵尸，别漏掉落进阵内的敌人。
+Когда начнётся поединок, действовать можно только на арене — удержите трофей; проигранный поединок призывает дополнительных зомби. Элитная римская осадная машина забрасывает зомби — не пропустите врагов, упавших внутрь вашей обороны.
 
 [S34_MEMORY_064_ROMAN_NOTICE]
-角斗期间只能操作场内区域，提前布防；留意精英精英罗马攻城车投来的僵尸！
+Во время поединка можно действовать только на арене — подготовьте оборону заранее; следите за зомби, которых бросает элитная римская осадная машина!
 
 [S34_MEMORY_058_ARMOR_NOTICE]
-普通敌人会从前场钻出；铠甲挥剑伤及双方，收招后转身；左侧四列不可新种植物。
+Обычные враги вылезают из земли впереди; доспехи бьют мечом обе стороны и после удара разворачиваются; в четырёх левых столбцах новые растения сажать нельзя.
 
 [S34_MEMORY_058_ARMOR_LURE_NOTICE]
-先在铠甲背面用甜薯汇聚，再用正面诱饵引导转身。
+Сначала соберите врагов Бататом за спиной доспехов, затем приманкой спереди заставьте их развернуться.
 
 [S34_MEMORY_058_ARMOR_REAR_NOTICE]
-墓碑即将出怪，保留飓风甘蓝将僵尸推回前场。
+Из надгробий сейчас выйдут зомби — приберегите Ураганную капусту, чтобы отбросить их назад.
 
 [S34_MEMORY_058_ARMOR_CONTROL_NOTICE]
-先完成换行，再用眩晕洋葱暂留敌人；定身中的敌人不能被甜薯吸引。
+Сначала смените ряд, затем задержите врагов Оглушающим луком; оглушённых врагов Батат не приманивает.
 
 [S34_MEMORY_058_ARMOR_UPPER_REAR_NOTICE]
-上侧墓碑即将出怪，准备飓风甘蓝。
+Из верхних надгробий сейчас выйдут зомби — готовьте Ураганную капусту.
 
 [S34_MEMORY_058_ARMOR_LOWER_REAR_NOTICE]
-下侧墓碑即将出怪，准备飓风甘蓝。
+Из нижних надгробий сейчас выйдут зомби — готовьте Ураганную капусту.
 
 [S34_MEMORY_058_ARMOR_GIANT_NOTICE]
-二阶巨人需要连续命中；诱导铠甲转身，留意巨人抛出的小鬼。
+Гиганта 2-го ранга нужно поражать без перерыва; заставляйте доспехи разворачиваться и следите за бесами, которых бросает гигант.
 
 [S34_MEMORY_063_PLUSHIE_NOTICE]
-击碎玩偶获得阳光。首车只投地面；点击香蕉炮选择落点拆货。
+Разбивайте кукол, чтобы получить солнце. Первый фургон бросает только на землю; нажмите на Банановую ракетницу и выберите точку удара.
 
 [S34_MEMORY_063_PLUSHIE_UNLOCK_NOTICE]
-点击被封的卡，花50阳光在空格放下玩偶即可解锁；击碎玩偶获得200阳光。
+Нажмите на заблокированную карту и за 50 солнца поставьте куклу на пустую клетку, чтобы её открыть; разбитая кукла даёт 200 солнца.
 
 [S34_MEMORY_057_SUN_NAME]
-嘣嘣炸弹
+Бум-бум-бомба
 
 [S34_MEMORY_057_SUN_MODE]
-太阳风暴
+Солнечная буря
 
 [S34_MEMORY_057_SUN_MODE_DESC]
-空中点击阳光会引爆，对附近僵尸和植物造成伤害；阳光落定后可安全收取。点击棱镜草消耗50阳光发射光束。收阳开炮，还是引爆清群？请根据敌人的位置作出选择。
+Солнце, нажатое в воздухе, взрывается и ранит зомби и растения рядом; упавшее солнце можно собрать безопасно. Нажмите на Призменную траву, чтобы потратить 50 солнца на луч. Копить на выстрелы или взрывать толпы? Решайте по расположению врагов.
 
 [S34_MEMORY_057_SUN_NOTICE]
-空中点阳光会炸伤双方，落定再收！点击棱镜草消耗50阳光开炮。
+Солнце, нажатое в воздухе, ранит обе стороны — собирайте упавшее! Нажмите на Призменную траву, чтобы выстрелить за 50 солнца.
 
 [S34_MEMORY_057_SUN_KILL_GOAL]
-使用棱镜草消灭至少20只僵尸
+Уничтожьте Призменной травой не менее 20 зомби
 
 [S34_MEMORY_062_IMPS_NAME]
-坐小孩那桌
+За детский столик
 
 [S34_MEMORY_062_IMPS_MODE]
-格列佛隧道
+Туннель Гулливера
 
 [S34_MEMORY_062_IMPS_RULES]
-小鬼穿过隧道小口后生命变为4倍；从大口穿过的直射子弹伤害降低80%。
+Бес, прошедший через узкий конец туннеля, получает в 4 раза больше здоровья; прямые снаряды, прошедшие через широкий конец, теряют 80% урона.
 
 [S34_MEMORY_058_BALLET_NOTICE]
-芭蕾舞领舞会带出三名舞伴，舞队会尝试换行；留意它们的新位置。
+Прима балета выводит трёх партнёров, труппа пытается сменить ряд; следите за их новым положением.
 
 [S34_MEMORY_062_CRUISER_SUN_RULE]
-舰艇向自身覆盖两行的第1～3列投放粉丝小鬼；击毁舰艇掉落150阳光。
+Корабль сбрасывает бесов-фанатов в столбцы 1–3 двух рядов под собой; сбитый корабль даёт 150 солнца.
 
 [S35_MEMORY_HARD_NAME_009]
-冻结吧！
+Замри!
 
 [S35_MEMORY_HARD_DESC_009]
-冻结吧！
+Замри!
 
 [S35_MEMORY_HARD_MODE_009]
-推冰连锁
+Цепочка ледяных глыб
 
 [S35_MEMORY_HARD_MODE_DESC_009]
-自选植物仅限冰系。药水使僵尸结冰，穴居僵尸能推动冰块。
+Выбирать можно только ледяные растения. Зелье замораживает зомби, а пещерные зомби толкают ледяные глыбы.
 
 [S35_H02_SNOWBALL_NAME]
 你不要过来啊
@@ -97503,13 +97503,13 @@ x{NUM}
 敌方僵尸会把雪球推向左侧。
 
 [S35_MEMORY_H04_NAME]
-小个子，大前途
+Маленький рост — большое будущее
 
 [S35_MEMORY_H04_MODE]
-僵尸改造装置
+Установка переделки зомби
 
 [S35_MEMORY_H04_RULES]
-装置会将进入的小体型行走僵尸随机改造且只在加工时可受伤。
+Установка случайным образом переделывает вошедших маленьких пеших зомби; ранить её можно только во время переделки.
 
 
 [S35_H3_WITCH_NAME]
@@ -97556,43 +97556,43 @@ x{NUM}
 道路上的僵尸会沿箭头改变方向。道路上不能种植。
 
 [S35_MEMORY_N08_V3_MODE]
-墓碑增援
+Подкрепления из надгробий
 
 [S35_MEMORY_N08_V3_RULES]
-清碑会放出铁桶僵尸；留下的碑会召来报纸僵尸和骑士僵尸。
+Разбитое надгробие выпускает зомби с ведром, а оставленное призывает зомби-газетчиков и зомби-рыцарей.
 
 [S35_MEMORY_N48_NAME]
-拆前先看左边
+Прежде чем ломать, посмотри налево
 
 [S35_MEMORY_N48_V3_MODE]
-墓碑增援
+Подкрепления из надгробий
 
 [S35_MEMORY_N48_V3_RULES]
-清碑会放出铁桶僵尸；留下的碑会召来报纸僵尸和骑士僵尸。
+Разбитое надгробие выпускает зомби с ведром, а оставленное призывает зомби-газетчиков и зомби-рыцарей.
 
 [S35_MEMORY_N48_V4_MODE]
-墓碑里的黑暗军团
+Тёмный легион из надгробий
 
 [S35_MEMORY_N48_V4_RULES]
-拆碑会放出小丑；留碑会召来魔法师和黑暗巨人。骑兵分批冲锋，开局豆碑可供救急。
+Разбитое надгробие выпускает клоуна, а оставленное призывает мага и тёмного гиганта. Кавалерия атакует группами, а надгробие с удобрением в начале выручит в беде.
 
 [S35_MEMORY_N48_V4_SUMMON]
-墓碑松动了，魔法师正在出土！
+Надгробие шатается — из земли выходит маг!
 
 [S35_MEMORY_N48_V4_GIANT]
-留着的墓碑召来了黑暗巨人！
+Оставшееся надгробие призвало тёмного гиганта!
 
 [S35_MEMORY_N046_ROCKET_NAME]
-这趟谁来坐
+Кто поедет на этот раз
 
 [S35_MEMORY_N046_ROCKET_DESC]
-这趟谁来坐
+Кто поедет на этот раз
 
 [S35_MEMORY_N046_ROCKET_MODE]
-火箭争夺
+Битва за ракету
 
 [S35_MEMORY_N046_ROCKET_MODE_DESC]
-宇宙植物登舱后化作炮弹，僵尸抢到火箭则会闯入后场。坚果仅有开局三株。
+Космическое растение в капсуле становится снарядом, а захвативший ракету зомби прорывается в тыл. Орехов — только три в начале.
 
 [S35_N46_SURFTIDE_NAME]
 等他把板放下
@@ -97631,55 +97631,55 @@ x{NUM}
 第5路渔夫来了！清理落板，守住最后一轮。
 
 [S35_MEMORY_H03_NAME]
-秽土转生
+Воскрешение из праха
 
 [S35_MEMORY_H03_V4_MODE]
-墓碑增援
+Подкрепления из надгробий
 
 [S35_MEMORY_H03_V4_RULES]
-藏尸墓碑被毁会放出小丑，留着还会召来援军。
+Разбитое надгробие выпускает клоуна, а оставленное призывает подкрепления.
 
 [S35_MEMORY_H03_V4_SUMMON]
-墓碑松动了，魔法师正在出土！
+Надгробие шатается — из земли выходит маг!
 
 [S35_MEMORY_H03_V4_GIANT]
-留着的墓碑召来了黑暗巨人！
+Оставшееся надгробие призвало тёмного гиганта!
 
 [S35_MEMORY_H005_ROCKET_NAME]
-这趟谁来坐
+Кто поедет на этот раз
 
 [S35_MEMORY_H005_ROCKET_DESC]
-这趟谁来坐
+Кто поедет на этот раз
 
 [S35_MEMORY_H005_ROCKET_MODE]
-火箭争夺
+Битва за ракету
 
 [S35_MEMORY_H005_ROCKET_MODE_DESC]
-火箭落稳后可装填宇宙植物并优先轰炸靠左的僵尸；被僵尸抢到则会送其闯入后场。
+Приземлившуюся ракету можно зарядить космическим растением — она бьёт в первую очередь по самым левым зомби; если ракету захватит зомби, она забросит его в ваш тыл.
 
 [S35_MEMORY_H007_MIRROR_NAME]
-红夫人的镜子
+Зеркало Красной дамы
 
 [S35_MEMORY_H007_MIRROR_DESC]
-红夫人的镜子
+Зеркало Красной дамы
 
 [S35_MEMORY_H007_MIRROR_MODE]
-魔镜接力
+Зеркальная эстафета
 
 [S35_MEMORY_H007_MIRROR_MODE_DESC]
-僵尸和部分子弹可穿过魔镜换行。
+Зомби и некоторые снаряды меняют ряд, проходя через волшебное зеркало.
 
 [S35_MEMORY_H008_JUGGLER_NAME]
-退！退！退！
+Назад! Назад! Назад!
 
 [S35_MEMORY_H008_JUGGLER_MODE]
-精英小丑僵尸
+Элитный зомби-шут
 
 [S35_MEMORY_H008_JUGGLER_RULES]
-精英小丑周期性吸取全场可回掷子弹且空仓时不会换行。
+Элитный клоун время от времени собирает со всего поля снаряды, которые можно бросить обратно, а с пустыми руками не меняет ряд.
 
 [S35_MEMORY_H008_JUGGLER_NOTICE]
-杂耍期间会反弹多种子弹；选择应对手段，并为寒流送入场内的僵尸保留补位空间。
+Во время жонглирования он отражает многие снаряды; подберите ответ и оставьте место для зомби, которых заносит холодный поток.
 
 [S35_H16_QUEEN_NAME]
 冰封王座
@@ -97706,7 +97706,7 @@ x{NUM}
 极寒沙尘暴会送入僵尸并使沿途植物结霜。
 
 [S35_MEMORY_H008_CHRISTMAS_NOTICE]
-杂耍精英会反弹子弹。
+Элитный жонглёр отражает снаряды.
 
 [S35_H16_QUEEN_BATTLE_RULE]
 击落近卫才能攻击白皇后。
@@ -97727,22 +97727,22 @@ x{NUM}
 女巫死后，月光花需在青蛙附近的空位恢复。
 
 [S35_MEMORY_H014_ZCORP_NAME]
-前台禁止飙车
+У ресепшена не гонять
 
 [S35_MEMORY_H014_ZCORP_DESC]
-前台禁止飙车
+У ресепшена не гонять
 
 [S35_MEMORY_H014_ZCORP_MODE]
-撞车之后
+После аварии
 
 [S35_MEMORY_H014_ZCORP_MODE_DESC]
-办公椅撞到植物后会把赛车手抛向家门方向。
+Врезавшись в растение, офисное кресло бросает гонщика к дому.
 
 [S35_MEMORY_H014_ZCORP_SUPPLY]
-场上和传送带合计最多有两株菜问。
+На поле и конвейере вместе может быть не больше двух Капуст-боксёров.
 
 [S35_MEMORY_H014_ZCORP_CONSULTANT]
-顾问会把附近员工向家门方向和邻行推出。
+Консультант выталкивает ближайших сотрудников к дому и в соседние ряды.
 
 [S35_H1_BARRACKS_MODE]
 兵营驻军
@@ -97760,10 +97760,10 @@ x{NUM}
 僵尸会沿道路箭头转向，道路上不能种植。
 
 [S35_MEMORY_H005_ROCKET_SUPPLY]
-宇宙豌豆在场上与传送带上合计两份时暂停补牌；占满时可铲除一株恢复供应。
+Когда Космических горохов на поле и на конвейере вместе два, новые не выдаются; выкопайте один, чтобы выдача возобновилась.
 
 [S35_MEMORY_H005_ROCKET_TARGET]
-火箭按全场目标索敌而非所在行；首发落弹后再决定是否装填下一发。
+Ракета ищет цель по всему полю, а не в своём ряду; решайте о следующем заряде после падения первого.
 
 [S35_H14_FORMATION_NAME]
 风起时，守哪路
@@ -97829,61 +97829,61 @@ x{NUM}
 用幽灵辣椒击杀至少12只僵尸
 
 [S35_MEMORY_HARD_NAME_04]
-林克，别砸了
+Линк, хватит бить
 
 [S35_MEMORY_HARD_MODE_013]
-砸罐子
+Разбей вазу
 
 [S35_MEMORY_HARD_MODE_DESC_013]
-砸罐取得植物并消灭放出的僵尸。
+Разбивайте вазы, берите растения и уничтожайте выпущенных зомби.
 
 [S35_MEMORY_HARD_NAME_016]
-作业借我抄抄
+Дай списать домашку
 
 [S35_MEMORY_HARD_MODE_016]
-照影种植
+Посадка по силуэтам
 
 [S35_MEMORY_HARD_MODE_DESC_016]
-按地面剪影种齐指定植物即可获胜。
+Для победы посадите нужные растения по силуэтам на земле.
 
 [S35_H06_COPY_RULE]
 南瓜挡不住章鱼封锁；窝瓜自耗也计入损失。
 
 [S35_MEMORY_HARD_NAME_010]
-科技与狠活
+Технологии и жесть
 
 [S35_MEMORY_HARD_MODE_010]
-中毒药水
+Зелье отравления
 
 [S35_MEMORY_HARD_MODE_DESC_010]
-自选植物仅限毒系。药水会使喝下它的僵尸中毒。
+Выбирать можно только ядовитые растения. Зелье отравляет выпившего его зомби.
 
 [S35_MEMORY_HARD_NAME_011]
-我将点燃大海
+Я подожгу море
 
 [S35_MEMORY_HARD_MODE_011]
-燃烧药水
+Зелье горения
 
 [S35_MEMORY_HARD_MODE_DESC_011]
-自选植物仅限火系。药水会点燃喝下它的僵尸。
+Выбирать можно только огненные растения. Зелье поджигает выпившего его зомби.
 
 [S35_MEMORY_HARD_NAME_015]
-我不做人了
+Я больше не человек
 
 [S35_MEMORY_HARD_MODE_015]
-我是僵尸
+Я зомби
 
 [S35_MEMORY_HARD_MODE_DESC_015]
-派出僵尸吃光场上植物。
+Отправляйте зомби съесть все растения на поле.
 
 [S35_MEMORY_HARD_NAME_012]
-无敌是多么寂寞
+Как одиноко быть непобедимым
 
 [S35_MEMORY_HARD_MODE_012]
-无敌药水
+Зелье неуязвимости
 
 [S35_MEMORY_HARD_MODE_DESC_012]
-药水使僵尸无敌，用悬浮洋芋破解。
+Зелье делает зомби неуязвимыми — снимайте это Парящим картофелем.
 
 [S35_H06_MEME_TITLE]
 秋名山车神
@@ -98018,10 +98018,10 @@ x{NUM}
 淘金跳后场，裂荚能向后攻击。
 
 [S35_W01_V21_L4_NAME]
-愤怒的坚果
+Злые орехи
 
 [S35_W01_V21_L4_DESC]
-愤怒的坚果
+Злые орехи
 
 [S35_W01_V21_L4_MODE_NAME]
 坚果保龄球
@@ -98309,7 +98309,7 @@ x{NUM}
 登机请带豌豆
 
 [S35_N23_ROCKET_MODE]
-火箭争夺
+Битва за ракету
 
 [S35_N23_ROCKET_MODE_DESC]
 火箭落地会清除所在格植物；投入宇宙豌豆会消耗植物并发动轰炸，僵尸登乘则袭击随机行第2列。部分僵尸会从第4～7列出土。
@@ -98453,7 +98453,7 @@ x{NUM}
 局部有豆雨
 
 [S35_N25_RAIN_MODE]
-豌豆雨
+Гороховый дождь
 
 [S35_N25_RAIN_RULE]
 豌豆系攻击蓄能后会自动降下豌豆雨。
