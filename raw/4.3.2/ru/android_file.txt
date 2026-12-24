@@ -1681,607 +1681,607 @@ x {NUMBER}
 Пропустить
 
 [RANK_AVATAR_SELECT_TITLE]
-选择背景
+Выбор фона
 
 [RANK_AVATAR_CONTENT_TITLE]
-第一赛季
+1-й сезон
 
 [CUSTOMER]
 Творческий двор
 
 [RANK_AVATAR_CONTENT_CONTENT]
-致在第一赛季的创意庭院中努力创作的玩家
+Игрокам, усердно творившим в 1-м сезоне Творческого двора
 
 [RANK_AVATAR_CONTENT_TITLE_61000]
-首席创作家
+Главный творец
 
 [RANK_AVATAR_CONTENT_CONTENT_61000]
-致在创意庭院中努力创作的玩家
+Игрокам, усердно создающим уровни в Творческом дворе
 
 [RANK_AVATAR_CONTENT_TITLE_61001]
-童话森林
+Сказочный лес
 
 [RANK_AVATAR_CONTENT_CONTENT_61001]
-童话森林的美好与深邃，希望与你一同分享
+Красотой и глубиной сказочного леса хочется поделиться с вами
 
 [RANK_AVATAR_CONTENT_TITLE_61002]
-锦鲤
+Счастливый карп
 
 [RANK_AVATAR_CONTENT_CONTENT_61002]
-双人对决第1赛季宗师段位奖励
+Награда лиги «Гранд» в 1-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61003]
-春来
+Пришла весна
 
 [RANK_AVATAR_CONTENT_CONTENT_61003]
-双人对决第2赛季宗师段位奖励
+Награда лиги «Гранд» в 2-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61004]
-虹兔
+Радужный кролик
 
 [RANK_AVATAR_CONTENT_CONTENT_61004]
-双人对决第3赛季宗师段位奖励
+Награда лиги «Гранд» в 3-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61005]
-闪亮登场
+Яркий выход
 
 [RANK_AVATAR_CONTENT_CONTENT_61005]
-双人对决第4赛季宗师段位奖励
+Награда лиги «Гранд» в 4-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61006]
-立夏
+Начало лета
 
 [RANK_AVATAR_CONTENT_CONTENT_61006]
-双人对决第5赛季宗师段位奖励
+Награда лиги «Гранд» в 5-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61007]
-海滩
+Пляж
 
 [RANK_AVATAR_CONTENT_CONTENT_61007]
-双人对决第6赛季宗师段位奖励
+Награда лиги «Гранд» в 6-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61008]
-街头涂鸦
+Граффити
 
 [RANK_AVATAR_CONTENT_CONTENT_61008]
-双人对决第7赛季宗师段位奖励
+Награда лиги «Гранд» в 7-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61009]
-夏日森林
+Летний лес
 
 [RANK_AVATAR_CONTENT_CONTENT_61009]
-双人对决第8赛季宗师段位奖励
+Награда лиги «Гранд» в 8-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61011]
-周年庆典
+Праздник годовщины
 
 [RANK_AVATAR_CONTENT_CONTENT_61011]
-双人对决第9赛季宗师段位奖励
+Награда лиги «Гранд» в 9-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61010]
-赏月
+Любуясь луной
 
 [RANK_AVATAR_CONTENT_CONTENT_61010]
-双人对决第10赛季宗师段位奖励
+Награда лиги «Гранд» в 10-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61012]
-争论
+Спор
 
 [RANK_AVATAR_CONTENT_CONTENT_61012]
-双人对决第11赛季宗师段位奖励
+Награда лиги «Гранд» в 11-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61013]
-合影
+Общее фото
 
 [RANK_AVATAR_CONTENT_CONTENT_61013]
-双人对决第12赛季宗师段位奖励
+Награда лиги «Гранд» в 12-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61014]
-发现河姆渡
+Открытие Хэмуду
 
 [RANK_AVATAR_CONTENT_CONTENT_61014]
-联动奖励名片
+Карточка за совместную акцию
 
 [RANK_AVATAR_CONTENT_TITLE_61015]
-圣诞雪景
+Рождественский снег
 
 [RANK_AVATAR_CONTENT_CONTENT_61015]
-双人对决第13赛季宗师段位奖励
+Награда лиги «Гранд» в 13-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61016]
-欢庆春节
+Весенний праздник
 
 [RANK_AVATAR_CONTENT_CONTENT_61016]
-双人对决第14赛季宗师段位奖励
+Награда лиги «Гранд» в 14-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61017]
-一决高下
+Решающая схватка
 
 [RANK_AVATAR_CONTENT_CONTENT_61017]
-双人对决第15赛季宗师段位奖励
+Награда лиги «Гранд» в 15-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61018]
-春柳
+Весенняя ива
 
 [RANK_AVATAR_CONTENT_CONTENT_61018]
-双人对决第16赛季宗师段位奖励
+Награда лиги «Гранд» в 16-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61019]
-谷雨
+Хлебные дожди
 
 [RANK_AVATAR_CONTENT_CONTENT_61019]
-双人对决第17赛季宗师段位奖励
+Награда лиги «Гранд» в 17-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61020]
-小满
+Малое изобилие
 
 [RANK_AVATAR_CONTENT_CONTENT_61020]
-双人对决第18赛季宗师段位奖励
+Награда лиги «Гранд» в 18-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61021]
-蝉鸣
+Песня цикад
 
 [RANK_AVATAR_CONTENT_CONTENT_61021]
-双人对决第19赛季宗师段位奖励
+Награда лиги «Гранд» в 19-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61022]
-彼岸
+Другой берег
 
 [RANK_AVATAR_CONTENT_CONTENT_61022]
-永劫无间联动名片
+Карточка совместной акции с Naraka: Bladepoint
 
 [RANK_AVATAR_CONTENT_TITLE_61023]
-盛夏登高
+Летнее восхождение
 
 [rank_avatar_diy_59]
 年年有余
 
 [RANK_AVATAR_CONTENT_CONTENT_61056]
-时空裂缝限定奖励
+Особая награда разлома времени
 
 [RANK_AVATAR_CONTENT_TITLE_61056]
-年年有余
+Изобилия из года в год
 
 [rank_avatar_diy_69]
 一霸僵雄
 
 [RANK_AVATAR_CONTENT_CONTENT_61066]
-时空裂缝限定奖励
+Особая награда разлома времени
 
 [RANK_AVATAR_CONTENT_TITLE_61066]
-一霸僵雄
+Король зомби
 
 [rank_avatar_diy_70]
 三植成虎
 
 [RANK_AVATAR_CONTENT_CONTENT_61067]
-双人对决第47赛季宗师段位奖励
+Награда лиги «Гранд» в 47-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61067]
-三植成虎
+Трое — уже сила
 
 [rank_avatar_diy_71]
 千里共婵娟
 
 [RANK_AVATAR_CONTENT_CONTENT_61068]
-双人对决第48赛季宗师段位奖励
+Награда лиги «Гранд» в 48-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61068]
-千里共婵娟
+Одна луна на всех
 
 [rank_avatar_diy_72]
 罗马冲锋
 
 [RANK_AVATAR_CONTENT_CONTENT_61069]
-时空裂缝限定奖励
+Особая награда разлома времени
 
 [RANK_AVATAR_CONTENT_TITLE_61069]
-罗马冲锋
+Римская атака
 
 [rank_avatar_diy_73]
 战阵突围
 
 [RANK_AVATAR_CONTENT_CONTENT_61070]
-双人对决第49赛季宗师段位奖励
+Награда лиги «Гранд» в 49-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61070]
-战阵突围
+Прорыв строя
 
 [rank_avatar_diy_74]
 丰饶秋收季
 
 [RANK_AVATAR_CONTENT_CONTENT_61071]
-2026年参加十月同游活动的玩家奖励
+Награда участникам совместного путешествия в октябре 2026 г.
 
 [RANK_AVATAR_CONTENT_TITLE_61071]
-丰饶秋收季
+Щедрый урожай
 
 [rank_avatar_diy_75]
 除魔卫道
 
 [RANK_AVATAR_CONTENT_CONTENT_61072]
-双人对决第50赛季宗师段位奖励
+Награда лиги «Гранд» в 50-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61072]
-除魔卫道
+Изгнание злых духов
 
 [rank_avatar_diy_76]
 初露锋芒
 
 [RANK_AVATAR_CONTENT_CONTENT_61073]
-双人对决第51赛季宗师段位奖励
+Награда лиги «Гранд» в 51-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61073]
-初露锋芒
+Первый успех
 
 [rank_avatar_diy_77]
 绝对零度
 
 [RANK_AVATAR_CONTENT_CONTENT_61074]
-双人对决第52赛季宗师段位奖励
+Награда лиги «Гранд» в 52-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61074]
-绝对零度
+Абсолютный ноль
 
 [rank_avatar_diy_78]
 圣诞礼物
 
 [RANK_AVATAR_CONTENT_CONTENT_61075]
-双人对决第53赛季宗师段位奖励
+Награда лиги «Гранд» в 53-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61075]
-圣诞礼物
+Рождественский подарок
 
 [rank_avatar_diy_79]
 雪球大战
 
 [RANK_AVATAR_CONTENT_CONTENT_61076]
-双人对决第54赛季宗师段位奖励
+Награда лиги «Гранд» в 54-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61076]
-雪球大战
+Снежная битва
 
 [rank_avatar_diy_80]
 坎卜斯计划
 
 [RANK_AVATAR_CONTENT_CONTENT_61077]
-双人对决第55赛季宗师段位奖励
+Награда лиги «Гранд» в 55-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61077]
-坎卜斯计划
+План Крампуса
 
 [RANK_AVATAR_CONTENT_CONTENT_61079]
-禅境花园特殊订单奖励
+Награда за особый заказ Сада дзен
 
 [RANK_AVATAR_CONTENT_TITLE_61079]
-冰河世界
+Ледниковые пещеры
 
 [RANK_AVATAR_CONTENT_CONTENT_61080]
-禅境花园特殊订单奖励
+Награда за особый заказ Сада дзен
 
 [RANK_AVATAR_CONTENT_TITLE_61080]
-培育大师
+Мастер выращивания
 
 [RANK_AVATAR_CONTENT_CONTENT_61081]
-禅境花园特殊订单奖励
+Награда за особый заказ Сада дзен
 
 [RANK_AVATAR_CONTENT_TITLE_61081]
-侏罗纪世界
+Мир юрского периода
 
 [rank_avatar_diy_60]
 春意看花
 
 [RANK_AVATAR_CONTENT_CONTENT_61057]
-双人对决第42赛季宗师段位奖励
+Награда лиги «Гранд» в 42-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61057]
-春意看花
+Весенние цветы
 
 [rank_avatar_diy_61]
 飞天奇迹
 
 [RANK_AVATAR_CONTENT_CONTENT_61058]
-双人对决第43赛季宗师段位奖励
+Награда лиги «Гранд» в 43-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61058]
-飞天奇迹
+Чудо полёта
 
 [rank_avatar_diy_62]
 遨游古城
 
 [RANK_AVATAR_CONTENT_CONTENT_61059]
-双人对决第44赛季宗师段位奖励
+Награда лиги «Гранд» в 44-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61059]
-遨游古城
+Прогулка по древнему городу
 
 [rank_avatar_diy_66]
 凌空抽射
 
 [RANK_AVATAR_CONTENT_CONTENT_61063]
-双人对决第45赛季宗师段位奖励
+Награда лиги «Гранд» в 45-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61063]
-凌空抽射
+Удар с лёта
 
 [rank_avatar_diy_67]
 心花怒放
 
 [RANK_AVATAR_CONTENT_CONTENT_61064]
-双人对决第46赛季宗师段位奖励
+Награда лиги «Гранд» в 46-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61064]
-心花怒放
+Цветущая радость
 
 [rank_avatar_diy_63]
 地宫镇魂
 
 [RANK_AVATAR_CONTENT_CONTENT_61060]
-秘境商店兑换获得
+Обмен в магазине тайных испытаний
 
 [RANK_AVATAR_CONTENT_TITLE_61060]
-地宫镇魂
+Упокоение подземного дворца
 
 [rank_avatar_diy_65]
 绿茵争锋
 
 [RANK_AVATAR_CONTENT_CONTENT_61062]
-戴夫杯活动获得
+Получен в акции «Кубок Дэйва»
 
 [RANK_AVATAR_CONTENT_TITLE_61062]
-绿茵争锋
+Битва на газоне
 
 [RANK_AVATAR_CONTENT_CONTENT_61023]
-双人对决第20赛季宗师段位奖励
+Награда лиги «Гранд» в 20-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61024]
-炎炎夏日
+Знойное лето
 
 [RANK_AVATAR_CONTENT_CONTENT_61024]
-双人对决第21赛季宗师段位奖励
+Награда лиги «Гранд» в 21-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61025]
-欢乐滑梯
+Весёлая горка
 
 [RANK_AVATAR_CONTENT_CONTENT_61025]
-愿意和你一起体验滑梯的欢乐
+Хотим прокатиться с вами с горки
 
 [RANK_AVATAR_CONTENT_TITLE_61026]
-飞车假日
+Гоночные каникулы
 
 [RANK_AVATAR_CONTENT_CONTENT_61026]
-和向日葵一起体检极品飞车的乐趣吧
+Почувствуйте азарт гонок вместе с Подсолнухом
 
 [RANK_AVATAR_CONTENT_TITLE_61027]
-拾忆周年
+Воспоминания годовщины
 
 [RANK_AVATAR_CONTENT_CONTENT_61027]
-双人对决第22赛季宗师段位奖励
+Награда лиги «Гранд» в 22-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61028]
-扬帆起航
+Поднять паруса
 
 [RANK_AVATAR_CONTENT_CONTENT_61028]
-双人对决第23赛季宗师段位奖励
+Награда лиги «Гранд» в 23-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61029]
-头号玩家
+Первому игроку
 
 [RANK_AVATAR_CONTENT_CONTENT_61029]
-2021年1月1日前注册的玩家奖励
+Награда игрокам, зарегистрированным до 1 января 2021 г.
 
 [RANK_AVATAR_CONTENT_TITLE_61030]
-秋钓
+Осенняя рыбалка
 
 [RANK_AVATAR_CONTENT_CONTENT_61030]
-2024年参加十月同游活动的玩家奖励
+Награда участникам совместного путешествия в октябре 2024 г.
 
 [RANK_AVATAR_CONTENT_TITLE_61054]
-双旦有礼
+Подарки на праздники
 
 [RANK_AVATAR_CONTENT_CONTENT_61054]
-2026年参加一月同游活动的玩家奖励
+Награда участникам совместного путешествия в январе 2026 г.
 
 [RANK_AVATAR_CONTENT_TITLE_61065]
-夏日炎炎
+Летний зной
 
 [RANK_AVATAR_CONTENT_CONTENT_61065]
-2026年参加七月同游活动的玩家奖励
+Награда участникам совместного путешествия в июле 2026 г.
 
 [RANK_AVATAR_CONTENT_TITLE_61031]
-悠闲午后
+Ленивый полдень
 
 [RANK_AVATAR_CONTENT_CONTENT_61031]
-双人对决第24赛季宗师段位奖励
+Награда лиги «Гранд» в 24-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61032]
-死亡凝视
+Смертельный взгляд
 
 [RANK_AVATAR_CONTENT_CONTENT_61032]
-双人对决第25赛季宗师段位奖励
+Награда лиги «Гранд» в 25-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61033]
-滑雪大冒险
+Лыжное приключение
 
 [RANK_AVATAR_CONTENT_CONTENT_61033]
-双人对决第26赛季宗师段位奖励
+Награда лиги «Гранд» в 26-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61035]
-金蛇狂舞
+Танец золотой змеи
 
 [RANK_AVATAR_CONTENT_CONTENT_61035]
-双人对决第27赛季宗师段位奖励
+Награда лиги «Гранд» в 27-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61036]
-智慧之视
+Взгляд мудрости
 
 [RANK_AVATAR_CONTENT_CONTENT_61036]
-双人对决第28赛季宗师段位奖励
+Награда лиги «Гранд» в 28-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61039]
-万物复苏
+Пробуждение природы
 
 [RANK_AVATAR_CONTENT_CONTENT_61039]
-双人对决第29赛季宗师段位奖励
+Награда лиги «Гранд» в 29-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61040]
-惊喜派对
+Вечеринка-сюрприз
 
 [RANK_AVATAR_CONTENT_CONTENT_61040]
-双人对决第30赛季宗师段位奖励
+Награда лиги «Гранд» в 30-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61041]
-一路向西
+Всё время на запад
 
 [RANK_AVATAR_CONTENT_CONTENT_61041]
-双人对决第31赛季宗师段位奖励
+Награда лиги «Гранд» в 31-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61034]
-烟花易冷
+Мимолётный фейерверк
 
 [RANK_AVATAR_CONTENT_CONTENT_61034]
-2025年参加三月同游活动的玩家奖励
+Награда участникам совместного путешествия в марте 2025 г.
 
 [RANK_AVATAR_CONTENT_TITLE_61038]
-圣诞快乐
+С Рождеством
 
 [RANK_AVATAR_CONTENT_CONTENT_61038]
-温暖的火炉，温馨的大家
+Тёплый камин, уютная компания
 
 [RANK_AVATAR_CONTENT_TITLE_61037]
-别忘了绅士
+Истинный джентльмен
 
 [RANK_AVATAR_CONTENT_CONTENT_61037]
-优雅于心，绅士于行
+Изящество в душе, благородство в поступках
 
 [RANK_AVATAR_CONTENT_TITLE_61042]
-繁星舞动
+Танец звёзд
 
 [RANK_AVATAR_CONTENT_CONTENT_61042]
-致在创意庭院中努力创作的玩家
+Игрокам, усердно создающим уровни в Творческом дворе
 
 [RANK_AVATAR_CONTENT_TITLE_61043]
-星空遨游
+Звёздное странствие
 
 [RANK_AVATAR_CONTENT_CONTENT_61043]
-双人对决第32赛季宗师段位奖励
+Награда лиги «Гранд» в 32-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61044]
-气功教主
+Патриарх цигун
 
 [RANK_AVATAR_CONTENT_CONTENT_61044]
-2025年参加六月同游活动的玩家奖励
+Награда участникам совместного путешествия в июне 2025 г.
 
 [RANK_AVATAR_CONTENT_TITLE_61045]
-海底万里
+Двадцать тысяч лье под водой
 
 [RANK_AVATAR_CONTENT_CONTENT_61045]
-双人对决第33赛季宗师段位奖励
+Награда лиги «Гранд» в 33-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61046]
-潜植入海
+Растения ныряют в море
 
 [RANK_AVATAR_CONTENT_CONTENT_61046]
-双人对决第34赛季宗师段位奖励
+Награда лиги «Гранд» в 34-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61047]
-甜蜜时刻
+Сладкий момент
 
 [RANK_AVATAR_CONTENT_CONTENT_61047]
-双人对决第35赛季宗师段位奖励
+Награда лиги «Гранд» в 35-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61048]
-公司奇遇
+Приключения в корпорации
 
 [RANK_AVATAR_CONTENT_CONTENT_61048]
-2025年参加十月同游活动的玩家奖励
+Награда участникам совместного путешествия в октябре 2025 г.
 
 [RANK_AVATAR_CONTENT_TITLE_61049]
-一夫当关
+Один против всех
 
 [RANK_AVATAR_CONTENT_CONTENT_61049]
-双人对决第36赛季宗师段位奖励
+Награда лиги «Гранд» в 36-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61050]
-月色当空
+Лунная ночь
 
 [RANK_AVATAR_CONTENT_CONTENT_61050]
-双人对决第37赛季宗师段位奖励
+Награда лиги «Гранд» в 37-м сезоне Дуэли вдвоём
 
 [RANK_AVATAR_CONTENT_TITLE_61500]
-惊魂万圣夜
+Ночь Хеллоуина
 
 [RANK_AVATAR_CONTENT_CONTENT_61500]
-不给糖，就捣蛋！
+Сладость или гадость!
 
 [RANK_AVATAR_CONTENT_TITLE_61501]
-武侠国风
+Мир уся
 
 [RANK_AVATAR_CONTENT_CONTENT_61501]
-千秋万载，一统江湖！
+На тысячу лет — единый мир боевых искусств!
 
 [RANK_AVATAR_CONTENT_TITLE_61502]
-青春活力
+Юная энергия
 
 [RANK_AVATAR_CONTENT_CONTENT_61502]
-纪念我们逝去的青春
+В память о нашей ушедшей юности
 
 [RANK_AVATAR_CONTENT_TITLE_61503]
-无尽星空
+Бескрайний космос
 
 [RANK_AVATAR_CONTENT_CONTENT_61503]
-凝视黑洞，直到黑洞回望
+Смотри в чёрную дыру, пока она не посмотрит в ответ
 
 [RANK_AVATAR_CONTENT_TITLE_61504]
-僵僵小分队
+Отряд зомбиков
 
 [RANK_AVATAR_CONTENT_CONTENT_61504]
-新春探险小分队要来咯！
+Новогодний отряд исследователей уже в пути!
 
 [RANK_AVATAR_CONTENT_TITLE_61505]
-雪橇小分队
+Отряд на санях
 
 [RANK_AVATAR_CONTENT_CONTENT_61505]
-雪橇僵尸小分队整装待发！
+Отряд зомби на санях готов к выезду!
 
 [RANK_AVATAR_CONTENT_TITLE_61506]
-寻迹敦煌
+По следам Дуньхуана
 
 [RANK_AVATAR_CONTENT_CONTENT_61506]
-丝路寻迹，辉耀敦煌
+По следам Шёлкового пути — сияние Дуньхуана
 
 [RANK_AVATAR_CONTENT_TITLE_61051]
-终结之始
+Начало конца
 
 [RANK_AVATAR_CONTENT_CONTENT_61051]
-双人对决第38赛季宗师段位奖励
+Награда лиги «Гранд» в 38-м сезоне Дуэли вдвоём
 
 [rank_avatar_diy_55]
 雪乡
 
 [RANK_AVATAR_CONTENT_TITLE_61052]
-雪乡
+Снежная деревня
 
 [RANK_AVATAR_CONTENT_CONTENT_61052]
-双人对决第39赛季宗师段位奖励
+Награда лиги «Гранд» в 39-м сезоне Дуэли вдвоём
 
 [rank_avatar_diy_56]
 杀僵事件
 
 [RANK_AVATAR_CONTENT_TITLE_61053]
-杀僵事件
+Охота на зомби
 
 [RANK_AVATAR_CONTENT_CONTENT_61053]
-双人对决第40赛季宗师段位奖励
+Награда лиги «Гранд» в 40-м сезоне Дуэли вдвоём
 
 [rank_avatar_diy_58]
 帝王之怒
 
 [RANK_AVATAR_CONTENT_TITLE_61055]
-帝王之怒
+Гнев императора
 
 [RANK_AVATAR_CONTENT_CONTENT_61055]
-双人对决第41赛季宗师段位奖励
+Награда лиги «Гранд» в 41-м сезоне Дуэли вдвоём
 
 [rank_avatar_diy_57]
 双旦有礼
@@ -2290,121 +2290,121 @@ x {NUMBER}
 夏日炎炎
 
 [RANK_AVATAR_BTN_CHANGE]
-更换
+Сменить
 
 [RANK_AVATAR_CHANGE_SUCCESS]
-更换成功
+Сменено
 
 [RANK_AVATAR_DIY_1]
-首席创作家
+Главный творец
 
 [RANK_AVATAR_DIY_2]
-童话森林
+Сказочный лес
 
 [RANK_AVATAR_DIY_3]
-锦鲤
+Счастливый карп
 
 [RANK_AVATAR_DIY_4]
-春来
+Пришла весна
 
 [RANK_AVATAR_DIY_5]
-虹兔
+Радужный кролик
 
 [RANK_AVATAR_DIY_6]
-闪亮登场
+Яркий выход
 
 [RANK_AVATAR_DIY_7]
-立夏
+Начало лета
 
 [RANK_AVATAR_DIY_8]
-海滩
+Пляж
 
 [RANK_AVATAR_DIY_9]
-街头涂鸦
+Граффити
 
 [RANK_AVATAR_DIY_10]
-夏日森林
+Летний лес
 
 [RANK_AVATAR_DIY_12]
-周年庆典
+Праздник годовщины
 
 [RANK_AVATAR_DIY_11]
-赏月
+Любуясь луной
 
 [RANK_AVATAR_DIY_13]
-争论
+Спор
 
 [RANK_AVATAR_DIY_14]
-合影
+Общее фото
 
 [RANK_AVATAR_DIY_15]
-发现河姆渡
+Открытие Хэмуду
 
 [RANK_AVATAR_DIY_16]
-圣诞雪景
+Рождественский снег
 
 [RANK_AVATAR_DIY_17]
-欢庆春节
+Весенний праздник
 
 [RANK_AVATAR_DIY_18]
-一决高下
+Решающая схватка
 
 [RANK_AVATAR_DIY_19]
-春柳
+Весенняя ива
 
 [RANK_AVATAR_DIY_20]
-谷雨
+Хлебные дожди
 
 [RANK_AVATAR_DIY_21]
-小满
+Малое изобилие
 
 [RANK_AVATAR_DIY_22]
-蝉鸣
+Песня цикад
 
 [RANK_AVATAR_DIY_23]
-彼岸
+Другой берег
 
 [RANK_AVATAR_DIY_24]
-盛夏登高
+Летнее восхождение
 
 [RANK_AVATAR_DIY_25]
-炎炎夏日
+Знойное лето
 
 [RANK_AVATAR_DIY_26]
-欢乐滑梯
+Весёлая горка
 
 [RANK_AVATAR_DIY_27]
-飞车假日
+Гоночные каникулы
 
 [RANK_AVATAR_DIY_28]
-拾忆周年
+Воспоминания годовщины
 
 [RANK_AVATAR_DIY_29]
-扬帆起航
+Поднять паруса
 
 [RANK_AVATAR_DIY_30]
-头号玩家
+Первому игроку
 
 [RANK_AVATAR_DIY_31]
-秋钓
+Осенняя рыбалка
 
 [RANK_AVATAR_DIY_32]
-悠闲午后
+Ленивый полдень
 
 [RANK_AVATAR_DIY_33]
-死亡凝视
+Смертельный взгляд
 
 [RANK_AVATAR_DIY_34]
-滑雪大冒险
+Лыжное приключение
 
 [RANK_AVATAR_DIY_35]
-烟花易冷
+Мимолётный фейерверк
 
 [RANK_AVATAR_DIY_36]
-金蛇狂舞
+Танец золотой змеи
 
 [RANK_AVATAR_DIY_37]
-智慧之视
+Взгляд мудрости
 
 [rank_avatar_diy_38]
 惊魂万圣夜
@@ -6947,7 +6947,7 @@ X型
 Повысить ранг
 
 [RANK_UP_MAX]
-已升满
+Максимум
 
 [BLESS]
 祝福
@@ -9378,94 +9378,94 @@ X型
 Купить
 
 [RIFT_REACH_MAX_INTERVAL_TITLE]
-超时
+Время вышло
 
 [RIFT_REACH_MAX_INTERVAL_TEXT]
-你已超时，请重新开始关卡。
+Время вышло, начните уровень заново.
 
 [RIFT_CHECK_FAILED_TITLE]
-检测未通过
+Проверка не пройдена
 
 [RIFT_CHECK_FAILED_TEXT_21622]
-活动配置信息错误。
+Ошибка настроек акции.
 
 [RIFT_CHECK_FAILED_TEXT_46331]
-植物匹配项不存在（非法植物)。
+Растение не найдено (недопустимое растение).
 
 [RIFT_CHECK_FAILED_TEXT_46321]
-流水号缺失。
+Нет номера боя.
 
 [RIFT_CHECK_FAILED_TEXT_46320]
-玩家战斗流水号数据异常。
+Ошибка номера боя игрока.
 
 [RIFT_CHECK_FAILED_TEXT_46208]
-解析参数失败。
+Не удалось разобрать параметры.
 
 [RIFT_CHECK_FAILED_TEXT_46322]
-数据时间异常。
+Ошибка времени в данных.
 
 [RIFT_CHECK_FAILED_TEXT_22003]
-战斗配置信息读取失败。
+Не удалось прочитать настройки боя.
 
 [RIFT_CHECK_FAILED_TEXT_46323]
-植物所需阳光验证异常。
+Ошибка проверки стоимости растений.
 
 [RIFT_CHECK_FAILED_TEXT_46324]
-cd冷却验证异常。
+Ошибка проверки перезарядки.
 
 [RIFT_CHECK_FAILED_TEXT_46325]
-植物等级验证异常。
+Ошибка проверки уровня растений.
 
 [RIFT_CHECK_FAILED_TEXT_46326]
-植物家族属性验证异常。
+Ошибка проверки семейства растений.
 
 [RIFT_CHECK_FAILED_TEXT_46327]
-玩家挂件信息异常。
+Ошибка данных аксессуаров игрока.
 
 [RIFT_CHECK_FAILED_TEXT_46328]
-植物攻速数据异常。
+Ошибка скорости атаки растений.
 
 [RIFT_CHECK_FAILED_TEXT_46329]
-初始检测异常。
+Ошибка начальной проверки.
 
 [RIFT_CHECK_FAILED_TEXT_46330]
-能量豆检测异常。
+Ошибка проверки удобрения.
 
 [RIFT_CHECK_FAILED_TEXT_21623]
-玩家记录数据异常。
+Ошибка записи игрока.
 
 [RIFT_CHECK_FAILED_TEXT_46332]
-僵尸信息匹配异常。
+Несовпадение данных зомби.
 
 [RIFT_CHECK_FAILED_TEXT_46333]
-植物属性匹配异常。
+Несовпадение свойств растений.
 
 [RIFT_CHECK_FAILED_TEXT_21624]
-道具消耗阳光数据匹配异常。
+Несовпадение солнца, потраченного на предметы.
 
 [RIFT_CHECK_FAILED_TEXT_46334]
-道具消耗类型异常。
+Ошибка типа расхода предметов.
 
 [RIFT_CHECK_FAILED_TEXT_46335]
-掉落阳光数量匹配异常。
+Несовпадение числа выпавшего солнца.
 
 [RIFT_CHECK_FAILED_TEXT_46336]
-能量豆匹配异常。
+Несовпадение удобрения.
 
 [RIFT_CHECK_FAILED_TEXT_46341]
-植物种植数匹配异常。
+Несовпадение числа посаженных растений.
 
 [RIFT_CHECK_FAILED_TEXT_46337]
-神器使用次数匹配异常。
+Несовпадение числа применений артефакта.
 
 [RIFT_CHECK_FAILED_TEXT_46338]
-僵尸死亡数匹配异常。
+Несовпадение числа побеждённых зомби.
 
 [RIFT_CHECK_FAILED_TEXT_46339]
-阳光总消耗数据异常大于获得阳光。
+Ошибка: потрачено солнца больше, чем получено.
 
 [RIFT_CHECK_FAILED_TEXT_46310]
-关卡接受数据次数异常。
+Ошибка числа приёмов данных уровня.
 
 [NETWORK_NOT_CONNECTED_TITLE]
 Нет сети
@@ -16911,7 +16911,7 @@ x {REWARD_COUNT}
 Нет подключения к сети — награда бесконечного испытания не получена!
 
 [RANK_INFO]
-排名信息
+Сведения о месте
 
 [NONE_DATA]
 没有数据
@@ -16967,13 +16967,13 @@ Lv.1 新手上路(0积分)                8钻石
 挑战剩余^FF0000 {DAY_COUNT}^oldclr^天
 
 [RANK_TEXT]
-第{RANK_COUNT}名
+{RANK_COUNT} место
 
 [RANK_TEXT_MINIGAME]
-第{RANK_START}-{RANK_END}名
+{RANK_START}–{RANK_END} место
 
 [RANK_TEXT_OUTORDER]
-{RANK_COUNT}名以外
+Ниже {RANK_COUNT} места
 
 [STONE_NOT_ENOUGH_DIALOG_YES]
 获取宝石
@@ -26398,13 +26398,13 @@ x {SPEED}
 Это аватар
 
 [PVZ_ERROR_76113]
-已存在进行中订单，请退出重进领取
+Уже есть незавершённый заказ — перезайдите, чтобы получить его
 
 [PVZ_ERROR_76114]
-您有一笔幻彩定制订单尚未完成，请退出游戏重进，待奖励到账后再购买
+У вас есть незавершённый заказ радужного оформления — перезайдите в игру и купите снова, когда придёт награда
 
 [PVZ_ERROR_76127]
-数据未刷新，请退出后重进活动
+Данные не обновились, выйдите и снова зайдите в акцию
 
 [PVZ_ERROR_20017]
 Сервер занят, попробуйте позже
@@ -47705,13 +47705,13 @@ x500更改名字
 Обнаружена ошибка данных, сохранение загружено заново.
 
 [PVZ_ERROR_90000]
-同步云存档失败。
+Не удалось синхронизировать облачное сохранение.
 
 [PVZ_ERROR_90001]
-您的本地存档存在非法数据，将使用云端存档继续游戏。
+В локальном сохранении недопустимые данные, игра продолжится с облачного сохранения.
 
 [PVZ_ERROR_90002]
-上传本地存档失败
+Не удалось загрузить локальное сохранение
 
 [PVZ_ERROR_75012]
 Ваши данные изменены сотрудником, сохранение загружено заново.
@@ -47720,7 +47720,7 @@ x500更改名字
 Прошлый бой ещё идёт или подсчитывается, попробуйте позже.
 
 [PVZ_ERROR_75706]
-本局对战已经开始。
+Бой уже начался!
 
 [PVZ_LOGIN_CHEAT_ERROR]
 Система обнаружила в вашем сохранении нарушения, вход заблокирован. Вопросы — в поддержку, QQ: 4008932088
@@ -47733,10 +47733,10 @@ x500更改名字
 Скопировано
 
 [PVZ_PROFILE_ERROR]
-存档异常
+Ошибка сохранения
 
 [PVZ_PROFILE_CHECK_CHEAT]
-请先登录，或在检测网络状态正常后重新登录
+Сначала войдите или войдите снова, проверив подключение к сети
 
 [EXIT_GAME]
 Выйти из игры
@@ -47814,31 +47814,31 @@ x500更改名字
 Вперёд, покажите себя на спортивных играх! За обучающий уровень — хоккейная медаль!
 
 [PVZ_WORLDCUP_TITLE]
-冰球赛
+Хоккейный матч
 
 [PVZ_WORLDCUP_DES]
- 玩法概述：
-·游戏中会出现大量的僵尸，其中头上有球权的僵尸走到我方底线则算进一球。
-·玩家扮演植物一方，要布置阵容，布置好阵容后，植物击杀有球权标识的僵尸则会获得球权能量豆，拖动冰球能量豆到有球权的植物上，则可以发射足球。
-·拖动能量豆到非拥有球权的植物，则是先将球传给该植物再进行射门。
-·冰球在前进的路上没有僵尸阻挡或者杀死僵尸则继续前进，前进到底线则算玩家获得一分。
-·时间结束后进球一方多的获胜，如平局玩家可以再次挑战。
-·完成关卡会获得丰厚的奖励哦 ！
+ Правила:
+· На поле выходит много зомби; если зомби с шайбой над головой дойдёт до нашей линии ворот, нам забили гол.
+· Вы играете за растения и расставляете свой отряд. Растения, побеждая зомби с шайбой, получают удобрение-шайбу; перетащите его на растение с шайбой, чтобы бросить по воротам.
+· Если перетащить удобрение на растение без шайбы, шайба сначала передаётся ему, а затем следует бросок.
+· Шайба летит вперёд, пока её не остановит зомби, а если она его победит — летит дальше; долетев до линии ворот, она приносит вам очко.
+· Когда время выйдет, побеждает тот, кто забил больше; при ничьей можно сыграть снова.
+· За прохождение уровней — щедрые награды!
 
 [PVZ_WORLDCUP_LEFT_TICKET]
-剩余票数: {NUM}
+Осталось билетов: {NUM}
 
 [PVZ_WORLDCUP_SELECT_TEAM]
-选择球队
+Выбор команды
 
 [PVZ_WORLDCUP_SELECTTEAM_TITLE]
-选择球队
+Выбор команды
 
 [PVZ_WORLDCUP_BEGIN]
-开始比赛
+Начать матч
 
 [PVZ_WORLDCUP_RESULT]
-比赛结果
+Итог матча
 
 [PVZ_WORLDCUP_VICTORY]
 Победа
@@ -47847,259 +47847,259 @@ x500更改名字
 Неудача
 
 [PVZ_WORLDCUP_RESELECTTEAM]
-重选球队
+Сменить команду
 
 [PVZ_WORLDCUP_ENDGAME]
-结束游戏
+Закончить игру
 
 [PVZ_WORLDCUP_RULE]
-冰球赛活动规则
+Правила хоккейного матча
 
 [PVZ_WORLDCUP_BUYTICKETS]
-没有挑战次数了，是否消耗^4FC148 {GEM_COUNT}颗钻石 ^oldclr 购买1张门票？
+Попытки закончились. Потратить ^4FC148 {GEM_COUNT} алм. ^oldclr на 1 билет?
 
 [PVZ_WORLDCUP_CANNOT_BUYTICKETS]
-购买次数已用完
+Покупки закончились
 
 [PVZ_WORLDCUP_TEAM1_DES_1]
-^ffed86 防御型 ^oldclr  通过将僵尸冰冻起来来建立优势并获得游戏胜利。
+^ffed86 Защита ^oldclr  Получает преимущество и побеждает, замораживая зомби.
 
 [PVZ_WORLDCUP_TEAM1_DES_2]
-进攻指数: ^00e46e 3 ^oldclr
+Атака: ^00e46e 3 ^oldclr
 
 [PVZ_WORLDCUP_TEAM1_DES_3]
-防守指数: ^00e46e 4 ^oldclr
+Защита: ^00e46e 4 ^oldclr
 
 [PVZ_WORLDCUP_TEAM1_DES_4]
-综合实力: ^00e46e 3 ^oldclr
+Общая сила: ^00e46e 3 ^oldclr
 
 [PVZ_WORLDCUP_TEAM1_DES_5]
-^ffed86 阵容 ^oldclr : 水晶兰   冰龙草   寒冰菇
+^ffed86 Состав ^oldclr : Монотропа, Ледяной драконолист, Ледяной гриб
 [PVZ_WORLDCUP_TEAM1_DES_6]
 
 
 [PVZ_WORLDCUP_TEAM5_DES_1]
-^ffed86 防御型 ^oldclr  植物家族的骑士们，不会让任何一个僵尸带着球靠近他们身边。
+^ffed86 Защита ^oldclr  Рыцари из мира растений не подпустят к себе ни одного зомби с шайбой.
 
 [PVZ_WORLDCUP_TEAM5_DES_2]
-进攻指数: ^ee2c2c 4 ^oldclr
+Атака: ^ee2c2c 4 ^oldclr
 
 [PVZ_WORLDCUP_TEAM5_DES_3]
-防守指数: ^00e46e 3 ^oldclr
+Защита: ^00e46e 3 ^oldclr
 
 [PVZ_WORLDCUP_TEAM5_DES_4]
-综合实力: ^ee2c2c 4 ^oldclr
+Общая сила: ^ee2c2c 4 ^oldclr
 
 [PVZ_WORLDCUP_TEAM5_DES_5]
-^ffed86 阵容 ^oldclr : 冬青骑士   玫瑰剑客   龙舌兰 
+^ffed86 Состав ^oldclr : Остролистовый барьер, Роза-фехтовальщица, Агава
 
 [PVZ_WORLDCUP_TEAM5_DES_6]
 
 
 [PVZ_WORLDCUP_TEAM6_DES_1]
-^ffed86 防御型 ^oldclr  你问他们为什么会来参加比赛？因为有好多好吃的！
+^ffed86 Защита ^oldclr  Зачем они пришли на турнир? Потому что тут много вкусного!
 
 [PVZ_WORLDCUP_TEAM6_DES_2]
-进攻指数: ^436eee 5 ^oldclr
+Атака: ^436eee 5 ^oldclr
 
 [PVZ_WORLDCUP_TEAM6_DES_3]
-防守指数: ^ee2c2c 4 ^oldclr
+Защита: ^ee2c2c 4 ^oldclr
 
 [PVZ_WORLDCUP_TEAM6_DES_4]
-综合实力: ^ee2c2c 4 ^oldclr
+Общая сила: ^ee2c2c 4 ^oldclr
 
 [PVZ_WORLDCUP_TEAM6_DES_5]
-^ffed86 阵容 ^oldclr : 食人花豌豆    龙吼草     金蟾菇
+^ffed86 Состав ^oldclr : Гороховая хватка, Драконий рёв, Поганка
 
 [PVZ_WORLDCUP_TEAM6_DES_6]
 
 
 [PVZ_WORLDCUP_TEAM2_DES_1]
-^ffed86 技术型 ^oldclr 喜欢用比较花哨的动作来突破对手的防线  依靠个人能力来策动进攻。
+^ffed86 Техника ^oldclr Любят прорывать оборону эффектными финтами и атакуют за счёт личного мастерства.
 
 [PVZ_WORLDCUP_TEAM2_DES_2]
-进攻指数: ^436eee 4 ^oldclr
+Атака: ^436eee 4 ^oldclr
 
 [PVZ_WORLDCUP_TEAM2_DES_3]
-防守指数: ^436eee 3 ^oldclr
+Защита: ^436eee 3 ^oldclr
 
 [PVZ_WORLDCUP_TEAM2_DES_4]
-综合实力: ^00e46e 4 ^oldclr
+Общая сила: ^00e46e 4 ^oldclr
 
 [PVZ_WORLDCUP_TEAM2_DES_5]
-^ffed86 阵容 ^oldclr : 原始大王花    毒影菇     芦藜药师 
+^ffed86 Состав ^oldclr : Первобытная раффлезия, Теневой гриб, Ландыш-аптекарь
 
 [PVZ_WORLDCUP_TEAM2_DES_6]
 
  
 [PVZ_WORLDCUP_TEAM3_DES_1]
-^ffed86 综合型 ^oldclr  水生植物即使来到陆地上也不会惧怕战斗。
+^ffed86 Универсалы ^oldclr  Водные растения не боятся боя даже на суше.
 
 [PVZ_WORLDCUP_TEAM3_DES_2]
-进攻指数: ^00e46e 3 ^oldclr
+Атака: ^00e46e 3 ^oldclr
 
 [PVZ_WORLDCUP_TEAM3_DES_3]
-防守指数: ^ee2c2c 4 ^oldclr
+Защита: ^ee2c2c 4 ^oldclr
 
 [PVZ_WORLDCUP_TEAM3_DES_4]
-综合实力: ^436eee 4 ^oldclr
+Общая сила: ^436eee 4 ^oldclr
 
 [PVZ_WORLDCUP_TEAM3_DES_5]
-^ffed86 阵容 ^oldclr :水仙花射手  莲小蓬   鳄梨 
+^ffed86 Состав ^oldclr : Нарцисс-стрелок, Лотосовая лейка, Гуакодил
 
 [PVZ_WORLDCUP_TEAM3_DES_6]
 
 
 [PVZ_WORLDCUP_TEAM7_DES_1]
-^ffed86 控制型 ^oldclr  通过稳定的后防线 防住对手的进攻 同时伺机寻找反击机会。
+^ffed86 Контроль ^oldclr  Надёжная оборона сдерживает атаки соперника и ждёт момента для контратаки.
 
 [PVZ_WORLDCUP_TEAM7_DES_2]
-进攻指数: ^00e46e 3 ^oldclr
+Атака: ^00e46e 3 ^oldclr
 
 [PVZ_WORLDCUP_TEAM7_DES_3]
-防守指数: ^ee2c2c 5 ^oldclr
+Защита: ^ee2c2c 5 ^oldclr
 
 [PVZ_WORLDCUP_TEAM7_DES_4]
-综合实力: ^436eee 4 ^oldclr
+Общая сила: ^436eee 4 ^oldclr
 
 [PVZ_WORLDCUP_TEAM7_DES_5]
-^ffed86 阵容 ^oldclr : 金缕梅女巫   超能花菜   南瓜巫师
+^ffed86 Состав ^oldclr : Ведьма-орешник, Цветная капуста, Тыквенная ведьма
 
 [PVZ_WORLDCUP_TEAM7_DES_6]
 
 
 [PVZ_WORLDCUP_TEAM4_DES_1]
-^ffed86 进攻型 ^oldclr  据说跟他们对战过的僵尸只记得漫天的子弹！
+^ffed86 Нападение ^oldclr  Говорят, зомби, игравшие против них, помнят только тучу снарядов!
 
 [PVZ_WORLDCUP_TEAM4_DES_2]
-进攻指数: ^436eee 5 ^oldclr
+Атака: ^436eee 5 ^oldclr
 
 [PVZ_WORLDCUP_TEAM4_DES_3]
-防守指数: ^00e46e 4 ^oldclr
+Защита: ^00e46e 4 ^oldclr
 
 [PVZ_WORLDCUP_TEAM4_DES_4]
-综合实力: ^00e46e 5 ^oldclr
+Общая сила: ^00e46e 5 ^oldclr
 
 [PVZ_WORLDCUP_TEAM4_DES_5]
-^ffed86 阵容 ^oldclr : 豌豆迫击炮   双枪松果   机枪石榴
+^ffed86 Состав ^oldclr : Горохопульта, Шишка-ковбой, Гранатомёт
 
 [PVZ_WORLDCUP_TEAM4_DES_6]
 
 
 [PVZ_WORLDCUP_TEAM8_DES_1]
-^ffed86 技术型 ^oldclr  僵尸已经分不清是宝石还是炮弹了
+^ffed86 Техника ^oldclr  Зомби уже не отличают самоцветы от снарядов
 
 [PVZ_WORLDCUP_TEAM8_DES_2]
-进攻指数: ^436eee 5 ^oldclr
+Атака: ^436eee 5 ^oldclr
 
 [PVZ_WORLDCUP_TEAM8_DES_3]
-防守指数: ^436eee 3 ^oldclr
+Защита: ^436eee 3 ^oldclr
 
 [PVZ_WORLDCUP_TEAM8_DES_4]
-综合实力: ^436eee 4 ^oldclr
+Общая сила: ^436eee 4 ^oldclr
 
 [PVZ_WORLDCUP_TEAM8_DES_5]
-^ffed86 阵容 ^oldclr : 宝石商石榴  冬瓜守卫  熊果臼炮 
+^ffed86 Состав ^oldclr : Гранат-ювелир, Восковой страж, Толокнянка-мортира
 
 [PVZ_WORLDCUP_TEAM8_DES_6]
 
 
 [PVZ_WORLDCUP_NOTICKET_TIPS]
-您的票已用完，请购买门票再进行游戏
+Билеты закончились, купите билет, чтобы играть
 
 [PVZ_WORLDCUP_ACTIVITY_TIME]
-活动时间:{NUM1}月{NUM2}日——{NUM3}月{NUM4}日
+Время акции: {NUM2}.{NUM1} — {NUM4}.{NUM3}
 
 [PVZ_FESTIVAL_GAME_TIME]
-2019年6月1日--2019年6月14日
+1 июня 2019 — 14 июня 2019
 
 [PVZ_FESTIVAL_GAME_TIME_LEFT]
-{NUM1}日
+{NUM1} дн.
 
 [PVZ_FESTIVAL_GAME_TIME_LEFT_HOURS]
 {NUM1} ч
 
 [PVZ_WORLDCUP_NOTICKET_TIPS_105]
-使用冰冻三尺和毒霸天下通关后解锁
+Откроется после побед командами «Лютый мороз» и «Король ядов»
 
 [PVZ_WORLDCUP_NOTICKET_TIPS_106]
-使用背水一战和军中战神通关后解锁
+Откроется после побед командами «Спиной к стене» и «Бог войны»
 
 [PVZ_WORLDCUP_NOTICKET_TIPS_107]
-您想花费^4FC148 150颗钻石 ^oldclr 解锁魅力十足吗？
+Открыть команду «Сплошное обаяние» за ^4FC148 150 алмазов ^oldclr?
 
 [PVZ_WORLDCUP_NOTICKET_TIPS_108]
-您想花费^4FC148 150颗钻石 ^oldclr 解锁经天纬地吗？
+Открыть команду «Великий стратег» за ^4FC148 150 алмазов ^oldclr?
 
 [PVZ_WORLDCUP_FIRSTFIGHTWIN]
-首次挑战成功 获得奖励：
+Первая победа! Награда:
 
 [PVZ_WORLDCUP_FIGHTWIN]
-挑战成功 获得奖励：
+Победа! Награда:
 
 [PVZ_WORLDCUP_DRAWGAME]
-太可惜了！差一点就能获得比赛胜利！请再接再厉
+Как жаль! Победа была так близко! Попробуйте ещё раз
 
 [PVZ_WORLDCUP_FIGHTFAILED]
-不要气馁！去提升自身战斗力再来挑战吧
+Не сдавайтесь! Станьте сильнее и возвращайтесь
 
 [PVZ_WORLDCUP_UNLOCKTEAM_105]
-骑士精神已解锁
+Команда «Рыцарский дух» открыта
 
 [PVZ_WORLDCUP_UNLOCKTEAM_106]
-吃货植物已解锁
+Команда «Обжоры» открыта
 
 [PVZ_WORLDCUP_QUITGAME]
-放弃游戏
+Сдаться
 
 [PVZ_WORLDCUP_AWARD_DES]
 Награда получена
 
 [PVZ_WORLDCUP_AWARD1]
-普通铁桶碎片
-冰球奖牌
+Фрагменты обычного ведра
+Хоккейная медаль
 
 [PVZ_WORLDCUP_AWARD2]
-金蟾菇碎片  
-冰球奖牌
+Фрагменты Поганки
+Хоккейная медаль
 
 [PVZ_WORLDCUP_AWARD3]
-金蟾菇装扮碎片
-冰球奖牌
+Фрагменты костюма Поганки
+Хоккейная медаль
 
 [PVZ_WORLDCUP_AWARD4]
-精巧的闹钟碎片
-冰球奖牌
+Фрагменты изящного будильника
+Хоккейная медаль
 
 [PVZ_WORLDCUP_AWARD5]
-吹风荚兰碎片
-冰球奖牌
+Фрагменты Ванили-фена
+Хоккейная медаль
 
 [PVZ_WORLDCUP_AWARD6]
-吹风荚兰    装扮碎片
-冰球奖牌
+Фрагменты костюма Ванили-фена
+Хоккейная медаль
 
 [PVZ_WORLDCUP_AWARD7]
-寒冰醋栗碎片
-冰球奖牌
+Фрагменты Ледяного крыжовника
+Хоккейная медаль
 
 [PVZ_WORLDCUP_SHOWCLEARANCETIP]
-恭喜通关
+Поздравляем с прохождением
 
 [PVZ_WORLDCUP_BTNTUTORIAL]
-进入引导
+Обучение
 
 [PVZ_WORLDCUP_AFTERTUTORIAL]
-正式开始
+Начинаем
 
 [PVZ_WORLDCUP_CURSTAGE]
-当前赛事进度  {NUM} / 7
+Прогресс турнира  {NUM} / 7
 
 [PVZ_WORLDCUP_UNLOCKTEAM]
-解锁球队
+Открыть команду
 
 [PVZ_SUMMER_RECHARGEREWARD]
-充值大返利
+Большой возврат за пополнение
 
 [STEAM_MINIGAME_GOAL]
 目标 : {NUMBER}
@@ -49003,7 +49003,7 @@ vivo游戏中心特权
 操作太频繁
 
 [RIFT_ICON_NOT_ENOUGH]
-时空币不足
+Не хватает монет времени
 
 [SOLD_OUT]
 卖光了
@@ -49282,13 +49282,13 @@ Your current streak:
 Вы попали в лигу:
 
 [RIFT_TOURNAMENT_LEAGUE_RESULT_STAY]
-(保留当前段位)
+(Лига сохранена)
 
 [RIFT_TOURNAMENT_LEAGUE_RESULT_PROMOTED]
-(升级到新联赛)
+(Повышение до новой лиги)
 
 [RIFT_TOURNAMENT_LEAGUE_RESULT_DEMOTED]
-(您被降级了！)
+(Вы понижены!)
 
 [JOUST_TOURNAMENT_LEAGUE_REWARDS_DESCRIPTION1]
 Соберите больше всего корон в своей лиге, чтобы победить в турнире!
@@ -49309,7 +49309,7 @@ Your current streak:
 Результаты турнира
 
 [RIFT_TOURNAMENT_PLACEMENT_RANK]
-第{NUMBER}名
+{NUMBER} место
 
 [JOUST_TOURNAMENT_PLACEMENT_RESULT_FTUE]
 С этими перчатками вы быстрее освоитесь!
@@ -54081,19 +54081,19 @@ VIP剩余时间
 入口关闭
 
 [RANK_NEED_TIMES]
-上榜需满足一定召唤次数
+Чтобы попасть в рейтинг, нужно определённое число призывов
 
 [RANK_4_TO_10]
-第4-10名
+4–10 место
 
 [RANK_11_TO_50]
-第11-50名
+11–50 место
 
 [RANK_51_TO_100]
-第51-100名
+51–100 место
 
 [RANK_AFTER_100]
-第100名之后
+Ниже 100 места
 
 [NOT_ON_RANK]
 未上榜
@@ -54156,7 +54156,7 @@ VIP剩余时间
 只允许兑换已经解锁的植物的碎片
 
 [RANK_LIST]
-榜单
+Рейтинг
 
 [NUM_PAGE]
 第{NUM}页
@@ -57900,13 +57900,13 @@ Boss技能
 Пополнить
 
 [RIFT_RESULT_SCREEN_LABEL_COST_TIME]
-耗时 {NUMS} 秒
+Время: {NUMS} с
 
 [RIFT_RESULT_SCREEN_LABEL_GET_SCORE]
-获得 {NUMS} 积分
+Получено очков: {NUMS}
 
 [RIFT_RESULT_SCREEN_LABEL_CURRENT_SCORE]
-目前积分：{NUMS}
+Текущие очки: {NUMS}
 
 [RIFT_BUTTON_FORFEIT]
 СДАТЬСЯ
@@ -57933,23 +57933,23 @@ MORE FUEL:
 {DAYS} DAYS
 
 [RIFT_LEADERBOARD_OVERVIEW_TITLE]
-排行榜说明
+О рейтинге
 
 [RIFT_LEADERBOARD_OVERVIEW_CONTENT]
-1.玩家可通过完成潘妮的追击关卡，获取积分。
-2.玩家在每个关卡中获得的积分，取最高值，之后所有关卡的积分汇总作为自己的总积分。
-3.玩家按照总积分在排行榜中进行排名。
-4.根据你的排行榜名次，你就能晋升到一个更有竞争力的联赛，获得更好的回报，也能挑战更强的对手。
-5.具体的晋级规则为：
-原木段位的1~3名晋级至青铜 4~6名晋级至黑铁 7~9名晋级为砖块，
-砖块段位的1~2名晋级至白银 3~5名晋级至青铜 6~8名晋级为黑铁，
-黑铁段位的1~2名晋级至黄金 3~4名晋级至白银 5~7名晋级为青铜，
-青铜段位的1~2名晋级至钻石 3~4名晋级至黄金 5~6名晋级为白银，
-白银段位的1~3名晋级至钻石 4~6名晋级至黄金，
-黄金段位的前5名晋级至钻石
-钻石段位的前3名晋级至传奇 
-6.晋级新的联赛，你将获得新的潘妮的追击专属头像。
-7.每期联赛为期7天，八期联赛组成一个赛季，为期56天。
+1. Очки даются за уровни Погони Пенни.
+2. Для каждого уровня берётся лучший результат, сумма по всем уровням — ваши общие очки.
+3. Место в рейтинге определяется общими очками.
+4. По месту в рейтинге вы переходите в более сильную лигу: там лучше награды и сильнее соперники.
+5. Правила повышения:
+Деревянная лига: 1–3 места — в Бронзовую, 4–6 — в Железную, 7–9 — в Кирпичную;
+Кирпичная лига: 1–2 места — в Серебряную, 3–5 — в Бронзовую, 6–8 — в Железную;
+Железная лига: 1–2 места — в Золотую, 3–4 — в Серебряную, 5–7 — в Бронзовую;
+Бронзовая лига: 1–2 места — в Алмазную, 3–4 — в Золотую, 5–6 — в Серебряную;
+Серебряная лига: 1–3 места — в Алмазную, 4–6 — в Золотую;
+Золотая лига: первые 5 мест — в Алмазную;
+Алмазная лига: первые 3 места — в Легендарную.
+6. За переход в новую лигу вы получаете особый аватар Погони Пенни.
+7. Каждый тур лиги длится 7 дней, восемь туров составляют сезон длиной 56 дней.
 
 [RIFT_HOW_TO_PLAY_1]
 Добро пожаловать в Погоню Пенни!
@@ -57973,16 +57973,16 @@ MORE FUEL:
 Как играть
 
 [RIFT_HOWTOPLAY_1_DESCRIPTION]
-每周都有新关卡。完成关卡，将僵尸博士定位信号值填满到100%，然后挑战僵尸博士获得奖励!
+Каждую неделю — новые уровни. Проходите их, чтобы заполнить сигнал поиска доктора Зомбосса до 100%, а затем бросьте ему вызов и получите награды!
 
 [RIFT_HOWTOPLAY_2_DESCRIPTION]
-完成关卡目标，抽取潘妮的强大增益功能。每场关卡免费使用一个增益功能，增益在每期关卡结束后重置
+Выполняйте цели уровней и вытягивайте мощные бонусы Пенни. На каждом уровне один бонус бесплатно; бонусы сбрасываются после окончания тура
 
 [RIFT_HOWTOPLAY_3_DESCRIPTION]
 Для игр в Погоне Пенни нужно топливо Пенни. Топливные элементы Пенни со временем перезаряжаются, а заправить её сразу можно за алмазы.
 
 [RIFT_HOWTOPLAY_4_DESCRIPTION]
-在3轮的对决中挑战僵尸博士 !成功完成所有的3轮挑战，可获得大量奖励
+Сразитесь с доктором Зомбоссом в 3 раундах! Победите во всех трёх и получите много наград
 
 [RIFT_HOWTOPLAY_5_DESCRIPTION]
 (1)КЛАССИКА: Убивайте волны зомби (2) ПОСЛЕДНИЙ РУБЕЖ: Спланируйте свою оборону и победите зомби (3) АРЕНА: Спланируйте свою оборону, чтобы
@@ -58002,10 +58002,10 @@ MORE FUEL:
 Уровень {LEVEL_NUMBER} - Выберите сложность
 
 [RIFT_LEVEL_SETUP_TITLE_NEW]
-潘妮的追击-第{LEVEL_NUMBER}天
+Погоня Пенни — день {LEVEL_NUMBER}
 
 [RIFT_LEVEL_SETUP_BONUS]
-奖励预览
+Награды
 
 [SIGN_NOW]
 Забрать
@@ -58014,25 +58014,25 @@ MORE FUEL:
 Список бонусов
 
 [RIFT_LIBRARY_TIPS_DESCRIPTION]
-1. 增益背包中的增益通过完成关卡奖励目标抽取
-2. 背包中显示目前拥有的增益
-3. 增益背包每周期清空，需要重新获取
-4. 增益可以在关卡中免费使用一个
+1. Бонусы в сумку попадают за выполнение наградных целей уровней
+2. В сумке видны бонусы, которые у вас есть
+3. Сумка бонусов очищается каждый период, их нужно собирать заново
+4. На уровне один бонус можно применить бесплатно
 
 [RIFT_NAME]
 Погоня Пенни
 
 [RIFT_BOSS_DOUBLE_REWARD_TITLE]
-双倍奖励
+Двойная награда
 
 [RIFT_BOSS_DOUBLE_REWARD_CHOOSE_BTN_ONE]
-单倍
+Обычная
 
 [RIFT_BOSS_DOUBLE_REWARD_CHOOSE_BTN_TWO]
-双倍
+Двойная
 
 [RIFT_BOSS_DOUBLE_REWARD_DESC]
-僵尸博士厌倦每天上班，现在可以选择获得双倍通关奖励，但僵博的休息时间会延长至20小时
+Доктору Зомбоссу надоело выходить на работу каждый день: теперь можно выбрать двойную награду за победу, но отдых Зомбосса продлится до 20 часов
 
 [RIFT_NEED_CONNECTION]
 Для Погони Пенни нужно подключение к интернету
@@ -58121,7 +58121,7 @@ MORE FUEL:
 Сразитесь с доктором Зомбоссом!
 
 [RIFT_ZOMBOSS_LEVEL_SETUP_DOUBLE_TITLE]
-挑战僵尸博士！ X2
+Бросьте вызов Зомбоссу! X2
 
 [RIFT_ZOMBOSS_OUT_TO_LUNCH]
 Ушёл обедать
@@ -58145,7 +58145,7 @@ MORE FUEL:
 ГОТОВО!
 
 [RIFT_ZOMBOSS_REFRESH_TIME]
-{TIME}之前
+До {TIME}
 
 [CHALLENGE_DESTROY_GRAVESTONES]
 Уничтожьте {GRID_ITEMS} надгробий
@@ -58172,7 +58172,7 @@ MORE FUEL:
 Взорвите зомби-взрывной орех не больше {NUM_EXPLODE} раз
 
 [RIFT_ZPS_LABEL]
-信号 {ZPS_AMT}%
+Сигнал {ZPS_AMT}%
 
 [ZOMBOSS_RIFT_POL_DIALOG_BODY]
 Хотите нанять тыквенного охранника, чтобы отбросить всех зомби назад и получить ещё 30 секунд?
@@ -58801,19 +58801,19 @@ Would you like to purchase a Security Gourd to push zombies back and add 30 seco
 Осталось 30 секунд!
 
 [RIFT_PLAYER_BANK_TITLE]
-当前积分
+Текущие очки
 
 [RIFT_PLAYER_BANK_SCORE]
 {NUMBER}
 
 [RIFT_PLAYER_BANK_RANK]
-暂列第{NUMBER}位
+Пока {NUMBER} место
 
 [RIFT_NOT_ENOUGH_FUEL_TITLE]
-能量不足
+Не хватает энергии
 
 [RIFT_NOT_ENOUGH_FUEL_TEXT]
-能量不足，无法开始游戏
+Не хватает энергии, игру начать нельзя
 
 [ADD_PERK_LABEL]
 ДОБАВЬТЕ
@@ -58826,40 +58826,40 @@ Would you like to purchase a Security Gourd to push zombies back and add 30 seco
 Цель уровня
 
 [RIFT_LEADERBOARD_LEAGUE_STR]
-晋级
+Повышение
 
 [RIFT_LEADERBOARD_KEEP]
-保持不变
+Без изменений
 
 [RIFT_LEADERBOARD_HEADER]
-积分排行榜
+Рейтинг по очкам
 
 [RIFT_LEADERBOARD_WEEKLY_REWARD_HEADER]
-本周可获得
+На этой неделе
 
 [RIFT_LEADERBOARD_SEASON_REWARD_HEADER]
-奖励预览
+Награды
 
 [RIFT_LEADERBOARD_SEASONBOX_LABEL1]
-当前段位
+Текущая лига
 
 [RIFT_LEADERBOARD_SEASONBOX_LABEL2]
-下级段位
+Следующая лига
 
 [RIFT_LEADERBOARD_SEASONBOX_LABEL3]
-下下级段位
+Через одну лигу
 
 [RIFT_LEGEND_LABEL]
-达到{NUMBER}分
+Наберите {NUMBER} очков
 
 [RIFT_WORLD_TITLE]
-剩余时间:
+Осталось:
 
 [RIFT_WORLD_THEME_TITLE]
-本期主题：
+Тема этого тура:
 
 [RIFT_WORLD_THEME_TITLE_LEFT_TIME]
-(剩余时间: {DURATION})
+(Осталось: {DURATION})
 
 [THEME_PROJECTILE_NAME]
 飞行类子弹会被所有僵尸弹飞
@@ -59190,53 +59190,53 @@ Would you like to purchase a Security Gourd to push zombies back and add 30 seco
 
 
 [RIFTA_SHOP_ITEM_LOCK_DESCRIPTION_1]
-原木联赛解锁
+Откроется в Деревянной лиге
 
 [RIFTA_SHOP_ITEM_LOCK_DESCRIPTION_2]
-砖块联赛解锁
+Откроется в Кирпичной лиге
 
 [RIFTA_SHOP_ITEM_LOCK_DESCRIPTION_3]
-黑铁联赛解锁
+Откроется в Железной лиге
 
 [RIFTA_SHOP_ITEM_LOCK_DESCRIPTION_4]
-青铜联赛解锁
+Откроется в Бронзовой лиге
 
 [RIFTA_SHOP_ITEM_LOCK_DESCRIPTION_5]
-白银联赛解锁
+Откроется в Серебряной лиге
 
 [RIFTA_SHOP_ITEM_LOCK_DESCRIPTION_6]
-黄金联赛解锁
+Откроется в Золотой лиге
 
 [RIFTA_SHOP_ITEM_LOCK_DESCRIPTION_7]
-钻石联赛解锁
+Откроется в Алмазной лиге
 
 [RIFTA_SHOP_ITEM_LOCK_DESCRIPTION_8]
-传奇联赛解锁
+Откроется в Легендарной лиге
 
 [RIFTA_SHOP_BUY_CONFIRM]
-是否花费 {NUMS} 时空币购买？
+Купить за {NUMS} монет времени?
 
 [THEATER_REFRESH_CURRENCY_1]
 Обновить
 
 [RIFTA_SHOP_TITLE]
-追击商店
+Магазин Погони
 
 [RIFT_SEASON_END_NOTICE_TITLE]
-休赛期
+Перерыв
 
 [RIFT_SEASON_END_NOTICE_CONTENT]
-1、当前已进入本周的休赛期；每期周四0点到周四中午12点为公示阶段，公示阶段将展示段位排行榜，玩家积分锁定，可自行点击查看。每期在周四12点进行结算，周四12点到周五0点为休赛阶段。休赛期无法进行游戏和获取电池。
-2、周五早0点将会开启新一周的挑战，请玩家抓紧时间在兑换商店兑换自己心仪的奖励。
-3、如果当前在赛季进行期间，您的段位会在新一期继承并保留；如果当前为赛季的最后一周，您的段位将会在新赛季被重置。请留意赛季的进行情况。
-4、亲爱的小僵僵，我们周五再会！
+1. Сейчас недельный перерыв. Каждый четверг с 0:00 до 12:00 — объявление итогов: показывается рейтинг лиги, очки игроков заморожены, их можно посмотреть. Подсчёт — в четверг в 12:00, с 12:00 четверга до 0:00 пятницы — перерыв. В перерыв играть и получать топливо нельзя.
+2. В пятницу в 0:00 начнётся новая неделя испытаний — успейте обменять понравившиеся награды в магазине.
+3. Если сезон ещё идёт, ваша лига сохранится в новом туре; если это последняя неделя сезона, лига в новом сезоне сбросится. Следите за ходом сезона.
+4. Дорогой зомбик, увидимся в пятницу!
 
 
 [RIFT_SEASON_END_TIP]
-当前处于休赛期，无法开始游戏
+Сейчас перерыв, начать игру нельзя
 
 [RIFT_SEASON_END_STORE_TIP]
-今天是休赛日，请抓紧时间兑换心仪的商品！
+Сегодня перерыв — успейте обменять понравившиеся товары!
 
 [RIFT_SEASON_END_STORE_TITLE]
 Сообщение
@@ -59254,7 +59254,7 @@ Would you like to purchase a Security Gourd to push zombies back and add 30 seco
 {NPC_ENTER:crazydave}…М-м-м-м!
 
 [RIFT_LEVEL_SETUP_MAX_SCORE]
-^663700^积分预览:^oldclr^ ^EC6A00^{NUMS}/{NUMSMAX}^oldclr^
+^663700^Очки:^oldclr^ ^EC6A00^{NUMS}/{NUMSMAX}^oldclr^
 
 [MYSTERY_SHOP_OVERVIEW_TITLE]
 Как играть
@@ -64804,391 +64804,391 @@ x{NUM} Начать
 {PLAYER}的回忆之旅
 
 [S3_MEMORY_LEVEL_NAME_001]
-阳光掠夺者
+Похититель солнца
 
 [S3_MEMORY_LEVEL_NAME_002]
-大钢琴家
+Великий пианист
 
 [S3_MEMORY_LEVEL_NAME_003]
-冲呀
+В атаку!
 
 [S3_MEMORY_LEVEL_NAME_004]
 Элитные зомби наступают
 
 [S3_MEMORY_LEVEL_NAME_005]
-三叶草的快乐
+Радость Сдувера
 
 [S3_MEMORY_LEVEL_NAME_006]
-有小偷
+Тут вор
 
 [S3_MEMORY_LEVEL_NAME_007]
-挖掘技术哪家强
+Кто лучше копает
 
 [S3_MEMORY_LEVEL_NAME_008]
 Элитные зомби наступают
 
 [S3_MEMORY_LEVEL_NAME_009]
-三叶草的快乐
+Радость Сдувера
 
 [S3_MEMORY_LEVEL_NAME_010]
-迪斯科
+Диско
 
 [S3_MEMORY_LEVEL_NAME_011]
-智械危机
+Восстание машин
 
 [S3_MEMORY_LEVEL_NAME_012]
 Элитные зомби наступают
 
 [S3_MEMORY_LEVEL_NAME_013]
-墓志铭
+Эпитафия
 
 [S3_MEMORY_LEVEL_NAME_014]
-飞跃巅峰
+Прыжок к вершине
 
 [S3_MEMORY_LEVEL_NAME_015]
-弹弹乐
+Прыг-скок
 
 [S3_MEMORY_LEVEL_NAME_016]
 Элитные зомби наступают
 
 [S3_MEMORY_LEVEL_NAME_017]
-挖掘技术哪家强
+Кто лучше копает
 
 [S3_MEMORY_LEVEL_NAME_018]
-气功大师
+Мастер ци
 
 [S3_MEMORY_LEVEL_NAME_019]
-冲呀
+В атаку!
 
 [S3_MEMORY_LEVEL_NAME_020]
 Элитные зомби наступают
 
 [S3_MEMORY_LEVEL_NAME_021]
-冲浪
+Сёрфинг
 
 [S3_MEMORY_LEVEL_NAME_022]
-地下战争
+Подземная война
 
 [S3_MEMORY_LEVEL_NAME_023]
-炸弹人
+Бомбер
 
 [S3_MEMORY_LEVEL_NAME_024]
 Элитные зомби наступают
 
 [S3_MEMORY_LEVEL_NAME_025]
-多嘴的鹦鹉
+Болтливый попугай
 
 [S3_MEMORY_LEVEL_NAME_026]
-来硬的
+Силой
 
 [S3_MEMORY_LEVEL_NAME_027]
-香水有毒
+Ядовитые духи
 
 [S3_MEMORY_LEVEL_NAME_028]
 Элитные зомби наступают
 
 [S3_MEMORY_LEVEL_NAME_029]
-文艺复兴
+Возрождение
 
 [S3_MEMORY_LEVEL_NAME_030]
-小心猎人
+Берегись охотника
 
 [S3_MEMORY_LEVEL_NAME_031]
-变形记
+Превращение
 
 [S3_MEMORY_LEVEL_NAME_032]
 Элитные зомби наступают
 
 [S3_MEMORY_LEVEL_NAME_033]
-圣诞快乐！
+С Рождеством!
 
 [S3_MEMORY_LEVEL_NAME_034]
-圣诞快乐！
+С Рождеством!
 
 [S3_MEMORY_LEVEL_NAME_035]
-圣诞快乐！
+С Рождеством!
 
 [S3_MEMORY_LEVEL_NAME_036]
 Элитные зомби наступают
 
 [S3_MEMORY_LEVEL_NAME_037]
-圣诞快乐！
+С Рождеством!
 
 [S3_MEMORY_LEVEL_NAME_038]
-圣诞快乐！
+С Рождеством!
 
 [S3_MEMORY_LEVEL_NAME_039]
-圣诞快乐！
+С Рождеством!
 
 [S3_MEMORY_LEVEL_NAME_040]
 Элитные зомби наступают
 
 [S3_MEMORY_LEVEL_NAME_041]
-元旦快乐！
+С Новым годом!
 
 [S3_MEMORY_LEVEL_NAME_042]
-元旦快乐！
+С Новым годом!
 
 [S3_MEMORY_LEVEL_NAME_043]
-元旦快乐！
+С Новым годом!
 
 [S3_MEMORY_LEVEL_NAME_044]
 Элитные зомби наступают
 
 [S3_MEMORY_LEVEL_NAME_045]
-元旦快乐！
+С Новым годом!
 
 [S3_MEMORY_LEVEL_NAME_046]
-元旦快乐！
+С Новым годом!
 
 [S3_MEMORY_LEVEL_NAME_047]
-元旦快乐！
+С Новым годом!
 
 [S3_MEMORY_LEVEL_NAME_048]
 Элитные зомби наступают
 
 [S3_MEMORY_LEVEL_NAME_049]
-飞跃巅峰
+Прыжок к вершине
 
 [S3_MEMORY_LEVEL_NAME_050]
-不要乱丢垃圾
+Не мусорить
 
 [S3_MEMORY_LEVEL_NAME_051]
-冲呀
+В атаку!
 
 [S3_MEMORY_LEVEL_NAME_052]
 Элитные зомби наступают
 
 [S3_MEMORY_LEVEL_NAME_053]
-地下战争
+Подземная война
 
 [S3_MEMORY_LEVEL_NAME_054]
-冲呀
+В атаку!
 
 [S3_MEMORY_LEVEL_NAME_055]
-滑雪场
+Горнолыжный курорт
 
 [S3_MEMORY_LEVEL_NAME_056]
 Элитные зомби наступают
 
 [S3_MEMORY_LEVEL_NAME_057]
-植物头僵尸大冒险
+Приключения зомби-растений
 
 [S3_MEMORY_LEVEL_NAME_058]
-小心猎人
+Берегись охотника
 
 [S3_MEMORY_LEVEL_NAME_059]
-冲呀
+В атаку!
 
 [S3_MEMORY_LEVEL_NAME_060]
 Элитные зомби наступают
 
 [S3_MEMORY_LEVEL_NAME_061]
-小偷！
+Вор!
 
 [S3_MEMORY_LEVEL_NAME_062]
-阳光争夺战
+Битва за солнце
 
 [S3_MEMORY_LEVEL_NAME_063]
-冲浪
+Сёрфинг
 
 [S3_MEMORY_LEVEL_NAME_064]
 Элитные зомби наступают
 
 [S4_MEMORY_LEVEL_NAME_001]
-改良电磁盾
+Улучшенный электрощит
 
 [S4_MEMORY_LEVEL_NAME_002]
-改良电磁盾
+Улучшенный электрощит
 
 [S4_MEMORY_LEVEL_NAME_003]
-改良电磁盾
+Улучшенный электрощит
 
 [S4_MEMORY_LEVEL_NAME_004]
 Элитные зомби наступают
 
 [S4_MEMORY_LEVEL_NAME_005]
-可怕的闪电
+Страшная молния
 
 [S4_MEMORY_LEVEL_NAME_006]
-可怕的闪电
+Страшная молния
 
 [S4_MEMORY_LEVEL_NAME_007]
-可怕的闪电
+Страшная молния
 
 [S4_MEMORY_LEVEL_NAME_008]
 Элитные зомби наступают
 
 [S4_MEMORY_LEVEL_NAME_009]
-新年快乐！
+С Новым годом!
 
 [S4_MEMORY_LEVEL_NAME_010]
-万事大吉！
+Пусть всё будет хорошо!
 
 [S4_MEMORY_LEVEL_NAME_011]
-岁岁平安！
+Мира из года в год!
 
 [S4_MEMORY_LEVEL_NAME_012]
-心想事成！
+Пусть мечты сбываются!
 
 [S4_MEMORY_LEVEL_NAME_013]
-一马当先！
+Один впереди всех!
 
 [S4_MEMORY_LEVEL_NAME_014]
-二龙飞腾！
+Два дракона в полёте!
 
 [S4_MEMORY_LEVEL_NAME_015]
-三阳开泰！
+Три солнца к счастью!
 
 [S4_MEMORY_LEVEL_NAME_016]
-四季平安！
+Мира во все времена года!
 
 [S4_MEMORY_LEVEL_NAME_017]
-改良电磁盾
+Улучшенный электрощит
 
 [S4_MEMORY_LEVEL_NAME_018]
-改良电磁盾
+Улучшенный электрощит
 
 [S4_MEMORY_LEVEL_NAME_019]
-改良电磁盾
+Улучшенный электрощит
 
 [S4_MEMORY_LEVEL_NAME_020]
 Элитные зомби наступают
 
 [S4_MEMORY_LEVEL_NAME_021]
-瓷砖对决
+Дуэль на плитках
 
 [S4_MEMORY_LEVEL_NAME_022]
-瓷砖对决
+Дуэль на плитках
 
 [S4_MEMORY_LEVEL_NAME_023]
-瓷砖对决
+Дуэль на плитках
 
 [S4_MEMORY_LEVEL_NAME_024]
 Элитные зомби наступают
 
 [S4_MEMORY_LEVEL_NAME_025]
-点爆竹
+Зажги хлопушку
 
 [S4_MEMORY_LEVEL_NAME_026]
-点爆竹
+Зажги хлопушку
 
 [S4_MEMORY_LEVEL_NAME_027]
-点爆竹
+Зажги хлопушку
 
 [S4_MEMORY_LEVEL_NAME_028]
-元宵快乐！
+С праздником фонарей!
 
 [S4_MEMORY_LEVEL_NAME_029]
-别碰我的饺子！
+Не трогай мои пельмени!
 
 [S4_MEMORY_LEVEL_NAME_030]
-别碰我的饺子！
+Не трогай мои пельмени!
 
 [S4_MEMORY_LEVEL_NAME_031]
-别碰我的饺子！
+Не трогай мои пельмени!
 
 [S4_MEMORY_LEVEL_NAME_032]
-元宵快乐！
+С праздником фонарей!
 
 [S4_MEMORY_LEVEL_NAME_033]
-飞沙走石
+Песчаная буря
 
 [S4_MEMORY_LEVEL_NAME_034]
-飞沙走石
+Песчаная буря
 
 [S4_MEMORY_LEVEL_NAME_035]
-飞沙走石
+Песчаная буря
 
 [S4_MEMORY_LEVEL_NAME_036]
 Элитные зомби наступают
 
 [S4_MEMORY_LEVEL_NAME_037]
-滚起来！
+Катимся!
 
 [S4_MEMORY_LEVEL_NAME_038]
-滚起来！
+Катимся!
 
 [S4_MEMORY_LEVEL_NAME_039]
-滚起来！
+Катимся!
 
 [S4_MEMORY_LEVEL_NAME_040]
 Элитные зомби наступают
 
 [S4_MEMORY_LEVEL_NAME_041]
-飞翔的泡泡
+Летучие пузыри
 
 [S4_MEMORY_LEVEL_NAME_042]
-飞翔的泡泡
+Летучие пузыри
 
 [S4_MEMORY_LEVEL_NAME_043]
-飞翔的泡泡
+Летучие пузыри
 
 [S4_MEMORY_LEVEL_NAME_044]
 Элитные зомби наступают
 
 [S4_MEMORY_LEVEL_NAME_045]
-可怕的闪电
+Страшная молния
 
 [S4_MEMORY_LEVEL_NAME_046]
-可怕的闪电
+Страшная молния
 
 [S4_MEMORY_LEVEL_NAME_047]
-可怕的闪电
+Страшная молния
 
 [S4_MEMORY_LEVEL_NAME_048]
 Элитные зомби наступают
 
 [S4_MEMORY_LEVEL_NAME_049]
-危险的药水
+Опасное зелье
 
 [S4_MEMORY_LEVEL_NAME_050]
-危险的药水
+Опасное зелье
 
 [S4_MEMORY_LEVEL_NAME_051]
-危险的药水
+Опасное зелье
 
 [S4_MEMORY_LEVEL_NAME_052]
 Элитные зомби наступают
 
 [S4_MEMORY_LEVEL_NAME_053]
-瓷砖对决
+Дуэль на плитках
 
 [S4_MEMORY_LEVEL_NAME_054]
-瓷砖对决
+Дуэль на плитках
 
 [S4_MEMORY_LEVEL_NAME_055]
-瓷砖对决
+Дуэль на плитках
 
 [S4_MEMORY_LEVEL_NAME_056]
 Элитные зомби наступают
 
 [S4_MEMORY_LEVEL_NAME_057]
-飞沙走石
+Песчаная буря
 
 [S4_MEMORY_LEVEL_NAME_058]
-飞沙走石
+Песчаная буря
 
 [S4_MEMORY_LEVEL_NAME_059]
-飞沙走石
+Песчаная буря
 
 [S4_MEMORY_LEVEL_NAME_060]
 Элитные зомби наступают
 
 [S4_MEMORY_LEVEL_NAME_061]
-飞翔的泡泡
+Летучие пузыри
 
 [S4_MEMORY_LEVEL_NAME_062]
-飞翔的泡泡
+Летучие пузыри
 
 [S4_MEMORY_LEVEL_NAME_063]
-飞翔的泡泡
+Летучие пузыри
 
 [S4_MEMORY_LEVEL_NAME_064]
 Элитные зомби наступают
 
 [S5_MEMORY_LEVEL_NAME_001]
-冰时代 1
+Ледниковый период 1
 
 [S5_MEMORY_LEVEL_NAME_002]
 冰时代 2
@@ -75187,16 +75187,16 @@ Z公司(困难)-第10天
 Отправьте усиленных зомби
 
 [RIFT_MODE_0]
-机制0
+Механика 0
 
 [RIFT_MODE_DESC_0]
-机制描述0
+Описание механики 0
 
 [RIFT_MODE_1]
-机制1
+Механика 1
 
 [RIFT_MODE_DESC_1]
-机制描述1
+Описание механики 1
 
 [NORMAL_ZOMBIE]
 普通僵尸
@@ -84663,7 +84663,7 @@ FPS：{NUM}
 同游小队
 
 [RANK_AVATAR_CONTENT_TITLE_61030]
-秋钓
+Осенняя рыбалка
 
 [TOURISM_OCTOBER_TAB_NAME2]
 组队令
@@ -84738,13 +84738,13 @@ FPS：{NUM}
 Капитан не может покинуть отряд, пока в нём есть участники
 
 [PVZ_ERROR_75537]
-离队后申请冷却中
+Повторная заявка после выхода из отряда пока недоступна
 
 [PVZ_ERROR_75538]
-小队踢人冷却中
+Исключение из отряда пока недоступно
 
 [PVZ_ERROR_75539]
-友谊币已达到可获得上限
+Достигнут предел монет дружбы
 
 
 [PVP_ERROR_76000]
@@ -86674,72 +86674,72 @@ FPS：{NUM}
 Событие завершено
 
 [PVZ_ERROR_76038]
-挂机时间不足。
+Недостаточно времени автозачистки.
 
 [PVZ_ERROR_76039]
-活动时间已不在当前关卡！
+Время акции уже вышло за текущий уровень!
 
 [PVZ_ERROR_76040]
-家族数据异常违规，30天内禁活动参与，再次违规会对账号进行封禁处理
+Нарушение: данные семейства подделаны. Участие в акциях запрещено на 30 дней, при повторном нарушении аккаунт будет заблокирован
 
 [PVZ_ERROR_76041]
-通关植物异常违规，30天内禁活动参与，再次违规会对账号进行封禁处理
+Нарушение: недопустимые растения при прохождении. Участие в акциях запрещено на 30 дней, при повторном нарушении аккаунт будет заблокирован
 
 [PVP_ERROR_76042]
 Испытание доступно с 8:00 до 24:00,
 приходите в это время!
 
 [PVZ_ERROR_76043]
-您今天的挑战次数已消耗完，
-但您还可以以助战模式进入挑战哦！
+Попытки на сегодня закончились,
+но вы ещё можете войти в испытание как помощник!
 
 [PVZ_ERROR_76044]
-植物阵容未完成编辑，请完成编辑后再进行挑战！
+Отряд растений не собран — закончите его, прежде чем начать испытание!
 
 [PVZ_ERROR_76045]
-您的伤害数据存在异常，30天内禁止参与该活动！
+Данные о вашем уроне подозрительны — участие в акции запрещено на 30 дней!
 
 [PVP_ERROR_76045]
 Ваши данные об уроне выглядят подозрительно — участие в акции запрещено на 30 дней!
 
 [PVZ_ERROR_76046]
-待结算状态未能更改家族与伤害
+Во время подсчёта нельзя сменить семейство и урон
 
 [PVZ_ERROR_75700]
-房间不存在！
+Комната не существует!
 
 [PVZ_ERROR_75701]
-已在房间内！
+Вы уже в комнате!
 
 [PVZ_ERROR_75702]
-房间信息不存在！
+Сведений о комнате нет!
 
 [PVZ_ERROR_75703]
-房间成员信息不存在！
+Сведений об участнике комнаты нет!
 
 [PVZ_ERROR_75704]
-房间成员数量不足！
+В комнате мало участников!
 
 [PVZ_ERROR_75705]
-没有权限
+Нет прав
 
 [PVZ_ERROR_75706]
-战斗已开始！
+Бой уже начался!
 
 [PVZ_ERROR_75707]
-房间成员已满！
+Комната заполнена!
 
 [PVP_ERROR_75703]
 Нет данных об участниках комнаты!
 
 [PVZ_ERROR_76047]
-植物不存在
+Растение не существует
 
 [PVZ_ERROR_76048]
-植物在黑名单内
+Растение в чёрном списке
 
 [PVZ_ERROR_76049]
-请先配置满卡槽！
+Сначала заполните все ячейки!
 
 [ACTIVITY_NEW_AUTUMN_HARVEST_DIAMOND_TITLE]
 钻石累计
@@ -88082,16 +88082,16 @@ FPS：{NUM}
 抽奖券不足
 
 [PVZ_ERROR_75721]
-不在报名时间
+Сейчас не время записи
 
 [PVZ_ERROR_75720]
-不能领取在线奖励
+Награду за время в игре получить нельзя
 
 [PVZ_ERROR_75722]
-报名券不足
+Привязка не нужна
 
 [PVZ_ERROR_75722]
-不需要绑定
+Привязка не нужна
 
 [TOURISMOCTOBERSPECIAL_TASKDESCRIPTION]
 个人完成任务获取积分达到 {NUMBER}  
@@ -91327,109 +91327,109 @@ Lv.^FFFF00 {NUM}^oldclr^
 Назад
 
 [PVZ_ERROR_76071]
-不在房间中
+Вы не в комнате
 
 [PVZ_ERROR_76072]
-不在下注阶段
+Сейчас не время ставок
 
 [PVZ_ERROR_76073]
-无效的支持方
+Недопустимая сторона
 
 [PVZ_ERROR_76074]
-本轮已下注
+В этом раунде ставка уже сделана
 
 [PVZ_ERROR_76075]
-全力支持未开启
+Полная поддержка не открыта
 
 [PVZ_ERROR_76076]
-不在战斗阶段
+Сейчас не время боя
 
 [PVZ_ERROR_76077]
-轮次不匹配
+Раунд не совпадает
 
 [PVZ_ERROR_76078]
-无效的获胜方
+Недопустимый победитель
 
 [PVZ_ERROR_76079]
-结果校验失败
+Проверка результата не пройдена
 
 [PVZ_ERROR_76080]
-玩家数据不存在
+Данных игрока нет
 
 [PVZ_ERROR_76081]
-无可领取的里程碑
+Нет этапов, за которые можно получить награду
 
 [PVZ_ERROR_76082]
-对局中不能离开
+Во время матча выйти нельзя
 
 [PVZ_ERROR_76083]
-无效的表情ID
+Недопустимый смайлик
 
 [PVZ_ERROR_76084]
-ZVZ世界配置不足
+Не хватает настроек мира ZvZ
 
 [PVZ_ERROR_76085]
-请求过于频繁
+Слишком частые запросы
 
 [PVZ_ERROR_76086]
-当天禁止匹配
+Подбор соперников сегодня запрещён
 
 [PVZ_ERROR_76087]
-积分不足无法下注
+Не хватает очков для ставки
 
 [PVZ_ERROR_76161]
-组队房间不存在或已失效
+Командная комната не существует или устарела
 
 [PVZ_ERROR_76162]
-玩家已在队伍、匹配或比赛中
+Игрок уже в команде, в подборе или в матче
 
 [PVZ_ERROR_76163]
-仅房主可执行此操作
+Это может сделать только хозяин комнаты
 
 [PVZ_ERROR_76164]
-当前队伍状态不允许操作
+Текущее состояние команды не позволяет это сделать
 
 [PVZ_ERROR_76165]
-组队房间已满
+Командная комната заполнена
 
 [PVZ_ERROR_76166]
-未满足最低匹配人数
+Недостаточно игроков для подбора
 
 [PVZ_ERROR_76167]
-目标非队伍成员或不能操作自己
+Цель не в команде или это вы сами
 
 [PVZ_ERROR_76168]
-双方不是有效好友
+Вы не друзья
 
 [PVZ_ERROR_76169]
-好友邀请冷却中
+Приглашать друга пока нельзя
 
 [PVZ_ERROR_76170]
-邀请不存在或已失效
+Приглашение не существует или устарело
 
 [PVZ_ERROR_76172]
-组队请求参数无效
+Неверные параметры командного запроса
 
 [PVZ_ERROR_76173]
-玩家已退出本局
+Игрок вышел из матча
 
 [PVZ_ERROR_76174]
-活动进度记录不存在或写入失败
+Запись о прогрессе акции не существует или не сохранилась
 
 [PVZ_ERROR_76175]
-活动优化配置无效
+Неверные настройки акции
 
 [PVZ_ERROR_76176]
-植物权重配置无效或无法生成合规阵容
+Неверные веса растений: не удаётся собрать допустимый отряд
 
 [PVZ_ERROR_76177]
-匹配存储失败
+Не удалось сохранить подбор
 
 [PVZ_ERROR_76181]
-你已被房主移出队伍或因长时间未响应而离开队伍
+Хозяин комнаты исключил вас из команды или вы вышли из-за долгого бездействия
 
 [PVZ_ERROR_76182]
-房主已解散组队房间
+Хозяин распустил командную комнату
 
 [DAVECUP_DESCRIPTION_TITLE]
 О Кубке Дэйва
@@ -92055,10 +92055,10 @@ NO.666号宇宙中出现的游戏光盘，看起来就很好玩。
 通讯：潘妮
 
 [PVZ_ERROR_76105]
-检测到了异常数据，本局游戏无法结算，点击确认返回主界面。
+Обнаружены подозрительные данные, матч не может быть засчитан. Нажмите «Подтвердить», чтобы вернуться в главное меню.
 
 [PVZ_ERROR_76183]
-多次限购计费点存在已付款待发货订单，请先完成补单
+По многоразовой покупке есть оплаченный, но не выданный заказ — сначала получите его
 
 [SOUDACHE_EVACUATION_PENNY_ADVICE]
 你成功守住了这波进攻，把战利品搬到仓库就可以撤离了
@@ -93764,85 +93764,85 @@ x{NUM}
 Не удалось загрузить, откройте раздел «Друзья» снова
 
 [PVZ_ERROR_76134]
-请求参数有误，请重试
+Неверные параметры запроса, попробуйте ещё раз
 
 [PVZ_ERROR_76135]
-玩家信息无效，请重试
+Неверные данные игрока, попробуйте ещё раз
 
 [PVZ_ERROR_76136]
-该玩家不存在
+Такого игрока нет
 
 [PVZ_ERROR_76137]
-不能对自己进行此操作
+Это действие нельзя применить к себе
 
 [PVZ_ERROR_76138]
-你的好友数量已达上限
+У вас уже максимум друзей
 
 [PVZ_ERROR_76139]
-对方好友数量已达上限
+У этого игрока уже максимум друзей
 
 [PVZ_ERROR_76140]
-你们已经是好友了
+Вы уже друзья
 
 [PVZ_ERROR_76141]
-该玩家已不在好友列表中
+Этого игрока уже нет в списке друзей
 
 [PVZ_ERROR_76142]
-已发送过好友申请，请耐心等待
+Заявка в друзья уже отправлена, подождите
 
 [PVZ_ERROR_76143]
-该好友申请已失效或已被处理
+Заявка в друзья устарела или уже обработана
 
 [PVZ_ERROR_76144]
-该玩家已在黑名单中
+Этот игрок уже в чёрном списке
 
 [PVZ_ERROR_76145]
-暂时无法完成操作，请稍后重试
+Сейчас действие выполнить нельзя, попробуйте позже
 
 [PVZ_ERROR_76146]
-请先将该玩家移出黑名单
+Сначала уберите игрока из чёрного списка
 
 [PVZ_ERROR_76147]
-今日点赞次数已达上限
+Лимит лайков на сегодня исчерпан
 
 [PVZ_ERROR_76148]
-今天已经给该好友点过赞了
+Сегодня вы уже ставили лайк этому другу
 
 [PVZ_ERROR_76149]
-友情币不足
+Не хватает монет дружбы
 
 [PVZ_ERROR_76150]
-抽取次数无效，请重试
+Недопустимое число попыток, попробуйте ещё раз
 
 [PVZ_ERROR_76151]
-好友码无效，请输入正确的8位好友码
+Неверный код друга — введите правильный код из 8 символов
 
 [PVZ_ERROR_76152]
-今日好友申请次数已达上限
+Лимит заявок в друзья на сегодня исчерпан
 
 [PVZ_ERROR_76153]
-好友系统尚未初始化，请重新打开好友系统
+Раздел друзей не готов, откройте его заново
 
 [PVZ_ERROR_76154]
-好友码分配失败，请稍后重试
+Не удалось выдать код друга, попробуйте позже
 
 [PVZ_ERROR_76155]
-好友数据更新失败，请稍后重试
+Не удалось обновить данные друзей, попробуйте позже
 
 [PVZ_ERROR_76156]
-好友数据保存失败，请稍后重试
+Не удалось сохранить данные друзей, попробуйте позже
 
 [PVZ_ERROR_76157]
-好友关系数据异常，请重新打开好友系统
+Ошибка данных о дружбе, откройте раздел друзей заново
 
 [PVZ_ERROR_76158]
-点赞数据异常，请稍后重试
+Ошибка данных о лайках, попробуйте позже
 
 [PVZ_ERROR_76159]
-友情币数量异常，请稍后重试
+Ошибка числа монет дружбы, попробуйте позже
 
 [PVZ_ERROR_76160]
-宝箱奖励配置异常，请稍后重试
+Ошибка настроек награды сундука, попробуйте позже
 
 [FRIEND_SYSTEM_TITLE]
 Друзья
@@ -94601,19 +94601,19 @@ x{NUM}
 Недопустимые параметры показа растения, выберите заново
 
 [PVZ_ERROR_76180]
-该玩家尚未更新资料卡
+Игрок ещё не обновил карточку профиля
 
 [PVZ_ERROR_76185]
-黑名单已达到上限
+Чёрный список заполнен
 
 [PVZ_ERROR_76186]
-该玩家好友申请显示已达到上限
+У этого игрока заполнен список заявок в друзья
 
 [PVZ_ERROR_76187]
-亲爱的小僵僵，由于当前活动的触发频率较高，互动玩法被暂时封禁，您可尝试更换其他网络进行重试
+Дорогой зомбик, акция вызывается слишком часто, поэтому совместная игра временно заблокирована. Попробуйте сменить сеть и повторить
 
 [PVZ_ERROR_76188]
-亲爱的小僵僵，由于当前活动的触发频率较高，互动玩法被暂时封禁，您可尝试更换其他网络进行重试
+Дорогой зомбик, акция вызывается слишком часто, поэтому совместная игра временно заблокирована. Попробуйте сменить сеть и повторить
 
 [PERSONAL_INFO_AVATAR_SWITCH_TITLE]
 Витрина растений
