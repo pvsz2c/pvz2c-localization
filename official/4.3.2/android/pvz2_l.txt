@@ -2974,7 +2974,7 @@ Chinese_China
 新建存档
 
 [MAINMENU_PLAY]
-开始游戏
+测试消息
 
 [MAINMENU_SAVE]
 确定
