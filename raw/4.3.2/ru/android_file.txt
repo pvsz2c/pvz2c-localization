@@ -1234,7 +1234,7 @@ Bonus: {SCORE}
 ВЫБЕРИТЕ РАСТЕНИЯ
 
 [CHOOSER_SELECT_PLANTS_LEVEL]
-选择植物阶级
+Выберите ранг растения
 
 [CHOOSER_SHOW_COMPLETED_OBJECTIVE_HINTS]
 在关卡中出现完整提示
@@ -5326,7 +5326,7 @@ http://www.pvzstore.com/?utm_source={DEVICETYPE}&utm_medium={OPENEDFROM}&utm_cam
 http://canvas.popcap.com/games/plants-vs-zombies-2/ios/{DEVICETYPE}
 
 [SETTINGS_PRIVACY_TITLE]
-Политика конфиденциальности
+Приватность
 
 [SETTINGS_PRIVACY_URL]
 http://filead.talkyun.com.cn/tw/twys.htm
@@ -6573,25 +6573,25 @@ http://pvztmall.popcap.com.cn
 ???
 
 [STAT_INSTANTKILL_RESISTENCE]
-即死抗性
+Мгн. смерть
 
 [STAT_PHYSICAL_RESISTENCE]
-物理抗性
+Физ. урон
 
 [STAT_POISON_RESISTENCE]
-毒抗性
+Яд
 
 [STAT_LIGHTNING_RESISTENCE]
-电能抗性
+Ток
 
 [STAT_MAGIC_RESISTENCE]
-魔法抗性
+Магия
 
 [STAT_FROST_RESISTENCE]
-冰抗性
+Холод
 
 [STAT_FLAME_RESISTENCE]
-火抗性
+Огонь
 
 [STAT_RESISTENCE_D]
 D
@@ -11065,7 +11065,7 @@ UC至尊大礼包
 从此秒杀僵尸不是梦！
 
 [TOTAL_LOGIN_DAYS]
-{DAY_COUNT}天
+{DAY_COUNT} дн.
 
 [STORE_GIFT_LUXURY_GIFT]
 至尊无敌大礼包
@@ -13426,7 +13426,7 @@ XX век, полные опасностей руины в джунглях.
 三射手装扮
 
 [STORE_PRODUCT_AVATAR_SNOWPEA_TITLE]
-寒冰装扮
+Ледяной костюм
 
 [STORE_PRODUCT_AVATAR_SPIKEWEED_TITLE]
 地刺装扮
@@ -15718,25 +15718,25 @@ LV.
 Нет пустых горшков!
 
 [ZEN_GARDEN_TIMESPAN_H]
-{HOURS}小时
+{HOURS} ч
 
 [ZEN_GARDEN_TIMESPAN_HM]
-{HOURS}小时 {MINUTES}分钟
+{HOURS} ч {MINUTES} мин
 
 [ZEN_GARDEN_TIMESPAN_HMS]
 {HOURS}小时 {MINUTES}分钟 {SECONDS}秒
 
 [ZEN_GARDEN_TIMESPAN_M]
-{MINUTES}分钟
+{MINUTES} мин
 
 [ZEN_GARDEN_TIMESPAN_MS]
-{MINUTES}分钟 {SECONDS}秒
+{MINUTES} мин {SECONDS} с
 
 [ZEN_GARDEN_TIMESPAN_S]
 {SECONDS}с
 
 [ZEN_GARDEN_TIMESPAN_D]
-{DAY}天
+{DAY} дн.
 
 [ZENGARDEN_USE_BOOST_BODY]
 Мгновенно демонстрирует эффект от удобрения при посадке на поле
@@ -16912,7 +16912,7 @@ Z公司技术支持僵尸从天而降，随后扔出可以爆炸的电脑
 你获得了植物碎片
 
 [PIECE_COUNT]
-碎片{PIECES}个
+Фрагменты: {PIECES}
 
 [DANGER_ROOM_PLAYER_TITLE]
 称   号:
@@ -16927,7 +16927,7 @@ Z公司技术支持僵尸从天而降，随后扔出可以爆炸的电脑
 奖励发放:
 
 [DANGER_ROOM_PLAYER_REWARD_GET_VALUE]
-{DAY_COUNT}天
+{DAY_COUNT} дн.
 
 [DANGER_ROOM_PLAYER_CURRENT_REWARD_VALUE]
 x {REWARD_COUNT}
@@ -18540,10 +18540,10 @@ Lv.1 新手上路(0积分)                8钻石
 该挂件正在被{PLANT_NAME_1}使用，切换花盆将会卸下{PLANT_NAME_2}的挂件，需要切换吗？
 
 [OWNED_PIECES]
-拥有碎片 {PIECE_COUNT}
+Есть фрагментов: {PIECE_COUNT}
 
 [REQUIRED_PIECES]
-需要碎片 {PIECE_COUNT}
+Нужно фрагментов: {PIECE_COUNT}
 
 [PENDANTCAN_TIP]
 ^00ff00^ 可获得1-4阶挂件或碎片 ^oldclr^
@@ -18594,7 +18594,7 @@ BOSS挑战活动未开放。
 Событие завершено
 
 [SALES_TIME_DAYS]
-{DAYS}天
+{DAYS} дн.
 
 [SALES_BUY_SUCCESS_TITLE]
 Куплено!
@@ -18746,7 +18746,7 @@ BOSS挑战活动未开放。
 Событие завершено
 
 [REMAIN_DAYS]
-{DAYS}天
+{DAYS} дн.
 
 [GEILIVABLE_LOTTERY_SPECIAL_BONUS_DES]
 三周年限量抱枕
@@ -25984,13 +25984,13 @@ LV {LEVEL}
 刚刚
 
 [PVP_PLAYBACK_TIME2]
-{NUMBER}分前
+{NUMBER} мин назад
 
 [PVP_PLAYBACK_TIME3]
-{NUMBER}小时前
+{NUMBER} ч назад
 
 [PVP_PLAYBACK_TIME4]
-{NUMBER}天前
+{NUMBER} дн. назад
 
 [PVP_PLAYBACK_RESULT1]
 你打败了^F44647 {NAME}
@@ -26162,7 +26162,7 @@ x {SPEED}
 邪恶戴夫 {SON}/{MON}
 
 [EVIL_DAVID_CD_TIME]
-剩余 {TIME}
+Осталось {TIME}
 
 [KILL_ALL_ZOMBIE]
 Собирайте солнце, сажайте растения и отбейте нашествие зомби.
@@ -26268,10 +26268,10 @@ x {SPEED}
 网络连接失败，请在良好的网络环境下进行挑战活动，避免损失。
 
 [BOARD_ALMANAC_WARNING]
-警告：新僵尸出现！
+Внимание: новый зомби!
 
 [BOARD_ALMANAC_RECOMMEND_PLANT]
-推荐植物：
+Советуем:
 
 [LOTTERY_RESULT_PIECE_OWNED]
 当前拥有：{NAME}碎片 ^00FF00 {NUMBER} ^oldclr 个
@@ -26468,7 +26468,7 @@ x {SPEED}
 检测到当前版本过旧，请下载最新版本进行游戏
 
 [DAY_INFO]
-{NUMBER}天
+{NUMBER} дн.
 
 [SUMMER_FIREBOSS_LEVEL1]
 热情僵博组-第一关
@@ -35639,31 +35639,31 @@ Por una Cabeza！
 潘妮课堂终极试炼完成的证明
 
 [USERINFO_1]
-请填写信息，以便获奖后及时通知您。（带^FF0000^*^oldclr^项为必填）
+Заполните данные, чтобы мы сообщили вам о выигрыше. (^FF0000^*^oldclr^ — обязательно)
 
 [USERINFO_2]
-我们尊重并保护您的信息，只将其用于改善服务。
+Мы бережём ваши данные и используем их только для улучшения сервиса.
 
 [USERINFO_3]
-男
+Муж.
 
 [USERINFO_4]
-女
+Жен.
 
 [USERINFO_5]
-^FF0000^   *^oldclr^ 邮箱：
+^FF0000^   *^oldclr^ Почта:
 
 [USERINFO_6]
-电话：
+Телефон:
 
 [USERINFO_7]
-年龄：
+Возраст:
 
 [USERINFO_8]
-保存并领取        30
+Забрать        30
 
 [USERINFO_9]
-性别：
+Пол:
 
 [SETTINGHEADSHOT_1]
 只能输入八个字！
@@ -37712,7 +37712,7 @@ SDK初始化失败
 圣诞兑换碎片
 
 [MAT_SECRET_GACHA_TICKET]
-潘妮秘宝单抽券
+Билет Пенни
 
 [MAT_MYSTERY_CRYSTAL]
 神秘水晶
@@ -37766,7 +37766,7 @@ SDK初始化失败
 До конца события:
 
 [NATIONAL_LOTTERY_EXPIRE_TIME_LEFT]
-{NUMBER}天
+{NUMBER} дн.
 
 [WASABIWHIP]
 Васаби кнут
@@ -48235,7 +48235,7 @@ SDK初始化失败
 {NUM1}日
 
 [PVZ_FESTIVAL_GAME_TIME_LEFT_HOURS]
-{NUM1}小时
+{NUM1} ч
 
 [PVZ_WORLDCUP_NOTICKET_TIPS_105]
 使用冰冻三尺和毒霸天下通关后解锁
@@ -50326,7 +50326,7 @@ Your current streak:
 Куплено
 
 [HEAVEN_TREASURE]
-天宫寻宝
+Небесный клад
 
 [ACTIVITY_REFRESH]
 活动刷新
@@ -50352,145 +50352,145 @@ Your current streak:
 
 
 [HEAVEN_TREASURE_DESCRIPTION_TITLE_1]
-奖池概率公示
+Вероятности призов
 
 [HEAVEN_TREASURE_DESCRIPTION_1]
-普通奖池：
-超级奖励  {NAME1}            0.43%
-超级奖励  {NAME2}            0.81%
-大奖      秘宝券*10          1.48%
-大奖      装扮券*800         1.15%
-大奖      进阶书*1           1.17%
-普通      秘宝券*5           4.76%
-普通      高级神器祝福券*10   4.92%
-普通      钻石*100           14.99%
-普通      灵霄币*1           43.21%
-普通      灵霄币*3           21.82%
-大奖      灵霄币*100         1.01%
-普通      灵霄币*20          4.25%
+Обычный фонд:
+Суперприз  {NAME1}            0.43%
+Суперприз  {NAME2}            0.81%
+Главный    Билет Пенни*10     1.48%
+Главный    Купон костюма*800  1.15%
+Главный    Книга ранга*1      1.17%
+Обычный    Билет Пенни*5      4.76%
+Обычный    Благословение артефакта*10   4.92%
+Обычный    Алмазы*100         14.99%
+Обычный    Небесная монета*1  43.21%
+Обычный    Небесная монета*3  21.82%
+Главный    Небесная монета*100  1.01%
+Обычный    Небесная монета*20   4.25%
 
-保底奖池：
-超级奖励  {NAME3}           2.25%
-超级奖励  {NAME4}           3.36%
-大奖      秘宝券*20         9.31%
-大奖      装扮券*800        8.19%
-大奖      进阶书*1          7.05%
-大奖      灵霄币*100        4.15%
-大奖      秘宝券*10         19.07%
-大奖      灵霄币*50         11.63%
-大奖      灵霄币*20         34.99%
+Гарантированный фонд:
+Суперприз  {NAME3}           2.25%
+Суперприз  {NAME4}           3.36%
+Главный    Билет Пенни*20    9.31%
+Главный    Купон костюма*800 8.19%
+Главный    Книга ранга*1     7.05%
+Главный    Небесная монета*100  4.15%
+Главный    Билет Пенни*10    19.07%
+Главный    Небесная монета*50   11.63%
+Главный    Небесная монета*20   34.99%
 
 
 [HEAVEN_TREASURE_YOUR_CODE]
-您的优惠码：
+Ваш промокод:
 
 [HEAVEN_TREASURE_TAB1]
-天宫寻宝
+Небесный клад
 
 [HEAVEN_TREASURE_TAB1_DES1]
-每10次抽取，获得1-9折随机折扣，每20次抽取获得保底大奖
+Каждые 10 попыток — случайная скидка, каждые 20 — главный приз
 
 [HEAVEN_TREASURE_TAB1_DES2]
-上次折扣：
+Прошлая скидка:
 
 [HEAVEN_TREASURE_NO_DISCOUNT]
-无折扣
+Нет
 
 [HEAVEN_TREASURE_TAB1_DES3]
-再抽取：
+Ещё попыток:
 
 [HEAVEN_TREASURE_TAB1_DES4]
-次，下次抽取享幸运折扣
+, затем — скидка
 
 [HEAVEN_TREASURE_TAB2]
 Выгодный набор
 
 [HEAVEN_TREASURE_TAB2_DES1]
-分享礼包优惠码
+Поделиться кодом
 
 [HEAVEN_TREASURE_TAB2_DES2]
-填写礼包优惠码
+Ввести код
 
 [HEAVEN_TREASURE_USE_CODE]
-使用优惠码
+Промокод
 
 [HEAVEN_TREASURE_USE_CODE_DES]
-输入优惠码，可3折购买优惠礼包
-优惠码获取：原价购买特惠的玩家会获得优惠码，
-优惠码可分享给其他玩家
-注意，优惠码有效期为自购买天宫特惠礼包日起至下月1日0点失效，请及时使用哦
+Введите промокод, чтобы купить выгодный набор со скидкой 70%.
+Как получить: кто купил выгодный набор по полной цене, получает промокод
+и может поделиться им с другими игроками.
+Внимание: промокод действует со дня покупки небесного выгодного набора до 0:00 первого числа следующего месяца — не забудьте им воспользоваться!
 
 [HEAVEN_TREASURE_FILL_IN_CODE_DES]
-请输入优惠码
+Введите промокод
 
 [HEAVEN_TREASURE_USE_CODE_SUCCESS]
-恭喜你，已获得3折优惠
+Поздравляем! Скидка 70% получена
 
 [HEAVEN_TREASURE_YOUR_CODE]
-您的优惠码：
+Ваш промокод:
 
 [HEAVEN_TREASURE_NO_SHARE_CODE]
-你还没有可分享的优惠码，原价购买特惠礼包，可获得优惠码
+У вас пока нет промокода. Купите выгодный набор по полной цене, чтобы его получить
 
 [HEAVEN_TREASURE_CODE_OUT_OF_DATA]
-优惠码已过期，需要重新填写优惠码,或是否要原价购买特惠礼包？
+Промокод истёк. Введите новый промокод или купить выгодный набор по полной цене?
 
 [HEAVEN_TREASURE_BACK_REWARD]
-特惠返利
+Кешбэк
 
 [HEAVEN_TREASURE_HAS_REWARD]
-已返利
+Кешбэк получен
 
 [HEAVEN_TREASURE_TAB3]
-累计抽取
+Счётчик
 
 [RECHARGE_PROGRESS]
-累计进度
+Прогресс
 
 [HEAVEN_TREASURE_TAB4]
 Магазин обмена
 
 [MAT_HEAVEN_TREASURE_TICKET]
-秘宝钥
+Ключ клада
 
 [MAT_HEAVEN_TREASURE_TICKET_USE]
-在天宫寻宝活动中抽奖
+Для попыток в «Небесном кладе»
 
 [MAT_HEAVEN_TREASURE_TICKET_GOT_WAY]
-在天宫寻宝活动中，购买礼包商店天宫礼包获得
+В «Небесном кладе»: покупка небесных наборов в магазине наборов
 
 [MAT_HEAVEN_TREASURE_COIN]
-灵霄币
+Небесная монета
 
 [MAT_HEAVEN_TREASURE_COIN_USE]
-在天宫寻宝活动兑换商店中兑换商品
+Для обмена в магазине «Небесного клада»
 
 [MAT_HEAVEN_TREASURE_COIN_GOT_WAY]
-在天宫寻宝活动中抽取获得
+Попытки в «Небесном кладе»
 
 [HEAVEN_TREASURE_SHOP_BUY_CONFIRM]
-是否花费 {NUMS} 灵霄币购买？
+Купить за {NUMS} небесных монет?
 
 [PRODUCT_HEAVEN_TREASURE_6_SHORTDESC]
-天宫初级礼包
+Малый набор
 
 [PRODUCT_HEAVEN_TREASURE_30_SHORTDESC]
-天宫中级礼包
+Средний набор
 
 [PRODUCT_HEAVEN_TREASURE_98_SHORTDESC]
-天宫高级礼包
+Большой набор
 
 [PRODUCT_HEAVEN_TREASURE_328_SHORTDESC]
-天宫尊贵礼包
+Знатный набор
 
 [PRODUCT_HEAVEN_TREASURE_648_SHORTDESC]
-天宫至臻礼包
+Царский набор
 
 [PRODUCT_HEAVEN_TREASURE_SP_9_SHORTDESC]
-天宫特惠礼包
+Выгодный набор
 
 [PRODUCT_HEAVEN_TREASURE_SP_30_SHORTDESC]
-天宫特惠礼包
+Выгодный набор
 
 [PVP_ERROR_76020]
 优惠码不存在
@@ -50752,13 +50752,13 @@ Your current streak:
 Вы уже забрали этот сундук
 
 [DAY_HOUR]
-{NUM1}天{NUM2}时
+{NUM1} д {NUM2} ч
 
 [HOUR_MIN]
-{NUM1}时{NUM2}分
+{NUM1} ч {NUM2} мин
 
 [MIN_SEC]
-{NUM1}分{NUM2}秒
+{NUM1} мин {NUM2} с
 
 [UNLIMITED]
 不限
@@ -52797,7 +52797,7 @@ X{NUM}刷新
 ^FF0000 {NUM} ^oldclr 抽取一次
 
 [DRAW_TEN]
-抽取十次
+Открыть 10 раз
 
 [BATTLE_ORDER_INTERGAL]
 翡翠宝石
@@ -53695,7 +53695,7 @@ X{NUM}刷新
 
 
 [THE_N_DAY]
-第{NUM}天
+День {NUM}
 
 [PURPLE_PLANT_SELECT_FIVE]
 紫色品质植物五选一
@@ -54122,7 +54122,7 @@ X{NUM}刷新
 礼包刷新倒计时
 
 [PENNY_CHASE]
-潘妮追击
+Погоня Пенни
 
 [BUY_MONTHLY_CARD]
 购买月卡
@@ -54353,7 +54353,7 @@ VIP剩余时间
 定向植物碎片
 
 [MAT_UNIVERSAL_PLANT_CHIPS]
-万能植物碎片
+Универсальные фрагменты
 
 [MAT_GENERAL_PLANT_CHIPS_USE]
 打开后可以从中选取一种植物碎片
@@ -54392,10 +54392,10 @@ VIP剩余时间
 幸运奖
 
 [MAT_UNIVERSAL_PLANT_CHIPS_USE]
-可以用来对已有植物进行升阶，代替不足的碎片
+Повышают ранг имеющихся растений, заменяя недостающие фрагменты
 
 [MAT_UNIVERSAL_PLANT_CHIPS_GOT_WAY]
-通过活动获取
+Из событий
 
 [LIMITED_SUMMON_DESCRIPTION_TITLE]
 限时召唤说明
@@ -54557,7 +54557,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 秒杀剩余
 
 [ACTIVITY_LEFT]
-活动仅剩
+Осталось
 
 [SERVER_LIMIT]
 全服剩余：{NUM}份
@@ -57560,7 +57560,7 @@ DJ甜菜兔年装扮
 剩余僵尸:{NUMBER}
 
 [MAZE_STATUE_LIFE_LABEL]
-剩余:{NUMBER}
+Осталось: {NUMBER}
 
 [STARCHALLENGE_MAZE_STATUE_NAME]
 Лабиринт статуй
@@ -58233,7 +58233,7 @@ MORE FUEL:
 奖励预览
 
 [SIGN_NOW]
-立即签到
+Забрать
 
 [RIFT_LIBRARY_TAB]
 Список бонусов
@@ -58295,7 +58295,7 @@ MORE FUEL:
 Улучшение бонусов
 
 [RIFT_TIMER_HOURS]
-{HOURS}小时
+{HOURS} ч
 
 [RIFT_TIMER_SECONDS]
 {SECONDS}с
@@ -59569,13 +59569,13 @@ Would you like to purchase a Security Gourd to push zombies back and add 30 seco
 神器商店礼包购买获得
 
 [MAT_AVATAR_TICKET]
-装扮兑换券
+Талон на костюм
 
 [MAT_AVATAR_TICKET_USE]
-用于兑换装扮
+Для обмена на костюмы
 
 [MAT_AVATAR_TICKET_GOT_WAY]
-装扮商店购买获得
+Покупка в магазине костюмов
 
 [ARTIFACT_BLESS_CHECK_FAILED_TITLE]
 Подсказка
@@ -62387,7 +62387,7 @@ Z联赛结算奖励
 潘妮追击玩法奖励
 
 [MAT_SECRET_GACHA_TICKET_USE]
-用于秘宝召唤
+Для призыва сокровищ Пенни
 
 [MAT_SECRET_GACHA_TICKET_GOT_WAY]
 Набор за первое пополнение
@@ -67582,7 +67582,7 @@ PVZ：英雄无归
 闪爆战
 
 [S24_MEMORY_LEVEL_NAME_6]
-双人对决
+Дуэль вдвоём
 
 [S24_MEMORY_LEVEL_NAME_7]
 小鬼车轮
@@ -91287,7 +91287,7 @@ Z-мех
 2.钻石奖励中最高可瓜分10%！
 
 [GIFTFORETURN_DAILYSIGN_DAY_SUM]
-{NUM}天
+{NUM} дн.
 
 [GIFTFORETURN_DAILYSIGN_MISSSIGNDAY_SUM]
 已缺签{NUM}天
@@ -94128,10 +94128,10 @@ x{NUM}
 ОК
 
 [PERSONAL_INFO_NO_SHOWCASE_PLANTS]
-暂无可展示的植物和装扮
+Нет растений и костюмов для показа
 
 [PERSONAL_INFO_CREATED]
-启程日期 {DATE}
+В игре с {DATE}
 
 [PERSONAL_INFO_PLANTS]
 Растения
@@ -94140,16 +94140,16 @@ x{NUM}
 Костюмы
 
 [PERSONAL_INFO_FAMILY]
-家族等级
+Уровень семейств
 
 [PERSONAL_INFO_WORLDS]
-当前通关世界
+Пройденные миры
 
 [PERSONAL_INFO_NO_WORLDS]
-未存在通关世界
+Пройденных миров нет
 
 [PERSONAL_INFO_SHOWCASE]
-植物展示
+Витрина растений
 
 [FRIEND_SYSTEM_CODE_COPIED]
 Скопировано в буфер обмена
@@ -94827,16 +94827,16 @@ x{NUM}
 Суперприём бьёт более широкой полосой, а урон зомби, которых нельзя убить сразу, +20%.
 
 [PERSONAL_INFO_ADD_FRIEND]
-添加好友
+В друзья
 
 [PERSONAL_INFO_UNAVAILABLE]
-暂无该玩家的资料信息
+Нет данных об этом игроке
 
 [PERSONAL_INFO_DUPLICATE_PLANT]
-该植物已在其他展示位展示，请选择其他植物
+Это растение уже на другой витрине, выберите другое
 
 [PERSONAL_INFO_WORLDS_UNAVAILABLE]
-暂无通关世界数据
+Нет данных о пройденных мирах
 
 [PVZ_ERROR_20000]
 展示植物参数不合法，请重新选择
@@ -94857,7 +94857,7 @@ x{NUM}
 亲爱的小僵僵，由于当前活动的触发频率较高，互动玩法被暂时封禁，您可尝试更换其他网络进行重试
 
 [PERSONAL_INFO_AVATAR_SWITCH_TITLE]
-植物展示
+Витрина растений
 
 [FRIEND_CHEST_DESCRIPTION_TITLE]
 Вероятности сундука дружбы
@@ -96711,7 +96711,7 @@ x{NUM}
 {AREA}（{FLOOR}层）
 
 [ZEN_GARDEN_BATTLE_DROP_WEEK]
-本周盆栽：{COUNT}/15
+Горшки за неделю: {COUNT}/15
 
 [ZEN_GARDEN_FULL_NOTICE]
 盆栽房已满，获得的花盆已自动进入背包。
@@ -97011,64 +97011,64 @@ x{NUM}
 领取请求已保留，联网后将自动重试。
 
 [PERSONAL_INFO_CHANGE_HEADSHOT]
-更换头像
+Аватар
 
 [PERSONAL_INFO_CHANGE_RANK]
-更换名片
+Визитка
 
 [PERSONAL_INFO_RECORD_CURRENT_DEMO]
-本期:123
+Сезон:123
 
 [PERSONAL_INFO_RECORD_HISTORY_DEMO]
-历史:20
+Рекорд:20
 
 [PERSONAL_INFO_RECORD_CURRENT]
-本期：
+Сезон:
 
 [PERSONAL_INFO_RECORD_HISTORY]
-历史：
+Рекорд:
 
 [PERSONAL_INFO_RANK_SUFFIX]
-名
+-е
 
 [PERSONAL_INFO_TIER_PREFIX]
-段位
+Лига
 
 [PERSONAL_INFO_CREATED_TITLE]
-启程日期
+В игре с
 
 [PERSONAL_INFO_PVP_TIER_1]
-铜锅
+Медь
 
 [PERSONAL_INFO_PVP_TIER_2]
-银锅
+Серебро
 
 [PERSONAL_INFO_PVP_TIER_3]
-金锅
+Золото
 
 [PERSONAL_INFO_PVP_TIER_4]
-钻锅
+Алмаз
 
 [PERSONAL_INFO_PVP_TIER_5]
-大师锅
+Мастер
 
 [PERSONAL_INFO_PVP_TIER_6]
-宗师锅
+Гранд
 
 [PERSONAL_INFO_BATTLEZ_TIER_1]
-钢铁联赛
+Стальная лига
 
 [PERSONAL_INFO_BATTLEZ_TIER_2]
-青铜联赛
+Бронзовая лига
 
 [PERSONAL_INFO_BATTLEZ_TIER_3]
-白银联赛
+Серебряная лига
 
 [PERSONAL_INFO_BATTLEZ_TIER_4]
-黄金联赛
+Золотая лига
 
 [PERSONAL_INFO_BATTLEZ_TIER_5]
-翡翠联赛
+Изумрудная лига
 
 [FRIEND_SYSTEM_DESCRIPTION_TITLE]
 Правила раздела «Друзья»
