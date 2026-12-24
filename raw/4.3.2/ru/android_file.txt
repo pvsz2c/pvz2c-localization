@@ -55464,7 +55464,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Каждый день Зомби с фейерверком пробует добавить что-то новое в доставшуюся от предков пусковую трубу. Кроме него, никто не знает, как ею пользоваться.
 
 [NEW_AVATAR_PACKAGE]
-装扮背包
+Гардероб
 
 [ACCESSORY_PACKAGE]
 挂件背包
@@ -55473,7 +55473,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 正在被{PLANT}使用
 
 [NEW_AVATAR_EFFECT]
-装扮效果
+Эффект костюма
 [PLANT_AVATAR_EFFECT_BUTTON_ON]
 Эффект костюма: вкл.
 [PLANT_AVATAR_EFFECT_BUTTON_OFF]
@@ -55503,217 +55503,217 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 脱下
 
 [NEW_AVATAR_EXCHANGE]
-合成
+Собрать
 
 [NEW_AVATAR_EQUIPED]
-已装备
+Надето
 
 [NEW_AVATAR_NOT_ACQUIRED]
-未获得
+Не получено
 
 [NEW_AVATAR_BUFF]
 Бонус:
 
 [NEW_AVATAR_GET]
-获得途径：
+Где получить:
 
 [NEW_AVATAR_SHORT_DESCRIPTION_GATLINGPEA_2]
-机枪豌豆限定装扮
+Горохомёт: ограниченный костюм
 
 [NEW_AVATAR_DESCRIPTION_GATLINGPEA_2]
-植物攻击力增加20%
+Атака растения +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MANDRAKE_1]
-曼德拉草成长装扮
+Мандрагора: костюм роста
 
 [NEW_AVATAR_DESCRIPTION_MANDRAKE_1]
-植物攻击力增加20%
+Атака растения +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_NIGHTCAP_1]
-暗夜菇成长礼包装扮
+Ночной колпак: костюм роста
 
 [NEW_AVATAR_DESCRIPTION_NIGHTCAP_1]
-种植冷却缩短20%
+Откат посадки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_GATLINGPEA_1]
-机枪豌豆联动装扮
+Горохомёт: костюм коллаборации
 
 [NEW_AVATAR_DESCRIPTION_GATLINGPEA_1]
-植物攻击力增加10%
+Атака растения +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_HOYACORDATA_1]
-粉丝心叶兰圣诞装扮
+Хойя-фанатка: рождественский костюм
 
 [NEW_AVATAR_DESCRIPTION_HOYACORDATA_1]
-种植冷却缩短20%
+Откат посадки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_LEMON_1]
-强酸柠檬圣诞装扮
+Кислотный лимон: рождественский костюм
 
 [NEW_AVATAR_DESCRIPTION_LEMON_1]
-植物攻击力增加20%
+Атака растения +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_GHOSTPEPPER_1]
-幽灵辣椒灯笼装扮
+Призрачный перец: костюм с фонариком
 
 [NEW_AVATAR_DESCRIPTION_GHOSTPEPPER_1]
-种植冷却缩短20%
+Откат посадки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_APPLEMORTAR_3]
-派对助力苹果装扮
+Яблокомёт: костюм «Поддержка вечеринки»
 
 [NEW_AVATAR_DESCRIPTION_APPLEMORTAR_3]
 Шанс 2-го умения +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_DRACAENA_1]
-剑叶龙血树成长装扮
+Драцена-мечница: костюм роста
 
 [NEW_AVATAR_DESCRIPTION_DRACAENA_1]
-植物攻击力增加20%
+Атака растения +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_DEODARCEDAR_1]
-蓄电雪松果成长装扮
+Кедр-аккумулятор: костюм роста
 
 [NEW_AVATAR_DESCRIPTION_DEODARCEDAR_1]
-植物攻击力增加20%
+Атака растения +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SARRACENIA_1]
 蛇妖瓶子草成长装扮
 
 [NEW_AVATAR_DESCRIPTION_SARRACENIA_1]
-植物攻击力增加20%
+Атака растения +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PRIMALPEASHOOTER_3]
 原始豌豆河姆渡装扮
 
 [NEW_AVATAR_DESCRIPTION_PRIMALPEASHOOTER_3]
-种植冷却缩短15%
+Откат посадки −15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PRIMALSUNFLOWER_2]
 原葵河姆渡装扮
 
 [NEW_AVATAR_DESCRIPTION_PRIMALSUNFLOWER_2]
-种植冷却缩短15%
+Откат посадки −15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ICELOTUS_1]
-滴水冰莲联动装扮
+Ледяной лотос: костюм коллаборации
 
 [NEW_AVATAR_DESCRIPTION_ICELOTUS_1]
-种植冷却时间缩短10%
+Откат посадки −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_DRAGONROAR_1]
-龙吼草联动装扮
+Драконий рёв: костюм коллаборации
 
 [NEW_AVATAR_DESCRIPTION_DRAGONROAR_1]
-种植冷却时间缩短10%
+Откат посадки −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_DRAGONCANE_1]
-蔗师父联动装扮
+Мастер Тростник: костюм коллаборации
 
 [NEW_AVATAR_DESCRIPTION_DRAGONCANE_1]
-植物攻击力增加10%
+Атака растения +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SUNFLOWER_5]
 向日葵联动装扮
 
 [NEW_AVATAR_DESCRIPTION_SUNFLOWER_5]
-阳光产出时间间隔减少4秒
+Интервал выработки солнца −4 секунды
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ORCHIDMAGE_1]
-扇贝兰成长礼包装扮
+Орхидея-волшебница: костюм роста
 
 [NEW_AVATAR_DESCRIPTION_ORCHIDMAGE_1]
-种植冷却时间缩短10%
+Откат посадки −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CONVALLARIACHEMIST_2]
-芦藜药师超级装扮
+Ландыш-аптекарь: суперкостюм
 
 [NEW_AVATAR_DESCRIPTION_CONVALLARIACHEMIST_2]
 Шанс умений 2, 3 и 5-го рангов +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_INFERNO_2]
-烈焰火蕨哪吒装扮
+Инферно: костюм Нэчжи
 
 [NEW_AVATAR_DESCRIPTION_INFERNO_2]
-攻击间隔降低1s
+Интервал атаки −1 с
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PRIMALPEASHOOTER_4]
 原始豌豆锦衣卫装扮
 
 [NEW_AVATAR_DESCRIPTION_PRIMALPEASHOOTER_4]
-阳光消耗降低20点
+Стоимость в солнце −20
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PAPHIOPEDILUM_1]
 百宝兜兰国风装扮
 
 [NEW_AVATAR_DESCRIPTION_PAPHIOPEDILUM_1]
-攻击力增加20%
+Атака +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MAGNETSHROOM_1]
-磁力菇国风装扮
+Гриб-магнит: костюм в китайском стиле
 
 [NEW_AVATAR_DESCRIPTION_MAGNETSHROOM_1]
-休息时间减少1s
+Время отдыха −1 с
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WINTERSWEET_1]
 梅小美国风装扮
 
 [NEW_AVATAR_DESCRIPTION_WINTERSWEET_1]
-攻击力增加10%
+Атака +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_IMPPEAR_2]
-小黄梨国风装扮
+Чёртова груша: костюм в китайском стиле
 
 [NEW_AVATAR_DESCRIPTION_IMPPEAR_2]
-眩晕时间增加1s
+Оглушение дольше на 1 с
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SUNSHROOM_1]
 阳光菇国风装扮
 
 [NEW_AVATAR_DESCRIPTION_SUNSHROOM_1]
-阳光产出增加25
+Выработка солнца +25
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WIREGELSEMIUM_2]
 电击钩吻成长装扮
 
 [NEW_AVATAR_DESCRIPTION_WIREGELSEMIUM_2]
-攻击间隔缩短20%
+Интервал атаки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PEASHOOTER_1]
 豌豆春节装扮
 
 [NEW_AVATAR_DESCRIPTION_PEASHOOTER_1]
-攻击速度增加20%
+Скорость атаки +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_LASER_BEAN_2]
-激光豆六一装扮
+Лазерный боб: костюм ко Дню защиты детей
 
 [NEW_AVATAR_DESCRIPTION_LASER_BEAN_2]
-攻击力增加15%
+Атака +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_HORSEBEAN_1]
-蚕豆突击队六一装扮
+Бобовый спецназ: костюм ко Дню защиты детей
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CHESTNUT_1]
-板栗六一装扮
+Отряд каштанов: костюм ко Дню защиты детей
 
 [NEW_AVATAR_SHORT_DESCRIPTION_GREENTURNIP_1]
-捣蛋萝卜六一装扮
+Хулиганская редька: костюм ко Дню защиты детей
 
 [NEW_AVATAR_DESCRIPTION_GREENTURNIP_1]
-攻击速度提升15%
+Скорость атаки +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_DOOMSHROOM_3]
-毁灭菇吾即终焉装扮
+Гриб судьбы: костюм «Я — конец»
 
 [NEW_AVATAR_DESCRIPTION_DOOMSHROOM_3]
-种植冷却减少40%
+Откат посадки −40%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PRIMALPEASHOOTER_5]
 原始豌豆远洋统帅
 
 [NEW_AVATAR_DESCRIPTION_PRIMALPEASHOOTER_5]
-攻击力提升30%
+Атака +30%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PRIMALPEASHOOTER_6]
 原始豌豆远洋统帅-银河
@@ -55725,52 +55725,52 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 虎头菇虎头虎尾装扮
 
 [NEW_AVATAR_DESCRIPTION_TIGERSTOOL_3]
-眩晕时间增加50%
+Оглушение дольше на 50%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SLINGPEA_3]
 豌豆迫击炮摇篮装扮
 
 [NEW_AVATAR_DESCRIPTION_SLINGPEA_3]
-攻击速度提升15%
+Скорость атаки +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_DANDELION_2]
-蒲公英太阳帽装扮
+Одуванчик: костюм с панамой
 
 [NEW_AVATAR_DESCRIPTION_DANDELION_2]
-阳光消耗减少20
+Стоимость в солнце −20
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ANTHURIUM_1]
-电离红掌礼帽装扮
+Ионный антуриум: костюм с цилиндром
 
 [NEW_AVATAR_DESCRIPTION_ANTHURIUM_1]
 Атака +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MARIGOLD_1]
-金盏花画板装扮
+Златоцвет: костюм с мольбертом
 
 [NEW_AVATAR_DESCRIPTION_MARIGOLD_1]
-普攻生产银币时20%概率额外生产一枚银币
+При выработке серебряной монеты обычной атакой с шансом 20% даёт ещё одну
 
 [NEW_AVATAR_SHORT_DESCRIPTION_LEVITATER_2]
-悬浮洋芋雪糕装扮
+Левитатер: костюм-мороженое
 
 [NEW_AVATAR_DESCRIPTION_LEVITATER_2]
-阳光消耗减少20
+Стоимость в солнце −20
 
 [NEW_AVATAR_SHORT_DESCRIPTION_APSARLOTUS_2]
-祥云飞莲洋帽装扮
+Лотос-апсара: костюм со шляпкой
 
 [NEW_AVATAR_DESCRIPTION_APSARLOTUS_2]
 Усиление «Танца вихря» дольше на 1 секунду
 
 [NEW_AVATAR_SHORT_DESCRIPTION_NIGHTCAP_3]
-暗夜菇双刀装扮
+Ночной колпак: два клинка
 
 [NEW_AVATAR_DESCRIPTION_NIGHTCAP_3]
-攻击力提升20%
+Атака +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CHOMPER_1]
-大嘴花春节装扮
+Зубастик: новогодний костюм
 
 [NEW_AVATAR_DESCRIPTION_CHOMPER_1]
 Откат посадки −20%
@@ -55779,218 +55779,217 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 海蘑菇草帽装扮
 
 [NEW_AVATAR_SHORT_DESCRIPTION_OXYGENALGAE_1]
-氧气海藻天使装扮
+Кислородная водоросль: костюм ангела
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SNAPPEA_2]
 食人花豌豆围巾装扮
 
 [NEW_AVATAR_DESCRIPTION_SNAPPEA_2]
-阳光消耗减少20
+Стоимость в солнце −20
 
 [NEW_AVATAR_SHORT_DESCRIPTION_HEAVENDATURA_3]
-留声曼陀罗音箱装扮
+Граммофонная бругмансия: костюм-колонка
 
 [NEW_AVATAR_SHORT_DESCRIPTION_NIGHTCAP_2]
-暗夜菇背包装扮
+Ночной колпак: костюм с рюкзаком
 
 [NEW_AVATAR_SHORT_DESCRIPTION_AQUAWEED_1]
-海神草海盗装扮
+Посидония: пиратский костюм
 
 [NEW_AVATAR_DESCRIPTION_AQUAWEED_1]
 Шанс призвать акулу +50%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_LASER_BEAN_4]
-激光豆超级装扮
+Лазерный боб: суперкостюм
 
 [NEW_AVATAR_DESCRIPTION_LASER_BEAN_4]
-种植冷却缩短30% 电痕伤害提升50%
-
+Откат посадки −30%, урон электрического следа +50%
 
 [NEW_AVATAR_DESCRIPTION_CHOMPER_3]
 Переваривание на 3 секунды быстрее
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CHOMPER_2]
-大嘴花周年装扮
+Зубастик: юбилейный костюм
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CHOMPER_3]
-钢铁大嘴花超级装扮
+Стальной Зубастик: суперкостюм
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ALOES_2]
-芦荟医师周年装扮
+Алоэ-лекарь: юбилейный костюм
 
 [NEW_AVATAR_SHORT_DESCRIPTION_GOLDBLOOM_1]
-黄金蓓蕾周年装扮
+Золотое цветение: юбилейный костюм
 
 [NEW_AVATAR_SHORT_DESCRIPTION_LASER_BEAN_3]
-激光豆周年装扮
+Лазерный боб: юбилейный костюм
 
 [NEW_AVATAR_SHORT_DESCRIPTION_POWERLILY_1]
 能量花周年装扮
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CHAINSAWBURMANNII_1]
-锯齿锦地罗礼包装扮
+Росянка-пила: костюм из набора
 
 [NEW_AVATAR_DESCRIPTION_CHOMPER_2]
 Стоимость в солнце −30
 
 [NEW_AVATAR_SHORT_DESCRIPTION_FIREPEASHOOTER_1]
-火焰豌豆周年装扮
+Огненный горохострел: юбилейный костюм
 
 [NEW_AVATAR_DESCRIPTION_FIREPEASHOOTER_1]
-火焰伤害增加20%
+Урон огнём +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MISSILETOE_2]
-槲寄冰仙子周年装扮
+Ракетная фиалка: юбилейный костюм
 
 [NEW_AVATAR_DESCRIPTION_MISSILETOE_2]
-种植冷却缩短10%
+Откат посадки −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_HOLONUT_2]
-全息坚果周年装扮
+Вечно-орех: юбилейный костюм
 
 [NEW_AVATAR_DESCRIPTION_HOLONUT_2]
-种植冷却缩短10%
+Откат посадки −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ELAEOCARPUS_2]
-杜英投手周年装扮
+Элеокарпус: юбилейный костюм
 
 [NEW_AVATAR_DESCRIPTION_ELAEOCARPUS_2]
-种植冷却缩短10%
+Откат посадки −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BURDOCKBATTER_1]
-牛蒡击球手成长装扮
+Лопух-бейсболист: костюм роста
 
 [NEW_AVATAR_DESCRIPTION_BURDOCKBATTER_1]
 Атака растения +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BURDOCKBATTER_2]
-牛蒡击球手相声装扮
+Лопух-бейсболист: костюм комика
 
 [NEW_AVATAR_DESCRIPTION_BURDOCKBATTER_2]
 Атака +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_EYWA_1]
-女娲派对助力装扮
+Нюйва-трава: костюм «Поддержка вечеринки»
 
 [NEW_AVATAR_DESCRIPTION_EYWA_1]
-种植冷却减少20%
+Откат посадки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_EYWA_2]
-女娲蛇尾草花环装扮
+Нюйва-трава: цветочный венок
 
 [NEW_AVATAR_DESCRIPTION_EYWA_2]
-植物小人的攻击速度增加10%
+Скорость атаки человечков-растений +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_HOMINGTHISTLE_2]
-导向蓟蛋糕装扮
+Чертополох: костюм-тортик
 
 [NEW_AVATAR_DESCRIPTION_HOMINGTHISTLE_2]
-攻击力增加10%
+Атака +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_TUPISTRASTALKER_1]
 潜行开口箭新春装扮
 
 [NEW_AVATAR_DESCRIPTION_TUPISTRASTALKER_1]
-种植冷却减少10%
+Откат посадки −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SARRACENIA_2]
 蛇妖瓶子草墨镜装扮
 
 [NEW_AVATAR_DESCRIPTION_SARRACENIA_2]
-攻击速度增加20%
+Скорость атаки +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_DRAFTODIL_2]
-气流水仙花灯笼装扮
+Сквозняцисс: костюм с фонариком
 
 [NEW_AVATAR_DESCRIPTION_DRAFTODIL_2]
-攻击速度增加20%
+Скорость атаки +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WIREGELSEMIUM_1]
 电击钩吻派对助力装扮
 
 [NEW_AVATAR_DESCRIPTION_WIREGELSEMIUM_1]
-攻击力增加10%
+Атака +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_FUMESHROOM_1]
-大喷菇舞狮装扮
+Дымогриб: костюм танца льва
 
 [NEW_AVATAR_DESCRIPTION_FUMESHROOM_1]
-攻击速度增加10%
+Скорость атаки +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_RHUBARBARIAN_1]
 蛮族大黄成长礼包装扮
 
 [NEW_AVATAR_DESCRIPTION_RHUBARBARIAN_1]
-攻击力增加10%
+Атака +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_FIRECRACKERFLOWER_1]
-疯狂炮仗花成长装扮
+Безумный петардоцвет: костюм роста
 
 [NEW_AVATAR_DESCRIPTION_FIRECRACKERFLOWER_1]
-攻击速度增加20%
+Скорость атаки +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_COCONUTCANNON_2]
-椰子礼帽
+Кокосовая пушка: цилиндр
 
 [NEW_AVATAR_DESCRIPTION_COCONUTCANNON_2]
 Стоимость в солнце −50.
 
 [NEW_AVATAR_SHORT_DESCRIPTION_LASER_BEAN_1]
-激光金链
+Лазерная золотая цепь
 
 [NEW_AVATAR_DESCRIPTION_LASER_BEAN_1]
-降低阳光消耗25点。
+Стоимость в солнце −25.
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CELERYSTALKER_1]
-芹菜斗士盔
+Сельдерей лазутчик: шлем бойца
 
 [NEW_AVATAR_DESCRIPTION_CELERYSTALKER_1]
 Атака растения +20%.
 
 [NEW_AVATAR_SHORT_DESCRIPTION_GRAPESHOT_1]
-葡萄彩气球
+Виноград: цветные шарики
 
 [NEW_AVATAR_DESCRIPTION_GRAPESHOT_1]
-种植冷却缩短20%
+Откат посадки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PRIMALWALLNUT_1]
 坚果墙泳装
 
 [NEW_AVATAR_DESCRIPTION_PRIMALWALLNUT_1]
-植物生命值提升15%
+Здоровье растения +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WINTERRAMBUTAN_1]
 寒霜白毛丹成长装扮
 
 [NEW_AVATAR_DESCRIPTION_WINTERRAMBUTAN_1]
-攻击间隔缩短20%
+Интервал атаки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_NEKOTAIL_2]
-猫尾草蛋糕装扮
+Кошачий хвост: костюм-тортик
 
 [NEW_AVATAR_DESCRIPTION_NEKOTAIL_2]
-攻击力增加20%
+Атака +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_NEKOTAIL_3]
-猫尾草怀旧装扮
+Кошачий хвост: ретро-костюм
 
 [NEW_AVATAR_DESCRIPTION_NEKOTAIL_3]
-改变植物动作&攻击速度增加10%（警告：该装扮会使电属性消失）
+Меняет движения растения, скорость атаки +10% (внимание: с этим костюмом пропадает электрический тип)
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PRIMALWALLNUT_2]
 原始坚果cos装扮
 
 [NEW_AVATAR_DESCRIPTION_PRIMALWALLNUT_2]
-阳光消耗降低10点
+Стоимость в солнце −10
 
 [NEW_AVATAR_SHORT_DESCRIPTION_DRACAENA_3]
-剑叶龙血树礼服装扮
+Драцена-мечница: парадный костюм
 
 [NEW_AVATAR_DESCRIPTION_DRACAENA_3]
-阳光消耗降低25点
+Стоимость в солнце −25
 
 [NEW_AVATAR_SHORT_DESCRIPTION_AGAVE_2]
-龙舌兰礼帽装扮
+Агава: костюм с цилиндром
 
 [NEW_AVATAR_DESCRIPTION_AGAVE_2]
 Интервал атаки −15%
@@ -55999,25 +55998,25 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 南瓜头埃及装扮
 
 [NEW_AVATAR_DESCRIPTION_PUMPKIN_1]
-生命值增加30%
+Здоровье +30%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PINKSTARFRUIT_2]
 天使星星果怪盗装扮
 
 [NEW_AVATAR_DESCRIPTION_PINKSTARFRUIT_2]
-攻击力增加20%
+Атака +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ELECTRICPEEL_2]
-电鳗香蕉超级装扮
+Электрическая кожура: суперкостюм
 
 [NEW_AVATAR_DESCRIPTION_ELECTRICPEEL_2]
-阳光消耗减少35点
+Стоимость в солнце −35
 
 [NEW_AVATAR_SHORT_DESCRIPTION_TWINSUNFLOWER_1]
 双胞胎礼帽
 
 [NEW_AVATAR_DESCRIPTION_TWINSUNFLOWER_1]
-阳光产出增加25点
+Выработка солнца +25
 
 [NEW_AVATAR_SOURCE_ACTIVITY]
 活动产出
@@ -56026,109 +56025,109 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 活动产出
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BLOOMERANG_2]
-回旋镖彩蛋帽
+Цветущий бумеранг: шляпа-яйцо
 
 [NEW_AVATAR_DESCRIPTION_BLOOMERANG_2]
 Атака растения +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_KERNELPULT_2]
-玉米加油头带
+Зернопульта: повязка болельщика
 
 [NEW_AVATAR_DESCRIPTION_KERNELPULT_2]
-攻击速度增加10%
+Скорость атаки +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SNAPDRAGON_3]
 火龙草礼帽
 
 [NEW_AVATAR_DESCRIPTION_SNAPDRAGON_3]
-攻击速度增加30%
+Скорость атаки +30%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_HOLONUT_1]
-全息科技面包机
+Голографический тостер
 
 [NEW_AVATAR_DESCRIPTION_HOLONUT_1]
-植物生命值提升20%
+Здоровье растения +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_XSHOT_1]
 芜菁望远镜头带
 
 [NEW_AVATAR_DESCRIPTION_XSHOT_1]
-植物攻击力增加10%
+Атака растения +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_KIWIFRUIT_2]
-猕猴桃围巾
+Обезьяний киви: шарф
 
 [NEW_AVATAR_DESCRIPTION_KIWIFRUIT_2]
-攻击速度增加15%
+Скорость атаки +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BONKCHOY_2]
-菜问牛年装扮
+Бокс-чой: костюм к году Быка
 
 [NEW_AVATAR_DESCRIPTION_BONKCHOY_2]
 Откат посадки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_KERNELPULT_1]
-玉米绅士套装
+Зернопульта: костюм джентльмена
 
 [NEW_AVATAR_DESCRIPTION_KERNELPULT_1]
-降低阳光消耗20点
+Стоимость в солнце −20
 
 [NEW_AVATAR_SHORT_DESCRIPTION_TORCHWOOD_1]
 树桩蓝色泳镜
 
 [NEW_AVATAR_DESCRIPTION_TORCHWOOD_1]
-生命值提升20%
+Здоровье +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MAGNIFYINGGRASS_1]
-棱镜草礼帽
+Увеличительная трава: цилиндр
 
 [NEW_AVATAR_DESCRIPTION_MAGNIFYINGGRASS_1]
-攻击力增加10%
+Атака +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_STUNION_1]
 洋葱飞行套装
 
 [NEW_AVATAR_DESCRIPTION_STUNION_1]
-种植冷却缩短20%
+Откат посадки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_LAVAGUAVA_1]
-番石榴花圈
+Гуава: цветочный венок
 
 [NEW_AVATAR_DESCRIPTION_LAVAGUAVA_1]
-爆炸伤害增加20%
+Урон от взрыва +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_TOADSTOOL_1]
 金蟾菇爆炸头
 
 [NEW_AVATAR_DESCRIPTION_TOADSTOOL_1]
-生命值提升20%
+Здоровье +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ELECTRICBLUEBERRY_1]
-三孔插座帽
+Шапка-розетка
 
 [NEW_AVATAR_DESCRIPTION_ELECTRICBLUEBERRY_1]
-闪电伤害增加20%
+Урон молнией +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_COLDSNAPDRAGON_1]
-冰龙草冰激凌
+Ледяной драконолист: мороженое
 
 [NEW_AVATAR_DESCRIPTION_COLDSNAPDRAGON_1]
 Урон холодом +30%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ESCAPEROOT_1]
-树根西部警长帽
+Корень: шляпа шерифа
 
 [NEW_AVATAR_DESCRIPTION_ESCAPEROOT_1]
-降低阳光消耗30点
+Стоимость в солнце −30
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ESCAPEROOT_2]
-逃脱树根目镜装扮
+Побег корня: костюм с окуляром
 
 [NEW_AVATAR_DESCRIPTION_ESCAPEROOT_2]
-种植冷却减少15%
+Откат посадки −15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ALOES_1]
-芦荟战旗套装
+Алоэ-лекарь: комплект со знаменем
 
 [NEW_AVATAR_DESCRIPTION_ALOES_1]
 Стоимость в солнце −20
@@ -56137,34 +56136,34 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 防风草蟹壳帽
 
 [NEW_AVATAR_DESCRIPTION_PARSNIP_1]
-增加攻击力30%
+Атака +30%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MISSILETOE_1]
-冰仙子围巾
+Ледяная фея: шарф
 
 [NEW_AVATAR_DESCRIPTION_MISSILETOE_1]
-阳光消耗降低30点
+Стоимость в солнце −30
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PRIMALPEASHOOTER_1]
 原豌浴帽
 
 [NEW_AVATAR_DESCRIPTION_PRIMALPEASHOOTER_1]
-攻击力增加20%
+Атака +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PRIMALSUNFLOWER_1]
 原葵恐龙帽
 
 [NEW_AVATAR_DESCRIPTION_PRIMALSUNFLOWER_1]
-阳光消耗降低25点
+Стоимость в солнце −25
 
 [NEW_AVATAR_SOURCE_ACTIVITY_EXCLUSIVE]
 活动专属装扮
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ICEBURG_1]
-冰冻生菜豌豆耳罩
+Морозный салат: наушники-горошины
 
 [NEW_AVATAR_DESCRIPTION_ICEBURG_1]
-种植冷却缩短20%
+Откат посадки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_POTATOMINE_1]
 土豆海绵眼镜
@@ -56173,106 +56172,106 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 星星果假发
 
 [NEW_AVATAR_DESCRIPTION_STARFRUIT_1]
-攻击速度提高15%
+Скорость атаки +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_REDSTINGER_1]
 红针花探险帽
 
 [NEW_AVATAR_DESCRIPTION_REDSTINGER_1]
-攻击速度提高10%
+Скорость атаки +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_STALLIA_1]
 大丽菊面具
 
 [NEW_AVATAR_DESCRIPTION_STALLIA_1]
-种植冷却缩短10%
+Откат посадки −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PRIMALPOTATOMINE_1]
 原始土豆虎纹装扮
 
 [NEW_AVATAR_DESCRIPTION_PRIMALPOTATOMINE1]
-爆炸伤害增加15%
+Урон от взрыва +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BLOOMINGHEARTS_1]
-铃儿草蝴蝶结
+Цветущее сердце: бант
 
 [NEW_AVATAR_DESCRIPTION_BLOOMINGHEARTS]
 Скорость атаки +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_KIWIBEAST_1]
-野兽猕猴桃头饰
+Киви-зверь: головной убор
 
 [NEW_AVATAR_DESCRIPTION_KIWIBEAST]
-生命值提升15%
+Здоровье +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SNAPDRAGON_1]
 火龙草兔耳帽
 
 [NEW_AVATAR_DESCRIPTION_SNAPDRAGON]
-攻击力增加20%
+Атака +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WINTERMELON_1]
 冰西瓜夹子风扇
 
 [NEW_AVATAR_DESCRIPTION_WINTERMELON]
-使2技能冻结的概率增加7%（仅对2阶以上植物有效）
+Шанс заморозки (2-е умение) +7% (только со 2-го ранга)
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CHARDGUARD_1]
-甜菜腰带
+Мангольд-страж: пояс
 
 [NEW_AVATAR_DESCRIPTION_CHARDGUARD]
 Листья Мангольда-стража восстанавливаются на 10 секунд быстрее (только со 2-го ранга)
 
 [NEW_AVATAR_SHORT_DESCRIPTION_DUSKLOBBER_1]
-幽暮投手鸭舌帽
+Сумеречная метательница: кепка
 
 [NEW_AVATAR_DESCRIPTION_DUSKLOBBER]
-提升2技能的概率10%（仅对2阶以上植物有效）
+Шанс 2-го умения +10% (только со 2-го ранга)
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WITCHHAZEL_1]
 金缕梅女巫睡帽
 
 [NEW_AVATAR_DESCRIPTION_WITCHHAZEL]
-金缕梅女巫的施法蓄力时间减少3秒
+Ведьма-орешник готовит заклинание на 3 секунды быстрее
 
 [NEW_AVATAR_SHORT_DESCRIPTION_GRIMROSE_1]
-暗樱草阔檐帽
+Мрачная роза: широкополая шляпа
 
 [NEW_AVATAR_DESCRIPTION_GRIMROSE]
-提升2技能的概率15%（仅对2阶以上植物有效）
+Шанс 2-го умения +15% (только со 2-го ранга)
 
 [NEW_AVATAR_SHORT_DESCRIPTION_LIGHTNINGREED_1]
-芦苇兔耳
+Тростник: заячьи ушки
 
 [NEW_AVATAR_DESCRIPTION_LIGHTNINGREED]
-闪电伤害增加20%
+Урон молнией +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_REPEATER_1]
 双重射手棉帽
 
 [NEW_AVATAR_DESCRIPTION_REPEATER]
-攻击速度增加10%
+Скорость атаки +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SPIKEROCK_1]
 钢地刺护目镜
 
 [NEW_AVATAR_DESCRIPTION_SPIKEROCK]
-植物攻击力增加10%
+Атака растения +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SNOWPEA_1]
 寒冰射手棉帽
 
 [NEW_AVATAR_DESCRIPTION_SNOWPEA]
-冰冻伤害增加10%
+Урон холодом +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SQUASH_1]
 窝瓜头带
 
 [NEW_AVATAR_DESCRIPTION_SQUASH]
-降低阳光消耗10点
+Стоимость в солнце −10
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CHILIBEAN_1]
-巴豆围巾
+Чили боб: шарф
 
 [NEW_AVATAR_DESCRIPTION_CHILIBEAN]
 Откат посадки −10%
@@ -56281,28 +56280,28 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 冰瓜绒帽
 
 [NEW_AVATAR_DESCRIPTION_WINTERMELON_2]
-冰冻伤害增加15%
+Урон холодом +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CITRON_1]
-柚子冰杯帽
+Цитрон: шапка-стаканчик со льдом
 
 [NEW_AVATAR_DESCRIPTION_CITRON]
 Атака +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_AKEE_1]
-阿开木木头带
+А.К.И: повязка
 
 [NEW_AVATAR_DESCRIPTION_AKEE]
 Скорость атаки +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ELECTRICCURRANT_1]
-醋栗节能灯
+Смородина-лампочка
 
 [NEW_AVATAR_DESCRIPTION_ELECTRICCURRANT]
-闪电伤害增加20%
+Урон молнией +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BONKCHOY_1]
-菜问春节装扮
+Бокс-чой: новогодний костюм
 
 [NEW_AVATAR_DESCRIPTION_BONKCHOY]
 Здоровье +20%
@@ -56311,7 +56310,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 原豌春节装扮
 
 [NEW_AVATAR_DESCRIPTION_PRIMALPEASHOOTER_2]
-提升子弹击中僵尸击退概率
+Выше шанс отбросить зомби снарядом
 
 [STORE_PRODUCT_AVATAR_GOLDBLOOM_TITLE]
 黄金蓓蕾装扮
@@ -56338,19 +56337,19 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 降低种植CD20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_AGAVE_1]
-龙舌兰春节装扮
+Агава: новогодний костюм
 
 [NEW_AVATAR_DESCRIPTION_AGAVE]
 Атака +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CABBAGEPULT_1]
-卷心菜春节装扮
+Капустопульта: новогодний костюм
 
 [NEW_AVATAR_DESCRIPTION_CABBAGEPULT]
 Скорость атаки +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CABBAGEPULT_2]
-卷心菜头饰
+Капустопульта: головной убор
 
 [NEW_AVATAR_DESCRIPTION_CABBAGEPULT_2]
 Атака +10%
@@ -56359,64 +56358,64 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 弹簧豆草裙
 
 [NEW_AVATAR_DESCRIPTION_SPRINGBEAN_1]
-降低种植CD20%
+Откат посадки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_THREEPEATER_1]
 三重射手铁锅
 
 [NEW_AVATAR_DESCRIPTION_THREEPEATER_1]
-提升攻击速度20%
+Скорость атаки +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_THREEPEATER_2]
 三重射手六一装扮
 
 [NEW_AVATAR_DESCRIPTION_THREEPEATER_2]
-提升攻击力15%
+Атака +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ENDURIAN_1]
-榴莲球衣
+Дуриан: спортивная форма
 
 [NEW_AVATAR_DESCRIPTION_ENDURIAN_1]
-生命值提升15%
+Здоровье +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SPLITPEA_1]
 双向射手圣与魔头饰
 
 [NEW_AVATAR_DESCRIPTION_SPLITPEA_1]
-提升攻击速度10%
+Скорость атаки +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MELONPULT_1]
-西瓜投手水手帽
+Арбузопульта: бескозырка
 
 [NEW_AVATAR_DESCRIPTION_MELONPULT_1]
-攻击力提升20%
+Атака +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MELONPULT_3]
-西瓜礼帽
+Арбуз: шляпа
 
 [NEW_AVATAR_DESCRIPTION_MELONPULT_3]
-提升攻击速度15%
+Скорость атаки +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_REPEATER_2]
 双重射手维京帽
 
 [NEW_AVATAR_DESCRIPTION_REPEATER_2]
-提升攻击速度15%
+Скорость атаки +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BLOOMERANG_1]
-回旋镖射手飞侠帽
+Цветущий бумеранг: шляпа летучего героя
 
 [NEW_AVATAR_DESCRIPTION_BLOOMERANG_1]
 Атака +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_LIGHTNINGREED_2]
-闪电芦苇高礼帽
+Тростник-молния: цилиндр
 
 [NEW_AVATAR_DESCRIPTION_LIGHTNINGREED_2]
-闪电伤害增加15%
+Урон молнией +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_COCONUTCANNON_1]
-椰子复古帽
+Кокосовая пушка: ретро-шляпа
 
 [NEW_AVATAR_DESCRIPTION_COCONUTCANNON_1]
 Урон от взрыва +35%.
@@ -56425,262 +56424,262 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 火龙草铁盔
 
 [NEW_AVATAR_DESCRIPTION_SNAPDRAGON_2]
-火焰伤害增加45%。
+Урон огнём +45%.
 
 [NEW_AVATAR_SHORT_DESCRIPTION_GARLIC_1]
-硅胶手套
+Силиконовые перчатки
 
 [NEW_AVATAR_DESCRIPTION_GARLIC_1]
-生命值提高20%
+Здоровье +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_GARLIC_2]
-大蒜小鸟帽子装扮
+Чеснок: шапка с птичкой
 
 [NEW_AVATAR_DESCRIPTION_GARLIC_2]
-阳光消耗减少10
+Стоимость в солнце −10
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SPIKEROCK_2]
 钢地刺单片镜
 
 [NEW_AVATAR_DESCRIPTION_SPIKEROCK_2]
-植物攻击力增加20%。
+Атака растения +20%.
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SPORESHROOM_1]
 蓝色折纸帽
 
 [NEW_AVATAR_DESCRIPTION_SPORESHROOM_1]
-攻击速度增加10%
+Скорость атаки +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MAGNIFYINGGRASS_2]
-儿童节日礼帽
+Праздничная детская шляпа
 
 [NEW_AVATAR_DESCRIPTION_MAGNIFYINGGRASS_2]
-降低种植的阳光消耗10点
+Стоимость посадки −10 солнца
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MELONPULT_2]
-西瓜玩具盒
+Арбуз: коробка с игрушками
 
 [NEW_AVATAR_DESCRIPTION_MELONPULT_2]
-提升2技能连续抛射的概率10%（仅对2阶以上植物有效）
+Шанс серии бросков (2-е умение) +10% (только со 2-го ранга)
 
 [NEW_AVATAR_SHORT_DESCRIPTION_VANILLA_1]
 儿童高筒帽
 
 [NEW_AVATAR_DESCRIPTION_VANILLA_1]
-提升2技能使出空气炮的概率10%（仅对2阶以上植物有效）
+Шанс воздушной пушки (2-е умение) +10% (только со 2-го ранга)
 
 [NEW_AVATAR_SHORT_DESCRIPTION_EXPLODEONUT_1]
-星星眼镜
+Очки-звёздочки
 
 [NEW_AVATAR_DESCRIPTION_EXPLODEONUT_1]
-提升2技能死亡后留下土豆地雷的概率10%（仅对2阶以上植物有效）
+Шанс оставить Картофельную мину после гибели (2-е умение) +10% (только со 2-го ранга)
 
 [NEW_AVATAR_SHORT_DESCRIPTION_KIWIFRUIT_1]
-气球金箍
+Обруч из шариков
 
 [NEW_AVATAR_DESCRIPTION_KIWIFRUIT_1]
-降低阳光消耗20点
+Стоимость в солнце −20
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ICEBURG_2]
-复古耳罩
+Ретро-наушники
 
 [NEW_AVATAR_DESCRIPTION_ICEBURG_2]
-植物攻击力增加20%
+Атака растения +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SNOWPEA_2]
 绿色绒线帽
 
 [NEW_AVATAR_DESCRIPTION_SNOWPEA_2]
-攻击速度增加15%
+Скорость атаки +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_TALLNUT_1]
 高坚果学者装
 
 [NEW_AVATAR_DESCRIPTION_TALLNUT_1]
-植物生命值提升20%
+Здоровье растения +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SHADOWPEASHOOTER_1]
 暗影豌豆女巫帽
 
 [NEW_AVATAR_DESCRIPTION_SHADOWPEASHOOTER_1]
-攻击速度增加10%并且暗影状态多拖拽1次僵尸
+Скорость атаки +10%, в теневом режиме утаскивает зомби ещё 1 раз
 
 [NEW_AVATAR_SHORT_DESCRIPTION_NEKOTAIL_1]
-猫尾草小型快递纸箱
+Кошачий хвост: маленькая коробка от посылки
 
 [NEW_AVATAR_DESCRIPTION_NEKOTAIL_1]
-电击针刺出现概率增加10%（仅对2阶以上植物有效）
+Шанс электрических игл +10% (только со 2-го ранга)
 
 [NEW_AVATAR_SHORT_DESCRIPTION_POKRA_1]
 尖刺秋葵娃娃假发
 
 [NEW_AVATAR_DESCRIPTION_POKRA_1]
-攻击时高速穿刺连击概率提升10%（仅对2阶以上植物有效）
+Шанс быстрой серии уколов при атаке +10% (только со 2-го ранга)
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SUNFLOWER_1]
 向日葵海盗船长帽
 
 [NEW_AVATAR_DESCRIPTION_SUNFLOWER_1]
-阳光产出时间间隔减少4秒
+Интервал выработки солнца −4 секунды
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PINKSTARFRUIT_1]
 天使星星果眼镜
 
 [NEW_AVATAR_DESCRIPTION_PINKSTARFRUIT_1]
-普攻时出现红色星星概率增加5%，蓝色星星概率增加5%（仅对2阶以上植物有效）
+При обычной атаке шанс красной звезды +5%, синей звезды +5% (только со 2-го ранга)
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PEASHOOTER_2]
 豌豆圣诞装扮
 
 [NEW_AVATAR_DESCRIPTION_PEASHOOTER_2]
-普攻时有10%的概率连发2枚子弹
+При обычной атаке с шансом 10% стреляет дважды
 
 [NEW_AVATAR_SHORT_DESCRIPTION_HEADBUTTERLETTUCE_1]
-奶油生菜狗狗装扮
+Масляный салат: костюм собачки
 
 [NEW_AVATAR_DESCRIPTION_HEADBUTTERLETTUCE_1]
-控制时间增加1秒
+Контроль дольше на 1 секунду
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WALLNUT_1]
 坚果圣诞装扮
 
 [NEW_AVATAR_DESCRIPTION_WALLNUT_1]
-种植冷却缩短10%
+Откат посадки −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_COBCANNON_1]
-玉米加农炮圣诞帽
+Кукурузная пушка: рождественский колпак
 
 [NEW_AVATAR_DESCRIPTION_COBCANNON_1]
 Стоимость в солнце −50
 
 [NEW_AVATAR_SHORT_DESCRIPTION_EGGPLANTNINJA_1]
-茄子忍者圣诞装扮
+Баклажан-ниндзя: рождественский костюм
 
 [NEW_AVATAR_DESCRIPTION_EGGPLANTNINJA_1]
-普攻时出现爆炸飞镖的概率增加10%
+Шанс взрывного сюрикена при обычной атаке +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MONOTROPA_1]
-水晶兰圣诞装扮
+Монотропа: рождественский костюм
 
 [NEW_AVATAR_DESCRIPTION_MONOTROPA_1]
-植物攻击力增加10%
+Атака растения +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_POTATOMINE_2]
 土豆地雷虎年装扮
 
 [NEW_AVATAR_DESCRIPTION_POTATOMINE_2]
-爆炸伤害增加10%
+Урон от взрыва +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BIRTHSUNFLOWER_1]
-向日葵歌手虎年装扮
+Подсолнух-певица: костюм к году Тигра
 
 [NEW_AVATAR_DESCRIPTION_BIRTHSUNFLOWER_1]
 Интервал выработки солнца −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CHARDGUARD_2]
-甜菜护卫虎年装扮
+Мангольд-страж: костюм к году Тигра
 
 [NEW_AVATAR_DESCRIPTION_CHARDGUARD_2]
 Откат посадки −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ELEOCURLING_1]
-荸荠兄弟虎年装扮
+Братья-ситняги: костюм к году Тигра
 
 [NEW_AVATAR_DESCRIPTION_ELEOCURLING_1]
-攻击力增加8%
+Атака +8%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_APPLEMORTAR_1]
-苹果迫击炮虎年装扮
+Яблокомёт: костюм к году Тигра
 
 [NEW_AVATAR_DESCRIPTION_APPLEMORTAR_1]
 Откат посадки −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_DEVILSFLOWER_1]
-深渊魔爪花成长礼包装扮
+Когтецвет бездны: костюм роста
 
 [NEW_AVATAR_DESCRIPTION_DEVILSFLOWER_1]
-植物攻击力增加20%
+Атака растения +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CTHULHUACTINIA_1]
-深渊海葵成长礼包装扮
+Актиния бездны: костюм роста
 
 [NEW_AVATAR_DESCRIPTION_CTHULHUACTINIA_1]
 Атака растения +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CACTUS_1]
-仙人掌派对助力装扮
+Кактус: костюм «Поддержка вечеринки»
 
 [NEW_AVATAR_DESCRIPTION_CACTUS_1]
 Выше шанс умения 2-го ранга
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CYPRIPEDIUM_1]
-厨师杓兰六一装扮
+Повар-башмачок: костюм ко Дню защиты детей
 
 [NEW_AVATAR_DESCRIPTION_CYPRIPEDIUM_1]
 Скорость атаки +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ELAEOCARPUS_1]
-杜英投手六一装扮
+Элеокарпус: костюм ко Дню защиты детей
 
 [NEW_AVATAR_DESCRIPTION_ELAEOCARPUS_1]
-普攻羽毛球多弹射1次
+Волан обычной атаки отскакивает ещё 1 раз
 
 [NEW_AVATAR_SHORT_DESCRIPTION_HOMINGTHISTLE_1]
-导向蓟六一装扮
+Чертополох: костюм ко Дню защиты детей
 
 [NEW_AVATAR_DESCRIPTION_HOMINGTHISTLE_1]
-减少50阳光消耗
+Стоимость в солнце −50
 
 [NEW_AVATAR_SHORT_DESCRIPTION_TALLNUT_2]
 高坚果六一装扮
 
 [NEW_AVATAR_DESCRIPTION_TALLNUT_2]
-技能伤害增加100
+Урон умения +100
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SUNFLOWER_2]
 向日葵六一装扮
 
 [NEW_AVATAR_DESCRIPTION_SUNFLOWER_2]
-向日葵死亡后葵瓜子留存时间增加5秒
+Семечки после гибели Подсолнуха лежат на 5 секунд дольше
 
 [NEW_AVATAR_SHORT_DESCRIPTION_TIGERSTOOL_1]
 虎头菇成长装扮
 
 [NEW_AVATAR_DESCRIPTION_TIGERSTOOL_1]
-休息时间减少10%
+Время отдыха −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_EGGPLANTNINJA_2]
-茄子忍者成长装扮
+Баклажан-ниндзя: костюм роста
 
 [NEW_AVATAR_DESCRIPTION_EGGPLANTNINJA_2]
-攻击力增加10%
+Атака +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SNAPPEA_1]
 食人花成长装扮
 
 [NEW_AVATAR_DESCRIPTION_SNAPPEA_1]
-种植冷却缩短10%
+Откат посадки −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MULBERRY_1]
-桑葚爆破手周年庆装扮
+Шелковица-подрывник: юбилейный костюм
 
 [NEW_AVATAR_DESCRIPTION_MULBERRY_1]
-攻击力增加10%
+Атака +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MULBERRY_2]
-桑葚成长礼包装扮
+Шелковица-подрывник: костюм роста
 
 [NEW_AVATAR_DESCRIPTION_MULBERRY_2]
-种植冷却减少10%
+Откат посадки −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_JEWELRABBIT_1]
-双生卯兔成长礼包装扮
+Кролики-близнецы: костюм роста
 
 [NEW_AVATAR_DESCRIPTION_JEWELRABBIT_1]
-种植冷却减少10%
+Откат посадки −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CROWNFLOWER_4]
-激光皇冠花暮隐魂灯装扮
+Лазерная корона: костюм «Сумеречный фонарь душ»
 
 [NEW_AVATAR_DESCRIPTION_CROWNFLOWER_4]
 Атака +40%
@@ -56689,19 +56688,19 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 向日葵萌映心梦
 
 [NEW_AVATAR_DESCRIPTION_SUNFLOWER_6]
-阳光产出速度提升30%
+Скорость выработки солнца +30%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_HOYACORDATA_3]
-粉丝心叶兰四面八汤
+Хойя-фанатка: «Суп на все стороны»
 
 [NEW_AVATAR_DESCRIPTION_HOYACORDATA_3]
-攻击力加成效果提升30%
+Бонус к атаке +30%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SCAREDYSHROOM_2]
 胆小菇星夜伴眠装扮
 
 [NEW_AVATAR_DESCRIPTION_SCAREDYSHROOM_2]
-攻击力提升25%
+Атака +25%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SCAREDYSHROOM_3]
 胆小菇星夜伴眠-幻梦装扮
@@ -56710,61 +56709,61 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 Нет
 
 [NEW_AVATAR_SHORT_DESCRIPTION_DUCKPEAR_3]
-鸭梨潮流之主装扮
+Груша-утка: костюм «Король моды»
 
 [NEW_AVATAR_DESCRIPTION_DUCKPEAR_3]
-阳光消耗减少45
+Стоимость в солнце −45
 
 [NEW_AVATAR_SHORT_DESCRIPTION_GLACIERSHROOM_1]
-冰川菇装扮
+Ледниковый гриб: костюм с белой бородой
 
 [NEW_AVATAR_DESCRIPTION_GLACIERSHROOM_1]
-攻击力提升15%
+Атака +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_FLAMELADY_1]
-火焰花女王装扮
+Огненная королева: банановый веер
 
 [NEW_AVATAR_DESCRIPTION_FLAMELADY_1]
-攻击力提升20%
+Стоимость в солнце −25
 
 [NEW_AVATAR_SHORT_DESCRIPTION_METEORFLOWER_1]
-流星花装扮
+Метеоритный цветок: костюм «Будто демон»
 
 [NEW_AVATAR_DESCRIPTION_METEORFLOWER_1]
-攻击速度提升10%
+Скорость атаки +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_GOLDMAGNET_1]
-吸金磁装扮
+Золотой магнит: костюм с брыжами
 
 [NEW_AVATAR_DESCRIPTION_GOLDMAGNET_1]
-阳光消耗减少20%
+Стоимость в солнце −20
 
 [NEW_AVATAR_SHORT_DESCRIPTION_UMBRELLALEAF_1]
 叶子保护伞装扮
 
 [NEW_AVATAR_DESCRIPTION_UMBRELLALEAF_1]
-生命值提升15%
+Здоровье +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_STARFRUIT_2]
 星星果装扮
 
 [NEW_AVATAR_DESCRIPTION_STARFRUIT_2]
-攻击力提升15%
+Атака +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_TWINSUNFLOWER_4]
 双胞向日葵装扮
 
 [NEW_AVATAR_DESCRIPTION_TWINSUNFLOWER_4]
-阳光消耗减少20
+Стоимость в солнце −20
 
 [NEW_AVATAR_SHORT_DESCRIPTION_LEVITATER_1]
-悬浮洋芋
+Левитатер: костюм космической картошки
 
 [NEW_AVATAR_DESCRIPTION_LEVITATER_1]
-攻击冷却减少20%
+Перезарядка атаки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_APSARLOTUS_1]
-祥云飞莲
+Лотос-апсара: костюм с бантом
 
 [NEW_AVATAR_DESCRIPTION_APSARLOTUS_1]
 Откат посадки −10%
@@ -56773,10 +56772,10 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 突击竹兵
 
 [NEW_AVATAR_DESCRIPTION_RIFLEBAMBOO_1]
-攻击力提升15%
+Атака +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BEARBERRY_1]
-熊果臼炮周年庆装扮
+Толокнянка-мортира: юбилейный костюм
 
 [NEW_AVATAR_DESCRIPTION_BEARBERRY_1]
 Атака +10%
@@ -56785,58 +56784,58 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 豌豆迫击炮周年庆装扮
 
 [NEW_AVATAR_DESCRIPTION_SLINGPEA_1]
-攻击力增加10%
+Атака +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MOONFLOWER_1]
-月光花周年庆装扮
+Лунный цветок: юбилейный костюм
 
 [NEW_AVATAR_DESCRIPTION_MOONFLOWER_1]
-阳光生产速度加成15%
+Скорость выработки солнца +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PUFFSHROOM_1]
 小喷菇周年庆装扮
 
 [NEW_AVATAR_DESCRIPTION_PUFFSHROOM_1]
-攻击力增加15%
+Атака +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ELEOCURLING_2]
-荸荠兄弟成长装扮
+Братья-ситняги: костюм роста
 
 [NEW_AVATAR_DESCRIPTION_ELEOCURLING_2]
-攻击力增加10%
+Атака +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CYPRIPEDIUM_2]
-厨师杓兰成长装扮
+Повар-башмачок: костюм роста
 
 [NEW_AVATAR_DESCRIPTION_CYPRIPEDIUM_2]
 Атака +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MANGOSTEEN_1]
-聚能山竹成长装扮
+Мангостин-накопитель: костюм роста
 
 [NEW_AVATAR_DESCRIPTION_MANGOSTEEN_1]
-攻击力增加10%
+Атака +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_OLIVEPIT_1]
-橄榄坑成长装扮
+Оливковая яма: костюм роста
 
 [NEW_AVATAR_DESCRIPTION_OLIVEPIT_1]
-种植冷却缩短20%
+Откат посадки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_OLIVEPIT_2]
-橄榄坑眼镜装扮
+Оливковая яма: очки
 
 [NEW_AVATAR_DESCRIPTION_OLIVEPIT_2]
-休息时间减少5s
+Время отдыха −5 с
 
 [NEW_AVATAR_SHORT_DESCRIPTION_EMPEA_1]
-脉冲黄桃万圣节装扮
+Электромагнитный персик: костюм на Хеллоуин
 
 [NEW_AVATAR_DESCRIPTION_EMPEA_1]
-降低阳光消耗15
+Стоимость в солнце −15
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BONKCHOY_3]
-菜问万圣节装扮
+Бокс-чой: костюм на Хеллоуин
 
 [NEW_AVATAR_DESCRIPTION_BONKCHOY_3]
 Атака +20%
@@ -56845,10 +56844,10 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 向日葵万圣节装扮
 
 [NEW_AVATAR_DESCRIPTION_SUNFLOWER_3]
-种植冷却缩短20%
+Откат посадки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_APPLEMORTAR_2]
-苹果迫击炮成长装扮
+Яблокомёт: костюм роста
 
 [NEW_AVATAR_DESCRIPTION_APPLEMORTAR_2]
 Скорость атаки +10%
@@ -56857,16 +56856,16 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 向日葵圣诞节装扮
 
 [NEW_AVATAR_DESCRIPTION_SUNFLOWER_4]
-阳光产出时间间隔减少4秒
+Интервал выработки солнца −4 секунды
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WALLNUT_2]
 坚果万圣节装扮
 
 [NEW_AVATAR_DESCRIPTION_WALLNUT_2]
-种植冷却缩短10%
+Откат посадки −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CROWNFLOWER_1]
-激光皇冠花圣诞装扮
+Лазерная корона: рождественский костюм
 
 [NEW_AVATAR_DESCRIPTION_CROWNFLOWER_1]
 Атака растения +10%
@@ -56875,40 +56874,40 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 火鸡投手圣诞节装扮
 
 [NEW_AVATAR_DESCRIPTION_TURKEYPULT_1]
-攻击速度增加10%
+Скорость атаки +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_TURKEYPULT_2]
 火鸡投手奶嘴装扮
 
 [NEW_AVATAR_DESCRIPTION_TURKEYPULT_2]
-种植冷却缩短20%
+Откат посадки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SHADOWPEASHOOTER_2]
 暗影豌豆草帽装扮
 
 [NEW_AVATAR_DESCRIPTION_SHADOWPEASHOOTER_2]
-植物攻击力增加20%
+Атака растения +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_HOLLYKNIGHT_1]
-冬青骑士福字装扮
+Остролистовый барьер: костюм с иероглифом «Счастье»
 
 [NEW_AVATAR_DESCRIPTION_HOLLYKNIGHT_1]
-种植冷却缩短20%
+Откат посадки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_HEAVENDATURA_2]
-留声曼陀罗成长装扮
+Граммофонная бругмансия: костюм роста
 
 [NEW_AVATAR_DESCRIPTION_HEAVENDATURA_2]
-植物攻击力增加15%
+Атака растения +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_INFERNO_1]
-烈焰火蕨眼镜装扮
+Инферно: очки
 
 [NEW_AVATAR_DESCRIPTION_INFERNO_1]
-阳光消耗减少30
+Стоимость в солнце −30
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BOOMFLOWER_1]
-爆炸桔梗圣诞节装扮
+Взрывной шароцвет: рождественский костюм
 
 [NEW_AVATAR_DESCRIPTION_BOOMFLOWER_1]
 Стоимость в солнце −50
@@ -56917,64 +56916,64 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 DJ甜菜兔年装扮
 
 [NEW_AVATAR_DESCRIPTION_PHATBEET_1]
-植物攻击力增加10%
+Атака растения +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_THUNDERSNAPDRAGON_1]
 雷龙草兔年装扮
 
 [NEW_AVATAR_DESCRIPTION_THUNDERSNAPDRAGON_1]
-植物攻击力增加10%
+Атака растения +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_IMPPEAR_1]
-小黄梨兔年装扮
+Чёртова груша: костюм к году Кролика
 
 [NEW_AVATAR_DESCRIPTION_IMPPEAR_1]
-种植冷却缩短10%
+Откат посадки −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PINECONE_1]
 双枪松果兔年装扮
 
 [NEW_AVATAR_DESCRIPTION_PINECONE_1]
-攻击速度增加10%
+Скорость атаки +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_HYDROCOTYLEDRUMMER_1]
-铜钱草鼓手兔年装扮
+Щитолистник-барабанщик: костюм к году Кролика
 
 [NEW_AVATAR_DESCRIPTION_HYDROCOTYLEDRUMMER_1]
-种植冷却缩短10%
+Откат посадки −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CONVALLARIACHEMIST_1]
-芦藜药师成长装扮
+Ландыш-аптекарь: костюм роста
 
 [NEW_AVATAR_DESCRIPTION_CONVALLARIACHEMIST_1]
 Атака растения +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BEARBERRY_2]
-熊果臼炮成长装扮
+Толокнянка-мортира: костюм роста
 
 [NEW_AVATAR_DESCRIPTION_BEARBERRY_2]
 Скорость атаки +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_DRAFTODIL_1]
-气流水仙花成长装扮
+Сквозняцисс: костюм роста
 
 [NEW_AVATAR_DESCRIPTION_DRAFTODIL_1]
-攻击速度增加10%
+Скорость атаки +10%
 
 [NEW_AVATAR_DESCRIPTION_CROWNFLOWER_2]
 Откат посадки −15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CROWNFLOWER_2]
-皇冠花成长礼包装扮
+Лазерная корона: костюм роста
 
 [NEW_AVATAR_SHORT_DESCRIPTION_APPLEMORTAR_4]
-苹果迫击炮超级装扮
+Яблокомёт: суперкостюм
 
 [NEW_AVATAR_DESCRIPTION_APPLEMORTAR_4]
 Скорость атаки +30%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_COBCANNON_2]
-玉米加农炮怀旧装扮
+Кукурузная пушка: ретро-костюм
 
 [NEW_AVATAR_DESCRIPTION_COBCANNON_2]
 Время отдыха −10%
@@ -56983,7 +56982,7 @@ DJ甜菜兔年装扮
 电击钩吻风车装扮
 
 [NEW_AVATAR_DESCRIPTION_WIREGELSEMIUM_3]
-闪电伤害增加20%
+Урон молнией +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WIREGELSEMIUM_4]
 风车-北极星装扮
@@ -56992,49 +56991,49 @@ DJ甜菜兔年装扮
 Нет
 
 [NEW_AVATAR_SHORT_DESCRIPTION_FUMESHROOM_2]
-大喷菇麋鹿装扮
+Дымогриб: костюм оленя
 
 [NEW_AVATAR_DESCRIPTION_FUMESHROOM_2]
-攻击力增加10%
+Атака +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PUMPKINWITCH_2]
 南瓜巫师姜饼人装扮
 
 [NEW_AVATAR_DESCRIPTION_PUMPKINWITCH_2]
-休息时间减少1秒
+Время отдыха −1 секунда
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BOWLINGBULB_1]
-保龄泡泡红鼻子装扮
+Боулинг-луковица: костюм с красным носом
 
 [NEW_AVATAR_DESCRIPTION_BOWLINGBULB_1]
 Атака +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ICEWEED_2]
-寒冰地刺围巾装扮
+Ледяные колючки: шарф
 
 [NEW_AVATAR_DESCRIPTION_ICEWEED_2]
-种植冷却减少20%
+Откат посадки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_GUARDSHROOM_2]
-守卫菇圣诞树装扮
+Гриб-страж: костюм ёлки
 
 [NEW_AVATAR_DESCRIPTION_GUARDSHROOM_2]
-生命值增加30%
+Здоровье +30%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SNAPDRAGON_5]
 火龙草海盗帽装扮
 
 [NEW_AVATAR_DESCRIPTION_SNAPDRAGON_5]
-阳光消耗降低25点
+Стоимость в солнце −25
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MEGAGATLING_2]
-超级机枪豌豆全职旅人装扮
+МегаГорохоМёт: костюм путешественника
 
 [NEW_AVATAR_DESCRIPTION_MEGAGATLING_2]
-阳光消耗降低150点
+Стоимость в солнце −150
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BIRTHSUNFLOWER_4]
-歌手甜心蛋糕装扮
+Певица: костюм «Сладкий тортик»
 
 [NEW_AVATAR_DESCRIPTION_BIRTHSUNFLOWER_4]
 Эффект ауры +10%
@@ -57046,13 +57045,13 @@ DJ甜菜兔年装扮
 Нет
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ALOES_4]
-芦荟医师财运亨通装扮
+Алоэ-лекарь: костюм «Богатство и удача»
 
 [NEW_AVATAR_DESCRIPTION_ALOES_4]
 Эффект усиления атаки +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ALOES_5]
-财运亨通-梦境装扮
+«Богатство и удача» — сон
 
 [NEW_AVATAR_DESCRIPTION_ALOES_5]
 Нет
@@ -57061,40 +57060,40 @@ DJ甜菜兔年装扮
 阳光菇兔耳装扮
 
 [NEW_AVATAR_DESCRIPTION_SUNSHROOM_2]
-阳光产出冷却降低20%
+Перезарядка выработки солнца −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ANIMNUTS_2]
-球果训练家绣球装扮
+Орех-дрессировщик: костюм с шаром
 
 [NEW_AVATAR_DESCRIPTION_ANIMNUTS_2]
 Стоимость в солнце −25
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ICYCURRANT_1]
-寒冰醋栗护目镜装扮
+Ледяная смородина: защитные очки
 
 [NEW_AVATAR_DESCRIPTION_ICYCURRANT_1]
-冻结时间增加1秒
+Заморозка дольше на 1 секунду
 
 [NEW_AVATAR_SHORT_DESCRIPTION_REPEATER_3]
 双重射手马头帽装扮
 
 [NEW_AVATAR_DESCRIPTION_REPEATER_3]
-攻击力与攻击速度各提升5%
+Атака и скорость атаки +5%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PEONYCHI_1]
 太极木槿战装装扮
 
 [NEW_AVATAR_DESCRIPTION_PEONYCHI_1]
-生命值提升10%
+Здоровье +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WINTERSWEET_2]
 梅小美面纱装扮
 
 [NEW_AVATAR_DESCRIPTION_WINTERSWEET_2]
-攻击力提升20%
+Атака +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_DANDELION_1]
-蒲公英蝴蝶结装扮
+Одуванчик: костюм с бантом
 
 [NEW_AVATAR_DESCRIPTION_DANDELION_1]
 Скорость атаки +10%
@@ -57103,29 +57102,28 @@ DJ甜菜兔年装扮
 尖刺秋葵大冬被装扮
 
 [NEW_AVATAR_DESCRIPTION_POKRA_2]
-剧毒伤害提升25%
+Урон сильным ядом +25%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_DOOMSHROOM_1]
-毁灭菇博士装扮
+Гриб судьбы: костюм доктора
 
 [NEW_AVATAR_DESCRIPTION_DOOMSHROOM_1]
-种植冷却减少10%
-
+Откат посадки −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_AEONIUM_2]
-黑法师魔法书装扮
+Эониум-чернокнижник: костюм с гримуаром
 
 [NEW_AVATAR_DESCRIPTION_AEONIUM_2]
 Длительный урон от изгнания +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_DOOMSHROOM_2]
-毁灭菇勇武将军装扮
+Гриб судьбы: костюм отважного генерала
 
 [NEW_AVATAR_DESCRIPTION_DOOMSHROOM_2]
-成长时间减少2秒
+Время роста −2 секунды
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ANIMNUTS_3]
-球果森林之子装扮
+Орех-дрессировщик: костюм «Дитя леса»
 
 [NEW_AVATAR_DESCRIPTION_ANIMNUTS_3]
 Динозавр: глотает на 2 секунды быстрее
@@ -57136,32 +57134,31 @@ DJ甜菜兔年装扮
 毒液豌豆潮流小帽装扮
 
 [NEW_AVATAR_DESCRIPTION_POISONPEASHOOTER_2]
-阳光消耗减少25点
+Стоимость в солнце −25
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ACTINOSTEMMA_1]
-盒子草礼炮太阳伞装扮
+Актиностемма-салют: костюм с зонтиком
 
 [NEW_AVATAR_DESCRIPTION_ACTINOSTEMMA_1]
 Перезарядка атаки −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_COTTONYETI_1]
-棉小雪洋帽装扮
+Хлопковый снежок: костюм со шляпкой
 
 [NEW_AVATAR_DESCRIPTION_COTTONYETI_1]
 Стоимость в солнце −25
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ELECTRICBLUEBERRY_2]
-电击蓝莓学士帽装扮
+Электрическая голубика: шапочка выпускника
 
 [NEW_AVATAR_DESCRIPTION_ELECTRICBLUEBERRY_2]
-攻击力提升15%
+Атака +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_GARDENERGRASS_1]
-地锯草耳机装扮
+Пилопротея: наушники
 
 [NEW_AVATAR_DESCRIPTION_GARDENERGRASS_1]
-攻击力提升15%
-
+Атака +15%
 
 [STORE_PRODUCT_AVATAR_BLOVER_TITLE]
 三叶草眼镜
@@ -57194,50 +57191,49 @@ DJ甜菜兔年装扮
 降低阳光消耗25
 
 [NEW_AVATAR_DESCRIPTION_REPEATER_4]
-每次发射子弹都有50%概率立刻再发射一次子弹
+После каждого выстрела с шансом 50% сразу стреляет ещё раз
 
 [NEW_AVATAR_SHORT_DESCRIPTION_REPEATER_4]
 双重射手赤子童心装扮
 
 [NEW_AVATAR_SHORT_DESCRIPTION_GOLDENCASSIA_2]
-金蝉花小风车装扮
+Золотая цикада: костюм с вертушкой
 
 [NEW_AVATAR_DESCRIPTION_GOLDENCASSIA_2]
-阳光消耗减少20
+Стоимость в солнце −20
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MANDRAKE_3]
-曼德拉草飞翼装扮
+Мандрагора: костюм с крыльями
 
 [NEW_AVATAR_DESCRIPTION_MANDRAKE_3]
-阳光消耗减少20
+Стоимость в солнце −15
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PUFFSHROOM_2]
 小喷菇混的菇装扮
 
 [NEW_AVATAR_DESCRIPTION_PUFFSHROOM_2]
-种植冷却减少20%
+Откат посадки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BEANCHEMIST_1]
-豌豆药剂师红眼镜装扮
+Горох-алхимик: костюм с красными очками
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WHITEMELON_1]
 白瓜相扑手小书包装扮
 
 [NEW_AVATAR_DESCRIPTION_WHITEMELON_1]
-种植冷却减少10%
+Откат посадки −10%
 
 [NEW_AVATAR_DESCRIPTION_BEANCHEMIST_1]
 Время отдыха −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_LIGHTNINGREED_3]
-闪电芦苇麦克风装扮
+Тростник-молния: костюм с микрофоном
 
 [NEW_AVATAR_DESCRIPTION_LIGHTNINGREED_3]
-阳光消耗减少10
-
+Стоимость в солнце −10
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CROWNFLOWER_4]
-激光皇冠花暮隐魂灯装扮
+Лазерная корона: костюм «Сумеречный фонарь душ»
 
 [NEW_AVATAR_DESCRIPTION_CROWNFLOWER_4]
 Атака +40%
@@ -57246,19 +57242,19 @@ DJ甜菜兔年装扮
 向日葵萌映心梦装扮
 
 [NEW_AVATAR_DESCRIPTION_SUNFLOWER_6]
-阳光产出速度提升30%
+Скорость выработки солнца +30%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_HOYACORDATA_2]
-粉丝心叶兰四面八汤装扮
+Хойя-фанатка: костюм гонщика
 
 [NEW_AVATAR_DESCRIPTION_HOYACORDATA_2]
-攻击力加成效果提升30%
+Бонус к атаке +30%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SCAREDYSHROOM_2]
 胆小菇星夜伴眠装扮
 
 [NEW_AVATAR_DESCRIPTION_SCAREDYSHROOM_2]
-攻击力提升25%
+Атака +25%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SCAREDYSHROOM_3]
 星夜伴眠-幻梦装扮
@@ -57267,61 +57263,61 @@ DJ甜菜兔年装扮
 Нет
 
 [NEW_AVATAR_SHORT_DESCRIPTION_DUCKPEAR_3]
-鸭梨潮流之主装扮
+Груша-утка: костюм «Король моды»
 
 [NEW_AVATAR_DESCRIPTION_DUCKPEAR_3]
-阳光消耗减少45
+Стоимость в солнце −45
 
 [NEW_AVATAR_SHORT_DESCRIPTION_GLACIERSHROOM_1]
-冰川菇白胡子装扮
+Ледниковый гриб: костюм с белой бородой
 
 [NEW_AVATAR_DESCRIPTION_GLACIERSHROOM_1]
-攻击力提升15%
+Атака +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_FLAMELADY_2]
-火焰花女王发条装扮
+Огненная королева: заводной костюм
 
 [NEW_AVATAR_DESCRIPTION_FLAMELADY_2]
-攻击力提升20%
+Атака +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_METEORFLOWER_1]
-流星花假装恶魔装扮
+Метеоритный цветок: костюм «Будто демон»
 
 [NEW_AVATAR_DESCRIPTION_METEORFLOWER_1]
-攻击速度提升10%
+Скорость атаки +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_GOLDMAGNET_1]
-吸金磁拉夫领装扮
+Золотой магнит: костюм с брыжами
 
 [NEW_AVATAR_DESCRIPTION_GOLDMAGNET_1]
-阳光消耗减少20
+Стоимость в солнце −20
 
 [NEW_AVATAR_SHORT_DESCRIPTION_UMBRELLALEAF_1]
 叶子保护伞伞伞装扮
 
 [NEW_AVATAR_DESCRIPTION_UMBRELLALEAF_1]
-生命值提升15%
+Здоровье +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_STARFRUIT_2]
 星星果假装天使装扮
 
 [NEW_AVATAR_DESCRIPTION_STARFRUIT_2]
-攻击力提升15%
+Атака +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_TWINSUNFLOWER_4]
 双胞向日葵刀叉装扮
 
 [NEW_AVATAR_DESCRIPTION_TWINSUNFLOWER_4]
-阳光消耗减少20
+Стоимость в солнце −20
 
 [NEW_AVATAR_SHORT_DESCRIPTION_LEVITATER_1]
-悬浮洋芋太空土豆装扮
+Левитатер: костюм космической картошки
 
 [NEW_AVATAR_DESCRIPTION_LEVITATER_1]
-攻击冷却减少20%
+Перезарядка атаки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_APSARLOTUS_1]
-祥云飞莲蝴蝶结装扮
+Лотос-апсара: костюм с бантом
 
 [NEW_AVATAR_DESCRIPTION_APSARLOTUS_1]
 Откат посадки −10%
@@ -57330,9 +57326,7 @@ DJ甜菜兔年装扮
 突击竹兵路障装扮
 
 [NEW_AVATAR_DESCRIPTION_RIFLEBAMBOo_1]
-攻击力提升15%
-
-
+Атака +15%
 
 [MAZE_STATUE_SET_LABEL]
 局数:{NUMBER}
@@ -85004,10 +84998,10 @@ FPS：{NUM}
 我为你准备了一份周年礼物，拆开来看看吧！
 
 [NEW_AVATAR_SHORT_DESCRIPTION_LANCERHOYA_1]
-长枪球兰龙年装扮
+Хойя-копейщица: костюм к году Дракона
 
 [NEW_AVATAR_SHORT_DESCRIPTION_GERANIIFENCER_1]
-鹳草龙年装扮
+Герань-фехтовальщик: костюм к году Дракона
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SPARTANBAMBOO_1]
 斯巴达竹成长礼包装扮
@@ -85052,7 +85046,7 @@ FPS：{NUM}
 火龙草龙年装扮
 
 [NEW_AVATAR_SHORT_DESCRIPTION_COLDSNAPDRAGON_2]
-冰龙草龙年装扮
+Ледяной драконолист: костюм к году Дракона
 
 [NEW_AVATAR_SHORT_DESCRIPTION_THUNDERSNAPDRAGON_2]
 雷龙草龙年装扮
@@ -85088,25 +85082,25 @@ FPS：{NUM}
 寒冰射手永劫无间装扮
 
 [NEW_AVATAR_SHORT_DESCRIPTION_DRACAENA_2]
-剑叶龙血树永劫无间装扮
+Драцена-мечница: костюм Naraka
 
 [NEW_AVATAR_SHORT_DESCRIPTION_TIGERSTOOL_2]
 虎头菇永劫无间装扮
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ELAEOCARPUS_3]
-杜英永劫无间装扮
+Элеокарпус: костюм Naraka
 
 [NEW_AVATAR_SHORT_DESCRIPTION_EAGLECLAW_1]
-电击鹰爪花飞车装扮
+Электрокоготь: костюм гонщика
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MANGOSTEEN_2]
-聚能山竹飞车装扮
+Мангостин-накопитель: костюм гонщика
 
 [NEW_AVATAR_SHORT_DESCRIPTION_HOYACORDATA_2]
-粉丝心叶兰飞车装扮
+Хойя-фанатка: костюм гонщика
 
 [NEW_AVATAR_SHORT_DESCRIPTION_HORSEBEAN_2]
-蚕豆突击队飞车装扮
+Бобовый спецназ: костюм гонщика
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SQUASH_2]
 窝瓜飞车装扮
@@ -85115,10 +85109,10 @@ FPS：{NUM}
 豌豆射手飞车装扮
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ELECTRICPEEL_1]
-电鳗香蕉派对助力装扮
+Электрическая кожура: костюм «Поддержка вечеринки»
 
 [NEW_AVATAR_DESCRIPTION_ELECTRICPEEL_1]
-闪电伤害增加20%
+Урон молнией +20%
 
 [NARRATIVE_RESILIENCE1_1]
 {NPC_ENTER:crazydave}Ого, похоже, появился необыкновенный зомби.
@@ -85176,74 +85170,73 @@ FPS：{NUM}
 
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ELECTRICPEASHOOTER_1]
-电能豌豆六一装扮
+Электрический горохострел: костюм ко Дню защиты детей
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BIRTHSUNFLOWER_2]
-向日葵歌手六一装扮
+Подсолнух-певица: костюм ко Дню защиты детей
 
 [NEW_AVATAR_SHORT_DESCRIPTION_JACKFRUIT_1]
-菠萝蜜六一装扮
+Джекфрут: костюм ко Дню защиты детей
 
 [NEW_AVATAR_SHORT_DESCRIPTION_JACKFRUIT_2]
-菠萝蜜眼罩装扮
+Джекфрут: повязка на глаз
 
 [NEW_AVATAR_DESCRIPTION_JACKFRUIT_2]
-种子生命增加20%
+Здоровье семян +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MANDRAKE_2]
-曼德拉草派对助力装扮
+Мандрагора: костюм «Поддержка вечеринки»
 
 [NEW_AVATAR_SHORT_DESCRIPTION_HELICONIAGUNNER_1]
-蝎尾蕉成长礼包装扮
+Геликония-пулемётчица: костюм роста
 
 [NEW_AVATAR_SHORT_DESCRIPTION_GLUTTONYDRAGON_1]
-贪吃龙草成长礼包装扮
+Дракон-обжора: костюм роста
 
 [NEW_AVATAR_SHORT_DESCRIPTION_GLUTTONYDRAGON_2]
-贪吃龙草超级装扮
+Дракон-обжора: суперкостюм
 
 [NEW_AVATAR_DESCRIPTION_GLUTTONYDRAGON_2]
-所有回复能量效果增强50%
-
+Все эффекты восстановления энергии +50%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_HYPNOSHROOM_1]
-魅惑菇花环装扮
+Гипногриб: цветочный венок
 
 [NEW_AVATAR_DESCRIPTION_HYPNOSHROOM_1]
-种植冷却减少25%
+Откат посадки −25%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ELECTRICPEASHOOTER_2]
-电能豌豆耳麦装扮
+Электрический горохострел: гарнитура
 
 [NEW_AVATAR_DESCRIPTION_ELECTRICPEASHOOTER_2]
-闪电伤害增加20%
+Урон молнией +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MAPLEBLADE_1]
-枫影剑客双刀装扮
+Кленовый мечник: два клинка
 
 [NEW_AVATAR_DESCRIPTION_MAPLEBLADE_1]
-攻击力增加20%
+Атака +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MAPLEBLADE_2]
-枫影剑客头带装扮
+Кленовый мечник: повязка на голову
 
 [NEW_AVATAR_DESCRIPTION_MAPLEBLADE_2]
-种植冷却缩短20%
+Откат посадки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MAPLEBLADE_3]
-枫影剑客墨镜装扮
+Кленовый мечник: тёмные очки
 
 [NEW_AVATAR_DESCRIPTION_MAPLEBLADE_3]
-阳光消耗减少40
+Стоимость в солнце −40
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ROSESWORDMAN_1]
 玫瑰剑客头盔装扮
 
 [NEW_AVATAR_DESCRIPTION_ROSESWORDMAN_1]
-阳光消耗降低25
+Стоимость в солнце −25
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BUBBLECORAL_2]
-泡泡姬珊瑚促销装扮
+Пузырьковый коралл: акционный костюм
 
 [NEW_AVATAR_DESCRIPTION_BUBBLECORAL_2]
 Интервал атаки −20%
@@ -85252,34 +85245,34 @@ FPS：{NUM}
 毒液豌豆鸟嘴面具装扮
 
 [NEW_AVATAR_DESCRIPTION_POISONPEASHOOTER_1]
-中毒伤害增加10%
+Урон ядом +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_KELPGUARD_1]
-海带守卫金表金链装扮
+Ламинария-страж: золотые часы и цепь
 
 [NEW_AVATAR_DESCRIPTION_KELPGUARD_1]
-生命值增加20%
+Здоровье +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SEADERRIS_1]
 噗噗鱼藤水母帽装扮
 
 [NEW_AVATAR_DESCRIPTION_SEADERRIS_1]
-阳光消耗减少10
+Стоимость в солнце −10
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SEASHOOTER_1]
 海豌豆兔耳装扮
 
 [NEW_AVATAR_DESCRIPTION_SEASHOOTER_1]
-攻击力提升10%
+Атака +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_AQUAWEED_2]
-海神草眼镜装扮
+Посидония: костюм с очками
 
 [NEW_AVATAR_DESCRIPTION_AQUAWEED_2]
 Атака +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ANIMNUTS_1]
-球果训练家茶壶装扮
+Орех-дрессировщик: костюм с чайником
 
 [NEW_AVATAR_DESCRIPTION_ANIMNUTS_1]
 Стоимость в солнце −50
@@ -85288,97 +85281,97 @@ FPS：{NUM}
 坚果螃蟹腿装扮
 
 [NEW_AVATAR_DESCRIPTION_WALLNUT_3]
-生命值增加20%
+Здоровье +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_RHEUMNOBILE_2]
 伏僵塔黄星空之主装扮
 
 [NEW_AVATAR_DESCRIPTION_RHEUMNOBILE_2]
-可吸收的僵尸数量增加2
+Можно поглотить на 2 зомби больше
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MISSILETOE_3]
-冰仙子小小女巫装扮
+Ледяная фея: костюм маленькой ведьмы
 
 [NEW_AVATAR_DESCRIPTION_MISSILETOE_3]
-阳光消耗减少80
+Стоимость в солнце −80
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MISSILETOE_4]
-小小女巫-冰晶装扮
+Маленькая ведьма: ледяной костюм
 
 [NEW_AVATAR_DESCRIPTION_MISSILETOE_4]
 Нет
 
 [NEW_AVATAR_SHORT_DESCRIPTION_HORSEBEAN_3]
-蚕豆突击队海盗旗装扮
+Бобовый спецназ: костюм с пиратским флагом
 
 [NEW_AVATAR_DESCRIPTION_HORSEBEAN_3]
-攻击休息时间减少20%
+Отдых между атаками −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_GOLDBLOOM_2]
-黄金蓓蕾花球装扮
+Золотое цветение: костюм с помпоном
 
 [NEW_AVATAR_DESCRIPTION_GOLDBLOOM_2]
-有50%概率额外产出75点阳光
+С шансом 50% даёт ещё 75 солнца
 
 [NEW_AVATAR_SHORT_DESCRIPTION_LILYPAD_1]
-莲叶青蛙装扮
+Кувшинка: костюм лягушки
 
 [NEW_AVATAR_DESCRIPTION_LILYPAD_1]
-生命值增加150点
+Здоровье +150
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SEADERRIS_2]
 噗噗鱼藤耳机装扮
 
 [NEW_AVATAR_DESCRIPTION_SEADERRIS_2]
-僵尸脱离鱼藤酮范围后反向行走的时间增加1s
+Зомби, вышедшие из зоны ротенона, идут назад на 1 с дольше
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PAPHIOPEDILUM_2]
 百宝兜兰八字胡装扮
 
 [NEW_AVATAR_DESCRIPTION_PAPHIOPEDILUM_2]
-攻击速度增加20%
+Скорость атаки +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SEASHOOTER_2]
 海豌豆鸭嘴兽装扮
 
 [NEW_AVATAR_DESCRIPTION_SEASHOOTER_2]
-水坑能够增加攻击力的效果提升50%
+Бонус к атаке от луж +50%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SCAREDYSHROOM_1]
 胆小菇青帽子装扮
 
 [NEW_AVATAR_DESCRIPTION_SCAREDYSHROOM_1]
-攻击力增加15%
+Атака +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PEAPOD_2]
 豌豆荚毛绒帽装扮
 
 [NEW_AVATAR_DESCRIPTION_PEAPOD_2]
-阳光消耗减少25
+Стоимость в солнце −25
 
 [NEW_AVATAR_SHORT_DESCRIPTION_AEONIUM_1]
-黑法师光环装扮
+Эониум-чернокнижник: костюм с ореолом
 
 [NEW_AVATAR_DESCRIPTION_AEONIUM_1]
 Отдых между атаками −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_GLACIERSHROOM_2]
-冰川菇断魂魔剑装扮
+Ледниковый гриб: костюм «Демонический меч»
 
 [NEW_AVATAR_DESCRIPTION_GLACIERSHROOM_2]
-主动技能冷却减少35%
+Перезарядка активного умения −35%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MANDRAKE_4]
-曼德拉草燃极音浪装扮
+Мандрагора: костюм «Огненная звуковая волна»
 
 [NEW_AVATAR_DESCRIPTION_MANDRAKE_4]
-种植冷却减少20%
+Откат посадки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WINTERMELON_4]
 冰西瓜泳池焦点装扮
 
 [NEW_AVATAR_DESCRIPTION_WINTERMELON_4]
-攻击速度提升25%
+Скорость атаки +25%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WINTERMELON_5]
 冰西瓜泳池焦点-彩棱
@@ -85387,49 +85380,49 @@ FPS：{NUM}
 Нет
 
 [NEW_AVATAR_SHORT_DESCRIPTION_DMDRAGONFRUIT_1]
-暗物质火龙果龙翼装扮
+Питайя тёмной материи: костюм с крыльями дракона
 
 [NEW_AVATAR_DESCRIPTION_DMDRAGONFRUIT_1]
-攻击力提升15%
+Атака +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BROCCOLI_1]
-大力花菜拳套装扮
+Силач-брокколи: костюм с перчатками
 
 [NEW_AVATAR_DESCRIPTION_BROCCOLI_1]
 Здоровье +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_HYDROCOTYLEDRUMMER_3]
-铜钱草鼓手摇滚装扮
+Щитолистник-барабанщик: рок-костюм
 
 [NEW_AVATAR_DESCRIPTION_HYDROCOTYLEDRUMMER_3]
-阳光消耗减少20
+Стоимость в солнце −20
 
 [NEW_AVATAR_SHORT_DESCRIPTION_JALAPENO_1]
-火爆辣椒时髦眼镜装扮
+Огненный перец: модные очки
 
 [NEW_AVATAR_DESCRIPTION_JALAPENO_1]
-种植冷却减少15%
+Откат посадки −15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SHADOWPEASHOOTER_3]
 暗影豌豆井盖装扮
 
 [NEW_AVATAR_DESCRIPTION_SHADOWPEASHOOTER_3]
-攻击力提升20%
+Атака +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BOOPHONEGEISHA_1]
-刺眼花艺伎折扇装扮
+Бупхона-гейша: костюм с веером
 
 [NEW_AVATAR_DESCRIPTION_BOOPHONEGEISHA_1]
 Атака +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ESCAPEROOT_3]
-逃脱树根骑士套装装扮
+Побег корня: рыцарские доспехи
 
 [NEW_AVATAR_DESCRIPTION_ESCAPEROOT_3]
-降低阳光消耗30
+Стоимость в солнце −30
 
 [NEW_AVATAR_SHORT_DESCRIPTION_AQUAWEED_3]
-海神草潜水镜装扮
+Посидония: костюм с маской для ныряния
 
 [NEW_AVATAR_DESCRIPTION_AQUAWEED_3]
 Скорость атаки +15%
@@ -85438,16 +85431,16 @@ FPS：{NUM}
 豌豆藤蔓缠云青龙装扮
 
 [NEW_AVATAR_DESCRIPTION_PEAVINE_1]
-对豌豆类植物的攻击力加成效果额外提升20%
+Бонус к атаке гороховых растений ещё +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_HOYACORDATA_4]
-粉丝心叶兰夜之魔女
+Хойя-фанатка: ночная ведьма
 
 [NEW_AVATAR_DESCRIPTION_HOYACORDATA_4]
-对普攻或大招范围内，位于心叶兰右侧的植物提供30%攻击力加成
+Растения справа от Хойи-фанатки в зоне обычной атаки или суперудара получают +30% к атаке
 
 [NEW_AVATAR_SHORT_DESCRIPTION_HOYACORDATA_5]
-心叶兰夜之魔女-炽焰
+Хойя: ночная ведьма — пламя
 
 [NEW_AVATAR_DESCRIPTION_HOYACORDATA_5]
 Нет
@@ -85456,82 +85449,82 @@ FPS：{NUM}
 食人花豌豆大狗嚼嚼
 
 [NEW_AVATAR_DESCRIPTION_SNAPPEA_3]
-消化时间减少35%
+Переваривание на 35% быстрее
 
 [NEW_AVATAR_SHORT_DESCRIPTION_EXPLODEONUT_2]
-爆炸坚果灯带装扮
+Взрывной орех: гирлянда
 
 [NEW_AVATAR_DESCRIPTION_EXPLODEONUT_2]
-攻击力提升20%
+Атака +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_DRAGONFRUIT_1]
-火龙果圣诞围巾装扮
+Питайя: рождественский шарф
 
 [NEW_AVATAR_DESCRIPTION_DRAGONFRUIT_1]
-普通攻击的溅射伤害提升20%
+Урон по области от обычной атаки +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CTHULHUACTINIA_2]
-深渊海葵喇叭嘴装扮
+Актиния бездны: костюм с рупором
 
 [NEW_AVATAR_DESCRIPTION_CTHULHUACTINIA_2]
 Откат посадки −15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_HATMUSHROOM_1]
-疯帽菇魔术兔帽装扮
+Гриб-шляпник: шляпа фокусника с кроликом
 
 [NEW_AVATAR_DESCRIPTION_HATMUSHROOM_1]
-攻击力提升15%
+Атака +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PHOENIXFLOAT_1]
 凤凰木花车棒棒糖装扮
 
 [NEW_AVATAR_DESCRIPTION_PHOENIXFLOAT_1]
-种植冷却缩短15%
+Откат посадки −15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_COSMICPEA_1]
-宇宙豌豆超能披风装扮
+Космический горох: костюм с суперплащом
 
 [NEW_AVATAR_DESCRIPTION_COSMICPEA_1]
 Стоимость в солнце −15
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MANGOFIER_1]
-聚焦芒果照相机装扮
+Мангофье: костюм с фотоаппаратом
 
 [NEW_AVATAR_DESCRIPTION_MANGOFIER_1]
-攻击力提升15%
+Атака +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PUFFSHROOM_3]
 小喷菇炫目节拍装扮
 
 [NEW_AVATAR_DESCRIPTION_PUFFSHROOM_3]
-四阶落地开大概率提升10%
+Шанс суперудара при посадке (4-й ранг) +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_DRAFTODIL_3]
-气流水仙花花仙蝶灵
+Сквозняцисс: цветочная фея-бабочка
 
 [NEW_AVATAR_DESCRIPTION_DRAFTODIL_3]
-30%概率额外射出一颗子弹
+С шансом 30% выпускает ещё один снаряд
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PINECLONE_1]
 复制松果异星梭影装扮
 
 [NEW_AVATAR_DESCRIPTION_PINECLONE_1]
-种植冷却减少30%
+Откат посадки −30%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_STICKYBOMBRICE_1]
 黏弹糯米僵尸克星装扮
 
 [NEW_AVATAR_DESCRIPTION_STICKYBOMBRICE_1]
-攻击力提升20%
+Атака +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SOLARSAGE_1]
 阳光鼠尾草大金表装扮
 
 [NEW_AVATAR_DESCRIPTION_SOLARSAGE_1]
-种植冷却减少10%
+Откат посадки −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CHERRY_BOMB_1]
-樱桃炸弹安全帽装扮
+Вишнёвая бомба: костюм с каской
 
 [NEW_AVATAR_DESCRIPTION_CHERRY_BOMB_1]
 Атака +15%
@@ -85540,76 +85533,76 @@ FPS：{NUM}
 能量花红眼镜装扮
 
 [NEW_AVATAR_DESCRIPTION_POWERLILY_2]
-阳光消耗减少25
+Стоимость в солнце −25
 
 [NEW_AVATAR_SHORT_DESCRIPTION_STREETLAMP_1]
 路灯花牛仔帽装扮
 
 [NEW_AVATAR_DESCRIPTION_STREETLAMP_1]
-种植冷却减少15%
+Откат посадки −15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WIZARDTHORNS_2]
 荆棘巫师贤者装扮
 
 [NEW_AVATAR_DESCRIPTION_WIZARDTHORNS_2]
-休息时间减少20%
+Время отдыха −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_RHUBARBARIAN_2]
 蛮族大黄兜帽装扮
 
 [NEW_AVATAR_DESCRIPTION_RHUBARBARIAN_2]
-眩晕时长提升15%
+Оглушение дольше на 15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_NAGASALAK_1]
-娜迦蛇皮果鹿角装扮
+Нага-салак: оленьи рога
 
 [NEW_AVATAR_DESCRIPTION_NAGASALAK_1]
-攻击力提升15%
+Атака +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_LEMON_2]
-强酸柠檬熊耳装扮
+Кислотный лимон: медвежьи ушки
 
 [NEW_AVATAR_DESCRIPTION_LEMON_2]
-阳光消耗减少20
+Стоимость в солнце −20
 
 [NEW_AVATAR_SHORT_DESCRIPTION_EAGLECLAW_2]
-电击鹰爪花电池装扮
+Электрокоготь: костюм-батарейка
 
 [NEW_AVATAR_DESCRIPTION_EAGLECLAW_2]
-休息时间减少20%
+Время отдыха −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MANGOSTEEN_4]
-聚能山竹科幻机甲装扮
+Мангостин-накопитель: фантастический мех
 
 [NEW_AVATAR_DESCRIPTION_MANGOSTEEN_4]
-闪电伤害增加25%
+Урон молнией +25%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ALOES_3]
-芦荟医师DJ装扮
+Алоэ-лекарь: костюм диджея
 
 [NEW_AVATAR_DESCRIPTION_ALOES_3]
 Время отдыха −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_COLDSNAPDRAGON_3]
-冰龙草探险家装扮
+Ледяной драконолист: костюм исследователя
 
 [NEW_AVATAR_DESCRIPTION_COLDSNAPDRAGON_3]
 Стоимость в солнце −25
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ICEWEED_1]
-寒冰地刺恶魔角装扮
+Ледяные колючки: рожки демона
 
 [NEW_AVATAR_DESCRIPTION_ICEWEED_1]
-攻击力增加20%
+Атака +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BONKCHOY_4]
-全息狂潮
+Голографический шквал
 
 [NEW_AVATAR_DESCRIPTION_BONKCHOY_4]
 Откат посадки −30%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CACTUS_2]
-深海之影
+Тень глубин
 
 [NEW_AVATAR_DESCRIPTION_CACTUS_2]
 При первом удобрении в режиме «Сжатие земли» шипов в первой волне вдвое больше
@@ -85618,73 +85611,73 @@ FPS：{NUM}
 双向豌豆小红帽装扮
 
 [NEW_AVATAR_DESCRIPTION_SPLITPEA_2]
-攻击力增加10%
+Атака +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_GATLINGPEA_3]
-机枪豌豆耳机装扮
+Горохомёт: наушники
 
 [NEW_AVATAR_DESCRIPTION_GATLINGPEA_3]
-攻击力增加15%
+Атака +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_GATLINGPEA_4]
-机枪豌豆炼金装甲装扮
+Горохомёт: доспехи алхимика
 
 [NEW_AVATAR_DESCRIPTION_GATLINGPEA_4]
-大招射出的豌豆数量增加50% 
+Горошин в суперударе +50%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_HYDROCOTYLEDRUMMER_2]
-铜钱草鼓手领带装扮
+Щитолистник-барабанщик: костюм с галстуком
 
 [NEW_AVATAR_DESCRIPTION_HYDROCOTYLEDRUMMER_2]
-攻击间隔减少15%
+Интервал атаки −15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_GUARDSHROOM_1]
-守卫菇巫师装扮
+Гриб-страж: костюм волшебника
 
 [NEW_AVATAR_DESCRIPTION_GUARDSHROOM_1]
-阳光消耗降低25
+Стоимость в солнце −25
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MEGAGATLING_1]
-超级机枪豌豆长官装扮
+МегаГорохоМёт: костюм командира
 
 [NEW_AVATAR_DESCRIPTION_MEGAGATLING_1]
-攻击力增加25%
+Атака +25%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_FIREPEASHOOTER_2]
-火焰豌豆射手眼镜装扮
+Огненный горохострел: очки стрелка
 
 [NEW_AVATAR_DESCRIPTION_FIREPEASHOOTER_2]
-攻击力增加10%
+Атака +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MATCHFLOWER_1]
-火柴花披风装扮
+Спичкоцвет: плащ
 
 [NEW_AVATAR_DESCRIPTION_MATCHFLOWER_1]
-阳光消耗降低15
+Стоимость в солнце −15
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BUBBLECORAL_3]
-泡泡姬珊瑚公主装扮
+Пузырьковый коралл: костюм принцессы
 
 [NEW_AVATAR_DESCRIPTION_BUBBLECORAL_3]
 Стоимость в солнце −50
 
 [NEW_AVATAR_SHORT_DESCRIPTION_DUCKPEAR_1]
-鸭梨椰子壳装扮
+Груша-утка: костюм из скорлупы кокоса
 
 [NEW_AVATAR_DESCRIPTION_DUCKPEAR_1]
-阳光消耗减少25
+Стоимость в солнце −25
 
 [NEW_AVATAR_SHORT_DESCRIPTION_DUCKPEAR_2]
-鸭梨胖胖蜂后装扮
+Груша-утка: костюм пухлой пчелиной матки
 
 [NEW_AVATAR_DESCRIPTION_DUCKPEAR_2]
-攻击速度提升30%
+Скорость атаки +30%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PEONYCHI_2]
 太极木槿女仆装装扮
 
 [NEW_AVATAR_DESCRIPTION_PEONYCHI_2]
-种植冷却减少20%
+Откат посадки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PEONYCHI_3]
 女仆装-闪耀装扮
@@ -85693,25 +85686,25 @@ FPS：{NUM}
 Нет
 
 [NEW_AVATAR_SHORT_DESCRIPTION_GOLDENCASSIA_1]
-金蝉花敦煌装扮
+Золотая цикада: костюм Дуньхуана
 
 [NEW_AVATAR_DESCRIPTION_GOLDENCASSIA_1]
-生命值增加15%
+Здоровье +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_HELICONIAGUNNER_2]
-蝎尾蕉机枪手饿哥装扮
+Геликония-пулемётчица: костюм «Голодный брат»
 
 [NEW_AVATAR_DESCRIPTION_HELICONIAGUNNER_2]
-攻击力提升15%
+Атака +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MAYBEE_1]
-蜜蜂铃兰尖头帽装扮
+Пчеландыш: остроконечная шляпа
 
 [NEW_AVATAR_DESCRIPTION_MAYBEE_1]
-阳光消耗减少25
+Стоимость в солнце −25
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ASPARAGUS_1]
-芦笋战机莫西干装扮
+Спаржа-истребитель: костюм с ирокезом
 
 [NEW_AVATAR_DESCRIPTION_ASPARAGUS_1]
 Время отдыха −20%
@@ -85720,112 +85713,112 @@ FPS：{NUM}
 花生射手三位一体装扮
 
 [NEW_AVATAR_DESCRIPTION_PEANUT_1]
-生命值增加10%
+Здоровье +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PINKSTARFRUIT_3]
 天使星星果煌莲映斗
 
 [NEW_AVATAR_DESCRIPTION_PINKSTARFRUIT_3]
-红色星星、蓝色星星、穿透星星的伤害提升40%
+Урон красных, синих и пробивающих звёзд +40%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PRIMALSUNFLOWER_3]
 原始向日葵敦煌装扮
 
 [NEW_AVATAR_DESCRIPTION_PRIMALSUNFLOWER_3]
-种植冷却减少15%
+Откат посадки −15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_GRAPESHOT_2]
-爆裂葡萄敦煌装扮
+ВиноградоСтрел: костюм Дуньхуана
 
 [NEW_AVATAR_DESCRIPTION_GRAPESHOT_2]
-阳光消耗减少20
+Стоимость в солнце −20
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CAULIPOWER_1]
-超能花菜敦煌装扮
+Цветная капуста: костюм Дуньхуана
 
 [NEW_AVATAR_DESCRIPTION_CAULIPOWER_1]
 Стоимость в солнце −25
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CACTUS_3]
-仙人掌敦煌装扮
+Кактус: костюм Дуньхуана
 
 [NEW_AVATAR_DESCRIPTION_CACTUS_3]
 Атака +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_GUARDSHROOM_3]
-守卫菇猎魔牛仔装扮
+Гриб-страж: костюм ковбоя-охотника на демонов
 
 [NEW_AVATAR_DESCRIPTION_GUARDSHROOM_3]
-小守卫菇消化时间减少40%
+Малые грибы-стражи переваривают на 40% быстрее
 
 [NEW_AVATAR_SHORT_DESCRIPTION_GRAVEBUSTER_1]
-噬碑藤怀旧装扮
+Могильный разрушитель: ретро-костюм
 
 [NEW_AVATAR_DESCRIPTION_GRAVEBUSTER_1]
-吞噬墓碑成功后生产50点阳光，并且有50%概率额外产生一个金币。
+Съев надгробие, даёт 50 солнца и с шансом 50% — ещё одну монету.
 
 [NEW_AVATAR_SHORT_DESCRIPTION_LONGMALILY_1]
-藕花白龙单片镜装扮
+Белый дракон-лотос: монокль
 
 [NEW_AVATAR_DESCRIPTION_LONGMALILY_1]
-种植冷却减少10%
+Откат посадки −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WINTERRAMBUTAN_2]
 寒霜白毛丹大肥龙装扮
 
 [NEW_AVATAR_DESCRIPTION_WINTERRAMBUTAN_2]
-冰封几率提升10%
+Шанс оледенения +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_TWINSHONEYSUCKLE_2]
 日月金银花吃饭家伙
 
 [NEW_AVATAR_DESCRIPTION_TWINSHONEYSUCKLE_2]
-攻击力提升15%
+Атака +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_OXYGENALGAE_2]
 氧气海藻氧气面罩装扮
 
 [NEW_AVATAR_DESCRIPTION_OXYGENALGAE_2]
-阳光产量增加10
+Выработка солнца +10
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WITCHHAZEL_2]
 金缕梅女巫美人鱼装扮
 
 [NEW_AVATAR_DESCRIPTION_WITCHHAZEL_2]
-攻击力提升15%
+Атака +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ELECTRICCURRANT_2]
-电流醋栗电流示警装扮
+Электрическая смородина: костюм «Осторожно, ток»
 
 [NEW_AVATAR_DESCRIPTION_ELECTRICCURRANT_2]
-阳光消耗减少25
+Стоимость в солнце −25
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PRIMALPOTATOMINE_2]
 原始土豆地雷雷区牌装扮
 
 [NEW_AVATAR_DESCRIPTION_PRIMALPOTATOMINE_2]
-种植冷却减少15%
+Откат посадки −15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_GOLDENCASSIA_2]
-金蝉花小风车装扮
+Золотая цикада: костюм с вертушкой
 
 [NEW_AVATAR_DESCRIPTION_GOLDENCASSIA_2]
-阳光消耗减少20
+Стоимость в солнце −20
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MANDRAKE_3]
-曼德拉草飞翼装扮
+Мандрагора: костюм с крыльями
 
 [NEW_AVATAR_DESCRIPTION_MANDRAKE_3]
-阳光消耗减少15
+Стоимость в солнце −15
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PUFFSHROOM_2]
 小喷菇混的菇装扮
 
 [NEW_AVATAR_DESCRIPTION_PUFFSHROOM_2]
-种植冷却减少20%
+Откат посадки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BEANCHEMIST_1]
-豌豆药剂师红眼镜装扮
+Горох-алхимик: костюм с красными очками
 
 [NEW_AVATAR_DESCRIPTION_BEANCHEMIST_1]
 Время отдыха −10%
@@ -85834,21 +85827,16 @@ FPS：{NUM}
 白瓜相扑手小书包装扮
 
 [NEW_AVATAR_DESCRIPTION_WHITEMELON_1]
-种植冷却减少10%
+Откат посадки −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_LIGHTNINGREED_3]
-闪电芦苇麦克风装扮
+Тростник-молния: костюм с микрофоном
 
 [NEW_AVATAR_DESCRIPTION_LIGHTNINGREED_3]
-阳光消耗减少10
-
-
-
-
-
+Стоимость в солнце −10
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BUBBLECORAL_4]
-公主-璀璨装扮
+Принцесса: сияющий костюм
 
 [NEW_AVATAR_DESCRIPTION_BUBBLECORAL_4]
 Нет
@@ -86134,7 +86122,7 @@ FPS：{NUM}
 荆棘巫师成长礼包装扮
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BIRTHSUNFLOWER_3]
-向日葵歌手奥运装扮
+Подсолнух-певица: олимпийский костюм
 
 [PLANTWARS_WORLD_THEME_TITLE]
 Побег из тупика
@@ -86280,163 +86268,163 @@ FPS：{NUM}
 Скорость передвижения +50%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ORCHIDMAGE_2]
-扇贝兰法师派对装扮
+Орхидея-волшебница: праздничный костюм мага
 
 [NEW_AVATAR_SHORT_DESCRIPTION_KIWIFRUIT_3]
-猕猴桃全身装扮
+Обезьяний киви: полный костюм
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BIRTHSUNFLOWER_3]
-向日葵歌手奥运装扮
+Подсолнух-певица: олимпийский костюм
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BIRTHSUNFLOWER_3]
-向日葵歌手奥运装扮
+Подсолнух-певица: олимпийский костюм
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BIRTHSUNFLOWER_3]
-向日葵歌手奥运装扮
+Подсолнух-певица: олимпийский костюм
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BIRTHSUNFLOWER_3]
-向日葵歌手奥运装扮
+Подсолнух-певица: олимпийский костюм
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BIRTHSUNFLOWER_3]
-向日葵歌手奥运装扮
+Подсолнух-певица: олимпийский костюм
 
 [ACCUMULATED_LOGIN_TITLE]
 庭院记录
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CROWNFLOWER_3]
-激光皇冠花女王装扮
+Лазерная корона: костюм королевы
 
 [NEW_AVATAR_DESCRIPTION_CROWNFLOWER_3]
 Стоимость в солнце −30
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MULBERRY_3]
-桑葚爆破手海盗装扮
+Шелковица-подрывник: пиратский костюм
 
 [NEW_AVATAR_DESCRIPTION_MULBERRY_3]
-攻击速度增加20%
+Скорость атаки +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MULBERRY_4]
-桑葚爆破手熔岩超级装扮
+Шелковица-подрывник: лавовый суперкостюм
 
 [NEW_AVATAR_DESCRIPTION_MULBERRY_4]
-攻击速度增加30%
+Скорость атаки +30%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_RHEUMNOBILE_1]
 塔黄圣诞树装扮
 
 [NEW_AVATAR_DESCRIPTION_RHEUMNOBILE_1]
-阳光消耗减少50
+Стоимость в солнце −50
 
 [NEW_AVATAR_SHORT_DESCRIPTION_NUKELAUNCHER_1]
-地星发射井金秋装扮
+Звездовик-шахта: осенний костюм
 
 [NEW_AVATAR_DESCRIPTION_NUKELAUNCHER_1]
-攻击速度增加15%
+Скорость атаки +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SLINGPEA_2]
 豌豆迫击炮金秋装扮
 
 [NEW_AVATAR_DESCRIPTION_SLINGPEA_2]
-种植冷却缩短15%
+Откат посадки −15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ICESHROOM_1]
-寒冰菇金秋装扮
+Ледяной гриб: осенний костюм
 
 [NEW_AVATAR_DESCRIPTION_ICESHROOM_1]
-植物攻击力增加20%
+Атака растения +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PUMPKINWITCH_1]
 南瓜巫师万圣节装扮
 
 [NEW_AVATAR_DESCRIPTION_PUMPKINWITCH_1]
-种植冷却缩短15%
+Откат посадки −15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_HEAVENDATURA_1]
-留声曼陀罗金秋装扮
+Граммофонная бругмансия: осенний костюм
 
 [NEW_AVATAR_DESCRIPTION_HEAVENDATURA_1]
-种植冷却缩短20%
+Откат посадки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_DRAGONBRUIT_1]
-暴君火龙果白胡子装扮
+Драконий дух: костюм с белой бородой
 
 [NEW_AVATAR_DESCRIPTION_DRAGONBRUIT_1]
-攻击速度增加15%
+Скорость атаки +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_TRISTERIXAPHYLLUS_1]
 寄生仙钗眼镜装扮
 
 [NEW_AVATAR_DESCRIPTION_TRISTERIXAPHYLLUS_1]
-降低阳光消耗20点
+Стоимость в солнце −20
 
 [NEW_AVATAR_SHORT_DESCRIPTION_TWINSUNFLOWER_2]
 黑暗双胞葵超级装扮
 
 [NEW_AVATAR_DESCRIPTION_TWINSUNFLOWER_2]
-每次产生阳光的时候有15%的概率生产100金币
+При каждой выработке солнца с шансом 15% даёт 100 монет
 
 [NEW_AVATAR_SHORT_DESCRIPTION_POWERPLANT_1]
 瓷砖萝卜超级装扮
 
 [NEW_AVATAR_DESCRIPTION_POWERPLANT_1]
-种植冷却缩短20%
+Откат посадки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_KIWIFRUIT_4]
-猕猴桃齐天大圣装扮
+Обезьяний киви: костюм Царя обезьян
 
 [NEW_AVATAR_DESCRIPTION_KIWIFRUIT_4]
-攻击速度增加25%
+Скорость атаки +25%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BURDOCKBATTER_3]
-牛蒡击球手牛魔王装扮
+Лопух-бейсболист: костюм Князя быков
 
 [NEW_AVATAR_DESCRIPTION_BURDOCKBATTER_3]
 Стоимость в солнце −25
 
 [NEW_AVATAR_SHORT_DESCRIPTION_GLUTTONYDRAGON_3]
-小白龙装扮
+Костюм Белого Дракона
 
 [NEW_AVATAR_DESCRIPTION_GLUTTONYDRAGON_3]
-种植冷却减少20%
+Откат посадки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_LANCERHOYA_2]
-长枪球兰红孩儿装扮
+Хойя-копейщица: костюм Красного Мальчика
 
 [NEW_AVATAR_DESCRIPTION_LANCERHOYA_2]
-阳光消耗降低25点
+Стоимость в солнце −25
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MONOTROPA_2]
-水晶兰观音装扮
+Монотропа: костюм Гуаньинь
 
 [NEW_AVATAR_DESCRIPTION_MONOTROPA_2]
-攻击间隔缩短15%
+Интервал атаки −15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ELEOCURLING_3]
-荸荠兄弟金银大王装扮
+Братья-ситняги: костюм Золотого и Серебряного царей
 
 [NEW_AVATAR_DESCRIPTION_ELEOCURLING_3]
-休息时间减少10%
+Время отдыха −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_KIWIBEAST_2]
-野兽猕猴桃八戒装扮
+Киви-зверь: костюм Чжу Бацзе
 
 [NEW_AVATAR_DESCRIPTION_KIWIBEAST_2]
-攻击力增加20%
+Атака +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_FLAMELADY_1]
-火焰花女王芭蕉扇装扮
+Огненная королева: банановый веер
 
 [NEW_AVATAR_DESCRIPTION_FLAMELADY_1]
-阳光消耗降低25点
+Стоимость в солнце −25
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BEARBERRY_3]
-熊果臼炮沙僧装扮
+Толокнянка-мортира: костюм Ша Сэна
 
 [NEW_AVATAR_DESCRIPTION_BEARBERRY_3]
 Атака +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BUBBLECORAL_1]
-泡泡姬珊瑚成长装扮
+Пузырьковый коралл: костюм роста
 
 [NEW_AVATAR_DESCRIPTION_BUBBLECORAL_1]
 Атака +15%
@@ -87220,10 +87208,10 @@ FPS：{NUM}
 Энергия усиления
 
 [NEW_AVATAR_SHORT_DESCRIPTION_HEAVENDATURA_2]
-留声曼陀罗节成长装扮
+Граммофонная бругмансия: костюм роста
 
 [NEW_AVATAR_SHORT_DESCRIPTION_HOLLYKNIGHT_1]
-冬青骑士福字装扮
+Остролистовый барьер: костюм с иероглифом «Счастье»
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SHADOWPEASHOOTER_2]
 暗影豌豆草帽装扮
@@ -87232,13 +87220,13 @@ FPS：{NUM}
 火鸡投手奶嘴装扮
 
 [NEW_AVATAR_SHORT_DESCRIPTION_INFERNO_1]
-烈焰火蕨眼镜装扮
+Инферно: очки
 
 [NEW_AVATAR_SHORT_DESCRIPTION_EGGPLANTNINJA_3]
-茄子忍者「零」装扮
+Баклажан-ниндзя: костюм «Ноль»
 
 [NEW_AVATAR_DESCRIPTION_EGGPLANTNINJA_3]
-攻击力提升30%
+Атака +30%
 
 [GINGLEBELL_TITLE]
 滑冰响叮当
@@ -87543,13 +87531,13 @@ FPS：{NUM}
 兔极企鹅装扮
 
 [NEW_AVATAR_SHORT_DESCRIPTION_DAZEYCHAIN_1]
-眩晕雏菊迷糊眼镜装扮
+Оцепеняющая ромашка: костюм с чудными очками
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PEAPOD_1]
 豌豆荚3D眼镜装扮
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MANGOSTEEN_3]
-聚能山竹全身装扮
+Мангостин-накопитель: полный костюм
 
 [MAT_BATTLE_ORDER_BLUE_ACCE0]
 Синие аксессуары: 5 фрагм. на выбор
@@ -89891,10 +89879,10 @@ Z-мех
 Зомби с косморанцем может перелететь практически любое растение
 
 [NEW_AVATAR_DESCRIPTION_KELPGUARD_1]
-生命值增加20%
+Здоровье +20%
 
 [NEW_AVATAR_DESCRIPTION_ESCAPEROOT_2]
-种植冷却减少15%
+Откат посадки −15%
 
 [NEWYEARREDPACKET_REWARDNAME]
 2月 {NUMBER} 日  
@@ -96677,7 +96665,7 @@ x{NUM}
 豌豆射手百变果糖装扮
 
 [NEW_AVATAR_DESCRIPTION_PEASHOOTER_4]
-攻击力提高25%。
+Атака +25%.
 
 [PVZ2_CHINESE_END]
 
