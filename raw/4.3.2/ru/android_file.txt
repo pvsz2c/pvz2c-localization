@@ -9637,13 +9637,13 @@ UC至尊大礼包
 Забрать
 
 [GEMS_RESTORE_DES]
-使用激活码领取道具
+Получите предметы по коду активации
 
 [GEMS_RESTORE_TITLE]
-领取道具
+Получение товара
 
 [GEMS_RESTORE_TIP]
-请于下方输入客服提供给您的激活码
+Введите ниже код активации, который дала служба поддержки
 
 [NEWER_BAG_PLANT_GET_CONTENT]
 Поздравляем! Вы получили 30000 монет, 10 алмазов и по 3 ключа Древнего Египта, Пиратских морей и Дикого Запада!
@@ -9673,10 +9673,10 @@ UC至尊大礼包
 Код активации не существует или уже использован!
 
 [GEMS_RESTORE_CODE_SUCCEED_TITLE]
-兑换激活码成功！
+Код активирован!
 
 [GEMS_RESTORE_CODE_SUCCEED_CONTENT]
-激活码输入成功，您已经恢复{GEM_COUNT}钻石
+Код принят: восстановлено алмазов — {GEM_COUNT}
 
 [GEMS_RESTORE_CODE_RECHARGE_SUCCEED_TITLE]
 Привилегии восстановлены!
@@ -9706,7 +9706,7 @@ UC至尊大礼包
 Код принят: восстановлен костюм «Морозный салат»
 
 [GEMS_RESTORE_CODE_RECHARGE_WINTERMELON_AVATAR_LEVEL_SUCCEED_CONTENT]
-激活码输入成功，您已经恢复冰西瓜{LEVEL_NUMBER}阶和装扮
+Код принят: восстановлены «Зимний арбуз» ранга {LEVEL_NUMBER} и костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_CITRON_AVATAR_LEVEL_SUCCEED_CONTENT]
 Код принят: восстановлены «Цитрон» ранга {LEVEL_NUMBER} и костюм
@@ -9721,13 +9721,13 @@ UC至尊大礼包
 Код принят: восстановлены «Вечно-орех» ранга {LEVEL_NUMBER} и костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_TURNIP_AVATAR_LEVEL_SUCCEED_CONTENT]
-激活码输入成功，您已经恢复白萝卜{LEVEL_NUMBER}阶和装扮
+Код принят: восстановлены «Белая редька» ранга {LEVEL_NUMBER} и костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_STARFRUIT_AVATAR_LEVEL_SUCCEED_CONTENT]
 Код принят: восстановлены «Звёздофрукт» ранга {LEVEL_NUMBER} и костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_TORCHWOOD_AVATAR_LEVEL_SUCCEED_CONTENT]
-激活码输入成功，您已经恢复火炬树桩{LEVEL_NUMBER}阶和装扮
+Код принят: восстановлены «Горящий пень» ранга {LEVEL_NUMBER} и костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_LIGHTNINGREED_AVATAR_LEVEL_SUCCEED_CONTENT]
 Код принят: восстановлены «Тростник-молния» ранга {LEVEL_NUMBER} и костюм
@@ -9743,8 +9743,7 @@ UC至尊大礼包
 [GEMS_RESTORE_CODE_RECHARGE_SUNFLOWER_LV0_SUCCEED_CONTENT]
 Подсолнух, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_TWINSUNFLOWER_LV0_SUCCEED_CONTENT]
-一阶双胞胎向日葵加装扮
-	   
+Двойной подсолнух, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_GRAVEBUSTER_LV0_SUCCEED_CONTENT]
 Могильный разрушитель, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_ICEBURG_LV0_SUCCEED_CONTENT]
@@ -9752,8 +9751,7 @@ UC至尊大礼包
 [GEMS_RESTORE_CODE_RECHARGE_CHERRY_BOMB_LV0_SUCCEED_CONTENT]
 Вишнёвая бомба, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_TORCHWOOD_LV0_SUCCEED_CONTENT]
-一阶火炬树桩加装扮
-	   
+Горящий пень, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_CHILIBEAN_LV0_SUCCEED_CONTENT]
 Чили боб, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_JALAPENO_LV0_SUCCEED_CONTENT]
@@ -9767,8 +9765,7 @@ UC至尊大礼包
 [GEMS_RESTORE_CODE_RECHARGE_POTATOMINE_LV0_SUCCEED_CONTENT]
 Картофельная мина, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_WALLNUT_LV0_SUCCEED_CONTENT]
-一阶坚果加装扮
-	   
+Стена-орех, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_REPEATER_LV0_SUCCEED_CONTENT]
 Повторитель, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_THREEPEATER_LV0_SUCCEED_CONTENT]
@@ -9806,11 +9803,9 @@ UC至尊大礼包
 [GEMS_RESTORE_CODE_RECHARGE_PEAPOD_LV0_SUCCEED_CONTENT]
 Стручок гороха, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_WINTERMELON_LV0_SUCCEED_CONTENT]
-一阶冰西瓜投手加装扮
-	   
+Зимний арбуз, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_TURNIP_LV0_SUCCEED_CONTENT]
-一阶白萝卜加装扮
-	   
+Белая редька, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_FIREGOURD_LV0_SUCCEED_CONTENT]
 Огненная горлянка, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_PEACH_LV0_SUCCEED_CONTENT]
@@ -9901,8 +9896,7 @@ UC至尊大礼包
 [GEMS_RESTORE_CODE_RECHARGE_STUNION_LV0_SUCCEED_CONTENT]
 Ошеломительный лук, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_XSHOT_LV0_SUCCEED_CONTENT]
-一阶旋转芜菁加装扮
-	   
+Вертобрюква, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_ACORN_LV0_SUCCEED_CONTENT]
 Вихревой жёлудь, ранг 1 + костюм
 [GEMS_RESTORE_CODE_RECHARGE_RAFFLESIA_LV0_SUCCEED_CONTENT]
@@ -9965,8 +9959,7 @@ UC至尊大礼包
 [GEMS_RESTORE_CODE_RECHARGE_SUNFLOWER_LV3_SUCCEED_CONTENT]
 Подсолнух, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_TWINSUNFLOWER_LV3_SUCCEED_CONTENT]
-三阶双胞胎向日葵
-	   
+Двойной подсолнух, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_GRAVEBUSTER_LV3_SUCCEED_CONTENT]
 Могильный разрушитель, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_ICEBURG_LV3_SUCCEED_CONTENT]
@@ -9974,8 +9967,7 @@ UC至尊大礼包
 [GEMS_RESTORE_CODE_RECHARGE_CHERRY_BOMB_LV3_SUCCEED_CONTENT]
 Вишнёвая бомба, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_TORCHWOOD_LV3_SUCCEED_CONTENT]
-三阶火炬树桩
-	   
+Горящий пень, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_CHILIBEAN_LV3_SUCCEED_CONTENT]
 Чили боб, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_JALAPENO_LV3_SUCCEED_CONTENT]
@@ -9989,8 +9981,7 @@ UC至尊大礼包
 [GEMS_RESTORE_CODE_RECHARGE_POTATOMINE_LV3_SUCCEED_CONTENT]
 Картофельная мина, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_WALLNUT_LV3_SUCCEED_CONTENT]
-三阶坚果
-	   
+Стена-орех, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_REPEATER_LV3_SUCCEED_CONTENT]
 Повторитель, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_THREEPEATER_LV3_SUCCEED_CONTENT]
@@ -10028,11 +10019,9 @@ UC至尊大礼包
 [GEMS_RESTORE_CODE_RECHARGE_PEAPOD_LV3_SUCCEED_CONTENT]
 Стручок гороха, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_WINTERMELON_LV3_SUCCEED_CONTENT]
-三阶冰西瓜投手
-	   
+Зимний арбуз, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_TURNIP_LV3_SUCCEED_CONTENT]
-三阶白萝卜
-	   
+Белая редька, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_FIREGOURD_LV3_SUCCEED_CONTENT]
 Огненная горлянка, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_PEACH_LV3_SUCCEED_CONTENT]
@@ -10124,8 +10113,7 @@ UC至尊大礼包
 [GEMS_RESTORE_CODE_RECHARGE_STUNION_LV3_SUCCEED_CONTENT]
 Ошеломительный лук, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_XSHOT_LV3_SUCCEED_CONTENT]
-三阶旋转芜菁
-	   
+Вертобрюква, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_ACORN_LV3_SUCCEED_CONTENT]
 Вихревой жёлудь, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_RAFFLESIA_LV3_SUCCEED_CONTENT]
@@ -10175,8 +10163,7 @@ UC至尊大礼包
 [GEMS_RESTORE_CODE_RECHARGE_LAVAGAUVA_LV3_SUCCEED_CONTENT]
 Лава Гуава, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_TOADSTOOL_LV3_SUCCEED_CONTENT]
-三阶金蟾菇
-	   
+Поганка, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_AGAVE_LV3_SUCCEED_CONTENT]
 Агава, ранг 3
 [GEMS_RESTORE_CODE_RECHARGE_JACKFRUIT_LV3_SUCCEED_CONTENT]
@@ -16757,10 +16744,10 @@ x {REWARD_COUNT}
 积    分：{SCORE_COUNT}
 
 [GIFT_GET_TITLE]
-福利礼包
+Бонусный набор
 
 [GIFT_GET_DES]
-输入激活码获得福利
+Введите код активации и получите бонусы
 
 [PLANT_OBTAIN_TITLE_4]
 Обмен в бесконечном режиме
@@ -17041,25 +17028,25 @@ Lv.1 新手上路(0积分)                8钻石
 强化成功
 
 [MAT_SPACE_TIME_CRYSTAL]
-时空水晶
+Кристалл времени
 
 [MAT_SPACE_TIME_CRYSTAL2]
-时空水晶
+Кристалл времени
 
 [MAT_SPACE_TIME_CRYSTAL3]
-时空水晶
+Кристалл времени
 
 [MAT_SPACE_TIME_DUST]
-时空粉尘
+Пыль времени
 
 [MAT_SPACE_TIME_DUST2]
-时空粉尘
+Пыль времени
 
 [MAT_SPACE_TIME_DUST3]
-时空粉尘
+Пыль времени
 
 [MAT_SPACE_TIME_DUST4]
-时空粉尘
+Пыль времени
 
 [CONFIRM_RESET_TITLE]
 Сброс аксессуара
@@ -26084,43 +26071,43 @@ x {SPEED}
 获得{ITEM}
 
 [MAT_COIN_FIRE]
-炎晶
+Огненный кристалл
 
 [MAT_COIN_ICE]
-冰晶
+Ледяной кристалл
 
 [MAT_EVOLUTION_FIREFLOWER]
-赤焰稀土
+Огненный редкозём
 
 [MAT_MEDAL]
 Самоцветы
 
 [MAT_REDPACKET_GOLD]
-宝开通宝
+Монета PopCap
 
 [MAT_FESTIVAL_CURRENCY]
-新春碎片
+Новогодние фрагменты
 
 [MAT_REDPACKET_S]
-小红包
+Малый красный конверт
 
 [MAT_REDPACKET_B]
-大红包
+Большой красный конверт
 
 [MAT_NUTRIENT_0]
-5阶白色培养液
+Белый питательный раствор (ранг 5)
 
 [MAT_NUTRIENT_1]
-5阶绿色培养液
+Зелёный питательный раствор (ранг 5)
 
 [MAT_NUTRIENT_2]
-5阶蓝色培养液
+Синий питательный раствор (ранг 5)
 
 [MAT_NUTRIENT_3]
-5阶紫色培养液
+Фиолетовый питательный раствор (ранг 5)
 
 [MAT_NUTRIENT_4]
-5阶橙色培养液
+Оранжевый питательный раствор (ранг 5)
 
 [NORMAL_LOGIN_CHEST]
 普通宝箱
@@ -26129,25 +26116,25 @@ x {SPEED}
 精品宝箱
 
 [MAT_GACHAKEY_NORMAL]
-普通宝箱钥匙
+Ключ обычного сундука
 
 [MAT_GACHAKEY_NORMAL_MULTI]
-普通宝箱钥匙组
+Связка ключей обычного сундука
 
 [MAT_GACHAKEY_RARE]
-稀有宝箱钥匙
+Ключ редкого сундука
 
 [MAT_GACHAKEY_RARE_MULTI]
-稀有宝箱钥匙组
+Связка ключей редкого сундука
 
 [MAT_GACHAKEY_LEGEND]
-传奇宝箱钥匙
+Ключ легендарного сундука
 
 [MAT_GACHAKEY_LEGEND_MULTI]
-传奇宝箱钥匙组
+Связка ключей легендарного сундука
 
 [MAT_INVITATION_COIN]
-邀请券
+Приглашение
 
 [BUY_GOLD_GACHA_TITLE]
 购买宝石抽取稀有植物！
@@ -29270,7 +29257,7 @@ Z钥匙
 Самоцветы
 
 [GEMS_STORE_TEXT]
-需要更多宝石？从下方选择一个组合包。
+Нужно больше самоцветов? Выберите набор ниже.
 
 [GIFT_BOX_WORLDMAP_DESCRIPTION]
 Коробка с чем-то интересненьким
@@ -34968,7 +34955,7 @@ MC Зом-Би
 Обезьяний киви, ранг 1 + костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_WINTERSWEET_LV0_SUCCEED_CONTENT]
-一阶梅小美加装扮
+Зимоцвет, ранг 1 + костюм
 
 [GEMS_RESTORE_CODE_RECHARGE_DRAGONFRUIT_LV0_SUCCEED_CONTENT]
 Питайя, ранг 1 + костюм
@@ -35025,7 +35012,7 @@ MC Зом-Би
 Лава Гуава, ранг 3
 
 [GEMS_RESTORE_CODE_RECHARGE_TOADSTOOL_LV3_SUCCEED_CONTENT]
-三阶金蟾菇
+Поганка, ранг 3
 
 [GEMS_RESTORE_CODE_RECHARGE_COTTONYETI_LV3_SUCCEED_CONTENT]
 Хлопковый снежок, ранг 3
@@ -35040,7 +35027,7 @@ MC Зом-Би
 Обезьяний киви, ранг 3
 
 [GEMS_RESTORE_CODE_RECHARGE_WINTERSWEET_LV3_SUCCEED_CONTENT]
-三阶梅小美
+Зимоцвет, ранг 3
 
 [GEMS_RESTORE_CODE_RECHARGE_DRAGONFRUIT_LV3_SUCCEED_CONTENT]
 Питайя, ранг 3
@@ -35271,10 +35258,10 @@ Por una Cabeza！
 Игрокам, получившим юбилейную награду события «Тайная сокровищница».
 
 [MONTHLY_POINT_HEAD_ID_25327]
-魔豆收藏家
+Собиратель волшебных бобов
 
 [MONTHLY_POINT_HEAD_DES_ID_25327]
-致在成长礼包活动中获得最终奖励的玩家
+Игрокам, получившим финальную награду события «Набор роста»
 
 [SUPER_POWERPLANT_HEAD_DES_ID_25330]
 累充专属头像
@@ -37011,16 +36998,16 @@ x500更改名字
 Может выпустить огромный шар из 3 шаров и сразу применить «Быстрый рост» или «Мгновенное восстановление».
 
 [MONTHLY_CARD_QUERY_FAILED]
-月卡购买失败
+Не удалось купить месячную карту
 
 [MONTHLY_CARD_QUERY_FAILED_REASON_1]
-SDK初始化失败
+Ошибка запуска SDK
 
 [MONTHLY_CARD_QUERY_FAILED_REASON_2]
-网络连接异常
+Ошибка сети
 
 [MONTHLY_CARD_QUERY_FAILED_REASON_3]
-查询失败
+Запрос не удался
 
 [WHITEMELON]
 Белая дыня-сумоист
@@ -37494,43 +37481,43 @@ SDK初始化失败
 蓝水晶:{COUNT}
 
 [MAT_NATIONAL_CURRENCY]
-国庆兑换碎片
+Праздничные фрагменты обмена
 
 [MAT_MINIGAME_CURRENCY]
-迷你币
+Мини-монета
 
 [MAT_SPRINGFESTIVAL_CURRENCY]
-迷你币
+Мини-монета
 
 [MAT_CHRISMAS_CURRENCY]
-圣诞兑换碎片
+Рождественские фрагменты обмена
 
 [MAT_SECRET_GACHA_TICKET]
 Билет Пенни
 
 [MAT_MYSTERY_CRYSTAL]
-神秘水晶
+Таинственный кристалл
 
 [MAT_CALLOFWISH_TICKET]
-心愿单抽券
+Билет желаний
 
 [MAT_ARTIFACT_VIAL]
-时空能量罐
+Банка энергии времени
 
 [MAT_ARTIFACT_VIAL2]
-时空能量罐
+Банка энергии времени
 
 [MAT_ARTIFACT_VIAL3]
-时空能量罐
+Банка энергии времени
 
 [MAT_ARTIFACT_CUBE]
-时空立方
+Куб времени
 
 [MAT_ARTIFACT_CUBE2]
-时空立方
+Куб времени
 
 [MAT_ARTIFACT_CUBE3]
-时空立方
+Куб времени
 
 [NATIONDAY_SEVENDAYSLOGIN_AWEARDDES]
 七日登录得到大奖励
@@ -47470,22 +47457,22 @@ SDK初始化失败
 醒狮令神器礼包
 
 [MAT_ULTIMATE_TREASURE]
-至臻宝箱
+Высший сундук
 
 [MAT_ULTIMATE_TREASURE_USE]
-使用可获得随机奖励
+Используйте, чтобы получить случайную награду
 
 [MAT_ULTIMATE_TREASURE_GOT_WAY]
-海神的宝藏活动累积抽奖次数获得
+За число розыгрышей в событии «Сокровища Посейдона»
 
 [MAT_POSEIDON_TREASURE]
-海神宝箱
+Сундук Посейдона
 
 [MAT_POSEIDON_TREASURE_USE]
-使用可自选奖励并获得
+Используйте, чтобы выбрать и получить награду
 
 [MAT_POSEIDON_TREASURE_GOT_WAY]
-海神的宝藏活动累积充值获得
+Суммарные пополнения в событии «Сокровища Посейдона»
 
 [TREASURE_GOT_HEAD_ID_25713]
 暗潮涌动
@@ -48671,7 +48658,7 @@ Z钥匙小店
 6元
 
 [MAT_ZMATCH_TICKET]
-Z联赛勋章
+Медаль Арены
 
 [STORE_CATEGORY_NAME_BATTLEZ1_DESC]
 购买1次Z联赛挑战
@@ -49390,34 +49377,34 @@ Your current streak:
 请购买更多的挑战次数后再来尝试。
 
 [MAT_BOSSRUSH_CRYSTAL]
-蓝水晶
+Синий кристалл
 
 [MAT_BOSSRUSH_CRYSTAL_BLUE]
-蓝水晶
+Синий кристалл
 
 [MAT_RENAISSANCE_CHALLENGE_STATUE]
-雕像
+Статуя
 
 [MAT_RENAISSANCE_CHALLENGE_STATUE_1]
-雕像
+Статуя
 
 [MAT_COLLECT_COIN_A]
-芭蕉纪念币
+Памятная монета Банана
 
 [MAT_COLLECT_COIN_B]
-水仙花纪念币
+Памятная монета Нарцисса
 
 [MAT_COLLECT_COIN_C]
-郁金香纪念币
+Памятная монета Тюльпана
 
 [MAT_COLLECT_COIN_D]
-电能豌豆纪念币
+Памятная монета Электрического горохострела
 
 [MAT_COLLECT_COIN_E]
-向日葵纪念币
+Памятная монета Подсолнуха
 
 [MAT_FIREWORKS]
-鞭炮
+Хлопушки
 
 [WEB_GAME_WATCH_AD_ERROR]
 观看广告失败
@@ -49811,7 +49798,7 @@ Your current streak:
 Фрагменты белых растений
 
 [MONTHLY_CARD_FESTIVAL_EVENT_2019]
-恭喜获得^F3A164超级特权体验卡^oldclr^，试用后可享受^7AFC23 3天 ^oldclr^超级特权！
+Поздравляем! Вы получили ^F3A164пробную карту суперпривилегий^oldclr^: после активации — ^7AFC23 3 дня ^oldclr^суперпривилегий!
 
 [WINTEREVENT_ICEAGA_LEVEL_NAME]
 冬日雪原 第{LEVEL_NUMBER}天
@@ -50072,19 +50059,19 @@ Your current streak:
 高级宝藏奖励权限和限定植物
 
 [MAT_LIMITLOTTERY_CRYSTAL]
-紫金币
+Пурпурная монета
 
 [MAT_LIMITLOTTERY_CUP]
-限时夺宝奖杯
+Кубок охоты за сокровищами
 
 [MAT_RIFT_COIN]
-时空币
+Монета времени
 
 [MAT_RIFT_COIN_NOT_ENOUGH]
-时空币不足
+Не хватает монет времени
 
 [MAT_PLANT_LEVELUP_BOOK]
-植物进阶书
+Книга ранга
 
 [STORE_CATEGORY_NAME_PENNYSHANDBOOK]
 购买高级潘妮指南
@@ -50093,13 +50080,13 @@ Your current streak:
 高级指南奖励权限
 
 [MAT_CARNIVAL_TICKET]
-兑换券
+Талон обмена
 
 [MAT_CARNIVAL_TICKET_USE]
-在狂欢嘉年华活动中购买超值礼包
+Для покупки выгодных наборов на карнавале
 
 [MAT_CARNIVAL_TICKET_GOT_WAY]
-购买获得
+Покупка
 
 [DAILY_ALREADY_LOGIN]
 Вы входили ^3AAD14 всего ^oldclr
@@ -50311,10 +50298,10 @@ Your current streak:
 Цена повышения ранга
 
 [MAT_DRAGON_TREASURE_CRYSTAL]
-龙晶
+Кристалл дракона
 
 [MAT_DRAGON_TREASURE_INTEGRAL]
-宝库积分
+Очки сокровищницы
 
 [DRAGON_TREASURE_DESCRIPTION]
 活动规则：
@@ -50452,13 +50439,13 @@ Your current streak:
 剩余{NUM}抽必得优品及以上奖励
 
 [MAT_TREASURE_PAVILION_TOKEN]
-祥云券
+Облачный талон
 
 [MAT_TREASURE_PAVILION_TOKEN_USE]
-用于开启宝箱
+Для открытия сундуков
 
 [MAT_TREASURE_PAVILION_TOKEN_GOT_WAY]
-祥云券商店购买获得
+Покупка в магазине облачных талонов
 
 [PRODUCT_TREASURE_PAVILION]
 祥云券礼包
@@ -51371,7 +51358,7 @@ x{NUM}
 累计充值钻石达到{NUM}颗
 
 [MAT_FESTIVAL_GOLDEN_EGG_HAMMER]
-砸蛋锤
+Молоток для яиц
 
 [FESTIVAL_GOLDENEGG]
 六一开金蛋
@@ -51668,7 +51655,7 @@ X{NUM}刷新
 Получено: {NAME} ×{NUM}
 
 [MAT_ARBORDAY_KETTLE]
-电池
+Топливо
 
 [ARBORDAY_FULL]
 Награды переполнены, сначала заберите их
@@ -51728,22 +51715,22 @@ X{NUM}刷新
 每个位置都要选择哦！
 
 [MAT_GENE_FACTOR]
-基因原质
+Генное сырьё
 
 [MAT_GENE_FACTOR_USE]
-用来在基因编辑中提炼基因序列
+Для получения генных последовательностей в генной инженерии
 
 [MAT_GENE_FACTOR_GOT_WAY]
-购买基因礼包、双人对决段位奖励
+Покупка генных наборов, награды за ранг в дуэлях вдвоём
 
 [MAT_UNIVERAL_GENE_SEQUENCE]
-万能基因币
+Универсальные генные монеты
 
 [MAT_UNIVERAL_GENE_SEQUENCE_USE]
-用来在基因编辑的基因序列商店中兑换
+Для обмена в магазине генных последовательностей
 
 [MAT_UNIVERAL_GENE_SEQUENCE_GOT_WAY]
-购买基因礼包
+Купить генный набор
 
 [GENE_SEQUENCE]
 Генная последовательность
@@ -52574,9 +52561,9 @@ X{NUM}刷新
 确认选择这份奖励么
 
 [MAT_COLOR_CUSTOMIZATION_SELECT_TITLE]
-选择奖励
+Выбор награды
 [MAT_COLOR_CUSTOMIZATION_SELECT_DESCRIPTION]
-从下列奖励中选择一份吧！
+Выберите одну награду из списка!
 
 [BATTLE_ORDER_NORMAL_PREVIEW]
 {NUM}级普通奖励预览
@@ -53452,7 +53439,7 @@ X{NUM}刷新
 幸运许愿池活动说明
 
 [MAT_WISHING_COIN]
-许愿币
+Монета желаний
 
 [PRODUCT_WISHINGPOOL_6_SHORTDESC]
 初级许愿礼包
@@ -53470,10 +53457,10 @@ X{NUM}刷新
 气泡奖励
 
 [MAT_WISHING_COIN_USE]
-用于幸运许愿池抽奖
+Для лотереи «Колодца желаний»
 
 [MAT_WISHING_COIN_GOT_WAY]
-幸运许愿池礼包
+Наборы «Колодца желаний»
 
 [THE_MATERIAL_NOT_ENOUGH]
 {NAME}不足
@@ -53502,16 +53489,16 @@ X{NUM}刷新
 
 
 [MAT_DAVE_KITCHEN_INGREDIENTS_A]
-玉米
+Кукуруза
 
 [MAT_DAVE_KITCHEN_INGREDIENTS_B]
-水
+Вода
 
 [MAT_DAVE_KITCHEN_INGREDIENTS_C]
-蔬菜
+Овощи
 
 [MAT_DAVE_KITCHEN_INGREDIENTS_D]
-肉
+Мясо
 
 [DAVE_KITCHEN]
 Кухня Дэйва
@@ -53571,68 +53558,68 @@ X{NUM}刷新
 Пройдите 5 уровней Творческого двора
 
 [GIFT_RETURN]
-回归有礼
+С возвращением
 
 [GIFT_RETURN_TAB_1]
-签到奖励
+За вход
 
 [GIFT_RETURN_TAB_2]
-任务奖励
+Задания
 
 [EXP_GIFT_FOR_RETURN]
 回归阳光积分
 
 [GIFT_RETURN_TAB_3]
-回归礼包
+Наборы
 
 [GIFT_RETURN_TAB_4]
-回归特权
+Привилегии
 
 [GIFT_RETURN_UPDATE_NEWS]
-更新速报
+Что нового
 
 [GIFT_RETURN_SEE_UPDATE_NEWS]
-查看更新速报
+Что нового
 
 [GIFT_RETURN_SEE_UPDATE_NEWS_GO]
-查看详情
+Подробнее
 
 [GIFT_RETURN_DOUBLE_COINS_REWARD_DESC]
-限时回归特权！获得双倍的金币奖励！
+Привилегия возвращения! Двойные монеты!
 
 [GIFT_RETURN_QUADRUPLE_COINS_REWARD_DESC]
-金币特权叠加！获得四倍的金币奖励！
+Привилегии складываются! Четверные монеты!
 
 [GIFT_RETURN_TASK_TIME_LIMIT]
-距离该任务解锁还有 ^FFFF00^{NUM}^oldclr^ 天
+Задание откроется через ^FFFF00^{NUM}^oldclr^ дн.
 
 [GIFT_RETURN_VALIDITY]
-有效期^FF0000^{NUM}^oldclr^天
+Действует ^FF0000^{NUM}^oldclr^ дн.
 
 [GET_TRIAL_CARD]
 领取体验卡
 
 [GIFT_RETURN_DESCRIPTION_TITLE]
-回归有礼活动说明
+О событии «С возвращением»
 
 [GIFT_RETURN_DESCRIPTION]
-活动规则：
+Правила:
 
-1.回归玩家通过每日登录可领取回归签到奖励，奖励依次为：
-电能豌豆碎片*10、钻石*188、战令券*20、钻石*288、胆小菇碎片*20、战令券*50、秘宝单抽券*10、钻石*388、秘宝单抽券*10、装扮券*888、钻石*488、定向碎片*10、秘宝单抽券*20
+1. Вернувшиеся игроки получают награды за ежедневный вход, по порядку:
+фрагменты Электрического горохострела*10, алмазы*188, билеты боевого пропуска*20, алмазы*288, фрагменты Трусо-гриба*20, билеты боевого пропуска*50, билеты Пенни*10, алмазы*388, билеты Пенни*10, купоны костюмов*888, алмазы*488, выборочные фрагменты*10, билеты Пенни*20
 
-2.回归任务每日随机抽取3个，玩家完成回归任务可领取回归经验用于兑换进程奖励，进程奖励依次为：
-豌豆迫击炮碎片*10、豌豆迫击炮装扮碎片*10、叶子保护伞碎片*10、加速花盆挂件*1、叶子保护伞装扮碎片*30、钻石*500、加速时钟挂件*1、战令券*100、豌豆迫击炮碎片*20、秘宝单抽券*20
+2. Каждый день случайно выбираются 3 задания возвращения. За них дают опыт возвращения, который обменивается на награды прогресса, по порядку:
+фрагменты Горохопульты*10, фрагменты костюма Горохопульты*10, фрагменты Зонтичного листа*10, аксессуар «Ускоряющий горшок»*1, фрагменты костюма Зонтичного листа*30, алмазы*500, аксессуар «Ускоряющие часы»*1, билеты боевого пропуска*100, фрагменты Горохопульты*20, билеты Пенни*20
 
-3.回归礼包每周会提供6款特惠礼包供购买，可购买礼包每周一刷新，共4套配置循环刷新。
-每款礼包每周限购一次，每个体验卡每周限领一次
+3. Каждую неделю доступны 6 выгодных наборов возвращения. Наборы обновляются по понедельникам, 4 комплекта идут по кругу.
+Каждый набор можно купить раз в неделю, каждую пробную карту — получить раз в неделю
 
-4.植物体验卡介绍：
-领取体验卡后，可以在背包查看使用该道具；
-如果您已经获得该植物所对应的等级，将不再生效，会按照比例转化为神秘水晶；
-已经激活的植物体验卡，可在选择植物界面查看详情。
+4. Пробные карты растений:
+полученную карту можно найти и использовать в рюкзаке;
+если у вас уже есть растение этого уровня, карта не действует и превращается в таинственные кристаллы по курсу;
+активированные пробные карты можно посмотреть в окне выбора растений.
 
-5.回归玩家可获得回归三大特权：碎片挑战奖励翻倍、潘妮宝物每日首抽7折、金币奖励翻倍
+5. Вернувшиеся игроки получают три привилегии: двойные награды испытаний фрагментов, первое открытие сокровищ Пенни за день со скидкой 30%, двойные монеты
 
 
 [PRODUCT_GIFT_FOR_RETURN1_SHORTDESC]
@@ -53672,88 +53659,88 @@ X{NUM}刷新
 陨石特惠礼包
 
 [GIFT_FOR_RETURN_TASK_NAME_1]
-通关任意1个世界关卡
+Пройдите 1 уровень любого мира
 
 [GIFT_FOR_RETURN_TASK_NAME_2]
-花费150钻石
+Потратьте 150 алмазов
 
 [GIFT_FOR_RETURN_TASK_NAME_3]
-击败20个僵尸
+Победите 20 зомби
 
 [GIFT_FOR_RETURN_TASK_NAME_4]
-完成1次挑战
+Пройти испытание 1 раз
 
 [GIFT_FOR_RETURN_TASK_NAME_5]
-完成1次植物探险
+Отправить растения в приключение 1 раз
 
 [GIFT_FOR_RETURN_TASK_NAME_6]
-进行1次超Z联赛
+Сыграйте 1 раз на Арене
 
 [GIFT_FOR_RETURN_TASK_NAME_7]
-完成1次无尽挑战
+Пройдите 1 бесконечное испытание
 
 [GIFT_FOR_RETURN_TASK_NAME_8]
-进行1次回忆之旅
+Сыграйте 1 раз в Путешествии в прошлое
 
 [GIFT_FOR_RETURN_TASK_NAME_9]
-通关1次回忆之旅困难模式
+Пройдите 1 раз Путешествие в прошлое на сложном уровне
 
 [GIFT_FOR_RETURN_TASK_NAME_10]
-完成1次潘妮追击
+Пройдите 1 раз Погоню Пенни
 
 [GIFT_FOR_RETURN_TASK_NAME_11]
-进行1次转基因
+Проведите 1 генную модификацию
 
 [GIFT_FOR_RETURN_TASK_NAME_12]
-完成1次旅行原木每日任务
+Выполните 1 ежедневное задание Журнала путешествий
 
 [GIFT_FOR_RETURN_TASK_NAME_13]
-完成1次创意庭院游玩
+Сыграйте 1 раз в Творческом дворе
 
 [GIFT_FOR_RETURN_TASK_NAME_14]
-获得10植物碎片
+Получите 10 фрагментов растений
 
 [GIFT_FOR_RETURN_TASK_NAME_15]
-挑战任意1关时空秘境
+Сыграйте 1 уровень Тайн времени
 
 [GIFT_FOR_RETURN_TASK_NAME_16]
-获得10枚挂件/超级挂件碎片
+Получите 10 фрагментов аксессуаров или супераксессуаров
 
 [GIFT_FOR_RETURN_TASK_NAME_17]
-累计打开5次宝物
+Откройте сокровища 5 раз
 
 [GIFT_FOR_RETURN_TASK_NAME_18]
-抽取3次时空秘宝
+Откройте сокровища времени 3 раза
 
 [GIFT_FOR_RETURN_TASK_NAME_19]
-在创意庭院发布1个关卡
+Опубликуйте 1 уровень в Творческом дворе
 
 [GIFT_FOR_RETURN_TASK_NAME_20]
-完成1次旅行原木特殊事件
+Пройдите 1 особое событие Журнала путешествий
 
 [GIFT_FOR_RETURN_TASK_NAME_21]
-在神秘水晶商店中购买商品
+Купите товар в магазине таинственных кристаллов
 
 [GIFT_FOR_RETURN_UPDATE_NEW_1]
-^FFFF00 界面优化  ^oldclr           养成界面大改版，植物信息更详细
+^FFFF00 Новый интерфейс  ^oldclr           Окно прокачки полностью переделано, о растениях — больше сведений
 
 [GIFT_FOR_RETURN_UPDATE_NEW_2]
-新增植物
+Новые растения
 
 [GIFT_FOR_RETURN_UPDATE_NEW_3_NAME]
-醒狮令神器
+Жетон льва
 
 [GIFT_FOR_RETURN_UPDATE_NEW_3]
-这是可以召唤舞狮的神器，舞狮可以秒杀僵尸，击飞巨人！
+Этот артефакт призывает танцующего льва: он мгновенно уничтожает зомби и отбрасывает гигантов!
 
 [GIFT_FOR_RETURN_UPDATE_NEW_4]
-^FFFF00 新玩法 ^oldclr            更强大的敌人，更艰难的挑战！
+^FFFF00 Новый режим ^oldclr            Сильнее враги — труднее испытания!
 
 [GIFT_FOR_RETURN_WELCOME_1]
-^FFFF00 欢迎回归，亲爱的{NAME}！^oldclr
+^FFFF00 С возвращением, {NAME}!^oldclr
 
 [GIFT_FOR_RETURN_WELCOME_2]
-在你离开的这段时间，庭院里发生了很多事！
+Пока вас не было, во дворе много чего произошло!
 
 [TEMPLATE_TRIAL_CARD_NAME]
 {TIME}体验卡-{NAME}（{NUM}阶）
@@ -54135,25 +54122,25 @@ VIP剩余时间
 限时召唤排行榜奖励
 
 [MAT_LIMITED_SUMMON_TICKET]
-限时召唤券
+Билет ограниченного призыва
 
 [MAT_LIMITED_SUMMON_TICKET_USE]
-用来在限时召唤中召唤植物
+Для призыва растений в ограниченном призыве
 
 [MAT_LIMITED_SUMMON_TICKET_GOT_WAY]
-限时召唤中购买VIP福利或礼包获得
+Покупка VIP-бонусов или наборов в ограниченном призыве
 
 [MAT_GENERAL_PLANT_CHIPS]
-定向植物碎片
+Выборочные фрагменты
 
 [MAT_UNIVERSAL_PLANT_CHIPS]
 Универсальные фрагменты
 
 [MAT_GENERAL_PLANT_CHIPS_USE]
-打开后可以从中选取一种植物碎片
+Откройте и выберите фрагменты одного растения
 
 [MAT_GENERAL_PLANT_CHIPS_GOT_WAY]
-限时召唤等活动
+Ограниченный призыв и другие события
 
 [GENERAL_PLANT_CHIPS_EXCHANGE]
 Обменять {NAME1} ×{NUM1} на {NAME2} ×{NUM2}?
@@ -54363,7 +54350,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 兑换券x{NUM}
 
 [ITEM_SOLD_OUT]
-商品已售完
+Товар распродан
 
 [GET_RANDOM_BUNDLE_OFFER]
 随机获得一款
@@ -55525,7 +55512,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 未获得
 
 [NEW_AVATAR_BUFF]
-属性增益：
+Бонус:
 
 [NEW_AVATAR_GET]
 获得途径：
@@ -55576,7 +55563,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 派对助力苹果装扮
 
 [NEW_AVATAR_DESCRIPTION_APPLEMORTAR_3]
-增加2技能概率10%
+Шанс 2-го умения +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_DRACAENA_1]
 剑叶龙血树成长装扮
@@ -55642,7 +55629,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 芦藜药师超级装扮
 
 [NEW_AVATAR_DESCRIPTION_CONVALLARIACHEMIST_2]
-2、3、5阶技能触发概率增加10%
+Шанс умений 2, 3 и 5-го рангов +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_INFERNO_2]
 烈焰火蕨哪吒装扮
@@ -55756,7 +55743,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 电离红掌礼帽装扮
 
 [NEW_AVATAR_DESCRIPTION_ANTHURIUM_1]
-攻击力提升20%
+Атака +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MARIGOLD_1]
 金盏花画板装扮
@@ -55774,7 +55761,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 祥云飞莲洋帽装扮
 
 [NEW_AVATAR_DESCRIPTION_APSARLOTUS_2]
-胡旋舞强化时间延长1秒
+Усиление «Танца вихря» дольше на 1 секунду
 
 [NEW_AVATAR_SHORT_DESCRIPTION_NIGHTCAP_3]
 暗夜菇双刀装扮
@@ -55786,7 +55773,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 大嘴花春节装扮
 
 [NEW_AVATAR_DESCRIPTION_CHOMPER_1]
-种植冷却缩短20%
+Откат посадки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SEASHROOM_1]
 海蘑菇草帽装扮
@@ -55810,7 +55797,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 海神草海盗装扮
 
 [NEW_AVATAR_DESCRIPTION_AQUAWEED_1]
-召唤鲨鱼的概率提升50%
+Шанс призвать акулу +50%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_LASER_BEAN_4]
 激光豆超级装扮
@@ -55820,7 +55807,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 
 
 [NEW_AVATAR_DESCRIPTION_CHOMPER_3]
-消化时间减少3秒
+Переваривание на 3 секунды быстрее
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CHOMPER_2]
 大嘴花周年装扮
@@ -55844,7 +55831,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 锯齿锦地罗礼包装扮
 
 [NEW_AVATAR_DESCRIPTION_CHOMPER_2]
-降低阳光消耗30点
+Стоимость в солнце −30
 
 [NEW_AVATAR_SHORT_DESCRIPTION_FIREPEASHOOTER_1]
 火焰豌豆周年装扮
@@ -55874,13 +55861,13 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 牛蒡击球手成长装扮
 
 [NEW_AVATAR_DESCRIPTION_BURDOCKBATTER_1]
-植物攻击力增加10%
+Атака растения +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BURDOCKBATTER_2]
 牛蒡击球手相声装扮
 
 [NEW_AVATAR_DESCRIPTION_BURDOCKBATTER_2]
-攻击力增加20%
+Атака +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_EYWA_1]
 女娲派对助力装扮
@@ -55946,7 +55933,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 椰子礼帽
 
 [NEW_AVATAR_DESCRIPTION_COCONUTCANNON_2]
-降低阳光消耗50点。
+Стоимость в солнце −50.
 
 [NEW_AVATAR_SHORT_DESCRIPTION_LASER_BEAN_1]
 激光金链
@@ -55958,7 +55945,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 芹菜斗士盔
 
 [NEW_AVATAR_DESCRIPTION_CELERYSTALKER_1]
-植物攻击力增加20%。
+Атака растения +20%.
 
 [NEW_AVATAR_SHORT_DESCRIPTION_GRAPESHOT_1]
 葡萄彩气球
@@ -56006,7 +55993,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 龙舌兰礼帽装扮
 
 [NEW_AVATAR_DESCRIPTION_AGAVE_2]
-攻击间隔减少15%
+Интервал атаки −15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PUMPKIN_1]
 南瓜头埃及装扮
@@ -56042,7 +56029,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 回旋镖彩蛋帽
 
 [NEW_AVATAR_DESCRIPTION_BLOOMERANG_2]
-植物攻击力增加10%
+Атака растения +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_KERNELPULT_2]
 玉米加油头带
@@ -56078,7 +56065,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 菜问牛年装扮
 
 [NEW_AVATAR_DESCRIPTION_BONKCHOY_2]
-种植冷却缩短20%
+Откат посадки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_KERNELPULT_1]
 玉米绅士套装
@@ -56126,7 +56113,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 冰龙草冰激凌
 
 [NEW_AVATAR_DESCRIPTION_COLDSNAPDRAGON_1]
-冰冻伤害增加30%
+Урон холодом +30%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ESCAPEROOT_1]
 树根西部警长帽
@@ -56144,7 +56131,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 芦荟战旗套装
 
 [NEW_AVATAR_DESCRIPTION_ALOES_1]
-降低阳光消耗20点
+Стоимость в солнце −20
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PARSNIP_1]
 防风草蟹壳帽
@@ -56210,7 +56197,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 铃儿草蝴蝶结
 
 [NEW_AVATAR_DESCRIPTION_BLOOMINGHEARTS]
-攻击速度提升15%
+Скорость атаки +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_KIWIBEAST_1]
 野兽猕猴桃头饰
@@ -56234,7 +56221,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 甜菜腰带
 
 [NEW_AVATAR_DESCRIPTION_CHARDGUARD]
-使甜菜护卫叶片的恢复时间减少10秒（仅对2阶以上植物有效）
+Листья Мангольда-стража восстанавливаются на 10 секунд быстрее (только со 2-го ранга)
 
 [NEW_AVATAR_SHORT_DESCRIPTION_DUSKLOBBER_1]
 幽暮投手鸭舌帽
@@ -56288,7 +56275,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 巴豆围巾
 
 [NEW_AVATAR_DESCRIPTION_CHILIBEAN]
-种植冷却缩短10%
+Откат посадки −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WINTERMELON_2]
 冰瓜绒帽
@@ -56300,13 +56287,13 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 柚子冰杯帽
 
 [NEW_AVATAR_DESCRIPTION_CITRON]
-攻击力增加10%
+Атака +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_AKEE_1]
 阿开木木头带
 
 [NEW_AVATAR_DESCRIPTION_AKEE]
-攻击速度增加15%
+Скорость атаки +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ELECTRICCURRANT_1]
 醋栗节能灯
@@ -56318,7 +56305,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 菜问春节装扮
 
 [NEW_AVATAR_DESCRIPTION_BONKCHOY]
-生命值提升20%
+Здоровье +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PRIMALPEASHOOTER_2]
 原豌春节装扮
@@ -56354,19 +56341,19 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 龙舌兰春节装扮
 
 [NEW_AVATAR_DESCRIPTION_AGAVE]
-攻击力提升15%
+Атака +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CABBAGEPULT_1]
 卷心菜春节装扮
 
 [NEW_AVATAR_DESCRIPTION_CABBAGEPULT]
-提升攻击速度10%
+Скорость атаки +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CABBAGEPULT_2]
 卷心菜头饰
 
 [NEW_AVATAR_DESCRIPTION_CABBAGEPULT_2]
-攻击力提升10%
+Атака +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SPRINGBEAN_1]
 弹簧豆草裙
@@ -56420,7 +56407,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 回旋镖射手飞侠帽
 
 [NEW_AVATAR_DESCRIPTION_BLOOMERANG_1]
-攻击力提升15%
+Атака +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_LIGHTNINGREED_2]
 闪电芦苇高礼帽
@@ -56432,7 +56419,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 椰子复古帽
 
 [NEW_AVATAR_DESCRIPTION_COCONUTCANNON_1]
-爆炸伤害增加35%。
+Урон от взрыва +35%.
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SNAPDRAGON_2]
 火龙草铁盔
@@ -56564,7 +56551,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 玉米加农炮圣诞帽
 
 [NEW_AVATAR_DESCRIPTION_COBCANNON_1]
-降低阳光消耗50点
+Стоимость в солнце −50
 
 [NEW_AVATAR_SHORT_DESCRIPTION_EGGPLANTNINJA_1]
 茄子忍者圣诞装扮
@@ -56588,13 +56575,13 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 向日葵歌手虎年装扮
 
 [NEW_AVATAR_DESCRIPTION_BIRTHSUNFLOWER_1]
-阳光产出时间间隔减少10%
+Интервал выработки солнца −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CHARDGUARD_2]
 甜菜护卫虎年装扮
 
 [NEW_AVATAR_DESCRIPTION_CHARDGUARD_2]
-种植冷却缩短10%
+Откат посадки −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ELEOCURLING_1]
 荸荠兄弟虎年装扮
@@ -56606,7 +56593,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 苹果迫击炮虎年装扮
 
 [NEW_AVATAR_DESCRIPTION_APPLEMORTAR_1]
-种植冷却缩短10%
+Откат посадки −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_DEVILSFLOWER_1]
 深渊魔爪花成长礼包装扮
@@ -56618,19 +56605,19 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 深渊海葵成长礼包装扮
 
 [NEW_AVATAR_DESCRIPTION_CTHULHUACTINIA_1]
-植物攻击力增加20%
+Атака растения +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CACTUS_1]
 仙人掌派对助力装扮
 
 [NEW_AVATAR_DESCRIPTION_CACTUS_1]
-二阶技能概率提升
+Выше шанс умения 2-го ранга
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CYPRIPEDIUM_1]
 厨师杓兰六一装扮
 
 [NEW_AVATAR_DESCRIPTION_CYPRIPEDIUM_1]
-攻击速度增加10%
+Скорость атаки +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ELAEOCARPUS_1]
 杜英投手六一装扮
@@ -56696,7 +56683,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 激光皇冠花暮隐魂灯装扮
 
 [NEW_AVATAR_DESCRIPTION_CROWNFLOWER_4]
-攻击力提升40%
+Атака +40%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SUNFLOWER_6]
 向日葵萌映心梦
@@ -56780,7 +56767,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 祥云飞莲
 
 [NEW_AVATAR_DESCRIPTION_APSARLOTUS_1]
-种植冷却减少10%
+Откат посадки −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_RIFLEBAMBOO_1]
 突击竹兵
@@ -56792,7 +56779,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 熊果臼炮周年庆装扮
 
 [NEW_AVATAR_DESCRIPTION_BEARBERRY_1]
-攻击力增加10%
+Атака +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SLINGPEA_1]
 豌豆迫击炮周年庆装扮
@@ -56822,7 +56809,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 厨师杓兰成长装扮
 
 [NEW_AVATAR_DESCRIPTION_CYPRIPEDIUM_2]
-攻击力增加10%
+Атака +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MANGOSTEEN_1]
 聚能山竹成长装扮
@@ -56852,7 +56839,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 菜问万圣节装扮
 
 [NEW_AVATAR_DESCRIPTION_BONKCHOY_3]
-攻击力增加20%
+Атака +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SUNFLOWER_3]
 向日葵万圣节装扮
@@ -56864,7 +56851,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 苹果迫击炮成长装扮
 
 [NEW_AVATAR_DESCRIPTION_APPLEMORTAR_2]
-攻击速度增加10%
+Скорость атаки +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SUNFLOWER_4]
 向日葵圣诞节装扮
@@ -56882,7 +56869,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 激光皇冠花圣诞装扮
 
 [NEW_AVATAR_DESCRIPTION_CROWNFLOWER_1]
-植物攻击力增加10%
+Атака растения +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_TURKEYPULT_1]
 火鸡投手圣诞节装扮
@@ -56924,7 +56911,7 @@ K、神器材料礼包：购买礼包获得^FF0000^ 时空能量罐*20^oldclr^�
 爆炸桔梗圣诞节装扮
 
 [NEW_AVATAR_DESCRIPTION_BOOMFLOWER_1]
-阳光消耗减少50
+Стоимость в солнце −50
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PHATBEET_1]
 DJ甜菜兔年装扮
@@ -56960,13 +56947,13 @@ DJ甜菜兔年装扮
 芦藜药师成长装扮
 
 [NEW_AVATAR_DESCRIPTION_CONVALLARIACHEMIST_1]
-植物攻击力增加10%
+Атака растения +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BEARBERRY_2]
 熊果臼炮成长装扮
 
 [NEW_AVATAR_DESCRIPTION_BEARBERRY_2]
-攻击速度增加10%
+Скорость атаки +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_DRAFTODIL_1]
 气流水仙花成长装扮
@@ -56975,7 +56962,7 @@ DJ甜菜兔年装扮
 攻击速度增加10%
 
 [NEW_AVATAR_DESCRIPTION_CROWNFLOWER_2]
-种植冷却缩短15%
+Откат посадки −15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CROWNFLOWER_2]
 皇冠花成长礼包装扮
@@ -56984,13 +56971,13 @@ DJ甜菜兔年装扮
 苹果迫击炮超级装扮
 
 [NEW_AVATAR_DESCRIPTION_APPLEMORTAR_4]
-攻击速度增加30%
+Скорость атаки +30%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_COBCANNON_2]
 玉米加农炮怀旧装扮
 
 [NEW_AVATAR_DESCRIPTION_COBCANNON_2]
-休息时间降低10%
+Время отдыха −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WIREGELSEMIUM_3]
 电击钩吻风车装扮
@@ -57020,7 +57007,7 @@ DJ甜菜兔年装扮
 保龄泡泡红鼻子装扮
 
 [NEW_AVATAR_DESCRIPTION_BOWLINGBULB_1]
-攻击力增加10%
+Атака +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ICEWEED_2]
 寒冰地刺围巾装扮
@@ -57050,7 +57037,7 @@ DJ甜菜兔年装扮
 歌手甜心蛋糕装扮
 
 [NEW_AVATAR_DESCRIPTION_BIRTHSUNFLOWER_4]
-光环加成效果提升10%
+Эффект ауры +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_TWINSUNFLOWER_3]
 鬼火-紫星装扮
@@ -57062,7 +57049,7 @@ DJ甜菜兔年装扮
 芦荟医师财运亨通装扮
 
 [NEW_AVATAR_DESCRIPTION_ALOES_4]
-攻击力提升效果增加20%
+Эффект усиления атаки +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ALOES_5]
 财运亨通-梦境装扮
@@ -57080,7 +57067,7 @@ DJ甜菜兔年装扮
 球果训练家绣球装扮
 
 [NEW_AVATAR_DESCRIPTION_ANIMNUTS_2]
-阳光消耗减少25
+Стоимость в солнце −25
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ICYCURRANT_1]
 寒冰醋栗护目镜装扮
@@ -57110,7 +57097,7 @@ DJ甜菜兔年装扮
 蒲公英蝴蝶结装扮
 
 [NEW_AVATAR_DESCRIPTION_DANDELION_1]
-攻击速度提升10%
+Скорость атаки +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_POKRA_2]
 尖刺秋葵大冬被装扮
@@ -57129,7 +57116,7 @@ DJ甜菜兔年装扮
 黑法师魔法书装扮
 
 [NEW_AVATAR_DESCRIPTION_AEONIUM_2]
-放逐持续伤害增加10%
+Длительный урон от изгнания +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_DOOMSHROOM_2]
 毁灭菇勇武将军装扮
@@ -57141,9 +57128,9 @@ DJ甜菜兔年装扮
 球果森林之子装扮
 
 [NEW_AVATAR_DESCRIPTION_ANIMNUTS_3]
-恐龙：吞咽时间减少2秒
-水母：粉色水母概率提升10%
-幽林马：休息时间减少1.5秒
+Динозавр: глотает на 2 секунды быстрее
+Медуза: шанс розовой медузы +10%
+Лесной конь: отдых на 1,5 секунды короче
 
 [NEW_AVATAR_SHORT_DESCRIPTION_POISONPEASHOOTER_2]
 毒液豌豆潮流小帽装扮
@@ -57155,13 +57142,13 @@ DJ甜菜兔年装扮
 盒子草礼炮太阳伞装扮
 
 [NEW_AVATAR_DESCRIPTION_ACTINOSTEMMA_1]
-攻击冷却时间减少10%
+Перезарядка атаки −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_COTTONYETI_1]
 棉小雪洋帽装扮
 
 [NEW_AVATAR_DESCRIPTION_COTTONYETI_1]
-阳光消耗减少25
+Стоимость в солнце −25
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ELECTRICBLUEBERRY_2]
 电击蓝莓学士帽装扮
@@ -57240,7 +57227,7 @@ DJ甜菜兔年装扮
 种植冷却减少10%
 
 [NEW_AVATAR_DESCRIPTION_BEANCHEMIST_1]
-休息时间减少10%
+Время отдыха −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_LIGHTNINGREED_3]
 闪电芦苇麦克风装扮
@@ -57253,7 +57240,7 @@ DJ甜菜兔年装扮
 激光皇冠花暮隐魂灯装扮
 
 [NEW_AVATAR_DESCRIPTION_CROWNFLOWER_4]
-攻击力提升40%
+Атака +40%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SUNFLOWER_6]
 向日葵萌映心梦装扮
@@ -57337,7 +57324,7 @@ DJ甜菜兔年装扮
 祥云飞莲蝴蝶结装扮
 
 [NEW_AVATAR_DESCRIPTION_APSARLOTUS_1]
-种植冷却减少10%
+Откат посадки −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_RIFLEBAMBOO_1]
 突击竹兵路障装扮
@@ -57691,7 +57678,7 @@ BOSS发现了你的踪迹，
 Мешок растений
 
 [MAT_RICHMAN_COIN]
-剧院硬币
+Театральная монета
 
 [DANGERROOM_SELECT_INFO]
 已选择植物：{NUMBER_1}/{NUMBER_2}
@@ -59345,22 +59332,22 @@ Would you like to purchase a Security Gourd to push zombies back and add 30 seco
 Подробнее
 
 [MAT_ARTIFACT_BLESS_NORMAL]
-普通祝福券
+Обычное благословение
 
 [MAT_ARTIFACT_BLESS_ADVANCE]
-高级祝福券
+Улучшенное благословение
 
 [MAT_ARTIFACT_BLESS_NORMAL_USE]
-用于神器普通祝福
+Для обычного благословения артефакта
 
 [MAT_ARTIFACT_BLESS_NORMAL_GOT_WAY]
-回忆之旅商店彩色蜗牛币兑换
+Обмен на цветные улиточные монеты в магазине Путешествия в прошлое
 
 [MAT_ARTIFACT_BLESS_ADVANCE_USE]
-用于神器高级祝福
+Для улучшенного благословения артефакта
 
 [MAT_ARTIFACT_BLESS_ADVANCE_GOT_WAY]
-神器商店礼包购买获得
+Покупка наборов в магазине артефактов
 
 [MAT_AVATAR_TICKET]
 Талон на костюм
@@ -61785,41 +61772,41 @@ QQ公众号 4008932088。
 是否确认部署保险栏中的植物？
 
 [MONTHLY_CARD_SPECIAL_TITLE]
-月卡特惠
+Месячная карта со скидкой
 
 [GOTO_MONTYLY_CARD]
 前往月卡
 
 [MONTHLY_CARD_SPECIAL_TIPS_TITLE]
-特惠说明
+Об акции
 
 [MONTHLY_CARD_SPECIAL_TIPS]
-1.本次月卡特惠活动，购买的月卡级别为超级特权卡
-2.本次购买的所有档位天数将直接累加到当前超级特权卡上
+1. В этой акции продаётся карта суперпривилегий
+2. Дни всех купленных вариантов прибавятся к вашей текущей карте суперпривилегий
 
 [MONTHLY_CARD_DAY_TRAIL]
-{NUM} 天体验权
+Пробный доступ: {NUM} дн.
 
 [MONTHLY_CARD_BUY_TIMES]
-限购 ^FF0000^{NUM}^oldclr^ 次
+Лимит: ^FF0000^{NUM}^oldclr^ раз
 
 [MONTHLY_CARD_FREE_BUY]
 Бесплатно
 
 [MONTHLY_CARD_PRICE]
-{NUM}元
+{NUM} юаней
 
 [MONTHLY_CARD_ORIGINAL_PRICE0]
-^FF0000^ 0元^oldclr^
+^FF0000^ 0 юаней^oldclr^
 
 [MONTHLY_CARD_ORIGINAL_PRICE1]
-^FF0000^ 12.5元^oldclr^
+^FF0000^ 12.5 юаня^oldclr^
 
 [MONTHLY_CARD_ORIGINAL_PRICE2]
-^FF0000^ 50元^oldclr^
+^FF0000^ 50 юаней^oldclr^
 
 [MONTHLY_CARD_ORIGINAL_PRICE3]
-^FF0000^ 150元^oldclr^
+^FF0000^ 150 юаней^oldclr^
 
 [MONTHLY_CARD_LINE]
 ^FF0000^ ——— ^oldclr^
@@ -62121,64 +62108,64 @@ VIP福利
 Есть: {NUMS}
 
 [MAT_NUTRIENT_4_USE]
-四阶植物升至五阶的材料
+Материал для повышения растения с 4-го до 5-го ранга
 
 [MAT_NUTRIENT_4_GOT_WAY]
-无尽商店、限时礼包
+Бесконечный магазин, ограниченные наборы
 
 [MAT_NUTRIENT_3_USE]
-四阶植物升至五阶的材料
+Материал для повышения растения с 4-го до 5-го ранга
 
 [MAT_NUTRIENT_3_GOT_WAY]
-无尽商店、限时礼包
+Бесконечный магазин, ограниченные наборы
 
 [MAT_NUTRIENT_2_USE]
-四阶植物升至五阶的材料
+Материал для повышения растения с 4-го до 5-го ранга
 
 [MAT_NUTRIENT_2_GOT_WAY]
-无尽商店、限时礼包
+Бесконечный магазин, ограниченные наборы
 
 [MAT_NUTRIENT_1_USE]
-四阶植物升至五阶的材料
+Материал для повышения растения с 4-го до 5-го ранга
 
 [MAT_NUTRIENT_1_GOT_WAY]
-无尽商店、限时礼包
+Бесконечный магазин, ограниченные наборы
 
 [MAT_NUTRIENT_0_USE]
-四阶植物升至五阶的材料
+Материал для повышения растения с 4-го до 5-го ранга
 
 [MAT_NUTRIENT_0_GOT_WAY]
-无尽商店、限时礼包
+Бесконечный магазин, ограниченные наборы
 
 [MAT_PLANT_LEVELUP_BOOK_USE]
-植物在升至2-4阶段的任意一次过程中，使用进阶书，在不消耗金币及植物碎片的情况下，即可升一阶。注意：在4阶升5阶时不可使用
+При любом повышении растения со 2-го по 4-й ранг книга ранга поднимает его на ранг без затрат монет и фрагментов. Внимание: для повышения с 4-го на 5-й ранг не используется
 
 [MAT_PLANT_LEVELUP_BOOK_GOT_WAY]
-戴夫的神秘宝藏
+Тайная сокровищница Дэйва
 
 [MAT_SPACE_TIME_CRYSTAL_USE]
-强化超级挂件的材料
+Материал для усиления супераксессуаров
 
 [MAT_SPACE_TIME_CRYSTAL_GOT_WAY]
-潘妮追击商店
+Магазин Погони Пенни
 
 [MAT_SPACE_TIME_DUST_USE]
-强化超级挂件的材料
+Материал для усиления супераксессуаров
 
 [MAT_SPACE_TIME_DUST_GOT_WAY]
-潘妮追击商店
+Магазин Погони Пенни
 
 [MAT_ZMATCH_TICKET_USE]
-用于在超Z联赛商店兑换物品
+Для обмена в магазине Арены
 
 [MAT_ZMATCH_TICKET_GOT_WAY]
-Z联赛结算奖励
+Награды по итогам Арены
 
 [MAT_RIFT_COIN_USE]
-用于在潘妮追击商店兑换物品
+Для обмена в магазине Погони Пенни
 
 [MAT_RIFT_COIN_GOT_WAY]
-潘妮追击玩法奖励
+Награда режима «Погоня Пенни»
 
 [MAT_SECRET_GACHA_TICKET_USE]
 Для призыва сокровищ Пенни
@@ -62187,58 +62174,58 @@ Z联赛结算奖励
 Набор за первое пополнение
 
 [MAT_LIMITLOTTERY_CRYSTAL_USE]
-用于限时夺宝抽奖
+Для лотереи «Охота за сокровищами»
 
 [MAT_LIMITLOTTERY_CRYSTAL_GOT_WAY]
 Купить набор
 
 [MAT_LIMITLOTTERY_CUP_USE]
-用于在限时夺宝商店兑换物品
+Для обмена в магазине «Охоты за сокровищами»
 
 [MAT_LIMITLOTTERY_CUP_GOT_WAY]
-限时夺宝抽奖
+Лотерея «Охота за сокровищами»
 
 [MAT_RICHMAN_COIN_USE]
-用于在复兴大剧院商店兑换物品
+Для обмена в магазине «Большого театра»
 
 [MAT_RICHMAN_COIN_GOT_WAY]
-文艺大剧院活动奖励
+Награда события «Большой театр»
 
 [MAT_RENAISSANCE_CHALLENGE_STATUE_USE]
-用于植物挑战挑战活动兑换物品
+Для обмена в событии «Испытание растений»
 
 [MAT_RENAISSANCE_CHALLENGE_STATUE_GOT_WAY]
-植物挑战挑战活动奖励
+Награда события «Испытание растений»
 
 [MAT_RENAISSANCE_CHALLENGE_STATUE_1_USE]
-用于植物挑战活动兑换物品
+Для обмена в событии «Испытание растений»
 
 [MAT_RENAISSANCE_CHALLENGE_STATUE_1_GOT_WAY]
-植物挑战活动奖励
+Награда события «Испытание растений»
 
 [MAT_BOSSRUSH_CRYSTAL_BLUE_USE]
-用于挑战僵博活动抽奖
+Для лотереи события «Вызов Зомбоссу»
 
 [MAT_BOSSRUSH_CRYSTAL_BLUE_GOT_WAY]
-挑战僵博活动奖励
+Награда события «Вызов Зомбоссу»
 
 [MAT_ARTIFACT_VIAL_USE]
-强化神器的材料
+Материал для усиления артефакта
 
 [MAT_ARTIFACT_VIAL_GOT_WAY]
-潘妮追击商店，神器礼包购买
+Магазин Погони Пенни, наборы артефактов
 
 [MAT_ARTIFACT_CUBE_USE]
-神器突破的材料
+Материал для прорыва артефакта
 
 [MAT_ARTIFACT_CUBE_GOT_WAY]
-潘妮追击商店，神器礼包购买
+Магазин Погони Пенни, наборы артефактов
 
 [MAT_CALLOFWISH_TICKET_USE]
-用于心愿召唤
+Для призыва желаний
 
 [MAT_CALLOFWISH_TICKET_GOT_WAY]
-心愿召唤活动
+Событие «Призыв желаний»
 
 [PRODUCT_CALLOFWISH_LIMIT_30]
 购买初级特惠礼包
@@ -63599,13 +63586,13 @@ ca=对我通关很有帮助|娱乐性大于实用性|整体偏弱或有副作用
 2. Монеты игрока даются за игру на уровнях: если играть дольше 30 секунд, на уровне или на экране итогов вы получите 6 монет, не больше 30 в день.
 
 [MAT_PVZ1MODE_COIN_NOT_ENOUGH]
-蜗牛币不足
+Не хватает улиточных монет
 
 [MAT_ZENGARDEN_COIN_NOT_ENOUGH]
-花园币不足
+Не хватает садовых монет
 
 [MAT_PVZ2_UNCHARTED_MODE_COIN_NOT_ENOUGH]
-货币数量不足
+Не хватает валюты
 
 [CUSTOM_LEVEL_COIN2_NOT_ENOUGH]
 创作币不足
@@ -63614,10 +63601,10 @@ ca=对我通关很有帮助|娱乐性大于实用性|整体偏弱或有副作用
 游玩币不足
 
 [MAT_CUSTOMLEVEL_CREATE_COIN]
-创作币
+Монета творца
 
 [MAT_CUSTOMLEVEL_PLAY_COIN]
-游玩币
+Игровая монета
 
 [MEMORIESSUNFLOWER]
 赛季限定向日葵
@@ -64771,10 +64758,10 @@ x{NUM} 开始
 С Удобрением испытание не пройти. Использовать?
 
 [MAT_PVZ1MODE_COIN]
-金蜗牛币
+Золотая улиточная монета
 
 [MAT_PVZ1MODE_COIN_HARD]
-彩蜗牛币
+Цветная улиточная монета
 
 [GACHA_AGAIN_10_TIMES_NEW]
 {NUMBER}再抽10次
@@ -64796,16 +64783,16 @@ x{NUM} 开始
 7.奖杯可用于在奖杯商店内兑换指定的3阶植物。同一个植物仅兑换一次。
 
 [MAT_PVZ1MODE_COIN_USE]
-用于回忆之旅商店
+Для магазина Путешествия в прошлое
 
 [MAT_PVZ1MODE_COIN_GOT_WAY]
-回忆之旅活动
+Событие «Путешествие в прошлое»
 
 [MAT_PVZ1MODE_COIN_HARD_USE]
-用于回忆之旅商店
+Для магазина Путешествия в прошлое
 
 [MAT_PVZ1MODE_COIN_HARD_GOT_WAY]
-回忆之旅活动
+Событие «Путешествие в прошлое»
 
 [PVZ1MODE]
 回忆之旅
@@ -72840,7 +72827,7 @@ NO41平行宇宙秘境说明
 课堂商店
 
 [MAT_PENNY_CLASSROOM_COIN]
-课堂积分
+Очки урока
 
 [PENNY_CLASSROOM_TIPS]
 1.通关潘妮课堂内的课程后，可以获得课堂积分，在积分商店中兑换奖励。
@@ -73719,7 +73706,7 @@ ca=大招能用金箍棒把僵尸砸进地里|提升大招高能激光的伤害|
 是否花费 {NUMS} 课堂币购买？
 
 [MAT_PENNY_CLASSROOM_COIN_NOT_ENOUGH]
-课堂币不足
+Не хватает монет урока
 
 [PENNY_CLASS_LEVEL1]
 初级训练 - 原始向日葵
@@ -74007,16 +73994,16 @@ ca=大招能用金箍棒把僵尸砸进地里|提升大招高能激光的伤害|
 最高记录： {NUMS} / 100
 
 [MAT_NO42_UNIVERSE_NORMAL_COIN]
-普通币
+Обычная монета
 
 [MAT_NO42_UNIVERSE_HARD_COIN]
-困难币
+Сложная монета
 
 [MAT_NO42_UNIVERSE_BASIC_SUN1]
-强化阳光
+Усиленное солнце
 
 [MAT_NO42_UNIVERSE_BASIC_SUN2]
-强化阳光
+Усиленное солнце
 
 [PVZ2_UNCHARTED_CHALLENGE_TITLE]
 挑战目标
@@ -76861,16 +76848,16 @@ MC Зом-Би
 Алмазы
 
 [MAT_NEW_PVP_PURPLE_GOLD_COIN]
-紫晶币
+Аметистовая монета
 
 [MAT_NEW_PVP_PURPLE_GOLD_COIN_NOT_ENOUGH]
-紫晶币不足
+Не хватает аметистовых монет
 
 [MAT_NEW_PVP_PURPLE_GOLD_COIN_USE]
-在双人对决商店中兑换商品
+Для обмена в магазине дуэлей вдвоём
 
 [MAT_NEW_PVP_PURPLE_GOLD_COIN_GOT_WAY]
-开启双人对决中的宝箱获得
+Сундуки в дуэлях вдвоём
 
 [PRODUCT_NEW_PVP_CHEST_3]
 赛季普通宝箱
@@ -77627,28 +77614,28 @@ FPS：{NUM}
 限购次数 : {NUM1} / {NUM2}
 
 [MAT_CORNUCOPIA_TICKET_NOT_ENOUGH]
-幸运金币不足
+Не хватает монет удачи
 
 [MAT_CORNUCOPIA_EMBLEM_NOT_ENOUGH]
-兑换徽章不足
+Не хватает значков обмена
 
 [MAT_CORNUCOPIA_TICKET]
-幸运金币
+Монета удачи
 
 [MAT_CORNUCOPIA_EMBLEM]
-兑换徽章
+Значок обмена
 
 [MAT_CORNUCOPIA_TICKET_USE]
-用于聚宝盆抽奖
+Для лотереи «Рога изобилия»
 
 [MAT_CORNUCOPIA_TICKET_GOT_WAY]
-聚宝盆特惠礼包获取，聚宝盆定时气泡产出
+Выгодные наборы «Рога изобилия» и пузыри, которые он выпускает по времени
 
 [MAT_CORNUCOPIA_EMBLEM_USE]
-用于兑换商店兑换奖励
+Для обмена в магазине
 
 [MAT_CORNUCOPIA_EMBLEM_GOT_WAY]
-聚宝盆抽奖
+Лотерея «Рога изобилия»
 
 [CORNUCOPIA_BONUS_DETAIL_PLANT]
 Растения
@@ -77726,7 +77713,7 @@ FPS：{NUM}
 幸运大奖
 
 [MAT_CORNUCOPIA_EMBLEM_MUST]
-兑换徽章（必得）
+Значок обмена (гарантированно)
 
 [CORNUCOPIA_GRADE_TASK_NAME_1_1]
 每日登录
@@ -84506,13 +84493,13 @@ FPS：{NUM}
 
 
 [MAT_PARTY_ASSIST_TICKET]
-派对助力券
+Талон поддержки вечеринки
 
 [MAT_PARTY_ASSIST_TICKET_USE]
-派对助力活动中用于抽奖
+Для лотереи события «Поддержка вечеринки»
 
 [MAT_PARTY_ASSIST_TICKET_GOT_WAY]
-派对助力活动商店购买
+Покупка в магазине события «Поддержка вечеринки»
 
 [PARTY_ASSIST_EVENT_LIMITED]
 活动限定
@@ -84664,16 +84651,16 @@ FPS：{NUM}
 已在小队中，不符合填写条件
 
 [MAT_TOURISM_OCTOBER]
-友谊币
+Монета дружбы
 
 [TOURISM_OCTOBER_TIME]
 活动剩余时间
 
 [MAT_TOURISM_OCTOBER_USE]
-用于在一月同游活动兑换商店兑换奖励
+Для обмена в магазине события «Январь вместе»
 
 [MAT_TOURISM_OCTOBER_GOT_WAY]
-一月同游完成组队任务获得
+Командные задания события «Январь вместе»
 
 [TOURISM_OCTOBER_OK]
 已同意进组
@@ -85026,40 +85013,40 @@ FPS：{NUM}
 斯巴达竹成长礼包装扮
 
 [NEW_AVATAR_DESCRIPTION_1]
-种植冷却减少10%
+Откат посадки −10%
 
 [NEW_AVATAR_DESCRIPTION_2]
-攻击速度增加10%
+Скорость атаки +10%
 
 [NEW_AVATAR_DESCRIPTION_3]
-植物攻击力增加20%
+Атака растения +20%
 
 [NEW_AVATAR_DESCRIPTION_4]
-降低阳光消耗25
+Стоимость в солнце −25
 
 [NEW_AVATAR_DESCRIPTION_5]
-种植冷却缩短10%
+Откат посадки −10%
 
 [NEW_AVATAR_DESCRIPTION_6]
-闪电伤害增加20%
+Урон молнией +20%
 
 [NEW_AVATAR_DESCRIPTION_7]
-休息时间减少10%
+Время отдыха −10%
 
 [NEW_AVATAR_DESCRIPTION_8]
-降低阳光消耗20
+Стоимость в солнце −20
 
 [NEW_AVATAR_DESCRIPTION_9]
-植物攻击力增加15%
+Атака растения +15%
 
 [NEW_AVATAR_DESCRIPTION_10]
-种植冷却减少20%
+Откат посадки −20%
 
 [NEW_AVATAR_DESCRIPTION_11]
-降低阳光消耗30
+Стоимость в солнце −30
 
 [NEW_AVATAR_DESCRIPTION_2]
-攻击速度增加10%
+Скорость атаки +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SNAPDRAGON_4]
 火龙草龙年装扮
@@ -85259,7 +85246,7 @@ FPS：{NUM}
 泡泡姬珊瑚促销装扮
 
 [NEW_AVATAR_DESCRIPTION_BUBBLECORAL_2]
-攻击间隔减少20%
+Интервал атаки −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_POISONPEASHOOTER_1]
 毒液豌豆鸟嘴面具装扮
@@ -85289,13 +85276,13 @@ FPS：{NUM}
 海神草眼镜装扮
 
 [NEW_AVATAR_DESCRIPTION_AQUAWEED_2]
-攻击力提升10%
+Атака +10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ANIMNUTS_1]
 球果训练家茶壶装扮
 
 [NEW_AVATAR_DESCRIPTION_ANIMNUTS_1]
-阳光消耗减少50
+Стоимость в солнце −50
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WALLNUT_3]
 坚果螃蟹腿装扮
@@ -85373,7 +85360,7 @@ FPS：{NUM}
 黑法师光环装扮
 
 [NEW_AVATAR_DESCRIPTION_AEONIUM_1]
-攻击休息时间减少10%
+Отдых между атаками −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_GLACIERSHROOM_2]
 冰川菇断魂魔剑装扮
@@ -85409,7 +85396,7 @@ FPS：{NUM}
 大力花菜拳套装扮
 
 [NEW_AVATAR_DESCRIPTION_BROCCOLI_1]
-生命值提升15%
+Здоровье +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_HYDROCOTYLEDRUMMER_3]
 铜钱草鼓手摇滚装扮
@@ -85433,7 +85420,7 @@ FPS：{NUM}
 刺眼花艺伎折扇装扮
 
 [NEW_AVATAR_DESCRIPTION_BOOPHONEGEISHA_1]
-攻击力提升20%
+Атака +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ESCAPEROOT_3]
 逃脱树根骑士套装装扮
@@ -85445,7 +85432,7 @@ FPS：{NUM}
 海神草潜水镜装扮
 
 [NEW_AVATAR_DESCRIPTION_AQUAWEED_3]
-攻击速度提升15%
+Скорость атаки +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PEAVINE_1]
 豌豆藤蔓缠云青龙装扮
@@ -85487,7 +85474,7 @@ FPS：{NUM}
 深渊海葵喇叭嘴装扮
 
 [NEW_AVATAR_DESCRIPTION_CTHULHUACTINIA_2]
-种植冷却缩短15%
+Откат посадки −15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_HATMUSHROOM_1]
 疯帽菇魔术兔帽装扮
@@ -85505,7 +85492,7 @@ FPS：{NUM}
 宇宙豌豆超能披风装扮
 
 [NEW_AVATAR_DESCRIPTION_COSMICPEA_1]
-阳光消耗减少15
+Стоимость в солнце −15
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MANGOFIER_1]
 聚焦芒果照相机装扮
@@ -85547,7 +85534,7 @@ FPS：{NUM}
 樱桃炸弹安全帽装扮
 
 [NEW_AVATAR_DESCRIPTION_CHERRY_BOMB_1]
-攻击力提升15%
+Атака +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_POWERLILY_2]
 能量花红眼镜装扮
@@ -85601,13 +85588,13 @@ FPS：{NUM}
 芦荟医师DJ装扮
 
 [NEW_AVATAR_DESCRIPTION_ALOES_3]
-休息时间减少10%
+Время отдыха −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_COLDSNAPDRAGON_3]
 冰龙草探险家装扮
 
 [NEW_AVATAR_DESCRIPTION_COLDSNAPDRAGON_3]
-阳光消耗降低25
+Стоимость в солнце −25
 
 [NEW_AVATAR_SHORT_DESCRIPTION_ICEWEED_1]
 寒冰地刺恶魔角装扮
@@ -85619,13 +85606,13 @@ FPS：{NUM}
 全息狂潮
 
 [NEW_AVATAR_DESCRIPTION_BONKCHOY_4]
-种植冷却缩短30%
+Откат посадки −30%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CACTUS_2]
 深海之影
 
 [NEW_AVATAR_DESCRIPTION_CACTUS_2]
-第一次在缩地状态使用能量豆时，第一波散射尖刺数量翻倍
+При первом удобрении в режиме «Сжатие земли» шипов в первой волне вдвое больше
 
 [NEW_AVATAR_SHORT_DESCRIPTION_SPLITPEA_2]
 双向豌豆小红帽装扮
@@ -85679,7 +85666,7 @@ FPS：{NUM}
 泡泡姬珊瑚公主装扮
 
 [NEW_AVATAR_DESCRIPTION_BUBBLECORAL_3]
-阳光消耗减少50
+Стоимость в солнце −50
 
 [NEW_AVATAR_SHORT_DESCRIPTION_DUCKPEAR_1]
 鸭梨椰子壳装扮
@@ -85727,7 +85714,7 @@ FPS：{NUM}
 芦笋战机莫西干装扮
 
 [NEW_AVATAR_DESCRIPTION_ASPARAGUS_1]
-休息时间减少20%
+Время отдыха −20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_PEANUT_1]
 花生射手三位一体装扮
@@ -85757,13 +85744,13 @@ FPS：{NUM}
 超能花菜敦煌装扮
 
 [NEW_AVATAR_DESCRIPTION_CAULIPOWER_1]
-阳光消耗减少25
+Стоимость в солнце −25
 
 [NEW_AVATAR_SHORT_DESCRIPTION_CACTUS_3]
 仙人掌敦煌装扮
 
 [NEW_AVATAR_DESCRIPTION_CACTUS_3]
-攻击力提升15%
+Атака +15%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_GUARDSHROOM_3]
 守卫菇猎魔牛仔装扮
@@ -85841,7 +85828,7 @@ FPS：{NUM}
 豌豆药剂师红眼镜装扮
 
 [NEW_AVATAR_DESCRIPTION_BEANCHEMIST_1]
-休息时间减少10%
+Время отдыха −10%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_WHITEMELON _1]
 白瓜相扑手小书包装扮
@@ -85941,31 +85928,31 @@ FPS：{NUM}
 超级礼包盒
 
 [MAT_PENNY_GIFT_TOKEN]
-潘妮金币
+Монета Пенни
 
 [MAT_PENNY_GIFT_TOKEN_USE]
-用于潘妮未来礼盒购买道具
+Для покупок в «Подарках будущего Пенни»
 
 [MAT_PENNY_GIFT_TOKEN_GOT_WAY]
-潘妮未来礼盒中购买金币礼包获得
+Покупка наборов монет в «Подарках будущего Пенни»
 
 [MAT_FUTURE_GIFT_TOKEN]
-潘妮金币
+Монета Пенни
 
 [MAT_FUTURE_GIFT_TOKEN_USE]
-用于潘妮未来礼盒购买道具
+Для покупок в «Подарках будущего Пенни»
 
 [MAT_FUTURE_GIFT_TOKEN_GOT_WAY]
-潘妮未来礼盒中购买金币礼包获得
+Покупка наборов монет в «Подарках будущего Пенни»
 
 [MAT_LUCKYCHEST]
-幸运宝箱第十期
+Сундук удачи, выпуск 10
 
 [MAT_LUCKYCHEST_USE]
-开启幸运宝箱后可以随机获取丰厚奖励，仅可在2026年12月23日-2027年2月16日使用
+Откройте сундук удачи и получите случайные щедрые награды. Можно использовать только с 23 декабря 2026 по 16 февраля 2027
 
 [MAT_LUCKYCHEST_GOT_WAY]
-幸运宝藏活动获取、每周特惠礼包购买获取
+Событие «Сокровища удачи», покупка еженедельных выгодных наборов
 
 [NFS_LINKAGE_TAB1]
 日常签到
@@ -86093,25 +86080,25 @@ FPS：{NUM}
 飞车大作战
 
 [MAT_NFSLINKAGE_TICKET_10]
-庆典气球
+Праздничный шар
 
 [MAT_NFSLINKAGE_TICKET_9]
-椰球饮
+Кокосовый напиток
 
 [MAT_NFSLINKAGE_TICKET_8]
-金云铢
+Золотая облачная монета
 
 [MAT_NFSLINKAGE_TICKET_7]
-金元宝
+Золотой слиток
 
 [MAT_NFSLINKAGE_TICKET_6]
-拐杖糖
+Леденцовая трость
 
 [MAT_NFSLINKAGE_TICKET_5]
-石头
+Камень
 
 [MAT_NFSLINKAGE_TICKET_4]
-齿轮
+Шестерёнка
 
 [ACTIVITY_NFSLINKAGE_REASURE_SHORT_DESCRIPTION_10]
 活动期间内，玩家可以登录领取14天超值奖励，完成活动任务可获得庆典气球，在兑换商店可消耗庆典气球换取超值奖励哦！
@@ -86320,7 +86307,7 @@ FPS：{NUM}
 激光皇冠花女王装扮
 
 [NEW_AVATAR_DESCRIPTION_CROWNFLOWER_3]
-降低阳光消耗30点
+Стоимость в солнце −30
 
 [NEW_AVATAR_SHORT_DESCRIPTION_MULBERRY_3]
 桑葚爆破手海盗装扮
@@ -86404,7 +86391,7 @@ FPS：{NUM}
 牛蒡击球手牛魔王装扮
 
 [NEW_AVATAR_DESCRIPTION_BURDOCKBATTER_3]
-阳光消耗降低25点
+Стоимость в солнце −25
 
 [NEW_AVATAR_SHORT_DESCRIPTION_GLUTTONYDRAGON_3]
 小白龙装扮
@@ -86446,13 +86433,13 @@ FPS：{NUM}
 熊果臼炮沙僧装扮
 
 [NEW_AVATAR_DESCRIPTION_BEARBERRY_3]
-攻击力增加20%
+Атака +20%
 
 [NEW_AVATAR_SHORT_DESCRIPTION_BUBBLECORAL_1]
 泡泡姬珊瑚成长装扮
 
 [NEW_AVATAR_DESCRIPTION_BUBBLECORAL_1]
-攻击力增加15%
+Атака +15%
 
 [PLAYERS_TRIP_TO_PLANTWARS]
 {PLAYER}的僵局逃脱行动！
@@ -86788,10 +86775,10 @@ FPS：{NUM}
 参与活动玩具奇妙夜获得
 
 [MONTHLY_POINT_HEAD_ID_25694]
-成长礼包
+Набор роста
 
 [MONTHLY_POINT_HEAD_DES_ID_25694]
-通过成长礼包获得
+Получено из набора роста
 
 [ACTIVITY_NEW_AUTUMN_HARVEST_TIPS]
 钻石瓜分说明
@@ -86809,7 +86796,7 @@ FPS：{NUM}
 农场大作战
 
 [MAT_AUTUMN_HARVEST_SUPERCORN]
-超级玉米
+Суперкукуруза
 
 [AUTUMN_HARVEST_SUPERCORN_EXCHANGE_CONFIRM]
 确认使用超级玉米进行兑换
@@ -86860,25 +86847,25 @@ FPS：{NUM}
 再抽取{NUMS}次内必得自选奖励，{NUMS_2}次内必得超级玉米
 
 [MAT_AUTUMN_HARVEST_TICKET]
-农场金币
+Фермерская монета
 
 [MAT_AUTUMN_HARVEST_TICKET_USE]
-用于在农场大作战中抽取奖励
+Для лотереи «Битвы на ферме»
 
 [MAT_AUTUMN_HARVEST_TICKET_GOT_WAY]
-农场大作战礼包商店购买获得
+Покупка в магазине наборов «Битвы на ферме»
 
 [MAT_AUTUMN_HARVEST_TICKET_NOT_ENOUGH]
-农场金币不足
+Не хватает фермерских монет
 
 [MAT_AUTUMN_HARVEST_SUPERCORN]
-超级玉米
+Суперкукуруза
 
 [MAT_AUTUMN_HARVEST_SUPERCORN_USE]
-用于在农场大作战兑换商店兑换奖励
+Для обмена в магазине «Битвы на ферме»
 
 [MAT_AUTUMN_HARVEST_SUPERCORN_GOT_WAY]
-农场大作战中抽取获得
+Лотерея «Битвы на ферме»
 
 [AUTUMN_HARVEST_GACHA_CONFIRM]
 是否花费 {NUMS} 农场金币？
@@ -87067,44 +87054,40 @@ FPS：{NUM}
 
 
 [MAT_TOY_PARTS_1]
-青之逆鳞
+Чешуя дракона
 
 [MAT_TOY_PARTS_1_USE]
-在青龙鸣境活动青鳞商店中兑换奖励
+Для обмена в магазине чешуи события «Зов Лазурного дракона»
 
 [MAT_TOY_PARTS_1_GOT_WAY]
-在青龙鸣境活动中通过抽取获得
+Лотерея события «Зов Лазурного дракона»
 
 [MAT_TOY_CLOCKWORK_1]
-青鳞币
+Лазурная чешуйка
 
 [MAT_TOY_CLOCKWORK_1_USE]
-在青龙鸣境活动中抽奖消耗的道具
+Тратится на лотерею события «Зов Лазурного дракона»
 
 [MAT_TOY_CLOCKWORK_1_GOT_WAY]
-在青龙鸣境活动礼包商店中购买获得
-
-
+Покупка в магазине наборов события «Зов Лазурного дракона»
 
 [MAT_TOY_PARTS_2]
-青之逆鳞
+Чешуя дракона
 
 [MAT_TOY_PARTS_2_USE]
-在青龙鸣境活动青鳞商店中兑换奖励
+Для обмена в магазине чешуи события «Зов Лазурного дракона»
 
 [MAT_TOY_PARTS_2_GOT_WAY]
-在青龙鸣境活动中通过抽取获得
+Лотерея события «Зов Лазурного дракона»
 
 [MAT_TOY_CLOCKWORK_2]
-青鳞币
+Лазурная чешуйка
 
 [MAT_TOY_CLOCKWORK_2_USE]
-在青龙鸣境活动中抽奖消耗的道具
+Тратится на лотерею события «Зов Лазурного дракона»
 
 [MAT_TOY_CLOCKWORK_2_GOT_WAY]
-在青龙鸣境活动礼包商店中购买获得
-
-
+Покупка в магазине наборов события «Зов Лазурного дракона»
 
 [TOY_NIGHT_EXPIRED]
 青龙鸣境过期奖励
@@ -87234,7 +87217,7 @@ FPS：{NUM}
 {PLAYER}的趣味竞赛
 
 [MAT_MINIGAME_COIN]
-强化能量
+Энергия усиления
 
 [NEW_AVATAR_SHORT_DESCRIPTION_HEAVENDATURA_2]
 留声曼陀罗节成长装扮
@@ -87359,64 +87342,64 @@ FPS：{NUM}
 玩家在挑战失败或结算退出后，可获得一定量的铜钱和魂石奖励
 
 [MAT_MAUSOLEUM_NORMAL_COIN]
-铜钱
+Медяк
 
 [MAT_MAUSOLEUM_HARD_COIN]
-玉石
+Нефрит
 
 [MAT_MAUSOLEUM_2_HARD_COIN]
-魂石
+Камень душ
 
 [MAT_MAUSOLEUM_BASIC_SUN1]
-初始阳光I
+Солнце на старте I
 
 [MAT_MAUSOLEUM_BASIC_SUN2]
-初始阳光Ⅱ
+Солнце на старте II
 
 [MAT_MAUSOLEUM_BASIC_SUN3]
-初始阳光Ⅲ
+Солнце на старте III
 
 [MAT_MAUSOLEUM_POWERUP1]
-初始能量豆Ⅰ
+Удобрение на старте I
 
 [MAT_MAUSOLEUM_POWERUP2]
-初始能量豆Ⅱ
+Удобрение на старте II
 
 [MAT_MAUSOLEUM_ATK1]
-攻击力提升Ⅰ
+Атака + I
 
 [MAT_MAUSOLEUM_ATK2]
-攻击力提升Ⅱ
+Атака + II
 
 [MAT_MAUSOLEUM_ATK3]
-攻击力提升Ⅲ
+Атака + III
 
 [MAT_MAUSOLEUM_HEAL1]
-生命恢复Ⅰ
+Лечение I
 
 [MAT_MAUSOLEUM_HEAL2]
-生命恢复Ⅱ
+Лечение II
 
 [MAT_MAUSOLEUM_HEAL3]
-生命恢复Ⅲ
+Лечение III
 
 [MAT_MAUSOLEUM_COOLDOWN1]
-种植冷却减少Ⅰ
+Откат посадки − I
 
 [MAT_MAUSOLEUM_COOLDOWN2]
-种植冷却减少Ⅱ
+Откат посадки − II
 
 [MAT_MAUSOLEUM_COOLDOWN3]
-种植冷却减少Ⅲ
+Откат посадки − III
 
 [MAT_UNCHARTED_PERK_GATLINGPEA_1]
-机枪豌豆强化Ⅰ
+Усиление Горохомёта I
 
 [MAT_UNCHARTED_PERK_GATLINGPEA_2]
-机枪豌豆强化Ⅱ
+Усиление Горохомёта II
 
 [MAT_UNCHARTED_PERK_GATLINGPEA_3]
-机枪豌豆强化Ⅲ
+Усиление Горохомёта III
 
 [GINGLEBELL_RANK]
 您的排名:{NUMBER}
@@ -87569,186 +87552,185 @@ FPS：{NUM}
 聚能山竹全身装扮
 
 [MAT_BATTLE_ORDER_BLUE_ACCE0]
-蓝色挂件碎片5片自选
+Синие аксессуары: 5 фрагм. на выбор
 [MAT_BATTLE_ORDER_BLUE_ACCE0_USE]
-使用可自选奖励并获得
+Используйте, чтобы выбрать и получить награду
 [MAT_BATTLE_ORDER_BLUE_ACCE0_GOT_WAY]
-各种令营活动中获取
+Из разных событий боевого пропуска
 
 [MAT_BATTLE_ORDER_BLUE_ACCE1]
-蓝色挂件碎片15片自选
+Синие аксессуары: 15 фрагм. на выбор
 [MAT_BATTLE_ORDER_BLUE_ACCE1_USE]
-使用可自选奖励并获得
+Используйте, чтобы выбрать и получить награду
 [MAT_BATTLE_ORDER_BLUE_ACCE1_GOT_WAY]
-各种令营活动中获取
+Из разных событий боевого пропуска
 
 [MAT_BATTLE_ORDER_PURPLE_ACCE0]
-紫色挂件碎片5片自选
+Фиолетовые аксессуары: 5 фрагм. на выбор
 [MAT_BATTLE_ORDER_PURPLE_ACCE0_USE]
-使用可自选奖励并获得
+Используйте, чтобы выбрать и получить награду
 [MAT_BATTLE_ORDER_PURPLE_ACCE0_GOT_WAY]
-各种令营活动中获取
+Из разных событий боевого пропуска
 
 [MAT_BATTLE_ORDER_PURPLE_ACCE1]
-紫色挂件碎片15片自选
+Фиолетовые аксессуары: 15 фрагм. на выбор
 [MAT_BATTLE_ORDER_PURPLE_ACCE1_USE]
-使用可自选奖励并获得
+Используйте, чтобы выбрать и получить награду
 [MAT_BATTLE_ORDER_PURPLE_ACCE1_GOT_WAY]
-各种令营活动中获取
+Из разных событий боевого пропуска
 
 [MAT_BATTLE_ORDER_ORANGE_ACCE0]
-橙色挂件碎片5片自选
+Оранжевые аксессуары: 5 фрагм. на выбор
 [MAT_BATTLE_ORDER_ORANGE_ACCE0_USE]
-使用可自选奖励并获得
+Используйте, чтобы выбрать и получить награду
 [MAT_BATTLE_ORDER_ORANGE_ACCE0_GOT_WAY]
-各种令营活动中获取
+Из разных событий боевого пропуска
 
 [MAT_BATTLE_ORDER_ORANGE_ACCE1]
-橙色挂件碎片15片自选
+Оранжевые аксессуары: 15 фрагм. на выбор
 [MAT_BATTLE_ORDER_ORANGE_ACCE1_USE]
-使用可自选奖励并获得
+Используйте, чтобы выбрать и получить награду
 [MAT_BATTLE_ORDER_ORANGE_ACCE1_GOT_WAY]
-各种令营活动中获取
+Из разных событий боевого пропуска
 
 [MAT_BATTLE_ORDER_POT_ACCE0]
-花盆挂件碎片5片自选
+Аксессуары горшка: 5 фрагм. на выбор
 [MAT_BATTLE_ORDER_POT_ACCE0_USE]
-使用可自选奖励并获得
+Используйте, чтобы выбрать и получить награду
 [MAT_BATTLE_ORDER_POT_ACCE0_GOT_WAY]
-各种令营活动中获取
+Из разных событий боевого пропуска
 
 [MAT_BATTLE_ORDER_POT_ACCE1]
-花盆挂件碎片15片自选
+Аксессуары горшка: 15 фрагм. на выбор
 [MAT_BATTLE_ORDER_POT_ACCE1_USE]
-使用可自选奖励并获得
+Используйте, чтобы выбрать и получить награду
 [MAT_BATTLE_ORDER_POT_ACCE1_GOT_WAY]
-各种令营活动中获取
+Из разных событий боевого пропуска
 
 [MAT_BATTLE_ORDER_SUPER_ACCE0]
-超级挂件碎片5片自选
+Супераксессуары: 5 фрагм. на выбор
 [MAT_BATTLE_ORDER_SUPER_ACCE0_USE]
-使用可自选奖励并获得
+Используйте, чтобы выбрать и получить награду
 [MAT_BATTLE_ORDER_SUPER_ACCE0_GOT_WAY]
-各种令营活动中获取
+Из разных событий боевого пропуска
 
 [MAT_BATTLE_ORDER_SUPER_ACCE1]
-超级挂件碎片15片自选
+Супераксессуары: 15 фрагм. на выбор
 [MAT_BATTLE_ORDER_SUPER_ACCE1_USE]
-使用可自选奖励并获得
+Используйте, чтобы выбрать и получить награду
 [MAT_BATTLE_ORDER_SUPER_ACCE1_GOT_WAY]
-各种令营活动中获取
+Из разных событий боевого пропуска
 
 [MAT_BATTLE_ORDER_GREEN_PLANT0]
-绿色植物碎片2片自选
+Зелёные растения: 2 фрагм. на выбор
 [MAT_BATTLE_ORDER_GREEN_PLANT0_USE]
-使用可自选奖励并获得
+Используйте, чтобы выбрать и получить награду
 [MAT_BATTLE_ORDER_GREEN_PLANT0_GOT_WAY]
-各种令营活动中获取
+Из разных событий боевого пропуска
 
 [MAT_BATTLE_ORDER_GREEN_PLANT1]
-绿色植物碎片6片自选
+Зелёные растения: 6 фрагм. на выбор
 [MAT_BATTLE_ORDER_GREEN_PLANT1_USE]
-使用可自选奖励并获得
+Используйте, чтобы выбрать и получить награду
 [MAT_BATTLE_ORDER_GREEN_PLANT1_GOT_WAY]
-各种令营活动中获取
+Из разных событий боевого пропуска
 
 [MAT_BATTLE_ORDER_GREEN_PLANT2]
-绿色植物碎片3片自选
+Зелёные растения: 3 фрагм. на выбор
 [MAT_BATTLE_ORDER_GREEN_PLANT2_USE]
-使用可自选奖励并获得
+Используйте, чтобы выбрать и получить награду
 [MAT_BATTLE_ORDER_GREEN_PLANT2_GOT_WAY]
-各种令营活动中获取
+Из разных событий боевого пропуска
 
 [MAT_BATTLE_ORDER_GREEN_PLANT3]
-绿色植物碎片9片自选
+Зелёные растения: 9 фрагм. на выбор
 [MAT_BATTLE_ORDER_GREEN_PLANT3_USE]
-使用可自选奖励并获得
+Используйте, чтобы выбрать и получить награду
 [MAT_BATTLE_ORDER_GREEN_PLANT3_GOT_WAY]
-各种令营活动中获取
+Из разных событий боевого пропуска
 
 [MAT_BATTLE_ORDER_BLUE_PLANT0]
-蓝色植物碎片2片自选
+Синие растения: 2 фрагм. на выбор
 [MAT_BATTLE_ORDER_BLUE_PLANT0_USE]
-使用可自选奖励并获得
+Используйте, чтобы выбрать и получить награду
 [MAT_BATTLE_ORDER_BLUE_PLANT0_GOT_WAY]
-各种令营活动中获取
+Из разных событий боевого пропуска
 
 [MAT_BATTLE_ORDER_BLUE_PLANT1]
-蓝色植物碎片6片自选
+Синие растения: 6 фрагм. на выбор
 [MAT_BATTLE_ORDER_BLUE_PLANT1_USE]
-使用可自选奖励并获得
+Используйте, чтобы выбрать и получить награду
 [MAT_BATTLE_ORDER_BLUE_PLANT1_GOT_WAY]
-各种令营活动中获取
+Из разных событий боевого пропуска
 
 [MAT_BATTLE_ORDER_BLUE_PLANT2]
-蓝色植物碎片3片自选
+Синие растения: 3 фрагм. на выбор
 [MAT_BATTLE_ORDER_BLUE_PLANT2_USE]
-使用可自选奖励并获得
+Используйте, чтобы выбрать и получить награду
 [MAT_BATTLE_ORDER_BLUE_PLANT2_GOT_WAY]
-各种令营活动中获取
+Из разных событий боевого пропуска
 
 [MAT_BATTLE_ORDER_BLUE_PLANT3]
-蓝色植物碎片9片自选
+Синие растения: 9 фрагм. на выбор
 [MAT_BATTLE_ORDER_BLUE_PLANT3_USE]
-使用可自选奖励并获得
+Используйте, чтобы выбрать и получить награду
 [MAT_BATTLE_ORDER_BLUE_PLANT3_GOT_WAY]
-各种令营活动中获取
+Из разных событий боевого пропуска
 
 [MAT_BATTLE_ORDER_PURPLE_PLANT0]
-紫色植物碎片2片自选
+Фиолетовые растения: 2 фрагм. на выбор
 [MAT_BATTLE_ORDER_PURPLE_PLANT0_USE]
-使用可自选奖励并获得
+Используйте, чтобы выбрать и получить награду
 [MAT_BATTLE_ORDER_PURPLE_PLANT0_GOT_WAY]
-各种令营活动中获取
+Из разных событий боевого пропуска
 
 [MAT_BATTLE_ORDER_PURPLE_PLANT1]
-紫色植物碎片6片自选
+Фиолетовые растения: 6 фрагм. на выбор
 [MAT_BATTLE_ORDER_PURPLE_PLANT1_USE]
-使用可自选奖励并获得
+Используйте, чтобы выбрать и получить награду
 [MAT_BATTLE_ORDER_PURPLE_PLANT1_GOT_WAY]
-各种令营活动中获取
+Из разных событий боевого пропуска
 
 [MAT_BATTLE_ORDER_PURPLE_PLANT2]
-紫色植物碎片3片自选
+Фиолетовые растения: 3 фрагм. на выбор
 [MAT_BATTLE_ORDER_PURPLE_PLANT2_USE]
-使用可自选奖励并获得
+Используйте, чтобы выбрать и получить награду
 [MAT_BATTLE_ORDER_PURPLE_PLANT2_GOT_WAY]
-各种令营活动中获取
+Из разных событий боевого пропуска
 
 [MAT_BATTLE_ORDER_PURPLE_PLANT3]
-紫色植物碎片9片自选
+Фиолетовые растения: 9 фрагм. на выбор
 [MAT_BATTLE_ORDER_PURPLE_PLANT3_USE]
-使用可自选奖励并获得
+Используйте, чтобы выбрать и получить награду
 [MAT_BATTLE_ORDER_PURPLE_PLANT3_GOT_WAY]
-各种令营活动中获取
+Из разных событий боевого пропуска
 
 [MAT_BATTLE_ORDER_ORANGE_PLANT0]
-橙色植物碎片1片自选
+Оранжевые растения: 1 фрагм. на выбор
 [MAT_BATTLE_ORDER_ORANGE_PLANT0_USE]
-使用可自选奖励并获得
+Используйте, чтобы выбрать и получить награду
 [MAT_BATTLE_ORDER_ORANGE_PLANT0_GOT_WAY]
-各种令营活动中获取
+Из разных событий боевого пропуска
 
 [MAT_BATTLE_ORDER_ORANGE_PLANT1]
-橙色植物碎片3片自选
+Оранжевые растения: 3 фрагм. на выбор
 [MAT_BATTLE_ORDER_ORANGE_PLANT1_USE]
-使用可自选奖励并获得
+Используйте, чтобы выбрать и получить награду
 [MAT_BATTLE_ORDER_ORANGE_PLANT1_GOT_WAY]
-各种令营活动中获取
-    
+Из разных событий боевого пропуска
 [MAT_BATTLE_ORDER_ORANGE_PLANT2]
-主位植物碎片1片自选
+Главные растения: 1 фрагм. на выбор
 [MAT_BATTLE_ORDER_ORANGE_PLANT2_USE]
-使用可自选奖励并获得
+Используйте, чтобы выбрать и получить награду
 [MAT_BATTLE_ORDER_ORANGE_PLANT2_GOT_WAY]
-各种令营活动中获取
+Из разных событий боевого пропуска
 
 [MAT_BATTLE_ORDER_ORANGE_PLANT3]
-主位植物碎片3片自选
+Главные растения: 3 фрагм. на выбор
 [MAT_BATTLE_ORDER_ORANGE_PLANT3_USE]
-使用可自选奖励并获得
+Используйте, чтобы выбрать и получить награду
 [MAT_BATTLE_ORDER_ORANGE_PLANT3_GOT_WAY]
-各种令营活动中获取
+Из разных событий боевого пропуска
 
 [DIALOG_TRAININGMODULE_HEADER]
 Сбой игры
@@ -87974,31 +87956,31 @@ FPS：{NUM}
 6元福利礼盒
 
 [MAT_NEW_YEAR_CHESTS_SMALL]
-初级装扮宝箱
+Малый сундук костюмов
 
 [MAT_NEW_YEAR_CHESTS_SMALL_USE]
-使用后可选择道具内的一款植物装扮获得
+Откройте и выберите один костюм растения из содержимого
 
 [MAT_NEW_YEAR_CHESTS_SMALL_GOT_WAY]
-庆典礼包中购买福利礼盒概率获得
+С шансом в подарочных коробках праздничных наборов
 
 [MAT_NEW_YEAR_CHESTS_MIDDLE]
-中级装扮宝箱
+Средний сундук костюмов
 
 [MAT_NEW_YEAR_CHESTS_MIDDLE_USE]
-使用后可选择道具内的一款植物装扮获得
+Откройте и выберите один костюм растения из содержимого
 
 [MAT_NEW_YEAR_CHESTS_MIDDLE_GOT_WAY]
-庆典礼包中购买福利礼盒概率获得
+С шансом в подарочных коробках праздничных наборов
 
 [MAT_NEW_YEAR_CHESTS_BIG]
-高级装扮宝箱
+Большой сундук костюмов
 
 [MAT_NEW_YEAR_CHESTS_BIG_USE]
-使用后可选择道具内的一款植物装扮获得
+Откройте и выберите один костюм растения из содержимого
 
 [MAT_NEW_YEAR_CHESTS_BIG_GOT_WAY]
-庆典礼包中购买福利礼盒概率获得
+С шансом в подарочных коробках праздничных наборов
 
 [UINEWYEARREDPACKET_DES_DESCRIPTION]
 1. Каждый день с 12:00 до 14:00 и с 18:00 до 21:00 на главном экране можно забрать красный конверт (не больше 2 раз в день).
@@ -88799,13 +88781,13 @@ x{NUMS}完成
 战令券不足
 
 [MAT_BATTLE_ORDER_TICKET]
-战令券
+Билет боевого пропуска
 
 [MAT_BATTLE_ORDER_TICKET_USE]
-用于完成战令任务（潘妮的追击指南、戴夫的神秘宝藏、令营活动、双人战令）
+Для заданий боевого пропуска (путеводитель Погони Пенни, тайный клад Дэйва, события боевого пропуска, пропуск дуэлей)
 
 [MAT_BATTLE_ORDER_TICKET_GOT_WAY]
-从响叮当活动、每月签到和问卷调查获得
+Из события «Динь-дон», ежемесячных отметок и опросов
 
 [ZOMBIE_JOURNEY_TO_THE_WEST]
 Зомби-паломник
@@ -89195,13 +89177,13 @@ DJ芦荟
 最多再开启 ^ffff00^{NUM}^oldclr^ 次至臻宝藏必得红色奖励
 
 [MAT_POSEIDON_TREASURE_TICKET]
-海神代币
+Жетон Посейдона
 
 [MAT_POSEIDON_TREASURE_TICKET_USE]
-在海神的宝藏活动中抽取奖励
+Для лотереи в событии «Сокровища Посейдона»
 
 [MAT_POSEIDON_TREASURE_TICKET_GOT_WAY]
-在海神的宝藏活动中购买礼包获得
+Покупка наборов в событии «Сокровища Посейдона»
 
 [PRODUCT_POSEIDONTREASURE_6_SHORTDESC]
 海神初级礼包
@@ -89542,52 +89524,52 @@ DJ芦荟
 Где получить: {DESC}
 
 [MAT_ZENGARDEN_COIN_USE]
-使用可获得随机奖励
+Используйте, чтобы получить случайную награду
 
 [MAT_ZENGARDEN_COIN_GOT_WAY]
-海神的宝藏活动累积抽奖次数获得
+За число розыгрышей в событии «Сокровища Посейдона»
 
 [MAT_ZENGARDEN_SEED_COMMON_USE]
-使用可获得随机奖励
+Используйте, чтобы получить случайную награду
 
 [MAT_ZENGARDEN_SEED_COMMON_GOT_WAY]
-海神的宝藏活动累积抽奖次数获得
+За число розыгрышей в событии «Сокровища Посейдона»
 
 [MAT_ZENGARDEN_SEED_RARE_USE]
-使用可获得随机奖励
+Используйте, чтобы получить случайную награду
 
 [MAT_ZENGARDEN_SEED_RARE_GOT_WAY]
-海神的宝藏活动累积抽奖次数获得
+За число розыгрышей в событии «Сокровища Посейдона»
 
 [MAT_ZENGARDEN_SEED_EPIC_USE]
-使用可获得随机奖励
+Используйте, чтобы получить случайную награду
 
 [MAT_ZENGARDEN_SEED_EPIC_GOT_WAY]
-海神的宝藏活动累积抽奖次数获得
+За число розыгрышей в событии «Сокровища Посейдона»
 
 [MAT_ZENGARDEN_SEED_LEGENDARY_USE]
-使用可获得随机奖励
+Используйте, чтобы получить случайную награду
 
 [MAT_ZENGARDEN_SEED_LEGENDARY_GOT_WAY]
-海神的宝藏活动累积抽奖次数获得
+За число розыгрышей в событии «Сокровища Посейдона»
 
 [MAT_ZENGARDEN_FERTILIZER_USE]
-使用可获得随机奖励
+Используйте, чтобы получить случайную награду
 
 [MAT_ZENGARDEN_FERTILIZER_GOT_WAY]
-海神的宝藏活动累积抽奖次数获得
+За число розыгрышей в событии «Сокровища Посейдона»
 
 [MAT_ZENGARDEN_POT_NORMAL_USE]
-使用可获得随机奖励
+Используйте, чтобы получить случайную награду
 
 [MAT_ZENGARDEN_POT_NORMAL_GOT_WAY]
-海神的宝藏活动累积抽奖次数获得
+За число розыгрышей в событии «Сокровища Посейдона»
 
 [MAT_ZENGARDEN_POT_SPECIAL_USE]
-使用可获得随机奖励
+Используйте, чтобы получить случайную награду
 
 [MAT_ZENGARDEN_POT_SPECIAL_GOT_WAY]
-海神的宝藏活动累积抽奖次数获得
+За число розыгрышей в событии «Сокровища Посейдона»
 
 [COLORCUSTOMIZATION]
 幻彩定制
@@ -89617,13 +89599,13 @@ DJ芦荟
 自选奖励预览
 
 [MAT_COLOR_CUSTOMIZATION_INTEGRAL]
-幻彩精粹
+Цветная эссенция
 
 [MAT_COLOR_CUSTOMIZATION_INTEGRAL_USE]
-在幻彩定制活动中的兑换商店兑换奖励
+Для обмена в магазине события «Цветной заказ»
 
 [MAT_COLOR_CUSTOMIZATION_INTEGRAL_GOT_WAY]
-在幻彩定制活动中购买礼包获得
+Покупка наборов в событии «Цветной заказ»
 
 [COLORCUSTOMIZATION_EXPIRED]
 幻彩定制活动过期奖励
@@ -89681,30 +89663,28 @@ DJ芦荟
 幻彩装扮碎片礼包
 
 [MAT_COLOR_CUSTOMIZATION_EXCHANGE_B]
-全身装扮自选礼盒
+Шкатулка: полный костюм на выбор
 
 [MAT_COLOR_CUSTOMIZATION_EXCHANGE_B_USE]
-打开可获得自选全身装扮（仅限有幻彩配色的全身装扮）
+Откройте и выберите полный костюм (только полные костюмы с цветной раскраской)
 
 [MAT_COLOR_CUSTOMIZATION_EXCHANGE_B_GOT_WAY]
-参与幻彩定制活动获得
+Участие в событии «Цветной заказ»
 
 [MAT_COLOR_CUSTOMIZATION_EXCHANGE_A]
-幻彩装扮自选礼盒
+Шкатулка: цветной костюм на выбор
 
 [MAT_COLOR_CUSTOMIZATION_EXCHANGE_A_USE]
-打开可获得自选幻彩装扮
+Откройте и выберите цветной костюм
 
 [MAT_COLOR_CUSTOMIZATION_EXCHANGE_A_GOT_WAY]
-参与幻彩定制活动获得
-
-
+Участие в событии «Цветной заказ»
 
 [MAT_ZENGARDEN_COIN]
-花园币
+Садовая монета
 
 [MAT_ZENGARDEN_FERTILIZER]
-化肥
+Удобрения
 
 [MAT_ZENGARDEN_SEED_COMMON]
 Семена
@@ -89719,10 +89699,10 @@ DJ芦荟
 Семена
 
 [MAT_ZENGARDEN_POT_NORMAL]
-普通花盆
+Обычный горшок
 
 [MAT_ZENGARDEN_POT_SPECIAL]
-特殊花盆
+Особый горшок
 
 [SUN_AWARD_HEAD_ID_25743]
 Золотой подсолнух 2024
@@ -90060,13 +90040,13 @@ Z-мех
 本期Boss ： 炙热征服者
 
 [MAT_SUPER_AVATAR_TICKET_A]
-超级装扮多选一礼盒A
+Шкатулка: суперкостюм на выбор А
 
 [MAT_SUPER_AVATAR_TICKET_A_USE]
-打开后可选择超级装扮并获得
+Откройте, выберите и получите суперкостюм
 
 [MAT_SUPER_AVATAR_TICKET_A_GOT_WAY]
-秘境奖励
+Награда Тайн времени
 
 [SPACETIMERIFT_MAIN_DES_TITLE]
 时空裂缝活动说明
@@ -91084,7 +91064,7 @@ Z-мех
 {NUM} дн.
 
 [GIFTFORETURN_DAILYSIGN_MISSSIGNDAY_SUM]
-已缺签{NUM}天
+Пропущено дней: {NUM}
 
 [GIFTFORETURN_DAILYSIGN_SIGN_COST]
 {NUM}
@@ -93889,7 +93869,7 @@ x{NUM}
 Мой код друга {CODE}
 
 [MAT_FRIEND_COIN]
-友情币
+Монета дружбы
 
 [FRIEND_SYSTEM_SEARCH_PLACEHOLDER]
 Введите ID игрока
@@ -95014,121 +94994,121 @@ x{NUM}
 Магазин
 
 [MAT_ZENGARDEN_CURRENCY]
-花园币
+Садовая монета
 
 [MAT_ZENGARDEN_POT_RANDOM]
-随机植物盆栽
+Случайное растение в горшке
 
 [MAT_ZENGARDEN_POT_RANDOM_DESCRIPTION]
-种植后为幼苗，可培育出一棵随机植物
+После посадки — росток, из которого вырастет случайное растение
 
 [MAT_ZENGARDEN_POT_MARIGOLD]
-随机金盏花盆栽
+Случайная бархатка в горшке
 
 [MAT_ZENGARDEN_POT_MARIGOLD_DESCRIPTION]
-种植后为幼苗，可培育出一棵随机颜色的金盏花植物
+После посадки — росток, из которого вырастет бархатка случайного цвета
 
 [MAT_ZENGARDEN_POT_MUSHROOM]
-随机蘑菇盆栽
+Случайный гриб в горшке
 
 [MAT_ZENGARDEN_POT_MUSHROOM_DESCRIPTION]
-种植后为幼苗，可培育出一棵随机的蘑菇植物
+После посадки — росток, из которого вырастет случайный гриб
 
 [MAT_ZENGARDEN_POT_AQUATIC]
-随机水生植物盆栽
+Случайное водное растение в горшке
 
 [MAT_ZENGARDEN_POT_AQUATIC_DESCRIPTION]
-种植后为幼苗，可培育出一棵随机的水生植物
+После посадки — росток, из которого вырастет случайное водное растение
 
 [MAT_ZENGARDEN_POT_JURASSIC]
-侏罗纪随机盆栽
+Случайный юрский горшок
 
 [MAT_ZENGARDEN_POT_JURASSIC_DESCRIPTION]
-种植后为幼苗，可培育出一棵随机的侏罗纪花园的植物
+После посадки — росток, из которого вырастет случайное растение Юрского сада
 
 [MAT_ZENGARDEN_POT_ICE]
-冰河世界随机盆栽
+Случайный ледниковый горшок
 
 [MAT_ZENGARDEN_POT_ICE_DESCRIPTION]
-种植后为幼苗，可培育出一棵随机的冰河世界花园的植物
+После посадки — росток, из которого вырастет случайное растение Ледникового сада
 
 [MAT_ZENGARDEN_AREA_MUSHROOM]
-蘑菇园
+Грибной сад
 
 [MAT_ZENGARDEN_AREA_MUSHROOM_DESCRIPTION]
-可以让蘑菇类植物在蘑菇园茁壮成长
+Здесь хорошо растут грибы
 
 [MAT_ZENGARDEN_AREA_AQUARIUM]
-水族馆
+Аквариум
 
 [MAT_ZENGARDEN_AREA_AQUARIUM_DESCRIPTION]
-可以让水生类植物在水族馆茁壮成长
+Здесь хорошо растут водные растения
 
 [MAT_ZENGARDEN_AREA_JURASSIC]
-侏罗纪花园
+Юрский сад
 
 [MAT_ZENGARDEN_AREA_JURASSIC_DESCRIPTION]
-可以让侏罗纪植物在花园内茁壮成长
+Здесь хорошо растут растения Юрского болота
 
 [MAT_ZENGARDEN_AREA_ICE]
-冰河世界花园
+Ледниковый сад
 
 [MAT_ZENGARDEN_AREA_ICE_DESCRIPTION]
-可以让冰河世界植物在花园内茁壮成长
+Здесь хорошо растут растения Ледникового периода
 
 [MAT_ZENGARDEN_AREA_TREE]
-智慧树
+Древо мудрости
 
 [MAT_ZENGARDEN_AREA_TREE_DESCRIPTION]
-可以培养智慧树成长
+Здесь можно растить Древо мудрости
 
 [MAT_ZENGARDEN_TOOL_WATER]
-普通水壶
+Обычная лейка
 
 [MAT_ZENGARDEN_TOOL_WATER_DESCRIPTION]
-可以使用水壶满足植物的浇水需求
+Лейка утоляет потребность растений в поливе
 
 [MAT_ZENGARDEN_TOOL_GOLDEN_WATER]
-黄金水壶
+Золотая лейка
 
 [MAT_ZENGARDEN_TOOL_GOLDEN_WATER_DESCRIPTION]
-可以使用黄金水壶批量满足植物的浇水需求
+Золотая лейка поливает сразу много растений
 
 [MAT_ZENGARDEN_TOOL_FERTILIZER]
-植物化肥
+Удобрение для растений
 
 [MAT_ZENGARDEN_TOOL_FERTILIZER_DESCRIPTION]
-可以使用化肥满足植物的成长需求
+Удобрение утоляет потребность растений в подкормке
 
 [MAT_ZENGARDEN_TOOL_PESTICIDE]
-驱虫剂
+Средство от жуков
 
 [MAT_ZENGARDEN_TOOL_PESTICIDE_DESCRIPTION]
-可以使用驱虫剂满足植物的杀虫需求
+Средство от жуков избавляет растения от вредителей
 
 [MAT_ZENGARDEN_TOOL_MUSIC]
-留声机
+Граммофон
 
 [MAT_ZENGARDEN_TOOL_MUSIC_DESCRIPTION]
-可以使用留声机满足植物的听音乐需求
+Граммофон утоляет потребность растений в музыке
 
 [MAT_ZENGARDEN_TOOL_CHOCOLATE]
-巧克力
+Шоколад
 
 [MAT_ZENGARDEN_TOOL_CHOCOLATE_DESCRIPTION]
-巧克力可让伙伴进入加速状态，让开心状态的植物更快产出金币。
+Шоколад ускоряет питомца, и довольные растения быстрее приносят монеты.
 
 [MAT_ZENGARDEN_TOOL_CART]
-移动推车
+Тележка
 
 [MAT_ZENGARDEN_TOOL_CART_DESCRIPTION]
-可以使用移动推车转移植物
+Тележкой можно переносить растения
 
 [MAT_ZENGARDEN_TOOL_TREE_FERTILIZER]
-智慧树肥料
+Удобрение для Древа мудрости
 
 [MAT_ZENGARDEN_TOOL_TREE_FERTILIZER_DESCRIPTION]
-可以使用智慧树肥料使智慧树成长
+Удобрение помогает расти Древу мудрости
 
 [ZENGARDEN_SNAIL]
 蜗牛
@@ -95224,40 +95204,40 @@ x{NUM}
 盆栽房已满，购买的花盆已自动进入背包
 
 [MAT_ZENGARDEN_POT_RANDOM_USE]
-主园区空位不足时留存在背包的随机植物盆栽，仅供查看，不能主动使用。
+Случайное растение в горшке, отложенное в рюкзак из-за нехватки мест в главном саду. Только для просмотра, использовать вручную нельзя.
 
 [MAT_ZENGARDEN_POT_RANDOM_GOT_WAY]
-主园区空位不足时购买随机植物盆栽获得
+Покупка случайного растения в горшке, когда в главном саду нет мест
 
 [MAT_ZENGARDEN_POT_MARIGOLD_USE]
-主园区空位不足时留存在背包的金盏花盆栽，仅供查看，不能主动使用。
+Бархатка в горшке, отложенная в рюкзак из-за нехватки мест в главном саду. Только для просмотра, использовать вручную нельзя.
 
 [MAT_ZENGARDEN_POT_MARIGOLD_GOT_WAY]
-主园区空位不足时购买金盏花盆栽获得
+Покупка бархатки в горшке, когда в главном саду нет мест
 
 [MAT_ZENGARDEN_POT_MUSHROOM_USE]
-主园区空位不足时留存在背包的蘑菇盆栽，仅供查看，不能主动使用。
+Гриб в горшке, отложенный в рюкзак из-за нехватки мест в главном саду. Только для просмотра, использовать вручную нельзя.
 
 [MAT_ZENGARDEN_POT_MUSHROOM_GOT_WAY]
-主园区空位不足时购买蘑菇盆栽获得
+Покупка гриба в горшке, когда в главном саду нет мест
 
 [MAT_ZENGARDEN_POT_AQUATIC_USE]
-主园区空位不足时留存在背包的水生植物盆栽，仅供查看，不能主动使用。
+Водное растение в горшке, отложенное в рюкзак из-за нехватки мест в главном саду. Только для просмотра, использовать вручную нельзя.
 
 [MAT_ZENGARDEN_POT_AQUATIC_GOT_WAY]
-主园区空位不足时购买水生植物盆栽获得
+Покупка водного растения в горшке, когда в главном саду нет мест
 
 [MAT_ZENGARDEN_POT_JURASSIC_USE]
-主园区空位不足时留存在背包的侏罗纪盆栽，仅供查看，不能主动使用。
+Юрский горшок, отложенный в рюкзак из-за нехватки мест в главном саду. Только для просмотра, использовать вручную нельзя.
 
 [MAT_ZENGARDEN_POT_JURASSIC_GOT_WAY]
-主园区空位不足时购买侏罗纪盆栽获得
+Покупка юрского горшка, когда в главном саду нет мест
 
 [MAT_ZENGARDEN_POT_ICE_USE]
-主园区空位不足时留存在背包的冰河世纪盆栽，仅供查看，不能主动使用。
+Ледниковый горшок, отложенный в рюкзак из-за нехватки мест в главном саду. Только для просмотра, использовать вручную нельзя.
 
 [MAT_ZENGARDEN_POT_ICE_GOT_WAY]
-主园区空位不足时购买冰河世纪盆栽获得
+Покупка ледникового горшка, когда в главном саду нет мест
 
 [ZEN_GARDEN_AREA_WISDOMTREE]
 智慧树
