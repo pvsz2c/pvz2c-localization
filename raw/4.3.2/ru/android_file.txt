@@ -1000,7 +1000,7 @@
 КУПИТЬ
 
 [BYPASS_COST]
-Цена: $%s юаней
+Цена: %s ￥
 
 [BYPASS_GATE]
 Врата открыты!
@@ -4999,7 +4999,7 @@ WeChat не установлен
 Ошибка
 
 [PURCHASE_MAX_BODY]
-Сегодня можно пополнить ещё на %d юаней.
+Сегодня можно пополнить ещё на %d ￥.
 
 [PURCHASE_ERROR_NOT_AUTHORIZED_BODY]
 У вас нет прав на покупки на этом устройстве
@@ -10422,7 +10422,7 @@ SS
 3-е место
 
 [TELECOM_PURCHASE_TIPS]
-Купить %s за %d юаней?
+Купить %s за %d ￥?
 
 [TELECOM_PURCHASE_SUCCESS]
 Куплено: %s
@@ -10775,7 +10775,7 @@ SS
 При первом запуске новой версии игре нужно загрузить данные из сети. Включите интернет.
 
 [RECHARGE_REWARD_TITLE]
-Награда за пополнение на {RECHARGE_COUNT} юаней
+Награда за пополнение на {RECHARGE_COUNT} ￥
 
 [RECHARGE_REWARD_PLANT_PIECES]
 Поздравляем! Вы получили фрагменты Вишнёвой бомбы ×30! Улучшите её и почувствуйте, насколько она мощнее!
@@ -10820,7 +10820,7 @@ SS
 Набор за первое пополнение
 
 [RECHARGE_TOTAL_NUM]
-Пополнено: {NUMBER} юаней
+Пополнено: {NUMBER} ￥
 
 [RECHARGE_TOTAL_NUM_INVISIBLE]
 Пополнено: **** юаней
@@ -11988,7 +11988,7 @@ SS
 Возможно, событие закончилось или сеть недоступна. Закройте центр событий, проверьте сеть и попробуйте снова.
 
 [CHRISTMAS_GOLDEN_EGG_HAMMERS_INFO]
-За каждые {RMB} юаней пополнения в день — {HAMMERS} молотка(ов).
+За каждые {RMB} ￥ пополнения в день — {HAMMERS} молотка(ов).
 
 [CHRISTMAS_GOLDEN_EGG_NOT_BUY_BUTTON]
 Я подумаю
@@ -13637,7 +13637,7 @@ PopCap Games представляет
 Магазин бесконечного режима
 
 [PIECE]
-Фрагменты
+: фрагменты
 
 [AVATAR]
 Костюмы
@@ -21633,7 +21633,7 @@ ca=Узнавать о Дуньхуане|Не ездить туда|Порти�
 {EXCITED:crazydave}{SAY}Попробуй новинку — Вихревой жёлудь: он создан против моржей, выбивает им бивни и не даёт лыжникам разогнаться.
 
 [PLANTTRIAL_BUY_BUTTON_NAME_1]
-{NUMBER} юаней
+{NUMBER} ￥
 
 [PLANTTRIAL_BUY_BUTTON_NAME_2]
 {NUMBER} алмазов
@@ -21690,7 +21690,7 @@ ca=Узнавать о Дуньхуане|Не ездить туда|Порти�
 Наносит ракушкам дополнительный урон, а суперприём — кислотный дождь на весь экран — косит толпы
 
 [PLANTTRIAL_BUY_DIALOG_NAME_1]
-Купить {COIN_NUM} монет за {COST_NUM} юаней и получить в подарок растение «{PLANT_NAME}» {PLANT_LEVEL}-го ранга
+Купить {COIN_NUM} монет за {COST_NUM} ￥ и получить в подарок растение «{PLANT_NAME}» {PLANT_LEVEL}-го ранга
 
 [PLANTTRIAL_BUY_DIALOG_NAME_2]
 Купить {COIN_NUM} монет за {COST_NUM} алмазов и получить в подарок растение «{PLANT_NAME}» {PLANT_LEVEL}-го ранга
@@ -25297,7 +25297,7 @@ PvP пока закрыт
 Завершить сразу за {NUMBER} алмазов?
 
 [PVP_TRAINING_FINISH_TIP2]
-Завершить сразу за {NUMBER} юаней?
+Завершить сразу за {NUMBER} ￥?
 
 [PVP_SEEDPACKET_LOCKED]
 Откроется на {NUMBER} ур. базы
@@ -25977,7 +25977,7 @@ x {SPEED}
 ￥{MONEY} — получить сразу
 
 [PLANTTRIAL_BUY_DIALOG_NAME_MM_1]
-Купить растение «{PLANT_NAME}» {PLANT_LEVEL}-го ранга за {COST_NUM} юаней и получить в подарок {COIN_NUM} монет
+Купить растение «{PLANT_NAME}» {PLANT_LEVEL}-го ранга за {COST_NUM} ￥ и получить в подарок {COIN_NUM} монет
 
 [PLANTTRIAL_BUY_DIALOG_NAME_MM_2]
 Купить растение «{PLANT_NAME}» {PLANT_LEVEL}-го ранга за {COST_NUM} алмазов и получить в подарок {COIN_NUM} монет
@@ -35441,7 +35441,7 @@ Por una Cabeza！
 Возраст:
 
 [USERINFO_8]
-Забрать        30
+Забрать            30
 
 [USERINFO_9]
 Пол:
@@ -36740,7 +36740,7 @@ x500 Сменить имя
 юаней
 
 [LOST_NETWORK_ACTIVE_BUY_BUTTON]
-{COST} юаней
+{COST} ￥
 
 [LOST_NETWORK_ACTIVE_PLANT_LEVEL1]
 {PLANT}, ранг 1
@@ -37760,13 +37760,13 @@ x500 Сменить имя
 Большой бонус за пополнение — розыгрыш костюмов
 
 [STORE_PRODUCT_CHARGE_ACCUMULATE]
-Всего пополнено на {NUM} юаней:
+Всего пополнено на {NUM} ￥:
 
 [STORE_PRODUCT_CHARGECANAWARD]
-Забрать за пополнение на {NUM} юаней
+Забрать за пополнение на {NUM} ￥
 
 [STORE_PRODUCT_ACTIVITY_DES]
-Об акции: пока она идёт, за пополнение на нужную сумму можно забрать соответствующую награду, а за пополнение на {NUM} юаней — ещё и ^ff0000^костюм!^oldclr^
+Об акции: пока она идёт, за пополнение на нужную сумму можно забрать соответствующую награду, а за пополнение на {NUM} ￥ — ещё и ^ff0000^костюм!^oldclr^
 
 [STORE_PRODUCT_ACTIVITY_ONLYONCE]
 Забрать можно только один раз
@@ -47571,7 +47571,7 @@ x500 Сменить имя
 Можно получить
 
 [SECRET_BUY_STR]
-{NUMBER} юаней
+{NUMBER} ￥
 
 [SECRET_BUY_STR_FREE]
 Бесплатно
@@ -47634,10 +47634,10 @@ x500 Сменить имя
 Бесконечный набор 7
 
 [DANGERROOM_SPECIAL_PURCHASE_BTN_NORMAL_PRICE]
-Было {NUMBER} юаней
+Было {NUMBER} ￥
 
 [DANGERROOM_SPECIAL_PURCHASE_BTN_DISCOUNT_PRICE]
-Купить за {NUMBER} юаней
+Купить за {NUMBER} ￥
 
 [PLANT_SPECIAL_OFFER_TITLE]
 Благодарственный набор растений
@@ -51706,7 +51706,7 @@ x{NUM}
 Суперсборка
 
 [NEWYEAR_GOODS_BUNDLE]
-Набор на выбор за {NUM} юаней
+Набор на выбор за {NUM} ￥
 
 [NEWYEAR_GOODS_SELECTED]
 Содержимое набора выбрано
@@ -57542,13 +57542,13 @@ K. Набор материалов артефактов: ^FF0000^ банки э�
 Лимит одного пополнения
 
 [AUTH_PAYMENT_PER_LIMIT_DESC]
-По закону сумма одного пополнения не может превышать {PRICE} юаней. Тратьте разумно
+По закону сумма одного пополнения не может превышать {PRICE} ￥. Тратьте разумно
 
 [AUTH_PAYMENT_TOTAL_LIMIT_TITLE]
 Месячный лимит пополнений
 
 [AUTH_PAYMENT_TOTAL_LIMIT_DESC]
-В месяц можно пополнить счёт не более чем на {PRICE} юаней.
+В месяц можно пополнить счёт не более чем на {PRICE} ￥.
 После этого пополнения общая сумма превысит лимит, поэтому по закону оно невозможно.
 Тратьте разумно.
 
@@ -61784,7 +61784,7 @@ QQ поддержки: 4008932088
 Бесплатно
 
 [MONTHLY_CARD_PRICE]
-{NUM} юаней
+{NUM} ￥
 
 [MONTHLY_CARD_ORIGINAL_PRICE0]
 ^FF0000^ 0 юаней^oldclr^
@@ -93258,7 +93258,7 @@ x{NUM}
 Пополнено:
 
 [UI_CARNIVAL_RECHARGE_REQUIREMENT]
-{NUM} юаней
+{NUM} ￥
 
 [UI_CARNIVAL_GIFT_SUPER_AVATAR]
 Суперкостюм
@@ -93886,7 +93886,7 @@ x{NUM}
 Нет растений и костюмов для показа
 
 [PERSONAL_INFO_CREATED]
-В игре с {DATE}
+Старт {DATE}
 
 [PERSONAL_INFO_PLANTS]
 Растения
@@ -96790,7 +96790,7 @@ x{NUM}
 Лига
 
 [PERSONAL_INFO_CREATED_TITLE]
-В игре с
+Старт
 
 [PERSONAL_INFO_PVP_TIER_1]
 Медь
