@@ -26486,7 +26486,7 @@ x {SPEED}
 
 [GACHA_ITEM_NORMAL_DES]
 Даёт ^FF0000 {NUMBER} ^oldclr монет
-и дополнительно растение или фрагменты растения
+и растение или его фрагменты
 Качество: ^a3a3a3 белое ^oldclr ^4ca830 зелёное ^oldclr ^3365ce синее ^oldclr ^7300c7 фиолетовое ^oldclr
 
 [GACHA_ITEM_RARE_HEADER]
@@ -26497,7 +26497,7 @@ x {SPEED}
 
 [GACHA_ITEM_RARE_DES]
 Даёт ^FF0000 {NUMBER} ^oldclr монет
-и дополнительно растение или фрагменты растения
+и растение или его фрагменты
 Качество: ^3365ce синее ^oldclr ^7300c7 фиолетовое ^oldclr ^ef7600 оранжевое ^oldclr
 
 [GACHA_ITEM_LEGEND_HEADER]
@@ -26508,7 +26508,7 @@ x {SPEED}
 
 [GACHA_ITEM_LEGEND_DES]
 Даёт ^FF0000 {NUMBER} ^oldclr монет
-и в подарок растение или фрагменты растения
+и растение или его фрагменты
 Качество: ^7300c7 фиолетовое ^oldclr ^ef7600 оранжевое ^oldclr
 
 [GACHA_ITEM_AVATAR_HEADER]
@@ -26519,10 +26519,10 @@ x {SPEED}
 
 [GACHA_ITEM_AVATAR_DES]
 Даёт ^FF0000 {NUMBER} ^oldclr монет
-и в подарок костюм или фрагменты костюма
+и костюм или его фрагменты
 
 [GACHA_ITEM_PREVIEW]
-Получено
+Получить
 
 [GACHA_ITEM_DRAW_NORMAL_DES]
 ^FF0000 {NUMBER} ^oldclr монет
@@ -51646,7 +51646,7 @@ x{NUM}
 Забрать всё
 
 [HARVEST]
-Получено
+Получить
 
 [REFRESH_FRUIT]
 Обновить за X{NUM}
