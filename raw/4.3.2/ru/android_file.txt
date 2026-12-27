@@ -13643,7 +13643,7 @@ PopCap Games представляет
 Костюмы
 
 [AVATAR_PIECE]
-Фрагменты костюмов
+: фрагменты костюма
 
 [ACCESSORY_EXCHANGE_FAILED]
 Не удалось обменять аксессуар
@@ -33065,7 +33065,7 @@ Googly очки
 Награда:
 
 [QUEST_SKIP_LABEL]
-ПРОПУСТИТЬ
+ДАЛЕЕ
 
 [QUEST_STEP_LABEL]
 Этап:
