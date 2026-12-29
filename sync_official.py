@@ -220,10 +220,15 @@ def main() -> None:
         raise SystemExit("could not determine latest official Android version")
     print(f"latest official Android version: {version}")
 
+    is_new_version = not (RAW / version).is_dir()
     if not args.dry_run:
         ensure_version_tree(version)
 
     log: list[str] = []
+    if is_new_version:
+        # The new raw/<version> tree must be committed even when the strings have no new keys.
+        log.append(f"raw/{version}: created from the previous version")
+        print(log[-1])
     table_rows: list[tuple[str, str, str]] = []
     platforms_needed = set()
     version_dir = RAW / version
@@ -268,7 +273,7 @@ def main() -> None:
         write_job_summary("### Синхронизация официальных lawnstrings\n\nНовых ключей локализации нет\n")
         return
 
-    table = changes_table(table_rows)
+    table = changes_table(table_rows) if table_rows else "\n".join(log)
     print(table)
     if args.dry_run:
         return
