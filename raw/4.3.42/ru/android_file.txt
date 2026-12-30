@@ -94865,6 +94865,57 @@ x{NUM}
 [ZEN_GARDEN_ORDER_DEFAULT_DESCRIPTION]
 Выполните цель этого заказа сада
 
+[ZEN_GARDEN_ORDER_DAILY_TAB]
+Ежедневные заказы
+
+[ZEN_GARDEN_ORDER_SPECIAL_TAB]
+Особые заказы
+
+[ZEN_GARDEN_ORDER_CLAIM]
+Забрать
+
+[ZEN_GARDEN_ORDER_CLAIMED]
+Получено
+
+[ZEN_GARDEN_ORDER_CLAIMING]
+Получение…
+
+[ZEN_GARDEN_ORDER_EMPTY_DAILY]
+Нет ежедневных заказов
+
+[ZEN_GARDEN_ORDER_EMPTY_SPECIAL]
+Нет особых заказов
+
+[ZEN_GARDEN_ORDER_LOADING]
+Загрузка заказов…
+
+[ZEN_GARDEN_ORDER_CLAIM_SUCCESS]
+Награда получена
+
+[ZEN_GARDEN_ORDER_WAITING_GARDEN]
+Ожидание действия в саду…
+
+[ZEN_GARDEN_ORDER_CHECKING]
+Проверка статуса заказа…
+
+[ZEN_GARDEN_ORDER_CLAIMING_REWARD]
+Получение награды…
+
+[ZEN_GARDEN_ORDER_GARDEN_LABEL]
+Сад\nСад\nСад
+
+[ZEN_GARDEN_ORDER_FETCH_FAILED]
+Не удалось получить заказы. Откройте страницу заказов снова.
+
+[ZEN_GARDEN_ORDER_GUIDE_MISSING]
+Сервер не вернул обучающий заказ. Откройте страницу заказов снова.
+
+[ZEN_GARDEN_ORDER_STATUS_CHECKED]
+Статус заказа проверен. Посмотрите результат получения.
+
+[ZEN_GARDEN_ORDER_CLAIM_UNCONFIRMED]
+Результат получения не подтверждён. Откройте страницу заказов снова и повторите попытку.
+
 [ZEN_GARDEN_STATE_LOAD_FAILED]
 Не удалось загрузить данные сада, попробуйте позже.
 
