@@ -94902,7 +94902,9 @@ x{NUM}
 Получение награды…
 
 [ZEN_GARDEN_ORDER_GARDEN_LABEL]
-Сад\nСад\nСад
+Сад
+Сад
+Сад
 
 [ZEN_GARDEN_ORDER_FETCH_FAILED]
 Не удалось получить заказы. Откройте страницу заказов снова.
