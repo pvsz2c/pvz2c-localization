@@ -35449,13 +35449,13 @@ x500 Сменить имя
 Ур. {LEVEL}
 
 [PLANT_FAMILY_CHECK_TALENT]
-Посмотреть таланты
+Таланты
 
 [PLANT_FAMILY_ACTIVE_COUNT]
-Активные семейства растений:
+Активных семейств:
 
 [PLANT_FAMILY_FREE_REFRERSH]
-Бесплатных обновлений сегодня:
+Бесплатно сегодня:
 
 [PLANT_FAMILY_FAMILY_CUR_LEVEL]
 Текущий уровень семейства
@@ -35512,7 +35512,7 @@ x500 Сменить имя
 Обновить бесплатно
 
 [PLANT_FAMILY_FREE_REFRESH_AD]
-Обновить за рекламу
+За рекламу
 
 [PLANT_FAMILY_FREE_REFRESH_REMAIN]
 Сегодня ещё бесплатно: {count}
@@ -35545,13 +35545,13 @@ x500 Сменить имя
 Внимание: новые свойства ещё не применены — закрепление удалит все новые свойства
 
 [PLANT_FAMILY_UNLOCK_NOTICE_INFO1]
-Использовать
+Отдать
 
 [PLANT_FAMILY_UNLOCK_NOTICE_INFO2]
-открыть новое свойство?
+  за новое свойство?
 
 [PLANT_FAMILY_REFRESH_NOTICE_INFO1]
-Потратить
+Отдать
 
 [PLANT_FAMILY_REFRESH_NOTICE_INFO2]
 Обновить
@@ -75491,7 +75491,7 @@ Lv.{NUMBER}
 Тема:
 
 [LAWN_MAIL_DEFAULT_MAIL_RIGHT_SOURCE_INFO]
-Отправитель:
+Отправил:
 
 [LAWN_MAIL_DEFAULT_MAIL_RIGHT_DATE]
 Действует до: {DATE}
